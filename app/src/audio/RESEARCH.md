@@ -77,7 +77,7 @@ These rates are measured by peak-picking the RMS envelopes of isolated PCM layer
 
 ### Reproduction
 
-From the project root, with the asset bank prepared, run the renderer through the channel queue. The harness starts a private loopback server and closes it after the run. Each browser writes five default mixes, five maximum-volume mixes and eight diagnostic renders, plus their telemetry and a machine-readable gate report.
+From the project root, with the asset bank prepared, run the renderer. The harness starts a private loopback server and closes it after the run. Each browser writes five default mixes, five maximum-volume mixes and eight diagnostic renders, plus their telemetry and a machine-readable gate report.
 
 ```sh
 node tools/audio/render.mjs local/audio/renders

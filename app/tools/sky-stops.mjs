@@ -14,8 +14,8 @@
 //    file's footage_sky_reference = the gates the sky is judged by (--target), which tune nothing.
 // The eye's white balance (white-balance.ts) then acts on the dome, the air and everything else alike. Prints
 // everything; writes --stops (a generated .ts: SKY_STOPS and SKY_SOURCE, the HDR's sha256) and --lighting only with
-// --write (the preset through Python's json, so its own formatting stays). Every target is explicit (the channel's
-// rule for data-writing tools). Exit 2 on bad input.
+// --write (the preset through Python's json, so its own formatting stays). Every target is explicit (a tool that
+// writes data never defaults to where it runs). Exit 2 on bad input.
 import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
 import { basename, resolve } from "node:path";

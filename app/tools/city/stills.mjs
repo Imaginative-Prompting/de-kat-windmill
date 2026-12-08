@@ -18,7 +18,7 @@ const tag = opt("tag", phone ? "phone" : "4k");
 mkdirSync(outDir, { recursive: true });
 
 // Cameras in the model's frame (x east, y north, z up; yaw is the compass heading looked at).
-// film: the video's camera over the Zaan (docs/shots.md in jobs/2026-12-05-windmill-video).
+// film: the camera of the film made about this model, over the Zaan.
 // stage-*: standing on the stage, looking out that way (placed from the stage's own size when the page is up).
 const VIEWS = {
   // The frames, through the cameras solved for them (blender/out/match_cameras.json; heading = 90 − their cap_yaw_deg).
