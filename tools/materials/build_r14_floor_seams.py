@@ -12,7 +12,7 @@ nails and grime are as they were. Every file keeps its name and size; material.j
 recipe, never from its own output, so running it twice changes nothing. Run it BEFORE build_surface_relief.py, which
 reads these normals.
 
-  python3 tools/materials/build_r14_floor_seams.py
+  python3 tools/materials/build_r14_floor_seams.py        (needs basisu and the material library)
 """
 from __future__ import annotations
 

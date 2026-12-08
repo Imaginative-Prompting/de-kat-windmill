@@ -3,7 +3,6 @@
 // compass yaw / elevation / roll, the same convention holdCamera takes), one still per frame, the same steps as
 // tools/proof.mjs: the machine frozen, the camera held, the interface hidden, the baked light settled. Writes
 // <out-dir>/<clip>-f<frame>-app.png (1920 x 1080 for the 3840 x 2160 frames) and renders.json. The dist is only read.
-//
 
 import { createServer } from "node:http";
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";

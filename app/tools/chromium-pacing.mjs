@@ -1,4 +1,5 @@
-// node tools/chromium-pacing.mjs <dist> The water track's ride in quiet Chrome for Testing, phone profile, as the perf gate rides it: rAF intervals with the
+// node tools/chromium-pacing.mjs <dist>
+// The water track's ride in quiet Chrome for Testing, phone profile, as the perf gate rides it: rAF intervals with the
 // default launch and with Chromium's backgrounding/occlusion throttling off; plus an empty page's rAF for the baseline.
 import { createServer } from "node:http";
 import { existsSync, readFileSync, statSync } from "node:fs";

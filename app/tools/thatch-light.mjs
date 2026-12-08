@@ -1,6 +1,6 @@
 // How De Kat's tower thatch reads through the solved cameras, in the quiet Chrome for Testing:
 //   node tools/thatch-light.mjs <dist> <outDir> [--views 2065,2058,2046,2042,2051] [--also nobake,nohaze]
-//        (from app/,
+//        (from app/)
 // 2065 and 2058 are the photographs from across the water and the dyke; 2046, 2042 and 2051 frames of the walk round the
 // stage. Per view PNGs: <view>.png as shipped; -albedo (the decoded albedo, unlit and untoned); -mask (the tower's bare
 // reed red, its netted lower band green, the net on the west flat yellow, the tarred shed walls blue); and with --also the same view with the bake off or

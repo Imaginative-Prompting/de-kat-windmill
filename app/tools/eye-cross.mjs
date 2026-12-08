@@ -19,7 +19,6 @@
 // cut from red-room to kapperij kept runners-n's exposure (the doorway hold applied to a jump), 1.84 against 3.9, so
 // kapperij's first view was 2.1x too dark. Computes, renders nothing. Writes <out>/eye-cross.json. Exit 1 on a pop, a
 // cut landing in another room, or an error; 2 if nothing was tested (no change of the balance's target and no cut).
-// (light).
 import { createServer } from "node:http";
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { extname, join, resolve } from "node:path";

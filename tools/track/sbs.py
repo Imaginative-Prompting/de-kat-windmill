@@ -6,7 +6,7 @@
 <renders dir> is app/tools/track-render.mjs --sequence output (renders.json + <clip>-f<frame>-app.jpg). Every frame of the clip
 appears, in order; a frame with no render says why (no solved camera). Each half is labelled with the frame, its time, the solve's
 status and the pose used, so an unreliable stretch is never mistaken for a model fault. Output: 1920 x 588, H.264, bt709, at the
-clip's average frame rate. Heavy (decodes 4K): run through
+clip's average frame rate. Heavy (decodes 4K).
 """
 import argparse, json, os, shutil, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont

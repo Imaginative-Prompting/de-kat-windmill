@@ -1,4 +1,4 @@
-// A separate
+// Run after the dist has been built. A separate
 // quiet WebKit run captures the material bindings once for all the opening eyes.
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";

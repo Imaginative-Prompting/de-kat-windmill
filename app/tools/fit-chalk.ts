@@ -13,7 +13,7 @@
 // charge a fixed-control mill can't ride the replay's lulls (they stall it for good), which a miller never lets happen.
 // Checked beside it: the app itself, the tour miller on the replay from the filmed moment for 30 min, and the same from rest.
 // The loose start (breakawayNm, 3.05 m/s) doesn't involve the stones and isn't refitted.
-// --write puts the rounded coefficient and its provenance into src/sim/data/chalk-fit.json. CPU work:
+// --write puts the rounded coefficient and its provenance into src/sim/data/chalk-fit.json. CPU only.
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import chalkFit from "../src/sim/data/chalk-fit.json" with { type: "json" };

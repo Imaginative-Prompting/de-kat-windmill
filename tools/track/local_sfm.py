@@ -9,7 +9,7 @@ presentation ordinals, f<ordinal>.jpg), SIFT runs at full size with more feature
 quadratic overlap, and incremental mapping runs with the clip's MEASURED intrinsics held (RADIAL, the published f and k).
 Include certified frames on both sides of the stretch so tools/track/bridge.py --model can hold them in the world.
 Writes <dir>/frames/, <dir>/db.sqlite, <dir>/sfm/<n>/ and <dir>/sfm.json (registered frames per model, gaps, reprojection).
-Heavy (decode, SIFT, mapping): run through
+Heavy (decode, SIFT, mapping).
 """
 import argparse, json, subprocess
 from pathlib import Path

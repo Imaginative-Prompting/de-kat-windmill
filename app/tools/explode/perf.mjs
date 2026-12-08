@@ -1,6 +1,6 @@
 // What the exploded view costs on a phone, in muted browsers (tools/browser.mjs), no sound:
 //   node tools/explode/perf.mjs <dist> [--browser chromium|webkit] [--throttle 4] [--list 0,0.15] [--out file.json]
-//   (from app/, through
+//   (from app/)
 // A phone held upright (390×844 @3, the budget's device), the CPU slowed --throttle times (Chrome only).
 //  1. Draws of the main pass at every amount 0..1 in steps of 0.01, at the view the Exploded view button gives and at a
 //     fixed held view; the peak of each. The budget is 150 (tools/perf/budget.json): exit 1 above it.

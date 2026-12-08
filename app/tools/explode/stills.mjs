@@ -1,6 +1,6 @@
 // Stills of the exploded view from a held camera, in the quiet Chrome for Testing, no sound.
 //   node tools/explode/stills.mjs <dist> <outDir> [--a 0,0.25,0.5,0.75,1] [--size 3840x2160] [--cam film|x,y,z,yaw,pitch,mm]
-//        [--phone] [--sail 0] [--heading 191] [--query "&bake=off"] [--name sheet]        (from app/, through
+//        [--phone] [--sail 0] [--heading 191] [--query "&bake=off"] [--name sheet]        (from app/)
 // The machine is posed and held, so two runs of the same amounts give the same picture. --phone: 390×844 at 3×, with the
 // interface showing. The amounts are set in the order given; one lower than the one before is named "-back" (the way
 // closed), so a list that goes out and comes back keeps both.

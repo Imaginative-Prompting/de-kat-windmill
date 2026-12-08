@@ -1,6 +1,6 @@
 // Stills of the mill in its surroundings from held cameras, in the quiet Chrome for Testing, no sound.
 //   node tools/city/stills.mjs <dist> <outDir> [--views film,stage-w,…] [--phone] [--query "&city=off"] [--heading 191]
-//        [--sail 20] [--tag name] [--eval "js"]                            (from app/, through
+//        [--sail 20] [--tag name] [--eval "js"]                            (from app/)
 //        [--skies "golden=clear@15:20,storm=storm@14:00"]   files are <view>-<name>-<tag>.png
 // 3840×2160, or --phone: 390×844 at 3× with the interface showing. Prints each view's draws, triangles and any errors.
 

@@ -1,7 +1,7 @@
 // The city's cost on a phone-sized screen, in quiet WebKit (390×844 at 3×, touch), no sound: each view with the city and
 // with ?city=off, back to back on the same page size. Draws and triangles are whole frames (every pass), averaged; frame
 // times are the intervals between animation frames, so a figure at the display's own 16.7 ms only says "within budget".
-//   node tools/city/phone-perf.mjs <dist> [--frames 240]          (from app/, through
+//   node tools/city/phone-perf.mjs <dist> [--frames 240]          (from app/)
 
 import { createServer } from "node:http";
 import { existsSync, readFileSync, statSync } from "node:fs";

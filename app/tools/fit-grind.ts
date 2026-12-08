@@ -4,7 +4,7 @@
 // four Red Room earths (their group's 80 kilos an hour, as the mean of the four); the other materials are fractions of the
 // earths' and follow it. Release 13: refitted after the open pair's working drag was refitted with the session's worked
 // charge (tools/fit-chalk.ts; chalk-fit.json 118500 -> 74400), which turns the Bft 5 train faster. --write updates the two
-// constants in grind/materials.ts. CPU work:
+// constants in grind/materials.ts. CPU only.
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { throughputTrial } from "../src/sim/grind/lab.ts";

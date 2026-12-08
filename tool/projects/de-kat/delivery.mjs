@@ -1,7 +1,7 @@
 // De Kat package & release-8 loading adapter:
 // - static mode (CPU, nice 10): GLB/tracks/gate/library/bake parity + WP-29 static phone budget.
-// - live mode (inside: WP-29 live quiet WebKit perf & reveal budget + loading.mjs switch tour.
-// - full mode (inside: live + release-8 swap-proof.mjs invisibility check.
+// - live mode: WP-29 live quiet WebKit perf & reveal budget + loading.mjs switch tour.
+// - full mode: live + release-8 swap-proof.mjs invisibility check.
 import { spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';

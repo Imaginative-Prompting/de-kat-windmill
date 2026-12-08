@@ -11,7 +11,7 @@ the footage's. CIELAB, not relative luminance: that measure punished too bright 
 The fills' colour stays the sky's through each opening. Cameras: the solved views (the drive floor's by default).
 
   Blender -b --factory-startup -P blender/bake/fit_door_fills.py -- render --out DIR --config AREAS --glb MILL \
-      --cameras CAMERAS_COVERAGE [--bake-dir OTHER_LANE/blender/bake] [--all-only]
+      --cameras CAMERAS_COVERAGE [--bake-dir OTHER_CHECKOUT/blender/bake] [--all-only]
   python blender/bake/fit_door_fills.py solve DIR --baseline R12DIR --images PROJECT_ROOT [--asis ID=W,...]
       [--power-max W] [--eye LO:HI]   (--asis: what each split lamp gives in the config now, 0 for a bare opening)
 

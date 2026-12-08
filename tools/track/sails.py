@@ -18,7 +18,7 @@ there (F1, 4 px). The best angle is refined on the score curve (periodic, 90 deg
 on the 90-deg circle, no unwrapping): one rate for the span, then per frame a local phase and rate over a --span window (doubled, and
 the frame marked bridged, where the sails are out of view), with the spread as the residual; frames outside the measured span get none.
 --write adds sail_deg / cap_yaw_deg (and
-sail_fit_residual_deg) to a copy of the cameras file. Writes <out>/sails.json. Heavy (decodes 4K):
+sail_fit_residual_deg) to a copy of the cameras file. Writes <out>/sails.json. Heavy (decodes 4K).
 """
 import argparse, json, os, subprocess
 from pathlib import Path

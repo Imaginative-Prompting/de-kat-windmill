@@ -1,5 +1,5 @@
 // The exploded view as a visitor meets it, in the quiet Chrome for Testing, no sound, a phone held upright:
-//   node tools/explode/ui.mjs <dist> <outDir> [--size 390x844] [--scale 3]      (from app/, through
+//   node tools/explode/ui.mjs <dist> <outDir> [--size 390x844] [--scale 3]      (from app/)
 // The button, play, the slider, the free camera, close, ?explode=; the closed view pixel for pixel the same after an
 // opening and closing; and what a frame costs closed and open. Screenshots into <outDir>; exit 1 on any failed check.
 

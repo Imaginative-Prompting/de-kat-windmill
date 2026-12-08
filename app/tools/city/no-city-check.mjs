@@ -2,7 +2,7 @@
 // overview and the exploded view, as filmed and worked out. "fast" fails the file at once; "late" is a slow link,
 // failing it after the sky is up, when the filmed dome has already been grown for the city. Quiet WebKit at a phone's
 // size, no sound. Exits 1 if any view has a dome past its far plane or black where the sky should be.
-//   node tools/city/no-city-check.mjs <dist> [outDir]          (from app/, through
+//   node tools/city/no-city-check.mjs <dist> [outDir]          (from app/)
 
 import { createServer } from "node:http";
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";

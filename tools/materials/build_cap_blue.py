@@ -1,4 +1,6 @@
-"""Encode the cap soffit's painted timber from the measured blue and the mill's painted grain. The untracked PNG and KTX2 products stay in this checkout.
+"""Encode the cap soffit's painted timber from the measured blue and the mill's painted grain.
+
+The untracked PNG and KTX2 products stay in this checkout.
 The reviewed cap swatch supplies the delit colour. The fine brushwork and grain
 come from the existing rail-white painted-timber master at the same metre scale.
 """

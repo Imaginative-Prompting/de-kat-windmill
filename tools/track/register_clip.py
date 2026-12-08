@@ -18,7 +18,7 @@ Steps:
   tvec / K / f_mm in the walks' schema; it is reliable only if registered with reprojection <= --max-rms, >= --min-obs
   observations and >= --min-tied observations of points the reference frames also see (directly tied to the world) or within
   --chain frames of such a frame; short gaps are interpolated and marked unreliable; frames that never registered are 'unsolved'.
-Writes <dir>/cameras.json and <dir>/register.json (models, alignment residuals, per-frame verdicts). Heavy:
+Writes <dir>/cameras.json and <dir>/register.json (models, alignment residuals, per-frame verdicts). Heavy (decode, SIFT, mapping).
 """
 import argparse, json, shutil, subprocess
 from pathlib import Path

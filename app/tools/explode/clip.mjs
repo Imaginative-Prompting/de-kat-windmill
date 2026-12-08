@@ -1,6 +1,6 @@
 // The film's opening move as a clip: the mill opens, is held while the camera drifts, and closes again. Drawn frame by
 // frame (the machine posed and the amount set for each), in the quiet Chrome for Testing, silent.
-//   node tools/explode/clip.mjs <dist> <out.mp4> [--size 1920x1080] [--fps 30] [--rpm 6]   (from app/,
+//   node tools/explode/clip.mjs <dist> <out.mp4> [--size 1920x1080] [--fps 30] [--rpm 6]   (from app/)
 
 import { createServer } from "node:http";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync } from "node:fs";

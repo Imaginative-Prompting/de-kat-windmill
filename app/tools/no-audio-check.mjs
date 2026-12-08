@@ -2,7 +2,7 @@
 // has only SOURCES.md there): the sound control hidden, nothing fetched from audio/, no AudioContext, no 404s or console
 // errors, even after taps. Any AudioContext would be counted (and silenced: a gain of exactly 0 before the speakers).
 // Set up (sandbox off): git worktree add --detach local/wt-noaudio HEAD; clone app/node_modules and every app/public/*
-// but audio into it (cp -c -R); npx vite build --outDir dist-check in its app/; run this through
+// but audio into it (cp -c -R); npx vite build --outDir dist-check in its app/; run this
 // on local/wt-noaudio/app/dist-check; git worktree remove --force local/wt-noaudio after. Exit 1 on any FAIL.
 import { createServer } from "node:http";
 import { existsSync, readFileSync, statSync } from "node:fs";

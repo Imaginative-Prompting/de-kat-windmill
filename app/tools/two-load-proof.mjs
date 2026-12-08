@@ -7,8 +7,7 @@
 // twice (the floor: what two identical loads still differ by), B once; per track and point: the pixel change B vs A
 // (max, p99, share over 8) against A vs A, and the main pass's draws in each. Quiet WebKit, the phone profile. Writes
 // report.json and the frames where B differs beyond the floor. Exit 1 then. --within water: B may differ only on the
-// Zaan's surface (the reflection): every changed pixel outside page B's water mask counts against it. Run it through
-//
+// Zaan's surface (the reflection): every changed pixel outside page B's water mask counts against it.
 import { openingServer } from "./opening-server.mjs";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";

@@ -9,7 +9,7 @@ how-3 shot holds on this sheet.
 The variant keeps its files' names and sizes (material.json is not touched), square and stretched to the A4's shape, so
 nothing else in the library moves. mill-signage/signs-atlas holds an older drawing of the same notice and is not rebuilt.
 
-  python3 tools/materials/build_r14_a4_notice.py
+  python3 tools/materials/build_r14_a4_notice.py        (needs basisu and macOS's fonts)
 """
 from __future__ import annotations
 

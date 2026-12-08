@@ -452,14 +452,14 @@ def run_pipeline(cfg, root, work, spec_path=None, skip_slow=False, package_mode=
         pp = _latest_report(work / "package" / package_mode, "run-*/package.json")
         pd = json.loads(pp.read_text()) if pp else {}
         record(9, f"package:{package_mode}", ["package", "--mode", package_mode],
-               "unattended (CPU static)" if package_mode == "static" else " (live browser)",
+               "unattended (CPU static)" if package_mode == "static" else "live browser",
                pd.get("verdict", "fail"), dt,
                f"{pd.get('verdict', 'fail')}; model {str(pd.get('model_sha256', ''))[:12]} ({(pd.get('model_gzip_bytes', 0) / 1e6):.2f} MB gz); {len(pd.get('issues', []))} issues",
                pp, rc)
         if pd.get("live_pending"):
             judgments.append(_judgment(
                 "9. Package (live browser)",
-                "Run live quiet-WebKit release-8 reveal, switch-tour and swap-proof checks via, and visually inspect every track start still.",
+                "Run live quiet-WebKit release-8 reveal, switch-tour and swap-proof checks in a headless browser, and visually inspect every track start still.",
                 str(pp),
                 owner="GPU bake + human visual review",
             ))

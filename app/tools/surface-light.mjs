@@ -1,6 +1,6 @@
 // The shed's tarred walls and tiled roof (and what stands beside them) through the solved cameras, in the quiet Chrome for
 // Testing:
-//   node tools/surface-light.mjs <dist> <outDir> [--views 2065,2051,2058]      (from app/,
+//   node tools/surface-light.mjs <dist> <outDir> [--views 2065,2051,2058]      (from app/)
 // Per view: <view>.png as shipped; <view>-mask.png (the shed's walls red, its roof green, the drying shed blue, the plain
 // tarred boarding yellow, the stage's pale green rail magenta, the boards under the thatch cyan); and one still per trial
 // of <outDir>/trials.json: {"id", "walls"|"roof"|"drying"|"boarding": [r,g,b] linear albedo gains on top of the build's,

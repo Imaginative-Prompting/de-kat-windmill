@@ -31,7 +31,7 @@ Per frame, at 1920 x 1080, in 20 x 20 px blocks (96 x 54):
   {"items":[{"frames":[a,b],"box":[x0,y0,x1,y1] (1080p px),"cause":"...","owner":"..."}]}). Anything else is LAYOUT or LOOK (both unexplained).
 Writes <out>/blocks.json (floors, per-frame counts, the clip's totals, worst frames) and with --video <out>/IMG_<clip>-blocks.mp4: footage |
 ours at 960 x 540 each: LAYOUT blocks filled vermillion on ours and outlined on the footage, LOOK blocks yellow dots, explained blocks tinted
-blue, counts on the bar (Okabe-Ito colours).3 cores, ~1.7 GB; never cpu-heavy).
+blue, counts on the bar (Okabe-Ito colours). Measured 5 Dec: about 1.3 cores and 1.7 GB.
 """
 import argparse, json, os, subprocess, sys
 import cv2, numpy as np

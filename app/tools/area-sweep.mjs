@@ -3,8 +3,7 @@
 // it × 16 headings × 3 pitches, asks the build's own BakedLighting.areaFor which baked area a view there lights (the same
 // eye, look point and indoors rule the frame loop uses). Counts the points where turning the head alone changes the lit
 // area. Release 12 (one always-lit area): the light is the area AND the room the eye adapts to (W.eye().at, the frame
-// loop's rule), so a view's light is counted as "area|room". Computes, renders nothing. Run through
-// (sandbox off).
+// loop's rule), so a view's light is counted as "area|room". Computes, renders nothing.
 import { createServer } from "node:http";
 import { mkdirSync, readFileSync, existsSync, statSync, writeFileSync } from "node:fs";
 import { extname, join, resolve } from "node:path";

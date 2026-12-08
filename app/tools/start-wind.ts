@@ -8,8 +8,7 @@
 // up to speed (release 13, after the drag refit: from 3.25 m/s they work at 4.7–7 rpm, a lull can still stall them at
 // 3.75; before it they crawled at 0.4–1.9 rpm). The coarse grid shows whether starting is monotone in the wind; the
 // threshold N is then bisected to 0.01 m/s between the fastest wind that doesn't start them and the slowest that does.
-// The app reads N from the JSON (the reason line beside the rpm chip: "the sails need about N m/s"). CPU work: run it
-// through
+// The app reads N from the JSON (the reason line beside the rpm chip: "the sails need about N m/s"). CPU only.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { WorkerMill } from "../src/bridge/session.ts";

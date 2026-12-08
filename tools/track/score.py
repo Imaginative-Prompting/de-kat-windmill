@@ -9,7 +9,7 @@ ours nearby (what of the footage's we have), precision = our edges with one of t
 STRUCTURE in the right place (openings, beams, machinery outlines), not colour or light. Motion blur in the frame lowers the edge count,
 so a frame's score is only read beside its neighbours and the sharpness (also written).
 Writes <out>/score.json (per frame, plus the stretches under the clip's 25th percentile, longest first) and <out>/score.png (the
-timeline; colour-blind safe: blue = reliable solve, orange = unreliable). Heavy (decodes 4K): run through
+timeline; colour-blind safe: blue = reliable solve, orange = unreliable). Heavy (decodes 4K).
 """
 import argparse, json, os, subprocess
 import cv2, numpy as np
