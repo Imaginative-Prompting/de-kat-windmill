@@ -1,17 +1,17 @@
 {
  "schema": "windmill-media-v1",
- "name": "windmill-media-r13.1",
+ "name": "windmill-media-r13.2",
  "about": "The app's media: unpack into app/public (npm run media). Made by tools/media/pack.mjs; rebuilt from source by docs/BUILDING.md.",
- "packed_from_commit": "bd06a5bc557f4a3e3a40b97bd0639b851cbc0ac2",
+ "packed_from_commit": "3e66d38ffec9322e0d97097b7caa86859d3fd56d",
  "archive": {
-  "file": "windmill-media-r13.1.tar.gz",
+  "file": "windmill-media-r13.2.tar.gz",
   "url": null,
-  "bytes": 239952928,
-  "sha256": "328767fdf3b426cca7f593916410f9a0b22e4d21046a543ababca23844ac76f1"
+  "bytes": 239952951,
+  "sha256": "25cfa6948413c14902d792985cd3789ab74ff74a9d881e99a9d325fb4bb29e75"
  },
- "bytes": 265473796,
+ "bytes": 265475200,
  "groups": {
-  "baked light": 46364674,
+  "baked light": 46366078,
   "skies (HDRI)": 2147493,
   "model": 9713619,
   "textures: phone tier": 21671123,
@@ -41,8 +41,8 @@
   },
   {
    "path": "bake/whole-mill/mill-whole-mill.glb",
-   "bytes": 24481648,
-   "sha256": "9753c75d0646004c15a97dd418e23ced579a6a11de3966821c43da5ae915bf36"
+   "bytes": 24483052,
+   "sha256": "01d1612aaba1807d92cca488aa31a6a0673118237063832763d478d0d59682ee"
   },
   {
    "path": "env/hdri/clearer_day_1k.hdr",

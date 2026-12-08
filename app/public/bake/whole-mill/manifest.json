@@ -17,7 +17,7 @@
   },
   "glb": {
     "url": "bake/whole-mill/mill-whole-mill.glb",
-    "bytes": 24481648,
+    "bytes": 24483052,
     "lightmap_uv_attribute": "TEXCOORD_1",
     "lightmap_uv_channel": 1
   },
