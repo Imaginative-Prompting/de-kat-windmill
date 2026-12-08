@@ -22,7 +22,9 @@ the config's. --reuse-fits keeps fit-points.json / fit-splat.json made from the 
 import argparse
 import hashlib
 import json
+import os
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path

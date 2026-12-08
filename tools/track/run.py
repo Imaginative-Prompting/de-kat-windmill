@@ -7,7 +7,7 @@ import subprocess
 import sys
 import tempfile
 
-from decode import ROOT, TRACK, decode, write_json
+from decode import TRACK, decode, write_json
 
 HERE = Path(__file__).resolve().parent
 STEPS = ("decode", "sift", "bridges", "map", "loop", "repair", "export")
