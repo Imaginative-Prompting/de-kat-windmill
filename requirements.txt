@@ -1,0 +1,15 @@
+# The Python tools: measuring, materials, the city, the sound bank, the capture tool, the audits, and their tests.
+# Python 3.12 or newer (made on 3.14).
+#   python3 -m venv local/venv && local/venv/bin/pip install -r requirements.txt
+# The reconstruction and tracking tools need more: requirements-recon.txt.
+# Scripts under blender/ run inside Blender's own Python (Blender 5.2), not this one.
+numpy>=2.0,<2.5            # numba (tools/audit) refuses NumPy 2.5
+scipy>=1.14
+opencv-python-headless>=4.10
+pillow>=11.0
+scikit-image>=0.24
+numba>=0.61
+soundfile>=0.13
+onnxruntime>=1.20
+jsonschema>=4.23
+pytest>=8.0

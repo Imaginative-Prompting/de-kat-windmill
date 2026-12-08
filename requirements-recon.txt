@@ -1,0 +1,14 @@
+# The reconstruction and tracking tools (tools/track, tools/recon, tools/projection, blender/bake/run_audit_sfm.py):
+# COLMAP through pycolmap, and SuperPoint + LightGlue through hloc on torch (MPS on Apple silicon, else CPU or CUDA).
+#   local/venv/bin/pip install -r requirements-recon.txt
+#   tools/track/setup-vendor.sh        # LightGlue and hloc at the commits they were used at, into local/track/vendor
+# The splat training and its renderer (tools/recon/splat_job.py) run on a separate CUDA machine: see that file.
+-r requirements.txt
+pycolmap>=4.2
+torch>=2.10
+torchvision>=0.25
+kornia>=0.9
+einops>=0.8
+h5py>=3.16
+omegaconf>=2.3
+trimesh>=4.0
