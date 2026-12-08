@@ -320,7 +320,7 @@
           "orm": "app/public/textures-preview/ext-mill-paint/rail-white_orm.ktx2"
         }
       },
-      "calibration_note": "R13 physical broken white (gebroken wit, docs/release-13-c-light.md): linear G/R=0.910, B/R=0.790 at preserved Y=0.758 (med #eae1d4); derived from the 4 unclipped frames' sky/paint B/R=1.351 and ground-bounce factor 0.940."
+      "calibration_note": "R13 physical broken white (gebroken wit, docs/decisions.md#release-13-light): linear G/R=0.910, B/R=0.790 at preserved Y=0.758 (med #eae1d4); derived from the 4 unclipped frames' sky/paint B/R=1.351 and ground-bounce factor 0.940."
     },
     {
       "id": "wheel-red",

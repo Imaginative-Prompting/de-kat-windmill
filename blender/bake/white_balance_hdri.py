@@ -5,7 +5,7 @@ stage footage (2042-f93 & 2051-f195 neutral sky lin/Y = [0.9784, 1.0037, 1.0274]
 directly to BOTH the 2K Blender EXR and the 1K Three.js Radiance HDR so Cycles baking and runtime
 specular IBL share the exact same white-balanced sky asset.
 
-R13 (docs/release-13-c-light.md, decision 2, approved 5 Dec): `--physical-zaan --sky-chroma 1.106 1.277` keeps R12's
+R13 (docs/decisions.md#release-13-light, decision 2, approved 5 Dec): `--physical-zaan --sky-chroma 1.106 1.277` keeps R12's
 physical model but gives the sky the colour measured in the footage (linear G/R, B/R of the four unclipped frames) instead of a
 neutral one: no white-balancing gain afterwards, luminance and clouds kept.
 

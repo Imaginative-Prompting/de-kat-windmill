@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """WP-21: Build photoreal PBR materials taken directly from the 4K IMG_2036 footage for the open chalk runner area.
 
-Method (docs/photoreal-plan.md):
+Method (docs/decisions.md#the-photoreal-approach):
   1. Rectify each surface patch from the sharpest 4K IMG_2036 frames (frames 57, 144, 258)
      using tools/texture/rectify.py (rectify_pixels).
   2. Even out directional lighting & tungsten colour cast while preserving real wear, chalk buildup,

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Release 7 Ground-Floor Swap Step 2 (docs/ground-floor-swap.md) — Re-project BOTH swapped runner pairs
+"""Release 7 Ground-Floor Swap Step 2 (docs/decisions.md#the-ground-floor-swap) — Re-project BOTH swapped runner pairs
 onto the model build's Step-1 Layout-B GLB (`d1b3d19`, `blender/out/mill-grey.glb`):
 
 1. SOUTH open chalk pair (`part:runner-s-2` & `part:runner-s-1` -> `runner-projected/{runner-n-2, runner-n-1}`):

@@ -9,7 +9,7 @@ Run these local CPU tools with Node 24 and the dependencies installed in `app/`.
 | `node tools/audit/reproject.mjs 2053` | All selected world-aligned track keyframes scored in `reproject-2053/{report.json,worst.png}` |
 | `node tools/audit/reproject.mjs 2053 --anchors` | A separate baseline for saved anchor solves in `reproject-2053-anchors/` |
 
-The modules export `buildPlan(root,floor)`, `writePlan(root,floor)`, `reconcile(root,floor)`, `mergeInventory(root,comparison,positions)` and `runReprojection(root,clip)` for the capture tool. The floor names and inventory schema are in `docs/audit-plan.md`. To create a merged inventory after human review, `node tools/audit/merge-inventory.mjs ground-floor provisional` writes `spec/inventory/ground-floor.json`. This command regenerates the file from both drafts and the reconciliation table. Preserve subsequent director edits when refining an accepted inventory.
+The modules export `buildPlan(root,floor)`, `writePlan(root,floor)`, `reconcile(root,floor)`, `mergeInventory(root,comparison,positions)` and `runReprojection(root,clip)` for the capture tool. The floor names and inventory schema are in `docs/decisions.md#the-footage-audit`. To create a merged inventory after human review, `node tools/audit/merge-inventory.mjs ground-floor provisional` writes `spec/inventory/ground-floor.json`. This command regenerates the file from both drafts and the reconciliation table. Preserve subsequent director edits when refining an accepted inventory.
 
 ## Reading the plan and reconciliation
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Calibrate ext-mill-paint/rail-white albedo chroma to physical Dutch broken white (gebroken wit)
-for Release 13 per docs/release-13-c-light.md (the app 9162d84, approved by the review):
+for Release 13 per docs/decisions.md#release-13-light (the app 9162d84, approved by the review):
 
   - Linear chroma target: G/R = 0.91, B/R = 0.79 (derived from the 4 unclipped frames'
     sky/paint B/R = 1.351 and ground-bounce factor 0.940 -> B/R = 1 / (1.351 * 0.940) = 0.79).
@@ -113,7 +113,7 @@ def main() -> None:
             tmp_dir.rmdir()
 
     note = (
-        f"R13 physical broken white (gebroken wit, docs/release-13-c-light.md): linear G/R={m1[1]/m1[0]:.3f}, "
+        f"R13 physical broken white (gebroken wit, docs/decisions.md#release-13-light): linear G/R={m1[1]/m1[0]:.3f}, "
         f"B/R={m1[2]/m1[0]:.3f} at preserved Y={Y1:.3f} (med {med_hex}); derived from the 4 unclipped frames' "
         f"sky/paint B/R=1.351 and ground-bounce factor 0.940."
     )

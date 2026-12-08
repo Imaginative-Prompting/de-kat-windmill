@@ -44,11 +44,11 @@ Exposure-normalized against the immediately adjacent white rib (`ext-mill-paint/
 
 ## 3. Who Does What (Updated 5 Dec 4K Forensic Audit)
 
-- **`the material work` (`lanes/mat-r12`, paint/material):**
+- **The material work (paint and material):**
   1. **Lighten & shift `ext-mill-paint/cap-blue` from navy `#0e2a52` (`14,42,82`, `G/B 0.51`) → maritime teal-blue `#0d3854` (`13,56,84`, `G/B 0.67`, `linY ≈ 0.034`)** so the bays render slightly lighter teal-blue (`G/B ~0.52`) instead of indigo-navy under overcast sky bounce.
   2. **NO bay diagonal motif needed** — the closest 4K frames confirm the blue bays are solid uninterrupted paint.
   3. Include all 4 `ext-mill-paint` variants (`cap-blue`, `rail-white`, `wheel-red`, `zaans-green`) in the painted-timber normal + height pass.
-- **`the model build` (`lanes/model`, optional small geometry polish on `part:cap` Ring A/B):**
+- **The model build (optional small geometry polish on `part:cap` Ring A/B):**
   1. Widen the white outer eave fascia (`~7–9 cm → ~11–13 cm`) and radial white ribs slightly (`~10–12 cm → ~12–14 cm`, bolder `~7–8 cm` red outer end-blocks, optional `~2.5 × 3 cm` red rib peg dot inboard of each red block).
   2. Ensure Ring A's `~3.5 cm` red inner pinstripe sits cleanly visible below Ring B from stage viewpoints (`st-2051-cap`).
-- **Lighting (`the bake`):** Automatic in the whole-mill bake.
+- **Lighting (the bake):** Automatic in the whole-mill bake.

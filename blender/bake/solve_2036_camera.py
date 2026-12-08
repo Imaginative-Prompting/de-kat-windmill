@@ -250,7 +250,7 @@ def solve_cameras(out_path: Path) -> dict:
     def residuals(params: np.ndarray) -> np.ndarray:
         f_mm = params[0]
         res_all = []
-        # Wide-bound FREE focal length [10, 25] mm (zero focal prior, docs/RULES.md)
+        # Wide-bound FREE focal length [10, 25] mm (zero focal prior, docs/decisions.md#measuring-rules)
         c6_obs_x = {"57": 3480.0, "3": 3560.0}
         for fi, key in enumerate(frame_keys):
             obs = OBSERVATIONS[key]

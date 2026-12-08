@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Shared memory, array-shape, and worker/thread budget guard for tools/materials/*.py.
 
-Background (docs/RULES.md, 2 Dec 2026):
+Background (2 Dec 2026):
   - An accidental 4D NumPy broadcast in recolor_wp21_img2053.py (`size=(16, 1)` + `[..., None]`
     -> `(2048, 2048, 2048, 3)` float32 = 96.00 GiB) triggered macOS out-of-application-memory.
   - Uncapped `basisu` subprocesses (and multi-worker pools spawning uncapped `basisu`) can fan out

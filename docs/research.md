@@ -74,7 +74,7 @@ model the mill as it stands in Nov 2026, from the footage.)
 - **Floors (from the operator's text and the footage; the heights are to measure):**
   - **Ground floor:** the edge runners, the chopping tub, the chipping mortar and the closed "Red Room".
   - **Layout (settled 30 Nov 20:38 by evidence, review/bake/handedness_verdict_evidence.png):** the open chalk pair SOUTH (156.4°) and the Red Room NORTH
-    (336.4°) (CORRECTED 1 Dec: docs/ground-floor-swap.md; the 30 Nov verdict had them the other way); the kapperij and camshaft WEST (246.4°, Zaan side; the kapperij windows look onto grass, the quay and the Zaan); the shop, barrels, display
+    (336.4°) (CORRECTED 1 Dec: docs/decisions.md#the-ground-floor-swap; the 30 Nov verdict had them the other way); the kapperij and camshaft WEST (246.4°, Zaan side; the kapperij windows look onto grass, the quay and the Zaan); the shop, barrels, display
     cases and EXIT stair EAST (Kalverringdijk). On the drive floor, the stone wheel over the Red Room (S) is the upper one, and the yellow and grey wrap
     is on the south spindle.
   - **First floor:** the drive: the big wheels, the lantern and the camshaft.

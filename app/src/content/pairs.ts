@@ -1,5 +1,5 @@
 // Which runner pair is where, for the words (the ground-floor swap, 1 Dec: the open chalk pair is south and the Red Room
-// north, docs/ground-floor-swap.md). From the dimension sheet's pairs.room through the sim's chalkPair, so the text
+// north, docs/decisions.md#the-ground-floor-swap). From the dimension sheet's pairs.room through the sim's chalkPair, so the text
 // follows the model and never says a side by itself.
 import { chalkPair } from "../sim/drive.ts";
 

@@ -3915,7 +3915,7 @@ def build_building(M, V, rot, floors, spindle_pos, u, side_v, Rlw, Rcw, layout):
         holes[fl].append((Vector((0, 0, 0)), Vector((1, 0, 0)), sec / 2 + pad_us, sec / 2 + pad_us))
 
     # stairs and ladders: wider stairwell openings so stringers/treads clear floors cleanly
-    # Dual ground-floor stairs (docs/ground-floor-swap.md):
+    # Dual ground-floor stairs (docs/decisions.md#the-ground-floor-swap):
     # - obj:stair-0-1-down: at the N wall beside the N Red Room's NE wall (2036-f57 & gf-2053-runners-ne & df-2037-camshaft EXIT)
     # - obj:stair-0-1-up: steep open timber ladder SE beside the open S chalk pair (gf-2053-runners-ne & gf-2053-runners-se)
     stairs = []
@@ -4178,7 +4178,7 @@ def build_building(M, V, rot, floors, spindle_pos, u, side_v, Rlw, Rcw, layout):
             for f_post in (0.10, 0.48, 0.84):
                 pp_h = b0.lerp(t0, f_post) + hr_off
                 mb.beam(pp_h + Vector((0, 0, 0.088)), pp_h + Vector((0, 0, hr_h - 0.031)), 0.044, 0.044, up=tuple(dirh), mat=st_mat)
-        # Dual ground-floor stairs under part:stair-0-1 (docs/ground-floor-swap.md):
+        # Dual ground-floor stairs under part:stair-0-1 (docs/decisions.md#the-ground-floor-swap):
         # - obj:stair-0-1-down (N wall beside Red Room NE wall)
         # - obj:stair-0-1-up (steep open timber ladder SE beside open S chalk pair, IMG_2053 t53-54.5)
         if name == 'stair-0-1':
@@ -4225,7 +4225,7 @@ def build_building(M, V, rot, floors, spindle_pos, u, side_v, Rlw, Rcw, layout):
                          what='Stairs between floors' if kind == 'stair' else 'Ladder between floors',
                          dims=f"{za:.2f} -> {zb:.2f} m", confidence='estimated'))
 
-    # the Red Room (rode kamer): 3 interior timber partition walls enclosing the NORTH ochre pair against the north exterior wall (docs/ground-floor-swap.md):
+    # the Red Room (rode kamer): 3 interior timber partition walls enclosing the NORTH ochre pair against the north exterior wall (docs/decisions.md#the-ground-floor-swap):
     # - SSE wall (i==1, facing open S pair): solid horizontal planks west half + single dark-green 4x3 viewing window east half (gf-wall-redroom-south, f000933/f000598!)
     # - ENE wall (i==2, facing shop & DOWN stair): 4x2 viewing window, hall bench beneath it, and amber-oak diamond-window door (IMG_2053 f000103!)
     # - WSW wall (i==0, separating Red Room from kapperij/stamperpotten); NORTH side (i==3) opens directly to part:base Flat 1 exterior windows!

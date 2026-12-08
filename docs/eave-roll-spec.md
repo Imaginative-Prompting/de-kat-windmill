@@ -33,5 +33,5 @@ In `ef6de825`, the thatch ends in a sharp flat planar cut at `z = 8.166 m` (`+16
 
 ## 4. Who Does What
 
-- **`the model build` (`lanes/model`):** Replace the flat bottom bevel/cut at `prof[0]` (`z = 8.166 m`) on `part:thatch` with smooth radial rings following `P1..P7` (keeping lowest tangent at `z_lip = 8.165 m` and `P7` sealed `<= 5 mm` against `part:weeg`), plus smooth normals across `P1..P6` so light wraps continuously around the roll.
-- **`the material work` (`lanes/mat-r12`):** Ensure the green wire-netting shader/band extends smoothly over the curved underside rings `P3 → P6` (following UV `v` down onto the tuck) with zero hard cutoff at `P3` or `P5`.
+- **The model build:** Replace the flat bottom bevel/cut at `prof[0]` (`z = 8.166 m`) on `part:thatch` with smooth radial rings following `P1..P7` (keeping lowest tangent at `z_lip = 8.165 m` and `P7` sealed `<= 5 mm` against `part:weeg`), plus smooth normals across `P1..P6` so light wraps continuously around the roll.
+- **The material work:** Ensure the green wire-netting shader/band extends smoothly over the curved underside rings `P3 → P6` (following UV `v` down onto the tuck) with zero hard cutoff at `P3` or `P5`.

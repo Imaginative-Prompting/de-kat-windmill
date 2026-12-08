@@ -1,25 +1,26 @@
 # De Kat, working: the app
 
 The interactive model of De Kat (project 27): the grey mill on the designated camera tracks, every wheel turning at
-the true ratios. Vite 8 + TypeScript 6 + three.js 0.187, WebGL renderer. Lane: `the app` (WP-03). The
-simulation (`src/sim/`), sound (`src/audio/`) and materials (`public/textures/`) belong to other lanes.
+the true ratios. Vite 8 + TypeScript 6 + three.js 0.187, WebGL renderer. The simulation is in `src/sim/`, the sound in
+`src/audio/`; the material library is `../assets/materials/`, its textures media in `public/textures*/`.
 
 ## Run
 
 ```sh
 npm install
+npm run media      # the media archive into public/ (../media/manifest.json; ../docs/BUILDING.md rebuilds it)
 npm run dev        # asset step, then http://127.0.0.1:7470 (?model=standin, ?track=<id>, ?heading=<deg>, ?rpm=<n>)
-npm run build      # asset step + tsc + vite → dist/   (the review serves dist/ LIVE : build only
-                   #  when it's fit to publish)
-npm test           # node --test, the whole app (drive, tour camera, rig, and the other lanes' suites)
-npx tsc --noEmit   # the shared typecheck (other lanes gate on it: keep it green between saves)
+npm run build      # asset step + tsc + vite → dist/, then the opening packets (a browser renders them)
+npm test           # node --test, the whole app (drive, tour camera, rig, sim, sound, materials)
+npx tsc --noEmit   # the typecheck
 ```
 
-## Check (the WP-03 gate)
+## Check
 
 ```sh
 npm run build:check     # → dist-check/ (never the live dist/)
-node tools/check.mjs --dist dist-check --out ../review/engine/<name>
+npm run browsers        # once: Playwright's Chrome for Testing and WebKit
+node tools/check.mjs --dist dist-check --out ../review/check/<name>
 ```
 
 In iPhone-size WebKit (390×844, touch) and desktop Chrome for Testing (1440×900), through tools/browser.mjs (muted Chrome for Testing and WebKit),
@@ -36,7 +37,8 @@ it checks:
 
 ## The model and the tracks
 
-- **Assets:** `tools/assets.mjs` copies `../blender/out/*.glb` into `public/models/` (APFS clones). It writes
+- **Assets:** `tools/assets.mjs` packs `../blender/out/mill-grey.glb` into `public/models/` and copies the other GLBs
+  (or uses the downloaded model when there is no Blender build). It writes
   `models/index.json`, and bakes the camera tracks for each GLB into `models/<name>.tracks.json`, keyed by the GLB's
   sha-256, so a phone never fits them at load. It re-bakes when the GLB or the track code changes.
 - **Contract:** `node src/model/inspect-glb.ts <file.glb>` checks a GLB against `docs/contract.md` without a browser:

@@ -1,4 +1,4 @@
-// The Zaan's reflectance by view angle (release 13, docs/release-13-c-light.md §3). Rippled water reflects less than a flat
+// The Zaan's reflectance by view angle (release 13, docs/decisions.md#release-13-light §3). Rippled water reflects less than a flat
 // mirror at grazing angles: the eye sees only the wave facets turned towards it (the rest are hidden behind crests), and
 // those meet the eye less obliquely. With the waves' measured slope statistics (σ, below) the reflectance a grazing eye
 // sees is the Fresnel averaged over the VISIBLE facets (Gaussian slopes, back-facing facets excluded, each weighted by

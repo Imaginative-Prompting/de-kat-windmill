@@ -146,7 +146,7 @@ const shared = {
   uMirrorDistort: { value: 0.02 },
   /** How much of the fresnel the reflection gets: 1, physics (release 13). 1 Dec it was 0.6 with a body of 0.15 × the
    * footage-sampled colour, fitted at the grazing 2065/2058 views; looking down from the stage (2052 f90–130) that left
-   * the water at 0.007 of the white rail on screen against the footage's 0.57 (docs/release-13-c-light.md §3). 0 shows the
+   * the water at 0.007 of the white rail on screen against the footage's 0.57 (docs/decisions.md#release-13-light §3). 0 shows the
    * water's own light alone (a check). */
   uMirrorStrength: { value: 1 },
   /** The waves' reflectance by view angle (water-fresnel.ts): the visible-facet mean Fresnel and the facets' plain mean,

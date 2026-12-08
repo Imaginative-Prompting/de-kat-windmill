@@ -10,7 +10,7 @@
       "focal": {
         "horizontal36mm": 16.583,
         "method": "free-landmarks",
-        "source": "docs/handoffs/light.md, IMG_2036 layout B f57/f03 free fit"
+        "source": "docs/decisions.md#per-clip-focal-lengths, IMG_2036 layout B f57/f03 free fit"
       }
     },
     {
@@ -20,7 +20,7 @@
       "focal": {
         "horizontal36mm": 15.675,
         "method": "sfm",
-        "source": "docs/handoffs/light.md, IMG_2037 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+        "source": "docs/decisions.md#per-clip-focal-lengths, IMG_2037 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
       }
     },
     {
@@ -40,7 +40,7 @@
       "focal": {
         "horizontal36mm": 15.777,
         "method": "sfm",
-        "source": "docs/handoffs/light.md, IMG_2040 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+        "source": "docs/decisions.md#per-clip-focal-lengths, IMG_2040 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
       }
     },
     {
@@ -50,7 +50,7 @@
       "focal": {
         "horizontal36mm": 15.582,
         "method": "sfm",
-        "source": "docs/handoffs/light.md, IMG_2041 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+        "source": "docs/decisions.md#per-clip-focal-lengths, IMG_2041 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
       }
     },
     {
@@ -60,7 +60,7 @@
       "focal": {
         "horizontal36mm": 15.795,
         "method": "sfm",
-        "source": "docs/handoffs/light.md, IMG_2042 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+        "source": "docs/decisions.md#per-clip-focal-lengths, IMG_2042 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
       }
     },
     {
@@ -80,7 +80,7 @@
       "focal": {
         "horizontal36mm": 15.61,
         "method": "sfm",
-        "source": "docs/handoffs/light.md, IMG_2045 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+        "source": "docs/decisions.md#per-clip-focal-lengths, IMG_2045 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
       }
     },
     {
@@ -90,7 +90,7 @@
       "focal": {
         "horizontal36mm": 15.774,
         "method": "sfm",
-        "source": "docs/handoffs/light.md, IMG_2046 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+        "source": "docs/decisions.md#per-clip-focal-lengths, IMG_2046 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
       }
     },
     {
@@ -100,7 +100,7 @@
       "focal": {
         "horizontal36mm": 15.7,
         "method": "sfm",
-        "source": "docs/handoffs/light.md, IMG_2051 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+        "source": "docs/decisions.md#per-clip-focal-lengths, IMG_2051 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
       }
     },
     {
@@ -110,7 +110,7 @@
       "focal": {
         "horizontal36mm": 15.656,
         "method": "sfm",
-        "source": "docs/handoffs/light.md, IMG_2052 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+        "source": "docs/decisions.md#per-clip-focal-lengths, IMG_2052 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
       }
     },
     {
@@ -120,7 +120,7 @@
       "focal": {
         "horizontal36mm": 15.656,
         "method": "sfm",
-        "source": "docs/handoffs/light.md, IMG_2053 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+        "source": "docs/decisions.md#per-clip-focal-lengths, IMG_2053 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
       }
     },
     {
@@ -215,7 +215,7 @@
       "floor": "ground-floor",
       "role": "bearing",
       "feature": "North DOWN stair visible through the SE UP ladder alongside the south open runner and north Red Room window",
-      "source": "docs/ground-floor-swap.md, independent three-bearing resection and visitor identification",
+      "source": "docs/decisions.md#the-ground-floor-swap, independent three-bearing resection and visitor identification",
       "observations": [
         {
           "media": "IMG_2053",

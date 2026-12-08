@@ -10,7 +10,7 @@
 //   one read off app.png with tools/placement/controls-xyz.ts); so does a CIRCULAR one, whose model_xyz lies within 1 mm
 //   of the source pixel's cast onto its node: derived from the pixel through the camera, it measures nothing (the
 //   review, 1 Dec);
-// - controls SPREAD around the labels (docs/RULES.md "spread across the frame", made mechanical for release 10: the
+// - controls SPREAD around the labels (docs/decisions.md#measuring-rules "spread across the frame", made mechanical for release 10: the
 //   review, 2 Dec, after st-2051-cap's three controls, all on the cap ring, passed while its pose floated 0.91 m off):
 //   a control verifies the camera near it, and a pose error grows with distance from the controls, so a contact lying
 //   farther outside the controls' image hull than the controls themselves span is unverified. Over 10% of a camera's

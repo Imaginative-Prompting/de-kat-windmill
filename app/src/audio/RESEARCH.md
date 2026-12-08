@@ -37,7 +37,7 @@ For asset selection the stricter threshold is 0.15, with a 256 ms guard on each 
 
 ## Reproduce the capture measurements
 
-From the project root, run `python3 tools/audio/analyse.py data/capture-2026-11-30 local/audio` (FFmpeg, NumPy, SciPy, soundfile, Pillow and ONNX Runtime CPU). The script extracts each stereo track, fetches checksum-pinned Silero v6 weights, and writes one labelled log-frequency spectrogram per clip under `local/audio/spectra/`. Full-clip band levels use 8192-sample Welch spectra. For timing, 10 ms band-energy windows are correlated across lags 0.7–4 s, and a Hann periodogram of their log energy gives modulation peaks from 2–12 Hz. Results and guarded low-speech windows are in `local/audio/measurements.json`. Shot descriptions and the independent motion measurements are in `docs/footage.md`.
+From the project root, run `python3 tools/audio/analyse.py data/capture-2026-11-30 local/audio` (FFmpeg, NumPy, SciPy, soundfile, Pillow and ONNX Runtime CPU). The script extracts each stereo track, fetches checksum-pinned Silero v6 weights, and writes one labelled log-frequency spectrogram per clip under `local/audio/spectra/`. Full-clip band levels use 8192-sample Welch spectra. For timing, 10 ms band-energy windows are correlated across lags 0.7–4 s, and a Hann periodogram of their log energy gives modulation peaks from 2–12 Hz. Results and guarded low-speech windows are in `local/audio/measurements.json`. Shot descriptions and the independent motion measurements are in `docs/decisions.md#the-source-footage`.
 
 ## App wiring
 
@@ -87,4 +87,4 @@ python3 tools/audio/check_renders.py local/audio/renders/webkit
 node --test app/src/audio/*.test.ts
 ```
 
-Phone speaker response, physical-device audio unlock and the listening judgment remain unverified. App wiring is owned by the engine lane.
+Phone speaker response, physical-device audio unlock and the listening judgment remain unverified. The app's wiring is in `src/ui/sound.ts`.

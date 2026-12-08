@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Release 12 edge-runner stone material calibration (south white-chalk pair + north Red Room pair).
 
-Addresses the 2 Dec ~16:10 feedback ("the wheels rolling the white powder themselves they looked
-wrong I felt", brief.md & docs/handoffs/unreviewed-3-4-dec.md):
+Addresses the 2 Dec review: the stones rolling the white powder themselves looked wrong.
 
 1. South open white-chalk pair (`part:runner-s-1`, `part:runner-s-2`):
    - `runner-granite-red/rim` (rolling rims of both south stones): replaces blurry dark-grey soup

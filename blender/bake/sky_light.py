@@ -1,6 +1,6 @@
 """The colour of the daylight coming in at an opening: the sky HDR the bake uses as its world, cosine-weighted over the
 hemisphere around the opening's outward direction, the HDR's own lower half (water and land) included. It replaces the
-hand-picked "sky blue" of the window fills (docs/release-13-c-light.md, decision 1c, approved 5 Dec).
+hand-picked "sky blue" of the window fills (docs/decisions.md#release-13-light, decision 1c, approved 5 Dec).
 
   bake_area.py calls sky_chroma() for every fill light it makes, from the world it is baking with.
   `blender -b --factory-startup -P blender/bake/sky_light.py -- --write` puts the same colour into areas.json's

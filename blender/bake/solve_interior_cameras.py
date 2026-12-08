@@ -39,7 +39,7 @@ from solve_2036_camera import (
 
 def solve_2037(out_path: Path) -> dict:
     """Solve IMG_2037 drive-floor camera (WEST camshaft 246.4°, stone-wheel-s UPPER +0.08 m,
-    stone-wheel-n LOWER -0.08 m, per docs/handedness-fix.md and review/bake/handedness_verdict_evidence.png)."""
+    stone-wheel-n LOWER -0.08 m, per docs/decisions.md#the-interior-layout and review/bake/handedness_verdict_evidence.png)."""
     from scipy.optimize import least_squares
 
     V = load_dims()
@@ -51,7 +51,7 @@ def solve_2037(out_path: Path) -> dict:
     Sn = bvec(V["spindles.bearing_deg"]["n"]) * D_sp
     Ss = bvec(V["spindles.bearing_deg"]["s"]) * D_sp
     z_l = V["lantern.z"]  # 5.84 m
-    # Verified layout (docs/handedness-fix.md): stone-wheel-s (Red Room, yellow+grey wrap) is UPPER (+0.08 m, 5.92 m)
+    # Verified layout (docs/decisions.md#the-interior-layout): stone-wheel-s (Red Room, yellow+grey wrap) is UPPER (+0.08 m, 5.92 m)
     # and stone-wheel-n (Open Chalk Runners) is LOWER (-0.08 m, 5.76 m); camshaft runs WEST (246.4°).
     z_sw_s = z_l + 0.08   # 5.92 m (right wheel in IMG_2037, above orange Red Room)
     z_sw_n = z_l - 0.08   # 5.76 m (left background wheel in IMG_2037)
@@ -147,7 +147,7 @@ def solve_2037(out_path: Path) -> dict:
     rvec = rot_matrix_to_rodrigues(R_cv)
 
     doc = {
-        "about": "IMG_2037 drive-floor landmark camera solve (WEST camshaft 246.4°, stone-wheel-s UPPER +0.08 m, docs/handedness-fix.md).",
+        "about": "IMG_2037 drive-floor landmark camera solve (WEST camshaft 246.4°, stone-wheel-s UPPER +0.08 m, docs/decisions.md#the-interior-layout).",
         "clip": "IMG_2037.mov",
         "width": W_4K,
         "height": H_4K,
@@ -192,7 +192,7 @@ def solve_2037(out_path: Path) -> dict:
 
 def solve_2053(out_path: Path) -> dict:
     """Solve IMG_2053 kapperij (chopping tub) camera on the proven WEST layout (246.4°,
-    next to Zaan west wall o_w=-5.98 m, looking NNW toward tub & open runners, docs/handedness-fix.md)."""
+    next to Zaan west wall o_w=-5.98 m, looking NNW toward tub & open runners, docs/decisions.md#the-interior-layout)."""
     from scipy.optimize import least_squares
 
     ex = np.array([1.0, 0.0, 0.0])
@@ -262,7 +262,7 @@ def solve_2053(out_path: Path) -> dict:
     rvec = rot_matrix_to_rodrigues(R_cv)
 
     doc = {
-        "about": "IMG_2053 kapperij chopping-tub landmark camera solve (WEST kapperij 246.4°, Zaan wall o_w=-5.98 m, docs/handedness-fix.md).",
+        "about": "IMG_2053 kapperij chopping-tub landmark camera solve (WEST kapperij 246.4°, Zaan wall o_w=-5.98 m, docs/decisions.md#the-interior-layout).",
         "clip": "IMG_2053.mov",
         "width": W_4K,
         "height": H_4K,

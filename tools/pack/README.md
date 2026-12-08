@@ -1,6 +1,6 @@
 # Clash-safe packing for De Kat
 
-From the project root, run `node tools/pack/pack.mjs <input.glb> <output.glb>` with the app dependencies installed. The normal command enters the project’s stills queue. It can also run inside a build that already holds a serial GPU ticket. It atomically replaces the destination only after the candidate passes. A failed pack returns a nonzero exit code and preserves any previous destination.
+From the project root, run `node tools/pack/pack.mjs <input.glb> <output.glb>` with the app dependencies installed. One pack runs at a time across every checkout of the repository (`tools/pack/lock.mjs`); the asset step takes the same lock and hands it down. It atomically replaces the destination only after the candidate passes. A failed pack returns a nonzero exit code and preserves any previous destination.
 
 ## How the pack is selected
 

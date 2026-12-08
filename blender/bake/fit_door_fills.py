@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Fill lamps measured against the frames, before the one whole-mill bake: first the drive floor's two doorway fills,
-re-measured after the window double count came out (docs/release-13-c-light.md, decision 1: the fills' earlier region
+re-measured after the window double count came out (docs/decisions.md#release-13-light, decision 1: the fills' earlier region
 fit "needs re-measuring"); any other lamps and room with --free / --keys / --room.
 
 Cycles is linear in each lamp's power and colour, so a few renders per camera give every combination: nothing but glowing

@@ -106,13 +106,13 @@ _Generated from `blender/dimensions.json` by `blender/dims_to_md.py`; edit the J
 
 | Key | Value | Unit | Confidence | Source | Method |
 |---|---|---|---|---|---|
-| `red_room.walls` | [3.38, 3.1, 2.8] | m (x size, y size, height) around the n pair's bed | measured | operator + footage | Timber-boarded interior room enclosing the north ochre pair (docs/ground-floor-swap.md), measured by overlay on Layout-B frames (gf-2053-runners-ne, gf-2053-rr-corridor, gf-2053-verfwaren, 2036-f57, rr_t11.5, gf-2053-kap-fence/machine): SSE wall at -1.58 m from spindle-n, closing north to Flat 1 (+1.80 m), ENE wall at -1.64 m (outer corner locked on runners-ne & 2036-f57), WSW wall at +1.46 m (locked behind stamperpotten). |
+| `red_room.walls` | [3.38, 3.1, 2.8] | m (x size, y size, height) around the n pair's bed | measured | operator + footage | Timber-boarded interior room enclosing the north ochre pair (docs/decisions.md#the-ground-floor-swap), measured by overlay on Layout-B frames (gf-2053-runners-ne, gf-2053-rr-corridor, gf-2053-verfwaren, 2036-f57, rr_t11.5, gf-2053-kap-fence/machine): SSE wall at -1.58 m from spindle-n, closing north to Flat 1 (+1.80 m), ENE wall at -1.64 m (outer corner locked on runners-ne & 2036-f57), WSW wall at +1.46 m (locked behind stamperpotten). |
 
 ## The runner pairs
 
 | Key | Value | Unit | Confidence | Source | Method |
 |---|---|---|---|---|---|
-| `pairs.room` | n: red-room, s: open | which pair is where | measured | footage | Settled by evidence (docs/ground-floor-swap.md, review/engine/ns-check/verdict.jpg): the OPEN chalk pair is SOUTH under spindle-s (156.4 deg, 1.80 m stones, 2018 renewed hardstone bed); the RED ROOM is NORTH under spindle-n (336.4 deg, 1.60 m ochre stones). Confirmed by free 2D resection on IMG_2053 t54.5 (1-3 deg fit vs 28-29 deg miss) and the two-stair anchor (DOWN stair at N wall beside Red Room's diamond-window door). |
+| `pairs.room` | n: red-room, s: open | which pair is where | measured | footage | Settled by evidence (docs/decisions.md#the-ground-floor-swap, review/engine/ns-check/verdict.jpg): the OPEN chalk pair is SOUTH under spindle-s (156.4 deg, 1.80 m stones, 2018 renewed hardstone bed); the RED ROOM is NORTH under spindle-n (336.4 deg, 1.60 m ochre stones). Confirmed by free 2D resection on IMG_2053 t54.5 (1-3 deg fit vs 28-29 deg miss) and the two-stair anchor (DOWN stair at N wall beside Red Room's diamond-window door). |
 
 ## The cap
 
@@ -226,7 +226,7 @@ _Generated from `blender/dimensions.json` by `blender/dims_to_md.py`; edit the J
 |---|---|---|---|---|---|
 | `stone_wheel.face_width` | 0.16 | m (cog depth, vertical) | measured | IMG_2037 + Commons | Measured on IMG_2037; both staggered stone wheels mesh cleanly inside the 0.44 m lantern staves with 6 cm disc clearance. |
 | `stone_wheel.rim` | [0.3, 0.2] | m (radial depth, thickness) | measured | IMG_2037 + Commons | Radial rim depth and thickness measured from IMG_2037 and Commons 'De Kat, Zaandam inside.jpg'. |
-| `stone_wheel.z_offset` | n: -0.08, s: 0.08 | m (vertical offset of each stone wheel relative to lantern.z) | measured | IMG_2037 + Commons | Settled by evidence (docs/handedness-fix.md, IMG_2037 & Commons 'De Kat, Zaandam inside.jpg'): south stone wheel (Red Room pair, yellow+grey spindle wrap) meshes in the upper half of the lantern staves (5.92 m, +0.08 m) and north stone wheel (open chalk pair) in the lower half (5.76 m, -0.08 m). |
+| `stone_wheel.z_offset` | n: -0.08, s: 0.08 | m (vertical offset of each stone wheel relative to lantern.z) | measured | IMG_2037 + Commons | Settled by evidence (docs/decisions.md#the-interior-layout, IMG_2037 & Commons 'De Kat, Zaandam inside.jpg'): south stone wheel (Red Room pair, yellow+grey spindle wrap) meshes in the upper half of the lantern staves (5.92 m, +0.08 m) and north stone wheel (open chalk pair) in the lower half (5.76 m, -0.08 m). |
 | `stone_wheel.arms` | 4 | count | measured | commons | Commons 'schijfloop onderbonkelaar steenwielen (1)': two pairs of crossing arms. |
 
 ## Stone spindles
@@ -251,8 +251,8 @@ _Generated from `blender/dimensions.json` by `blender/dims_to_md.py`; edit the J
 
 | Key | Value | Unit | Confidence | Source | Method |
 |---|---|---|---|---|---|
-| `runners.s` | diameter: 1.8, width: 0.45, track_radii: [0.52, 0.78] | m | measured | footage + records | Open chalk pair (pairs.room = open, SOUTH under spindle-s, docs/ground-floor-swap.md). Measured on IMG_2036 against the 2.46 m bed stone (~1.75-1.85 m diameter) and reconciled with De Kat's own ground-floor plaque in IMG_2036 ("These stones, each weighing 3000 kg, are used to grind chalk"; folder's 5-7 t is the pair combined). Granite at 2.7 t/m3: 1.80 m x 0.45 m = 3,090 kg each. |
-| `runners.n` | diameter: 1.6, width: 0.38, track_radii: [0.48, 0.72] | m | estimated | footage + records | Red Room pigment pair (pairs.room = red-room, NORTH under spindle-n, docs/ground-floor-swap.md): De Kat's ground-floor plaque (IMG_2036) calls them "the small pair of stones in an enclosed space". Scaled down from the measured 1.80 m chalk pair (~2,060 kg each). |
+| `runners.s` | diameter: 1.8, width: 0.45, track_radii: [0.52, 0.78] | m | measured | footage + records | Open chalk pair (pairs.room = open, SOUTH under spindle-s, docs/decisions.md#the-ground-floor-swap). Measured on IMG_2036 against the 2.46 m bed stone (~1.75-1.85 m diameter) and reconciled with De Kat's own ground-floor plaque in IMG_2036 ("These stones, each weighing 3000 kg, are used to grind chalk"; folder's 5-7 t is the pair combined). Granite at 2.7 t/m3: 1.80 m x 0.45 m = 3,090 kg each. |
+| `runners.n` | diameter: 1.6, width: 0.38, track_radii: [0.48, 0.72] | m | estimated | footage + records | Red Room pigment pair (pairs.room = red-room, NORTH under spindle-n, docs/decisions.md#the-ground-floor-swap): De Kat's ground-floor plaque (IMG_2036) calls them "the small pair of stones in an enclosed space". Scaled down from the measured 1.80 m chalk pair (~2,060 kg each). |
 
 ## Runner frames
 
