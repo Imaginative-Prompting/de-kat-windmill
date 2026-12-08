@@ -4,7 +4,7 @@
 Diagnosis on review/engine/proof-r6-final/2036-f57 (dE00 12.96):
   - Non-red face pixels (90.3%): app Lab=[69.3, -0.5, 15.7] vs the footage's [70.8, +2.7, +17.9] -> greenish (#f1f3dc G>R)
     from old pre-R6 probe de-lighting + a cyan-tinted daylight window reflection smudge near bottom-center.
-  - Red stripe share: app 3.21% vs the 6.45% (the red pixels Lab=[61.3, 22.6, 23.5] vs our pale #e38b81).
+  - Red stripe share: app 3.21% vs the footage's 6.45% (the red pixels Lab=[61.3, 22.6, 23.5] vs our pale #e38b81).
   - No TEXCOORD_2 detail partner declared for chalk-granite close-up micro-texture.
 
 This script:

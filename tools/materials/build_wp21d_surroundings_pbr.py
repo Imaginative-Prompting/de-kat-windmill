@@ -414,7 +414,7 @@ def main() -> None:
         rd_plume = np.median(rd_all[rd_lum >= np.percentile(rd_lum, 88)], axis=0)  # bright tawny/silver-tan winter plumes!
         # Calibrate authentic Dutch winter Phragmites palette for 4-card volumetric clumps (9e32745):
         #   - Darker marsh-umber lower stems (p10 ~ 15-18) + weathered tawny mid-stems (2058 p50 ~ 50)
-        #   - Natural cool-neutral winter tan (Lab b* ~ 9-10 matching the 8.0-9.8)
+        #   - Natural cool-neutral winter tan (Lab b* ~ 9-10 matching the footage's 8.0-9.8)
         #   - Sparse bright silver-tan plumes + weathered brown-taupe plumes so 2065 p50 drops 104 -> ~70 while p90 stays ~135!
         rd_deep = np.clip(rd_deep * np.array([1.28, 1.12, 0.86], np.float32), 0.06, 0.19)   # deep marsh umber
         rd_dark = np.clip(rd_dark * np.array([1.58, 1.48, 1.20], np.float32), 0.13, 0.48)   # lifted cool-neutral lower stalks for 2058 p50!

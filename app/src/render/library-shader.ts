@@ -146,7 +146,7 @@ const shared = {
   uMirrorDistort: { value: 0.02 },
   /** How much of the fresnel the reflection gets: 1, physics (release 13). 1 Dec it was 0.6 with a body of 0.15 × the
    * footage-sampled colour, fitted at the grazing 2065/2058 views; looking down from the stage (2052 f90–130) that left
-   * the water at 0.007 of the white rail on screen against the 0.57 (docs/release-13-c-light.md §3). 0 shows the
+   * the water at 0.007 of the white rail on screen against the footage's 0.57 (docs/release-13-c-light.md §3). 0 shows the
    * water's own light alone (a check). */
   uMirrorStrength: { value: 1 },
   /** The waves' reflectance by view angle (water-fresnel.ts): the visible-facet mean Fresnel and the facets' plain mean,
@@ -783,7 +783,7 @@ export class Triplanar extends MeshStandardMaterial {
               // The water's own light is what its peat scatters from inside (its diffuse, ρ_peat); every reflection is the
               // mirror's, weighted by the fresnel alone: L = (1 − F)·body + F·sky.
               // Its standard specular reflected the sky a second time: the darks where the mill is mirrored lifted to
-              // grey (1 Dec, 2065: the water's p10 luma 102 against the 50, its p90 147 against the 165).
+              // grey (1 Dec, 2065: the water's p10 luma 102 against the footage's 50, its p90 147 against the footage's 165).
               // The mirror's image was drawn with the gain already (the same shader): only the body takes it here. It carries
               // the white balance too (every draw does, a render target's included), so it is divided out here: the whole
               // takes it once, below, before the tone mapping.

@@ -7,7 +7,7 @@ Addresses director's Release 7 the review review items:
        overlaid with crisp, high-contrast dark-green woven square bird-netting (~18 mm mesh pitch) so the green net
        shows unmistakably up close in BOTH basecolor and the screen-scale detail blend!
      - Lifts the 2051-facing SW lower netted belt (`az ~ 155..-105 deg`, `z < 11.4 m`) on `thatch-body` up to
-       warm buff-grey reed with visible green net mesh (lifting 2051 thatch from p50 36.7 -> ~68-74 toward the 76.4)
+       warm buff-grey reed with visible green net mesh (lifting 2051 thatch from p50 36.7 -> ~68-74 toward the footage's 76.4)
        while preserving 2058's dark NE upper cone (L* 13.4 vs 13.0), 2042 (p50 64.1 vs 66.4) and 2065 (L* 10.7 vs 10.6)!
   2. ext-stage-deck/chevron-wet & exterior-projected/stage-deck:
      - Gives the wet rain-slicked deck planks authentic overcast specular sheen (roughness 0.14..0.34 on wet boards,

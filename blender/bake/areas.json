@@ -608,7 +608,7 @@
             0.257
           ],
           "power_w": 32.0,
-          "r13_note": "3500 K warm bulb at 40 % of 80 W (was 1.0/0.45/0.06): it made the back wall behind the barrels read 0.64 against the 0.41 and much redder (review, 7 Dec). Aimed level, not down: the wall is brightest above the pictures (top/middle/low 0.45/0.54/0.27, ours now 0.40/0.51/0.28, aimed down 0.20/0.40/0.33)."
+          "r13_note": "3500 K warm bulb at 40 % of 80 W (was 1.0/0.45/0.06): it made the back wall behind the barrels read 0.64 against the footage's 0.41 and much redder (review, 7 Dec). Aimed level, not down: the wall is brightest above the pictures (top/middle/low 0.45/0.54/0.27, ours now 0.40/0.51/0.28, aimed down 0.20/0.40/0.33)."
         },
         {
           "id": "drive_lantern_glow",
@@ -1063,7 +1063,7 @@
           ],
           "power_w": 25.0,
           "spread_deg": 135.0,
-          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
+          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the footage's 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
         },
         {
           "id": "kap_win_fill_2",
@@ -1088,7 +1088,7 @@
           ],
           "power_w": 32.0,
           "spread_deg": 135.0,
-          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
+          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the footage's 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
         },
         {
           "id": "kap_win_fill_3",
@@ -1113,7 +1113,7 @@
           ],
           "power_w": 51.0,
           "spread_deg": 110.0,
-          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
+          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the footage's 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
         }
       ],
       "probe_volume": {
@@ -2455,7 +2455,7 @@
             0.257
           ],
           "power_w": 30.0,
-          "r13_note": "3500 K warm bulb at 40 % of 75 W (was 1.0/0.45/0.06): it made the back wall behind the barrels read 0.64 against the 0.41 and much redder (review, 7 Dec). Aimed level, not down: the wall is brightest above the pictures (top/middle/low 0.45/0.54/0.27, ours now 0.40/0.51/0.28, aimed down 0.20/0.40/0.33)."
+          "r13_note": "3500 K warm bulb at 40 % of 75 W (was 1.0/0.45/0.06): it made the back wall behind the barrels read 0.64 against the footage's 0.41 and much redder (review, 7 Dec). Aimed level, not down: the wall is brightest above the pictures (top/middle/low 0.45/0.54/0.27, ours now 0.40/0.51/0.28, aimed down 0.20/0.40/0.33)."
         },
         {
           "id": "drive_lantern_glow",
@@ -2565,7 +2565,7 @@
           ],
           "power_w": 25.0,
           "spread_deg": 135.0,
-          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
+          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the footage's 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
         },
         {
           "id": "kap_win_fill_2",
@@ -2590,7 +2590,7 @@
           ],
           "power_w": 32.0,
           "spread_deg": 135.0,
-          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
+          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the footage's 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
         },
         {
           "id": "kap_win_fill_3",
@@ -2615,7 +2615,7 @@
           ],
           "power_w": 51.0,
           "spread_deg": 110.0,
-          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
+          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the footage's 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
         }
       ],
       "probe_volume": {
@@ -2845,7 +2845,7 @@
             1.0,
             1.0
           ],
-          "r13_note": "was 3.9: with the sky now coming through the glass, 3.9 blew the stamper corner out (level 0.55 against the 0.36)."
+          "r13_note": "was 3.9: with the sky now coming through the glass, 3.9 blew the stamper corner out (level 0.55 against the footage's 0.36)."
         },
         {
           "id": "drive-floor",

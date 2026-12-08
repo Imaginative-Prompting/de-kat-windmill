@@ -405,7 +405,7 @@ def main() -> None:
     bproj_lin, bcov = project_from_rr_frames(bpbuf, bnbuf, bvalid, K, rr_frames, is_runner=False)
     print(f"  bed-s      valid={int(bvalid.sum())} projected={int(bcov.sum())} ({100*float(bcov.sum())/max(float(bvalid.sum()),1.0):.1f}%)")
 
-    # Build crisp ochre-dusted sandstone bed base (#9a8e7a -> renders at p50 ~ 143 matching the 143.5, zero red ghost!)
+    # Build crisp ochre-dusted sandstone bed base (#9a8e7a -> renders at p50 ~ 143 matching the footage's 143.5, zero red ghost!)
     bed_n = tileable_fbm(1024, 20532, [(3.0, 3.0, 0.45), (10.0, 10.0, 0.30), (32.0, 32.0, 0.25)])
     bed_micro = tileable_fbm(1024, 20533, [(64.0, 64.0, 0.55), (140.0, 140.0, 0.45)])
     bed_base = recolor_wood(g2_bc, "#998e7b", contrast=0.72)  # calibrated sandstone albedo (hits the p50 143.5!)

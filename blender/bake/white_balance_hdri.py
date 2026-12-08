@@ -6,7 +6,7 @@ directly to BOTH the 2K Blender EXR and the 1K Three.js Radiance HDR so Cycles b
 specular IBL share the exact same white-balanced sky asset.
 
 R13 (docs/release-13-c-light.md, decision 2, approved 5 Dec): `--physical-zaan --sky-chroma 1.106 1.277` keeps R12's
-physical model but gives the sky the source measured colour (linear G/R, B/R of the four unclipped frames) instead of a
+physical model but gives the sky the colour measured in the footage (linear G/R, B/R of the four unclipped frames) instead of a
 neutral one: no white-balancing gain afterwards, luminance and clouds kept.
 
 Every mode starts from the untouched 30 Nov originals (checked by hash): --orig-dir holds them (default: the backup
@@ -107,7 +107,7 @@ def apply_physical_zaan_topdown(
         - East (Zaanse Schans land): measured IMG_2058 autumn reeds/grass/dyke/shed reflectance
           (rho_land = [0.145, 0.130, 0.098], B/R = 0.676) with 5-deg horizon mist transition;
     Then apply ONE luminance-preserving global WB gain so mean lit paint irradiance = neutral D65 (Target A).
-    With `sky_chroma` (G/R, B/R) the sky gets exactly that colour instead and there is no gain (R13: the source sky)."""
+    With `sky_chroma` (G/R, B/R) the sky gets exactly that colour instead and there is no gain (R13: the footage's sky)."""
     h, w, _ = rgb.shape
     theta = (np.arange(h) + 0.5) / h * math.pi
     sin_t = np.sin(theta)[:, None]

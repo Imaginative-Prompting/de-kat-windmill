@@ -1040,7 +1040,7 @@ async function main(): Promise<void> {
   /** The far plane with the city in (m): past the ground's 34 km edge. */
   const CAMERA_FAR = 40000;
   /** The filmed morning's air with the city (IMG_2065, 8 Dec). The preset's haze, from 25 m at 0.0013 /m and no end to
-   * it, washed everything out: De Kat's cap thatch 71 against the 40 (44 with no haze), the next mill up the Zaan 119
+   * it, washed everything out: De Kat's cap thatch 71 against the footage's 40 (44 with no haze), the next mill up the Zaan 119
    * against 70 (46). So it starts past De Kat, and past `farFrom` it thickens at 0.22 of that rate (~0.0003 /m, a ~10 km
    * visibility, which the far mill and houses give); farFrom puts everything beyond it where the far fit had it. */
   const FILMED_AIR = { start: 78, farFrom: 143, farScale: 0.22 };

@@ -18,13 +18,13 @@ Per frame, at 1920 x 1080, in 20 x 20 px blocks (96 x 54):
 - What counts as a match comes from THE VIDEO, never from ours: the frame against the frame LAG frames earlier (~0.5 s; structure: the
   previous frame; LAG = 1: flow over longer lags proved too inaccurate, giving a 19 Delta-E floor on 5 Dec), warped onto it (DIS optical
   flow), gives each block's own variation; the phone's local tone mapping is taken out by the gain field (each cell held within one
-  stop of the frame's overall gain, so a real light difference still shows). The frame against the source next frame agrees almost
+  stop of the frame's overall gain, so a real light difference still shows). The frame against its own next frame agrees almost
   perfectly (structure 1 - F ~0.01, Delta-E ~2.4 at the 95th pct, 5 Dec), so no render can sit inside that; the thresholds are
   DEFINITIONAL constants instead, fixed on 5 Dec before any fix was judged by them and never tuned to pass anything: STRUCTURE fails
   when 1 - F > 0.5 (most of the block's object edges have no counterpart within 8 px: something there is missing, extra, or misplaced
   by more than a few cm); COLOUR fails when Delta-E76 > 10 after the exposure field (a clearly different colour). A block where the
   video itself is unstable gets 2 x its own variation if that is larger (capped 0.6 / 10). Two tiers: LAYOUT = structure fails (first
-  priority); LOOK = only colour fails. The source floors are written out as diagnostics.
+  priority); LOOK = only colour fails. The footage's own floors are written out as diagnostics.
 - A block that doesn't match is EXPLAINED only by a computed cause, in this order: SOLVE (the frame's camera is unreliable), VISITOR (a
   quarter of the block is a person in the frame), CLIPPED (half the block is blown out or crushed), BLUR (the frame's sharpness is under
   half the clip's median and only STRUCTURE failed: colour still has to match), LISTED (a named, owned entry in --explained:
@@ -114,7 +114,7 @@ def decode():
 
 dis = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_FAST)
 GX, GY = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32))
-# Pass 1: the source frame-to-frame variation (the floors) and the sharpness, from the video alone.
+# Pass 1: the footage's own frame-to-frame variation (the floors) and the sharpness, from the video alone.
 var_c, var_s, sharp = {}, {}, {}
 prev, ring = None, {}
 for n, his in decode():

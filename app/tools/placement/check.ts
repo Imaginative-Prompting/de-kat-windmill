@@ -3,7 +3,7 @@
 // shows it). For every camera with labels (spec/placement/<camera>.json) and an outline pass of this model
 // (review/placement/<camera>/objects.json, census.json: `node tools/proof.mjs <dist> review/placement --outlines` then
 // tools/placement-sheet.py):
-// - controls: each the pixel against the same feature's world position on the model ("model_xyz", Blender m: the
+// - controls: each source pixel against the same feature's world position on the model ("model_xyz", Blender m: the
 //   review, 1 Dec; a pixel read off a render went stale with every re-solve), as the distance from that point to the
 //   pixel's ray through the camera as solved now: their median is the camera's tolerance (at least 10 cm); over 15 cm the
 //   camera is flagged for a re-solve and its objects aren't judged on it. A control without model_xyz fails (convert
@@ -261,7 +261,7 @@ interface Label {
     /** A hinged stage gate (extras.gate) as open as in the frame: degrees from closed, measured on the leaf's outer post.
      * The camera's outline pass and the gate both pose the gate so (release 10, the review). */
     swingDeg?: number;
-    /** An object nothing under it can measure (a hanging lantern): its own features, each the pixel against the model
+    /** An object nothing under it can measure (a hanging lantern): its own features, each source pixel against the model
      * object's same feature point (model_xyz, Blender m, read off the model, never cast from the pixel), judged like a
      * control (the point's distance from the pixel's ray). In place of contacts (release 10, 2 Dec). */
     features?: { his: [number, number]; model_xyz: [number, number, number]; note?: string }[];

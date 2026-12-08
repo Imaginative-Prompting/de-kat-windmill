@@ -4,11 +4,11 @@
 // fit (CALIBRATION.md) was made on an empty bed and then stood for ALL the working drag in the clip; since aa79619 (30 Nov
 // 18:51) every session starts with a worked 12 kg chalk charge on that bed (grind/worked-bed.ts), whose grinding torque the
 // bed model adds on top, so the drag was counted twice: on the filmed morning the app's mill fell from 6 to ~1.5 rpm in
-// 5 min against the 5–6.5. The coefficient is now the working drag the bed model doesn't resolve.
+// 5 min against the footage's 5–6.5. The coefficient is now the working drag the bed model doesn't resolve.
 // The fit: the running equilibrium at the filmed moment's modelled wind (the replay's reference at 12:20:14, 4.10 m/s from
 // 181°, held steady: no turbulence, meander or gusts), the cap at the filmed heading, full cloth, the open pair in with the
 // session's worked beds (sessionBed, the seeds WorkerMill gives them at seed 1), approached on the running branch from
-// above as the working-rpm lab does; c bisected until the last minute's mean is --target (the middle of the 5–6.5). The
+// above as the working-rpm lab does; c bisected until the last minute's mean is --target (the middle of the footage's 5–6.5). The
 // replay's gust timing is synthetic (CALIBRATION.md), so the five seconds constrain the mean, not one gust's phase: with the
 // charge a fixed-control mill can't ride the replay's lulls (they stall it for good), which a miller never lets happen.
 // Checked beside it: the app itself, the tour miller on the replay from the filmed moment for 30 min, and the same from rest.
@@ -94,7 +94,7 @@ if (write) {
     chargeRefit: `${new Date().toISOString()} (release 13, tools/fit-chalk.ts): refitted WITH the session's worked chalk charge on the open bed. ` +
       `The ${old} fit was made on an empty bed and stood for all the working drag in the clip; the worked charge (aa79619, 30 Nov) ` +
       `adds its grinding torque on top, so the drag was counted twice and the app's filmed morning fell from 6 to ~1.5 rpm in 5 min. ` +
-      `Target: the running equilibrium at the filmed moment's modelled wind, ${target} rpm (the middle of the 5–6.5). ${summary}.`,
+      `Target: the running equilibrium at the filmed moment's modelled wind, ${target} rpm (the middle of the footage's 5–6.5). ${summary}.`,
     chargeRefitSteps: steps };
   writeFileSync(fitPath, JSON.stringify(json, null, 2) + "\n");
   console.log(`wrote ${fitPath}`);

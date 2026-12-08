@@ -3,8 +3,8 @@
 `app/public/bake/stage-exterior`'s final lightmap (`lightmap_2k.ktx2`), `mill-stage-exterior.glb`,
 and `manifest.json` (`threejs_lightMapIntensity`, `calibration_rgb`, `exposure=0.92`, `NeutralToneMapping`).
 
-Eliminates the lit-twice exterior projection mismatch (2058 building p50 45.6 vs the 30.1 on sky-lit
-roof/thatch; 2065 building p50 20.4 vs the 26.1 on vertical shed walls; -5 Lab b* overcast blue cast
+Eliminates the lit-twice exterior projection mismatch (2058 building p50 45.6 vs the footage's 30.1 on sky-lit
+roof/thatch; 2065 building p50 20.4 vs the footage's 26.1 on vertical shed walls; -5 Lab b* overcast blue cast
 on both) so app ≈ the frame by construction at both 2058 and 2065.
 """
 from __future__ import annotations

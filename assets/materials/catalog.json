@@ -7812,7 +7812,7 @@
         },
         "release7_2058_building_delight": {
           "method": "De-lit 2058-visible shed-walls (East/North top half), shed-roof (East slope top half), and thatch-body (NE upper cone facing az +65.5 deg) against final stage-exterior bake (38a6ef6), leaving 2065 West/South charts and 2051 SW lower thatch untouched.",
-          "reference": "review/engine/proof-r6-final/2058 (app p50 41.6 vs the 30.1)"
+          "reference": "review/engine/proof-r6-final/2058 (app p50 41.6 vs the footage's 30.1)"
         },
         "release7_stage_skirt_reprojection": {
           "method": "Re-projected exterior-projected/stage-skirt onto 40882ee (visitor door moved Flat 1 -> Flat 2, closed door added on Flat 4) from solved i2051_f0195 + i2042_f0093 cameras, masking dark frames, red brackets, and green netting.",

@@ -11,7 +11,7 @@ wrong I felt", brief.md & docs/handoffs/unreviewed-3-4-dec.md):
      matte chalk roughness 0.90..0.98), matching IMG_2036 f144 / f57 & IMG_2053 runners-se.
    - `runner-projected/runner-s-1` & `runner-projected/runner-s-2` (flat stone faces): restores the
      missing weathered brick-red painted cross on `runner-s-1`, trims `runner-s-2` red share from
-     9.5% neon-coral down to ~3.0% dusty brick-red (matching the 2.74% on 2036-f57), replaces
+     9.5% neon-coral down to ~3.0% dusty brick-red (matching the footage's 2.74% on 2036-f57), replaces
      blotchy Perlin grey clouds with velvety warm cream-chalk over dressed granite, adds chipped
      rough outer bevel + radial hub crevice AO + dressed-stone normal relief, and lowers `granite`
      detail partner strength (0.35 -> 0.14).

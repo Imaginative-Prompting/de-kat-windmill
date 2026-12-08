@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Release 7 Item (1) — De-light IMG_2058's projected building charts against final stage-exterior bake (38a6ef6).
 
-Diagnosis on review/engine/proof-r6-final/2058 (eroded building mask n=59,098 px; overall app p50=41.6 vs the 30.1):
-  - shed-walls (63.6% of mask, PNG top half row < 512 = East & North walls): app p50=36.7 vs the 28.1 (1.31x)
-  - shed-roof  (15.5% of mask, PNG top half row < 512 = East roof slope):    app p50=36.4 vs the 28.1 (1.30x)
-  - thatch-body (20.9% of mask, NE/upper cone facing 2058 az ~ +65 deg):     app p50=74.2 vs the 34.8 (2.13x)
+Diagnosis on review/engine/proof-r6-final/2058 (eroded building mask n=59,098 px; overall app p50=41.6 vs the footage's 30.1):
+  - shed-walls (63.6% of mask, PNG top half row < 512 = East & North walls): app p50=36.7 vs the footage's 28.1 (1.31x)
+  - shed-roof  (15.5% of mask, PNG top half row < 512 = East roof slope):    app p50=36.4 vs the footage's 28.1 (1.30x)
+  - thatch-body (20.9% of mask, NE/upper cone facing 2058 az ~ +65 deg):     app p50=74.2 vs the footage's 34.8 (2.13x)
 
 Because wp24c_uv packs 2058's East/North shed charts strictly in PNG rows [0..511] and 2065's West/South charts
 strictly in PNG rows [512..1023], we de-light ONLY 2058's charts (+ a smooth NE-facing upper-cone weight on
-thatch-body), bringing 2058 building p50 from 41.6 -> ~30 while leaving 2065 (Lab L* 10.8 vs the 10.6) and
+thatch-body), bringing 2058 building p50 from 41.6 -> ~30 while leaving 2065 (Lab L* 10.8 vs the footage's 10.6) and
 2051's lower SW thatch belt completely untouched!
 """
 from __future__ import annotations
@@ -107,7 +107,7 @@ def main() -> None:
     ep = json.loads(ep_p.read_text())
     ep.setdefault("footage_provenance", {})["release7_2058_building_delight"] = {
         "method": "De-lit 2058-visible shed-walls (East/North top half), shed-roof (East slope top half), and thatch-body (NE upper cone facing az +65.5 deg) against final stage-exterior bake (38a6ef6), leaving 2065 West/South charts and 2051 SW lower thatch untouched.",
-        "reference": "review/engine/proof-r6-final/2058 (app p50 41.6 vs the 30.1)",
+        "reference": "review/engine/proof-r6-final/2058 (app p50 41.6 vs the footage's 30.1)",
     }
     ep_p.write_text(json.dumps(ep, indent=2) + "\n")
     cat_p = ASSETS / "catalog.json"
