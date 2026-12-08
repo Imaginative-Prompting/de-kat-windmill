@@ -138,8 +138,8 @@ for p in json.loads((out / "proof.json").read_text()):
         if p.get("faceMask") and Path(p["faceMask"]).exists():
             fd = face_delta(p)
             (out / f"{p['id']}-face.json").write_text(json.dumps(fd, indent=1) + "\n")
-            print(f"{p['id']} {fd['face']} face: dE00 mean {fd['de00_mean']}, median {fd['de00_median']} over {fd['pixels']} px; red {fd['red_share_app']:.1%} (his {fd['red_share_his']:.1%})")
-            notes.append(f"{fd['face']} face: dE00 mean {fd['de00_mean']}, median {fd['de00_median']}; red {fd['red_share_app']:.1%} (his {fd['red_share_his']:.1%})  ({fd['pixels']} px)")
+            print(f"{p['id']} {fd['face']} face: dE00 mean {fd['de00_mean']}, median {fd['de00_median']} over {fd['pixels']} px; red {fd['red_share_app']:.1%} (footage {fd['red_share_his']:.1%})")
+            notes.append(f"{fd['face']} face: dE00 mean {fd['de00_mean']}, median {fd['de00_median']}; red {fd['red_share_app']:.1%} (footage {fd['red_share_his']:.1%})  ({fd['pixels']} px)")
         # A view with no Cycles render (2058): the frame and the app only.
         for name, mf in (p.get("regions") or {}).items():
             if not Path(mf).exists():
@@ -151,11 +151,11 @@ for p in json.loads((out / "proof.json").read_text()):
                 continue
             ha, aa = st["luma_p10_p50_p90_his"], st["luma_p10_p50_p90_app"]
             if "against_sky_app" in st:
-                print(f"{p['id']} {name}: luma p10/p50/p90 his {ha} app {aa}; against the sky his {st['against_sky_his']} app {st['against_sky_app']} ({st['pixels']} px, his {st['pixels_his']}; {st['method']})")
-                notes.append(f"{name}: luma p50 {aa[1]} (his {ha[1]}); against the sky {st['against_sky_app']} (his {st['against_sky_his']})  ({st['pixels']} px, darker than the sky)")
+                print(f"{p['id']} {name}: luma p10/p50/p90 footage {ha} app {aa}; against the sky footage {st['against_sky_his']} app {st['against_sky_app']} ({st['pixels']} px, footage {st['pixels_his']}; {st['method']})")
+                notes.append(f"{name}: luma p50 {aa[1]} (footage {ha[1]}); against the sky {st['against_sky_app']} (footage {st['against_sky_his']})  ({st['pixels']} px, darker than the sky)")
             else:
-                print(f"{p['id']} {name}: luma p10/p50/p90 his {ha} app {aa}; Lab his {st['lab_his']} app {st['lab_app']} ({st['pixels']} px)")
-                notes.append(f"{name}: luma p10 {aa[0]} (his {ha[0]}), p50 {aa[1]} (his {ha[1]}); Lab {st['lab_app']} (his {st['lab_his']})  ({st['pixels']} px)")
+                print(f"{p['id']} {name}: luma p10/p50/p90 footage {ha} app {aa}; Lab footage {st['lab_his']} app {st['lab_app']} ({st['pixels']} px)")
+                notes.append(f"{name}: luma p10 {aa[0]} (footage {ha[0]}), p50 {aa[1]} (footage {ha[1]}); Lab {st['lab_app']} (footage {st['lab_his']})  ({st['pixels']} px)")
         # What in this view is the camera's, not the model's (proof.mjs's note), wrapped to the band.
         if p.get("note"):
             import textwrap

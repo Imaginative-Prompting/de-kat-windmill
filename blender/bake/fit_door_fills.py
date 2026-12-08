@@ -7,7 +7,7 @@ Cycles is linear in each lamp's power and colour, so a few renders per camera gi
 surfaces, the sky alone, each split lamp at 100 W white, and all other lamps as configured. The solve picks those lamps'
 powers and ONE room exposure (the app's per-room eye, room_exposures) that bring the renders nearest the frames over all
 cameras: CIELAB of a 6 x 6 grid (lightness, and colour at half weight), lightness percentiles, and no more clipping than
-his. CIELAB, not relative luminance: that measure punished too bright far harder than too dark, so every fit drifted dark.
+the footage's. CIELAB, not relative luminance: that measure punished too bright far harder than too dark, so every fit drifted dark.
 The fills' colour stays the sky's through each opening. Cameras: the solved views (the drive floor's by default).
 
   Blender -b --factory-startup -P blender/bake/fit_door_fills.py -- render --out DIR --config AREAS --glb MILL \

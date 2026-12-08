@@ -164,7 +164,7 @@ const shared = {
   uPeat: { value: new Vector3(0.097, 0.092, 0.084) },
   /** The wind's larger waves on the water (1 Dec): the ripple normal map again at `uWaveScale` of its tile, twice (turned
    * against each other), tilting the normal the fresnel and the reflection's bend use by `uWaveSlope`. Facets turned
-   * towards the eye reflect less and show the dark water; turned away, more sky: the dark-and-light pattern of his
+   * towards the eye reflect less and show the dark water; turned away, more sky: the dark-and-light pattern of the
    * open water, kept at distances where the small ripples fade out (they shimmered there). */
   uWaveScale: { value: 1 / 6 },
   uWaveSlope: { value: 0.9 },
@@ -204,10 +204,10 @@ const shared = {
    * water's plane, uWaterY), keeps only this much of itself against the haze: across rippled water a far shore
    * reflects as a thin hazy band, not the card's sharp dark copy. */
   uWaterY: { value: -1e9 },
-  // 0.25 with the release 5 air (lighting.json's aerial, 0.0013/m from 25 m): 2058's water median 143.0 against his
+  // 0.25 with the release 5 air (lighting.json's aerial, 0.0013/m from 25 m): 2058's water median 143.0 against the footage's
   // 141.8 (0.15: 147.4; 0.35: 137.4). Without the air, 0.15 fitted (143.2; 0, the card left out as in release 3: 150.4).
   uShoreReflect: { value: 0.25 },
-  /** What the far shore's reflection dilutes into: the sky round the horizon as the mirror holds it (sky.ts draws his
+  /** What the far shore's reflection dilutes into: the sky round the horizon as the mirror holds it (sky.ts draws the
    * photo's sRGB numbers raw, so these are those numbers: its 3.8 degree stop, #b1bdcb). main.ts sets it from sky.ts. */
   uShoreSky: { value: new Vector3(0.694, 0.741, 0.796) },
   uHazeColor: { value: new Vector3(0.5, 0.58, 0.7) },

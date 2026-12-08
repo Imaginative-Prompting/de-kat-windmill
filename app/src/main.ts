@@ -1410,8 +1410,8 @@ async function main(): Promise<void> {
   /**
    * The room's exposure for the outdoors seen from it. Measured on the IMG_2053 (ground-floor-rest), its windows alone
    * (proof.mjs's "@outdoors" region, the building's inside excluded; 1 Dec, f933d53, a sweep): the luma p50 223.4 (blown),
-   * the app's 155.3 at 3, 206.9 at 6, 229.1 at 8; the brights stop at the cap (~245). The other rooms show no window his
-   * footage can calibrate (2036's window in our frame isn't the one in his), so theirs is estimated: 2053's scaled by the
+   * the app's 155.3 at 3, 206.9 at 6, 229.1 at 8; the brights stop at the cap (~245). The other rooms show no window the
+   * footage can calibrate (2036's window in our frame isn't the one in the footage), so theirs is estimated: 2053's scaled by the
    * rooms' footage-matched exposures (release 11: the bakes' calibration_scale; release 12: room_exposures' exposure_scale, the
    * same numbers), never below 1.
    */

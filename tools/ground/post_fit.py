@@ -1,5 +1,5 @@
 """Where are the base octagon's corner posts in the frames? For each of our 8 corner posts (part:base, the 0.34 m squares
-from octagon(base_cr, rot)) and every reliable frame of the clip that sees it whole at mid-height within --max-dist m, his
+from octagon(base_cr, rot)) and every reliable frame of the clip that sees it whole at mid-height within --max-dist m, the
 frame's vertical edges are searched in a band of rows at the post's mid-height (z 1.0-2.0) within +-search px of where our
 post's left and right silhouette edges project; the strongest vertical-edge column there (|Sobel x| summed down the band,
 with the right sign of brightness step not assumed) is taken as the silhouette edge if it stands out (peak / median >= --prom).

@@ -71,7 +71,7 @@ export type ReedGains = { bare: number[]; net: number[]; west: number[] };
 const vec3 = (v: number[]) => `vec3(${v.map((x) => x.toFixed(4)).join(",")})`;
 
 // The reed's four photo crops are stacked in one atlas (bound net, west bare, tan straw, north dry), each repeated by
-// hand every few tenths of a metre. Two things keep that from reading as a grid of light seams across the water (his
+// hand every few tenths of a metre. Two things keep that from reading as a grid of light seams across the water (the photo
 // IMG_2066: an even, irregular mottle): the filter stays inside its own crop at whatever mip it reads, and once a pixel
 // is wider than a few stems the repeat gives way to the crop's mean, mottled by noise that never repeats.
 export const reedPars = `

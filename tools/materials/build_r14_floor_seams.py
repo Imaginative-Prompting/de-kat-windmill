@@ -2,7 +2,7 @@
 """The drive floor's board seams as filmed, in drive-floor-boards (the floor-1 tile).
 
 WP-21c drew each seam 9-12 mm wide with the colour at 0.28 of the board (linear) and the occlusion cut again, so on
-screen they read as black slots. The are thin and faint. Across seven seams of IMG_2052 (frame 1972, mm per pixel from
+screen they read as black slots. The real seams are thin and faint. Across seven seams of IMG_2052 (frame 1972, mm per pixel from
 the solved camera) and IMG_2037 (13.71 s and 16.41 s), the seam against the board beside it is 0.43-0.88 in linear
 light, median 0.64, and holds 1.7-5.9 mm of black, median about 3.
 

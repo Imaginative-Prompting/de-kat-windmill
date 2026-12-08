@@ -4,11 +4,11 @@ the bare reed above, the netted band below, and the extra tint of the net on the
 
     python3 tools/materials/calibrate_r13_thatch.py --probe <stills> --repo <the checkout with data/ and local/>
 
-BARE AND NET ARE HELD (HELD below), by the review's choice; the run solves WEST so that the west flat matches his
+BARE AND NET ARE HELD (HELD below), by the review's choice; the run solves WEST so that the west flat matches the
 stage frame of it with the net held. The level is that of the first fit (commit 1807265). Why not the stage fit
 (--stage solves all three from the stage frames): it lifts the whole tower to light tan in the views most seen (the
 opening view, the film's wide shots), where the photographs show it dark brown-grey. The app's overcast lights every face
-alike and the did not, so no albedo suits both; until the bake's light has a bright and a shaded side, the reed stays where
+alike and the filming day's light did not, so no albedo suits both; until the bake's light has a bright and a shaded side, the reed stays where
 the most-seen views are least wrong. Run --stage again after that.
 
 <stills> is the folder app/tools/thatch-light.mjs wrote from a build with all three gains set to 1 ON A MODEL AND BAKE
@@ -17,7 +17,7 @@ THAT MATCH (a stale bake leaves the thatch unshaded), with the trials 040, 025, 
 
 The stage targets are three frames of the walk round the stage. Each is brought to the app's exposure by two things in
 the same frame that the app already gets right beside each other: the pale green boards under the thatch and the sky
-(the geometric mean of the two ratios app/his). The photographs IMG_2065 and IMG_2058 are reported, never fitted.
+(the geometric mean of the two ratios app/footage). The photographs IMG_2065 and IMG_2058 are reported, never fitted.
 
 The app's tone mapper (Khronos PBR Neutral) takes an offset set by the darkest channel off dark colours, so it is undone
 first; before it the pixel is linear in the gain (c = a*g + b, b the light that doesn't come off the albedo). a and b
@@ -124,7 +124,7 @@ def main() -> None:
     def target_of(view: str, keep: np.ndarray) -> np.ndarray:
         """The frame there as 8-bit levels, a video frame brought to the app's exposure."""
         his = level(repo / frames[view], keep)
-        return the if view in PHOTOS else srgb(linear(his) * shift[view]["factor"])
+        return his if view in PHOTOS else srgb(linear(his) * shift[view]["factor"])
 
     def fit(view: str, keep: np.ndarray):
         """a, b of c = a*g + b per channel, and how far the line misses the other trials (8-bit levels)."""
@@ -200,7 +200,7 @@ def main() -> None:
     for view, bands in report.items():
         for band, r in bands.items():
             kind = "photo, reported" if view in PHOTOS else "fitted" if r["fitted"] else "video, reported"
-            print(f"  {view} {band:4s} his {r['his_luma']:5.1f}  app {r['predicted_luma']:5.1f}  ({r['predicted_luma'] - r['his_luma']:+5.1f}; {kind}; {r['pixels']} px; line within {r['model_error_levels']})")
+            print(f"  {view} {band:4s} footage {r['his_luma']:5.1f}  app {r['predicted_luma']:5.1f}  ({r['predicted_luma'] - r['his_luma']:+5.1f}; {kind}; {r['pixels']} px; line within {r['model_error_levels']})")
 
 
 if __name__ == "__main__":

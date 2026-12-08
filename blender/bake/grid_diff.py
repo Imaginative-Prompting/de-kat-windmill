@@ -2,7 +2,7 @@
 """6x6 grid luminance & R/B comparison (source frame vs APP render) for WP-22 lighting calibration.
 
 Prints per-cell luminance (sRGB 0-255), relative error % (target: within +/-15%),
-R/B ratio diff, full-frame p10/p50/p90, and clip% (target: <= his + 0.5%).
+R/B ratio diff, full-frame p10/p50/p90, and clip% (target: <= the footage's + 0.5%).
 
 Usage:
   python3 blender/bake/grid_diff.py --proof-dir review/bake/proof_r2_v3 --areas runners-n ground-floor-rest --out-json local/bake/grid_before_04a190a.json

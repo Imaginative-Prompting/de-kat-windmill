@@ -413,7 +413,7 @@ test("an object cast onto itself is refused; a hanging one is judged by its feat
   const feats = (model: number[][]) => his3.map((p, i) => ({ his: pixelOf(cam, p, W, H)!, model_xyz: model[i] as [number, number, number] }));
   const anywhere = () => true, never = () => null;
   const right = judgeFeatures(cam, W, H, feats(his3), anywhere, never);
-  assert.ok(right.offM! < 0.001, `where the is: ${right.offM}`);
+  assert.ok(right.offM! < 0.001, `where the frame's is: ${right.offM}`);
   const hung = judgeFeatures(cam, W, H, feats(low), anywhere, never);
   assert.ok(Math.abs(hung.offM! - 0.25) < 0.01, `hanging 25 cm low: ${hung.offM}`);
   assert.ok(hung.off.y > 0.2, "move it up");
@@ -425,11 +425,11 @@ test("an object cast onto itself is refused; a hanging one is judged by its feat
   assert.equal(off.offM, null);
   assert.match(off.problems.join("; "), /off the object/);
   assert.equal(judgeFeatures(cam, W, H, feats(low).slice(0, 2), anywhere, never).offM, null, "two features are too few");
-  // A lean (st-2040-deck-e's railing, 2 Dec): the feet where the are, the tops 25 cm off. The object reads its worst
+  // A lean (st-2040-deck-e's railing, 2 Dec): the feet where the frame's are, the tops 25 cm off. The object reads its worst
   // feature, never the median (which read the lean as ~0).
   const lean = judgeFeatures(cam, W, H, feats([his3[0], his3[1], low[2], low[3]]), anywhere, never);
   assert.ok(Math.abs(lean.offM! - 0.25) < 0.01, `leaning: worst ${lean.offM}`);
-  assert.equal(lean.eachM.filter((m) => m < 0.001).length, 2, "two features where the are");
+  assert.equal(lean.eachM.filter((m) => m < 0.001).length, 2, "two features where the frame's are");
 });
 
 test("contacts that land on the object through its containing surface: flush (within 5 cm) kept, proud refused with how far", () => {

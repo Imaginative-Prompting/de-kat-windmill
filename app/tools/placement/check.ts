@@ -4,7 +4,7 @@
 // (review/placement/<camera>/objects.json, census.json: `node tools/proof.mjs <dist> review/placement --outlines` then
 // tools/placement-sheet.py):
 // - controls: each the pixel against the same feature's world position on the model ("model_xyz", Blender m: the
-//   review, 1 Dec; a pixel read off a render went stale with every re-solve), as the distance from that point to his
+//   review, 1 Dec; a pixel read off a render went stale with every re-solve), as the distance from that point to the
 //   pixel's ray through the camera as solved now: their median is the camera's tolerance (at least 10 cm); over 15 cm the
 //   camera is flagged for a re-solve and its objects aren't judged on it. A control without model_xyz fails (convert
 //   one read off app.png with tools/placement/controls-xyz.ts); so does a CIRCULAR one, whose model_xyz lies within 1 mm
@@ -123,7 +123,7 @@ export function controlSpread(controls: readonly Px[], contacts: readonly Px[]):
 }
 /**
  * An "unseen" entry whose object the model shows on more of the frame than this is reviewed (the review, 2 Dec: where
- * the model shows something only because it's wrong, the stage-door guardrail posts under floor 2, floor-1 gaps his
+ * the model shows something only because it's wrong, the stage-door guardrail posts under floor 2, floor-1 gaps the
  * frames show solid, a lantern hanging low, it must fail, not be excused). On 2a76a802: 25 of 217 entries over 2%.
  */
 export const UNSEEN_REVIEW_SHARE = 0.02;
@@ -404,7 +404,7 @@ export function phaseTravel(model: Model, on: string, xyz: readonly number[], at
 /**
  * What hides a control's model point from the camera in the model, if anything: the nearest surface on the line from the
  * camera to it, more than HIDDEN_M in front of it, that isn't the control's own node (a shaft's axis sits inside its own
- * shaft) or a turning part (the model's drive is at rest, the at whatever phase). A model point nothing shows can't have
+ * shaft) or a turning part (the model's drive is at rest, the footage's at whatever phase). A model point nothing shows can't have
  * been read off the model's view (2 Dec: df-2037-camshaft's floor-1 points lay behind the model's sack; 2052-t29's
  * shaft-axis points behind a stair). Reported, not refused: glass (the Red Room's viewing window), pickets and spokes hide
  * a single ray where the frame sees through, and a model point may come from the model's geometry rather than its view.
@@ -785,10 +785,10 @@ export function judgeFeatures(c: Camera, W: number, H: number, features: readonl
   const problems: string[] = [], offs: number[] = [], ways: Vector3[] = [];
   for (const f of features) {
     const p = fromBlender(f.model_xyz);
-    if (!onObject(p)) { problems.push(`the feature at his (${f.his.join(", ")}) has a model point off the object (over ${FEATURE_ON_OBJECT_M * 100} cm from its surface on this pack: re-read it off this pack's object)`); continue; }
-    if (circularControl(f.model_xyz, castOnObject(f.his))) { problems.push(`the feature at his (${f.his.join(", ")}) is circular (its model point is the source pixel cast onto the object): read it off the model`); continue; }
+    if (!onObject(p)) { problems.push(`the feature at the frame's pixel (${f.his.join(", ")}) has a model point off the object (over ${FEATURE_ON_OBJECT_M * 100} cm from its surface on this pack: re-read it off this pack's object)`); continue; }
+    if (circularControl(f.model_xyz, castOnObject(f.his))) { problems.push(`the feature at the frame's pixel (${f.his.join(", ")}) is circular (its model point is the source pixel cast onto the object): read it off the model`); continue; }
     const { origin, dir } = pixelRay(c, f.his[0], f.his[1], W, H), d = p.clone().sub(origin), along = d.dot(dir);
-    if (along <= 0) { problems.push(`the feature at his (${f.his.join(", ")}) is behind the camera`); continue; }
+    if (along <= 0) { problems.push(`the feature at the frame's pixel (${f.his.join(", ")}) is behind the camera`); continue; }
     const toRay = d.clone().addScaledVector(dir, -along).negate(); // from the model's point to the ray
     offs.push(toRay.length()); ways.push(toRay);
   }
@@ -851,12 +851,12 @@ export async function placementCheck(glb: string, labelsDir: string, sheetsDir: 
     const controls = (L.controls ?? []).map((k) => {
       if (!k.model_xyz) { fail(`${L.camera}: a control on ${k.on} has no model_xyz (a pixel read off app.png: convert it with tools/placement/controls-xyz.ts)`, "control", `control ${k.on}`); return { on: k.on, offsetM: null }; }
       if (circularControl(k.model_xyz, castBlender(model, c, k.his, W, H, k.on))) {
-        fail(`${L.camera}: the control on ${k.on} at his (${k.his.join(", ")}) is circular (its model_xyz is the source pixel cast onto the model): re-pick the model side from the model`, "control", `control ${k.on}`);
+        fail(`${L.camera}: the control on ${k.on} at the frame's pixel (${k.his.join(", ")}) is circular (its model_xyz is the source pixel cast onto the model): re-pick the model side from the model`, "control", `control ${k.on}`);
         return { on: k.on, offsetM: null, circular: true };
       }
       const travel = phaseTravel(model, k.on, k.model_xyz, state);
       if (travel > PHASE_FREE_M) {
-        fail(`${L.camera}: the control on ${k.on} at his (${k.his.join(", ")}) rides a turning part (it moves ${(travel * 100).toFixed(0)} cm with the drive's phase, which the frame and the model don't share): re-pick it on static structure, or on its shaft's axis`, "control", `control ${k.on}`);
+        fail(`${L.camera}: the control on ${k.on} at the frame's pixel (${k.his.join(", ")}) rides a turning part (it moves ${(travel * 100).toFixed(0)} cm with the drive's phase, which the frame and the model don't share): re-pick it on static structure, or on its shaft's axis`, "control", `control ${k.on}`);
         return { on: k.on, offsetM: null, turning: +(travel * 100).toFixed(1) };
       }
       return { on: k.on, offsetM: controlOffset(c, k.his, W, H, k.model_xyz), hiddenBy: hiddenBy(model, c, k.on, k.model_xyz), ...(k.note ? { note: k.note } : {}) };
@@ -945,7 +945,7 @@ export async function placementCheck(glb: string, labelsDir: string, sheetsDir: 
         const box = new Box3().setFromPoints(whole.pts as Vector3[]);
         const strays = hits.map((h, k) => ({ h, k, why: h.origin ? strayContact(box, h.p, h.origin) : null })).filter((x) => x.why);
         if (strays.length) {
-          fail(`${L.camera}: ${o.id}: STRAY contact${strays.length > 1 ? "s" : ""} (${strays.map((x) => `his ${x.h.px ? `(${x.h.px.join(", ")})` : `#${x.k + 1}`} ${x.why}`).join("; ")}): re-pick on the object's own foot`, "unmeasured", o.id);
+          fail(`${L.camera}: ${o.id}: STRAY contact${strays.length > 1 ? "s" : ""} (${strays.map((x) => `pixel ${x.h.px ? `(${x.h.px.join(", ")})` : `#${x.k + 1}`} ${x.why}`).join("; ")}): re-pick on the object's own foot`, "unmeasured", o.id);
           return { id: o.id, verdict: "unmeasured", stray: strays.map((x) => ({ his: x.h.px ?? null, why: x.why })) };
         }
       }
@@ -964,7 +964,7 @@ export async function placementCheck(glb: string, labelsDir: string, sheetsDir: 
       const model3 = objectPoints(om, o.id, meta.objects);
       if (!model3) { fail(`${L.camera}: ${o.id}: no such model object`, "unknown", o.id); return { id: o.id, verdict: "unknown" }; }
       if (model3.boxOnly) fail(`${L.camera}: ${o.id}: measured on its box (the outline pass predates piece hulls): re-run the outline pass`, "box-only", o.id);
-      // The surface's plane at the contacts, the object's footprint in it, and how far the model is from his (fitOn).
+      // The surface's plane at the contacts, the object's footprint in it, and how far the model is from the footage's (fitOn).
       const { off, offM, u, v, eachM, residualM } = fitOn(model3.pts, hits);
       const disagree = blocked ? null : inconsistentContacts(residualM, tol);
       if (disagree) inconsistent.push({ camera: L.camera, object: o.id, text: disagree });
@@ -980,7 +980,7 @@ export async function placementCheck(glb: string, labelsDir: string, sheetsDir: 
       }
       const over = !blocked && offM > tol, yawOver = !blocked && yawDeg !== null && yawDeg > MAX_YAW_DEG;
       if (over) fail(`${L.camera}: ${o.id}: ${(offM * 100).toFixed(0)} cm off (tolerance ${(tol * 100).toFixed(0)} cm): move it ${(offM * 100).toFixed(0)} cm toward ${compass(off)}`, "offset", o.id, +(offM * 100).toFixed(1));
-      if (yawOver) fail(`${L.camera}: ${o.id}: turned ${yawDeg!.toFixed(0)}° from his`, "turned", o.id, +yawDeg!.toFixed(1));
+      if (yawOver) fail(`${L.camera}: ${o.id}: turned ${yawDeg!.toFixed(0)}° from the footage's`, "turned", o.id, +yawDeg!.toFixed(1));
       return { id: o.id, on: o.on, contactsDropped: dropped, contactsOnSelf, offsetCm: +(offM * 100).toFixed(1), toward: offM > 0.005 ? compass(off) : "", yawDeg: yawDeg === null ? null : +yawDeg.toFixed(1), verdict: blocked ? blockedVerdict : over || yawOver ? "FAIL" : "ok", contactsCm: eachM.map((d) => +(d * 100).toFixed(1)), residualCm: residualM.map((d) => +(d * 100).toFixed(1)), ...(disagree ? { inconsistent: disagree } : {}) };
     });
     // On another pack, each object's OWN move between the two, beside its score (the review, 2 Dec: a change in its score

@@ -5,7 +5,7 @@ Because Cycles path tracing is strictly linear in every light's wattage and RGB 
 we render one fast low-sample linear EXR basis image per REAL light source (sky/portals,
 each window, each festoon, each bulb/lantern/fixture), then solve globally in Python
 (scipy.optimize) under exact Khronos PBR Neutral tone mapping to minimize 6x6 grid
-luminance & R/B error + p10/p50/p90 error subject to clip <= his + 0.5%.
+luminance & R/B error + p10/p50/p90 error subject to clip <= the footage's + 0.5%.
 
 Usage:
   # 1. Render basis inside Blender (GPU):

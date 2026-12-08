@@ -4,8 +4,8 @@
      and remove dark fake horizontal plank-seam grooves from ext-stage-deck so its authentic wet-pine
      straight grain runs seamlessly along `u` (matching TEXCOORD_2 grain UVs with zero double joints!).
   2. Red Room red-pigment `a*` restoration: shift kapperij-projected/bed-s (+ red-room-pigment/bed-ochre)
-     by Lab dL=+1.0, da=+7.8, db=-0.3 so bed lands on the a* 7.3-8.0 while preserving L*~56 & b*~14;
-     nudge kapperij-projected/runner-s-1 (+ runner-ochre) by dL=-3.0, da=+4.8, db=-5.5 toward his [43.7, 9.4, 18.8].
+     by Lab dL=+1.0, da=+7.8, db=-0.3 so bed lands on the footage's a* 7.3-8.0 while preserving L*~56 & b*~14;
+     nudge kapperij-projected/runner-s-1 (+ runner-ochre) by dL=-3.0, da=+4.8, db=-5.5 toward the footage's [43.7, 9.4, 18.8].
   3. Cap interior thatch (estimated, 2011 Commons): desaturate cap-interior-thatch from b* 26 -> ~8
      (weathered dusty pale reed straw) matching c-bovenwiel/c-vangbalk the b* 7.5.
 """

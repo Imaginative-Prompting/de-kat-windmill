@@ -10,11 +10,11 @@ per region of that proof (REGIONS_OF / the proof's regions: material name patter
 material is the visible surface (depth-tested; dust and shafts hidden). The same mask, shrunk by --erode px (edges,
 registration and blur), selects the same surface in the frame (proof.json's "frame", resized to the app still) and in
 each variant's still. Per region and variant: the mask's pixel count, the mean sRGB, Y (linear Rec.709 luminance, the
-mean over pixels) and R/B (of the mean sRGB), each against his, and PASS when Y is within ±--y (relative) of the and
-R/B within ±--rb (absolute) of his: the review's acceptance (2 Dec: ±15% Y, ±0.1 R/B).
+mean over pixels) and R/B (of the mean sRGB), each against the footage's, and PASS when Y is within ±--y (relative) of the footage's and
+R/B within ±--rb (absolute) of the footage's: the review's acceptance (2 Dec: ±15% Y, ±0.1 R/B).
 
-Why masks: on 2 Dec hand-placed boxes compared different surfaces (his "floor" box lay on the curb's shadowed base,
-his "curb" box on the blurred runner) and made the near-neutral surfaces (R/B ~1.0) read warm (1.27 / 1.29). Look at
+Why masks: on 2 Dec hand-placed boxes compared different surfaces (the frame's "floor" box lay on the curb's shadowed base,
+the frame's "curb" box on the blurred runner) and made the near-neutral surfaces (R/B ~1.0) read warm (1.27 / 1.29). Look at
 <out>/<id>-masks-on-his-frame.jpg before using any number: a mask over something the frame doesn't show at that
 place (a runner turned elsewhere, a person, motion blur) makes that region's target wrong.
 
@@ -26,7 +26,7 @@ doesn't keep it: the drive was at its own phase in the frame), all recorded in p
 
 A region that comes out EMPTY (under 500 px after erosion and exclusions) FAILS: it measures nothing.
 
-Writes <out>/<id>-pair.json, <id>-pair.md, <id>-masks-on-his-frame.jpg and <id>-side-by-side.jpg (his | each
+Writes <out>/<id>-pair.json, <id>-pair.md, <id>-masks-on-his-frame.jpg and <id>-side-by-side.jpg (footage | each
 variant). Exit 1 when any region of the FIRST variant fails, 2 on bad input. The masks must agree across variants (the
 same pose and model); it says so and stops when they don't.
 """
@@ -177,7 +177,7 @@ def main():
     sheet.save(out / f"{a.id}-side-by-side.jpg", quality=85)
     lines = [f"# The masked pair: {a.id}", "", f"The frame: {frame_path}; masks shrunk by {a.erode} px; PASS = Y within "
              f"±{a.y * 100:.0f}% and R/B within ±{a.rb} of his.", "",
-             "| region | px | the sRGB | footage Y | footage R/B | variant | sRGB | Y (vs footage) | R/B (vs footage) | |", "|---|---|---|---|---|---|---|---|---|---|"]
+             "| region | px | footage sRGB | footage Y | footage R/B | variant | sRGB | Y (vs footage) | R/B (vs footage) | |", "|---|---|---|---|---|---|---|---|---|---|"]
     for name, row in report["regions"].items():
         if "his" not in row:
             lines.append(f"| {name} | {row['pixels']} | – | – | – | – | – | – | – | {row.get('note', '')} |")

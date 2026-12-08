@@ -4,7 +4,7 @@
 Generalized from the bake's blender/bake/grid_diff.py (WP-22, De Kat).
 
 Prints per-cell luminance (sRGB 0-255), relative error % (target: within +/-15%),
-R/B ratio diff, full-frame p10/p50/p90, and clip% (target: <= his + 0.5%).
+R/B ratio diff, full-frame p10/p50/p90, and clip% (target: <= the footage's + 0.5%).
 """
 
 from __future__ import annotations

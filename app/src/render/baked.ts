@@ -40,7 +40,7 @@ interface Manifest {
   /** the bake's per-room probe volumes (bake_area.py's extra_probe_volumes): more grids lit with the area's. One that
    * owns its bounds wins inside them (priority 1) and its bounds are the area's too (the camera in that room is in it). */
   extra_probes?: { id: string; url: string; bounds_min: [number, number, number]; bounds_max: [number, number, number]; resolution: [number, number, number]; owns_bounds?: boolean }[];
-  /** The whole-mill bake (release 12): one physical exposure for everything; each room's exposure and colour balance to his
+  /** The whole-mill bake (release 12): one physical exposure for everything; each room's exposure and colour balance to the
    * footage, for the eye to adapt to (eye.ts), never baked in. */
   room_exposures?: RoomExposure[];
 }

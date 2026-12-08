@@ -98,7 +98,7 @@ for f in frames:
             sub[win] = zz[win]
             idimg[y0_:y1_ + 1, x0_:x1_ + 1][win] = int(OWN[k])
     his = cv2.imread(str(C.FR / f"f{f:06d}.jpg"))
-    if the is None:
+    if his is None:
         his = cv2.imread(str(C.MAIN / f"local/track/{C.CLIP}/frames/f{f:06d}.jpg"))
     his = cv2.resize(his, (W, H), interpolation=cv2.INTER_AREA)
     tint = his.copy()

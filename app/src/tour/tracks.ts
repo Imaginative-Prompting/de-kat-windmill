@@ -810,7 +810,7 @@ interface OutsideSpec {
   step: number;
   /** Never stand on the side whose outward normal points this way (within 45°): a gap nobody walks. */
   away?: Vector3;
-  /** A stance of the to start from (looking `look`), joined to the nearer end of the path. */
+  /** A stance from the footage to start from (looking `look`), joined to the nearer end of the path. */
   lead?: { at: Vector3; look: Vector3 };
 }
 

@@ -860,7 +860,7 @@ def build_props(
     bpy.context.view_layer.update()
     fence_notes: list[str] = []
     near = ((-4.6, -2.6, z1_raw + 0.003), (1.9, 2.9, z1_raw + 1.2))
-    # TEMPORARY (the review, 7 Dec 2026): the OLD stage-door stair is not where the is, and it passes through
+    # TEMPORARY (the review, 7 Dec 2026): the OLD stage-door stair is not where the real one is, and it passes through
     # the fence as filmed. Until the stage-door work's measured stair replaces it, the fence's rails, posts and pickets are cut
     # clear of it (drive_fence.STAIR_GAP). the fix work removes this in the same pass that sees the clash gate read 0 with
     # the full fence.
@@ -1282,7 +1282,7 @@ def build_props(
     # obj:runner-rear-fence-1: the picket fence along the kapperij walkway, measured on IMG_2053 (the ground-floor work R13: the dense
     # points at picket height): one straight run ending on the bed-s rim, plus its SSW west wing (blender/props/ground_measured.json).
     # The east end meets the bed's rim, so it is trimmed against the BUILT bed (it follows the bed wherever the gear plan puts it).
-    # The west end meets the SW post; the model's post stands a little inside his (the ground octagon is too small), so that end is
+    # The west end meets the SW post; the model's post stands a little inside the real one (the ground octagon is too small), so that end is
     # trimmed against the BUILT octagon the same way.
     fence_m = GROUND_MEASURED["runner-rear-fence-1"]
     fence_pl = _trim_run_end_to_round([tuple(p) for p in fence_m["polyline"]], "part:bed-s", post_w=0.068)

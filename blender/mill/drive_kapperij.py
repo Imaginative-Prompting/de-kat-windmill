@@ -7,7 +7,7 @@ low bearing block stays in build_mill.py.
 Numbers: blender/measured/drive-floor.json "kapperij_upper" (raw v4), converted by mill/v4.py; heights stand on
 floors.z['floor-1'].  The guide is one solid with holes where timber passes through it, and a slot in its front face for
 each chisel under it.  The chisels stand further out from the camshaft than the stems in the footage, so they cannot run
-through mortises like his; and the clash gate sweeps each one up to the cam radius (app/tools/clash/analyze.ts), past
+through mortises like the real ones; and the clash gate sweeps each one up to the cam radius (app/tools/clash/analyze.ts), past
 its real lift and just over the guide's top.  The leaning post's foot is notched round the slot it stands over.
 """
 from __future__ import annotations

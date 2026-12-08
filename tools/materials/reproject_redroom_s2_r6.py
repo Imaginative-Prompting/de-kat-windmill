@@ -329,7 +329,7 @@ def main() -> None:
         else:
             r2_bc = base2.astype(np.float32)
         r2_bc = bleed_channels(r2_bc, valid2, iters=12)
-        # Calibrate live Drop 2 runner-s-2 Lab from [43.6, 7.8, 24.7] -> his [37.6, 8.7, 15.6] (both rr-t11.5 & rr-t11.0)!
+        # Calibrate live Drop 2 runner-s-2 Lab from [43.6, 7.8, 24.7] -> the footage's [37.6, 8.7, 15.6] (both rr-t11.5 & rr-t11.0)!
         r2_bc = shift_lab(r2_bc, dL=-5.5, da=+0.8, db=-8.0)
         r2_rg = np.clip(0.84 + 0.10 * g2_rg + 0.04 * rim2, 0.76, 0.96).astype(np.float32)
         r2_ao = np.clip(0.86 + 0.14 * g2_ao, 0.74, 1.0).astype(np.float32)

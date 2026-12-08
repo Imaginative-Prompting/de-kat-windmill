@@ -286,7 +286,7 @@ export class MaterialLibrary {
         if (pick.material === "env-dyke-grass-path" && pick.variant === "dyke-grass") slot.material.defines = { ...slot.material.defines, LIB_GRASS: "" };
         // The photographs hold the real air already (LIB_NOHAZE): the skyline's card and the camera-projected materials
         // (1 Dec, release 5: the projected building matched the darks with no haze, 2065 p10 14.2 vs the 15.1, and any
-        // haze lifted them past his, 25.7 at 0.0005/m; the sails, an albedo, needed it).
+        // haze lifted them past the footage's, 25.7 at 0.0005/m; the sails, an albedo, needed it).
         if (pick.material === "env-skyline-backdrop" || projected) slot.material.defines = { ...slot.material.defines, LIB_NOHAZE: "" };
         if (pick.material === "env-skyline-backdrop") slot.material.defines = { ...slot.material.defines, LIB_SKYLINE: "" };
         // The reeds move with the wind (LIB_SWAY).

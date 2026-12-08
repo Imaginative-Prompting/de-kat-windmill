@@ -16,7 +16,7 @@ TARGETS
 - from the stage: a frame of IMG_2051, for the roof (it shows no shed wall).
 Each frame is brought to the app's exposure by its own sky. TAR is fitted to the shed walls from the water (the only
 video of them); the drying shed's tar is reported. The ROOF is the geometric mean of the two videos, which disagree in
-level (from the water the app is the lighter, from the stage his) and agree that the tiles are redder.
+level (from the water the app is the lighter, from the stage the footage) and agree that the tiles are redder.
 
 The app's tone mapper (Khronos PBR Neutral) takes an offset set by the darkest channel off dark colours, so it is undone
 first; before it a pixel is linear in the gain, c = a*g + b. The line is taken and checked where its answer lies: for the
@@ -180,7 +180,7 @@ def main() -> None:
                 "model_error_levels": round(r["model_error_levels"], 1),
                 "exposure": r["exposure"],
             }
-            print(f"  {surface:6s} {view}  his {target @ LUMA:5.1f} {np.round(target).astype(int)}  app {r['app_before'] @ LUMA:5.1f} -> "
+            print(f"  {surface:6s} {view}  footage {target @ LUMA:5.1f} {np.round(target).astype(int)}  app {r['app_before'] @ LUMA:5.1f} -> "
                   f"{after @ LUMA:5.1f} {np.round(after).astype(int)}  alone {np.round(r['solved'], 2).tolist()}  ({r['pixels']} px; line within {r['model_error_levels']:.1f})")
 
     Path(a.out).write_text(

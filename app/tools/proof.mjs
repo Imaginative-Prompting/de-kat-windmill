@@ -115,11 +115,11 @@ const commonsLabel = (c) => {
 const SEEN = {
   // 2042, 2051, 2052-t25 judged on the release 6 hotfix (model eda45dc, the material library 707120e, the bake 38a6ef6); the rest
   // on drop 2 (e3c3dff) with the material library's 2e0be1f and the bake's 784a6fc.
-  "2042-f93": [147.28, "frames the stage as the does: the tall mint wall and its window, the chevron deck, the rail, the winding wheel edge-on by its tail; the wheel a little farther off than his (near the lens is approximate)"],
-  "2051-f195": [22.7, "the model's 5-corner refit: frames as in the footage (the mint wall and its window, the deck's chevron, the rail). Beyond the rail the shows the village (red roofs, a wind turbine) where the app shows water and the far-shore card"],
+  "2042-f93": [147.28, "frames the stage as the footage does: the tall mint wall and its window, the chevron deck, the rail, the winding wheel edge-on by its tail; the wheel a little farther off than the footage's (near the lens is approximate)"],
+  "2051-f195": [22.7, "the model's 5-corner refit: frames as in the footage (the mint wall and its window, the deck's chevron, the rail). Beyond the rail the footage shows the village (red roofs, a wind turbine) where the app shows water and the far-shore card"],
   "rr-t11.5": [160.4, "the outer runner (runner-s-2) seen obliquely as in the footage, a little right of it; green posts in front where the camera looks through a glass pane (its reflections are not the room)"],
-  "rr-t11.0": [147.0, "as rr-t11.5: the outer runner oblique as his, a little right; through a glass pane"],
-  "2052-t29": [58.8, "not yet the same view: the looks down past the DANGER sign and the stair rails onto the floor, the app across under the stone wheel"],
+  "rr-t11.0": [147.0, "as rr-t11.5: the outer runner oblique as the footage's, a little right; through a glass pane"],
+  "2052-t29": [58.8, "not yet the same view: the footage looks down past the DANGER sign and the stair rails onto the floor, the app across under the stone wheel"],
   "2052-t25": [81.8, "roughly the view (the open door, the thatch's eave over the tall mint wall), offset: the eye stands farther back; the pale-blue door leaf, open on the left, isn't in the app (a dark opening)"],
   "c-bovenwiel": [75.0, "the same subject (the brake wheel over the wallower, from below), framed approximately; the mill in 2011, lit by the photographer's flash (hard frontal light, the iron band's glare): compare shapes and materials, not light levels"],
   "c-vangbalk": [136.8, "the same subject (the brake beam by the brake wheel), framed approximately; the mill in 2011, lit by the photographer's flash: compare shapes and materials, not light levels"],

@@ -128,7 +128,7 @@ furled bundle), with covered area ≈ the sim's fractions. The app shows the one
 ## The stage gates (1 Dec, release 7)
 
 - EACH GATE is a part carrying `extras.gate` (any id; the engine finds them by the extra, never by name): `part:stage-gate`, the green
-  mesh safety gate at the flat-2/3 corner (the IMG_2052 t21–25, 2051), and from drop 2 `part:stage-gate-se` at the SE corner c6 (his
+  mesh safety gate at the flat-2/3 corner (the IMG_2052 t21–25, 2051), and from drop 2 `part:stage-gate-se` at the SE corner c6 (seen in
   st-2040). Each gate's origin is at its hinge (the weeg end), local +Y up, rest = CLOSED across the deck, and `extras.gate.open_deg` =
   the turn about its local +Y that lays it flush on the weeg (its sign is the gate's own: +106 at c3, −106 at c6).
 - Each gate's REACH ZONES (cap yaws where that closed gate would meet the sails' swept disc at any sail angle, or the tail and winding

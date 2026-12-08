@@ -139,7 +139,7 @@ def sheet(cam: Path):
                     x, y = o["contacts"][0]
                     d.text((x + r + 4, y - r - 4), f"{o['id']} on {o.get('on', '?')}", fill=col, font=lf, stroke_width=2, stroke_fill=(0, 0, 0))
             for k in lab.get("controls", []):
-                # The side: the pixel. The model side: its world point (model_xyz) through the camera as solved now
+                # The frame side: the pixel. The model side: its world point (model_xyz) through the camera as solved now
                 # (or, before 4441065, the pixel read off app.png).
                 if side == "his": at = k["his"]
                 elif "model_xyz" in k: at = project(meta["camera"], k["model_xyz"], *im.size)
@@ -155,7 +155,7 @@ def sheet(cam: Path):
         for t in tiles:
             out.paste(t, (0, y)); y += t.size[1]
         out.save(cam / "labels.png")
-    # The app's render at the frame's own size (the labels' control points: the same pixel space as his).
+    # The app's render at the frame's own size (the labels' control points: the same pixel space as the frame's).
     if (cam / "app-render.png").exists():
         Image.open(cam / "app-render.png").convert("RGB").resize(Image.open(meta["frame"]).size, Image.LANCZOS).save(cam / "app.png")
     return len(seen), len(objects)
