@@ -61,12 +61,12 @@ blender -b --factory-startup -P blender/check_mesh.py -- blender/out/mill-grey.g
   exit.
 - **A changed model needs a new visible set** (step 6).
 
-## 3. The textures (needs the footage for 40 of the 54 materials)
+## 3. The textures (needs the footage for 39 of the 54 materials)
 
 The material cards are tracked, with every source and its licence: `assets/materials/<id>/material.json`, gathered
 in `assets/materials/catalog.json`. The source library is not: its 2K PNG maps come to 1.7 GB.
 
-- **What the cards come from.** 36 materials come partly or wholly from the footage. 14 come from CC0 downloads alone
+- **What the cards come from.** 35 materials come partly or wholly from the footage. 15 come from CC0 downloads alone
   (Poly Haven, ambientCG). The last 4, inside the cap, are footage-based wood and reed maps re-colored to match
   Wikimedia Commons photographs ([LICENSES-AUDIT.md](LICENSES-AUDIT.md)).
 - **No one-command rebuild.** The library was made one release at a time by the scripts in `tools/materials/`. Each
