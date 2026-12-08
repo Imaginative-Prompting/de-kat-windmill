@@ -1,6 +1,6 @@
 """Render Phase 4 PBR hero stills & side-by-side gate stills from mill.blend (Cycles Metal GPU).
 
-Run headless through gpu.py (--kind stills):
+Run headless:
     blender -b --factory-startup -P blender/render_hero.py -- blender/out/mill.blend --out-dir review/model \
         [--cameras blender/out/match_cameras.json] [--only name1,name2]
 """

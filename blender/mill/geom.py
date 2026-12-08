@@ -809,7 +809,7 @@ def materials(mode='grey', tex_res='1k'):
         import sys
         from pathlib import Path
         here = Path(__file__).resolve()
-        # Locate blender/materials/build_materials.py (handles both main tree and lanes/model worktree)
+        # Locate blender/materials/build_materials.py (this checkout, else the main checkout two levels up)
         candidates = [here.parents[2], here.parents[4] if len(here.parents) > 4 else here.parents[2]]
         lib = {}
         for root in candidates:

@@ -1,6 +1,5 @@
-// One pack at a time, across every session and worktree (the review, 1 Dec 15:1x): the pack is CPU work (gltfpack's
-// candidates and the clash gate), and two at once pushed the machine into swap; it used to hold the channel's GPU queue
-// for its whole run instead (one held it 18 min while the release waited behind it). The lock is a file in the MAIN
+// One pack at a time, across every worktree: the pack is CPU work (gltfpack's candidates and the clash gate), and two at
+// once pushed the machine into swap. The lock is a file in the MAIN
 // checkout's local/ (found through git's common dir, so worktrees share it): { token, pid, who, since }. A holder that
 // has died (its pid gone) leaves a stale lock, which the next taker clears. Waiting prints who holds it, and gives up
 // after maxWaitS. A child of the holder (assets.mjs runs pack.mjs) inherits the hold through WINDMILL_PACK_LOCK and adds

@@ -4,7 +4,7 @@
   - Ground-floor Kapperij + Red Room material proof diorama vs IMG_2053 (t=76.0s & t=12.67s)
 
 Run:
-  1. Blender Cycles (Metal GPU via gpu.py):
+  1. Blender Cycles on the GPU:
        blender -b -P blender/materials/render_wp21_part2_review.py
   2. System Python PIL compositor:
        python3 blender/materials/render_wp21_part2_review.py --compose-only

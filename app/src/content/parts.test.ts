@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { parts } from "./parts.ts";
@@ -23,7 +23,9 @@ function readWholeGlb(file: string): Buffer {
     Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 200); // at import: a synchronous wait
   }
 }
-const glb = readWholeGlb(modelFile);
+// Without a Blender build (a clone with the media download) the packed model stands in: the packer keeps every part's
+// name and extras (tools/pack/glb.mjs checks them against the source), so the cited facts read the same.
+const glb = readWholeGlb(existsSync(new URL(modelFile, base)) ? modelFile : "app/public/models/mill-grey.glb");
 assert.equal(glb.toString("ascii", 0, 4), "glTF");
 assert.equal(glb.readUInt32LE(4), 2);
 assert.equal(glb.toString("ascii", 16, 20), "JSON");

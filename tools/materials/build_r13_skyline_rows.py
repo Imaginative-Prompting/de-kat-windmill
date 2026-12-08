@@ -16,7 +16,7 @@ The card's own UVs stay as they are (u = azimuth / 360 from north, clockwise; v 
 library-shader.ts (LIB_SKYLINE) maps them onto the rows with the same constants (SKY_ROWS there). Above 50 m the card
 reads the clear gutter.
 
-  python3 tools/materials/build_r13_skyline_rows.py [--src <27-windmill>]
+  python3 tools/materials/build_r13_skyline_rows.py [--src <the checkout with data/>]
 """
 from __future__ import annotations
 

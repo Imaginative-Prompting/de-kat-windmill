@@ -617,7 +617,7 @@ def do_promote(allow_sha_diff: bool) -> None:
 
     if actual_sha != expected_sha:
         # Strict cryptographic geometry+UV identity check on ALL 19 projected parts (no blind override!)
-        staged_glb = ROOT / manifest.get("staged_for_glb", "lanes/model/blender/out/mill-grey.glb")
+        staged_glb = ROOT / manifest.get("staged_for_glb", "blender/out/mill-grey.glb")
         if not staged_glb.exists():
             raise RuntimeError(f"Cannot validate per-part geometry/UV identity: missing {staged_glb}")
         h_staged = compute_part_geom_uv_hashes(staged_glb)

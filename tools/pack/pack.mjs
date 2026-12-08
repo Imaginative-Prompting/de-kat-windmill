@@ -145,9 +145,8 @@ async function main() {
     const dst = statSync(output);
     if (src.dev === dst.dev && src.ino === dst.ino) throw new Error("Input and output must be different files");
   }
-  // CPU work (gltfpack's candidates, then the clash gate with no stills), so never the GPU queue (review, 1 Dec: it held
-  // the channel's queue 18 min while the release waited): at nice 10, which the clash gate's child inherits, and one
-  // pack at a time across every session (tools/pack/lock.mjs; an asset step holding it hands it down).
+  // CPU work (gltfpack's candidates, then the clash gate with no stills): at nice 10, which the clash gate's child
+  // inherits, and one pack at a time across every worktree (tools/pack/lock.mjs; an asset step holding it hands it down).
   try { setPriority(Math.max(getPriority(), 10)); } catch { /* already lower, or not allowed: run as is */ }
   const release = takePackLock(`pack ${input}`);
   const work = mkdtempSync(join(tmpdir(), "windmill-pack-"));

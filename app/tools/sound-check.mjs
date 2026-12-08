@@ -2,8 +2,8 @@
 // gives every AudioContext a destination that is an analyser into a gain of exactly 0, so the speakers get zeros while
 // the level is measured. Checks: nothing is created or fetched before the first tap; the first tap starts the mix
 // (level > 0); the mute silences it and unmuting brings it back; the choice survives a reload; a first tap on the mute
-// starts it silent; ?sound=off makes nothing; no page errors. Exit code 1 on any FAIL. Run it through gpu.py
-// (--kind parallel, sandbox off). Never check sound by listening (RULES).
+// starts it silent; ?sound=off makes nothing; no page errors. Exit code 1 on any FAIL. Its browsers are
+// muted (tools/browser.mjs): sound is checked by measuring levels, never by listening.
 import { createServer } from "node:http";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { extname, join, resolve } from "node:path";

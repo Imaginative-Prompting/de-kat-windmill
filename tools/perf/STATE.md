@@ -4,12 +4,10 @@ Owned by `the bake` (transferred from parked Codex worker on 30 Nov 2026).
 
 ## Usage
 
-Run the performance gate through the Forge timing queue. From the load worktree use:
+Run the performance gate with nothing else drawing on the machine (its frame times are the measurement):
 
 ```bash
-python3 ../../../pipelines/lyric-video/tools/gpu.py run --class stills --timing \
-  --who the load work --label "windmill phone perf <name>" -- \
-  node tools/perf/check.mjs <dist dir> [--label <name>] [--browsers webkit,chromium] [--budget tools/perf/budget.json]
+node tools/perf/check.mjs <dist dir> [--label <name>] [--browsers webkit,chromium] [--budget tools/perf/budget.json]
 ```
 
 Options:

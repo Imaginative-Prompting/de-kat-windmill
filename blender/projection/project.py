@@ -1,4 +1,4 @@
-"""Queue via gpu.py. Project verified source observations onto local UVs of the unchanged runner-area GLB."""
+"""Project verified source observations onto local UVs of the unchanged runner-area GLB."""
 import argparse
 import hashlib
 import json

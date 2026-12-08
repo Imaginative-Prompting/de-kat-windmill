@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Render pixel-aligned Release 2 Pass (a) Drive Floor & Pass (b) Kapperij/Red Room proof sheet
-directly against `lanes/model/blender/out/mill-grey.glb` using our staged Release 2 textures in
+directly against `blender/out/mill-grey.glb` using our staged Release 2 textures in
 `local/projection/release2/staged/assets/materials/` (without modifying `main`!).
 
 Output: review/materials/release2_pass_ab_reproj_proof.png
@@ -60,22 +60,22 @@ def compose_sheet() -> None:
         ("local/material-refs/ref_2037_drive.png",
          "FOOTAGE IMG_2037 — Drive Floor (WEST cam, cameras_2037_director.json)",
          TMP_DIR / "r2_2037_drive.png",
-         f"RELEASE 2 lanes/model {rev} — Pass (a) hero gears + staged drive-projected (7 variants)"),
+         f"RELEASE 2 model {rev} — Pass (a) hero gears + staged drive-projected (7 variants)"),
         ("local/projection/2053/frame-02595.png",
          "FOOTAGE IMG_2053 f2595 — Kapperij WEST 246.4 deg (tub, scalloped frame, iron chisels)",
          TMP_DIR / "r2_2053_kapperij.png",
-         f"RELEASE 2 lanes/model {rev} — Pass (b) hero kapperij + staged kapperij-projected (red tub interior)"),
+         f"RELEASE 2 model {rev} — Pass (b) hero kapperij + staged kapperij-projected (red tub interior)"),
         ("local/material-refs/ref_2053_redroom.png",
          "FOOTAGE IMG_2053 t=11.5s — Red Room through viewing glass (south runners & bed)",
          TMP_DIR / "r2_2053_redroom.png",
-         f"RELEASE 2 lanes/model {rev} — Pass (b) Red Room glass, red brace + staged runner-s-1 & bed-s"),
+         f"RELEASE 2 model {rev} — Pass (b) Red Room glass, red brace + staged runner-s-1 & bed-s"),
     ]
 
     W = pad * 3 + pw * 2
     H = hdr + pad + len(rows) * (30 + ph + pad)
     canvas = Image.new("RGB", (W, H), (20, 21, 24))
     draw = ImageDraw.Draw(canvas)
-    draw.text((pad, 10), f"Release 2 Staged Projections Proof — lanes/model {rev} (mill-grey.glb {sha})", fill=(242, 240, 232), font=f_title)
+    draw.text((pad, 10), f"Release 2 Staged Projections Proof — model {rev} (mill-grey.glb {sha})", fill=(242, 240, 232), font=f_title)
     draw.text((pad, 42), "Staged in local/projection/release2/staged/ (main untouched) | Pass (a) Drive Floor + Pass (b) Kapperij & Red Room re-projected on f261967:", fill=(195, 200, 208), font=f_sm)
 
     for ri, (ref_rel, l_ref, ren_p, l_ren) in enumerate(rows):

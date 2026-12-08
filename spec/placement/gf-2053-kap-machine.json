@@ -235,11 +235,11 @@
     {
       "id": "obj:prop-gf-sw-and-kap-details",
       "reason": "multi-zone composite (9x10 m); visible snippet consists of raised trough/wall details around stamperpotten while rest of composite lies outside frame",
-      "modelShows": "both model and HIS show raised trough/wall details around the stamperpotten box, while the rest of this multi-zone composite lies outside the frame"
+      "modelShows": "both model and footage show raised trough/wall details around the stamperpotten box, while the rest of this multi-zone composite lies outside the frame"
     },
     {
       "id": "obj:window-shed-wsw-1",
-      "reason": "WSW window-1 opening lies off the left frame edge in HIS (only its outer wooden trim margin peeks behind foreground barrel and wall framing at x=0..212 in APP)"
+      "reason": "WSW window-1 opening lies off the left frame edge in the footage (only its outer wooden trim margin peeks behind foreground barrel and wall framing at x=0..212 in APP)"
     }
   ]
 }

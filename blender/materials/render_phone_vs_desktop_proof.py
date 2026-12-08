@@ -14,7 +14,7 @@
 Run:
   1. Unpack phone KTX2s (CPU):
        python3 blender/materials/render_phone_vs_desktop_proof.py --unpack
-  2. Blender Cycles Metal GPU (via gpu.py):
+  2. Blender Cycles on the GPU:
        blender -b -P blender/materials/render_phone_vs_desktop_proof.py
   3. Composite sheet & ΔE report (CPU):
        python3 blender/materials/render_phone_vs_desktop_proof.py --compose-only

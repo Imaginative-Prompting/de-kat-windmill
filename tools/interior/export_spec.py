@@ -1,9 +1,9 @@
 """The stage-door piece's ONE export from the measurements to the model: blender/measured/stage-door.json.
 
 Every number below that is wrapped in a converter was measured on IMG_2052 in the measurement world v4
-(27-windmill/local/track/2052/world-candidate-r13-v4/cameras.json; picks in tools/interior/picks/2052-*-v4.json) and is
+(local/track/2052/world-candidate-r13-v4/cameras.json; picks in tools/interior/picks/2052-*-v4.json) and is
 written here RAW. v4 reads short of true size, its origin is 5.6 cm west of the real axis and its north is 2.65 deg off
-the map's; the ONE function that corrects all three is recon's, imported from 27-windmill/tools/recon/truemetres.py:
+the map's; the ONE function that corrects all three is recon's, imported from tools/recon/truemetres.py:
 
     model = (0, 0, 7.10) + 1.026 * turn(+2.65 deg bearing) @ (v4 - (0.0546, -0.0019, 7.10))
 
@@ -27,7 +27,7 @@ import sys
 from pathlib import Path
 
 LANE = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(LANE.parents[1] / "tools/recon"))          # the one converter every tool uses
+sys.path.insert(0, str(LANE / "tools/recon"))                     # the one converter every tool uses
 import truemetres as TM                                             # noqa: E402
 
 SCALE = TM.K
@@ -247,7 +247,7 @@ upstair = dict(foot=[3.649, -2.382], bearing=332.6, pitch=65.12, clear=0.574, st
                       "are the UNDERSIDES of the next six (top = pick + tread_t); all 11 within 2.2 cm")
 
 # --------------------------------------------------------------------------------------------- flat 2: the doorway
-# Radii are stored relative to HIS weeg board face at the doorway (v4 3.955): the build adds them to the model's weeg face.
+# Radii are stored relative to the measured weeg board face at the doorway (v4 3.955): the build adds them to the model's weeg face.
 R_REF = 3.955
 
 

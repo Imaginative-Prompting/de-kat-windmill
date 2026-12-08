@@ -76,7 +76,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--glb", default=str(REPO_ROOT / "blender/out/mill.glb"), help="Input GLB path")
     p.add_argument("--out", required=True, help="Output directory (e.g. app/public/bake/runners-n)")
     p.add_argument("--config", default=str(SCRIPT_DIR / "areas.json"), help="Area config JSON")
-    p.add_argument("--material-repo", default=str(REPO_ROOT), help="Repo root for hydrating library.json + materials during Cycles bounce (e.g. lanes/mat-r12)")
+    p.add_argument("--material-repo", default=str(REPO_ROOT), help="Repo root for hydrating library.json + materials during Cycles bounce")
     p.add_argument("--bake-albedo-json", default=None, help="Optional surface-linear-rgb.json from mat-r12 for exact signed-off thatch/board/deck linear diffuse bounce")
     p.add_argument("--wet-deck-json", default=None, help="Optional mat-r12 wet-deck bake-material.json (wet-timber-srgb.png + clearcoat params) for physical wet-deck bounce")
     p.add_argument("--visibility-eyes-json", default=None, help="Optional JSON of extra walk/look eye positions [[x,y,z], ...] (glTF Y-up) for visibility-weighted UV packing")
@@ -2244,7 +2244,7 @@ def prepare_reed_photo_band_pngs(
     bake_albedo_doc: dict | None = None,
 ) -> dict[str, Path]:
     """Unpack mat-r12's real 4-band reed.ktx2 photo atlas into 4 calibrated tileable PNG maps
-    matching lanes/mat-r12 reed-surface.ts L130-177, and check each band's linear RGB mean
+    matching app/src/render/reed-surface.ts, and check each band's linear RGB mean
     against surface-linear-rgb.json (acceptance target <= 5%)."""
     reed_ktx = material_repo / "app" / "public" / "textures" / "relief" / "reed.ktx2"
     if not reed_ktx.is_file():

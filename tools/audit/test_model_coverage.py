@@ -103,7 +103,7 @@ class TestModelCoveragePrevComparison(unittest.TestCase):
             recorded_verdict={"verdict": "improved", "by": "audit-g", "note": "improved"},
         )
         self.assertEqual(cleared["same_measure_verdict"], "improved")
-        self.assertIn("CLEARED (same-measure IMPROVED, audit pass G)", cleared["cell"])
+        self.assertIn("CLEARED (same-measure IMPROVED, audit-g)", cleared["cell"])
 
         reg = mc.compare_with_prev(
             curr,

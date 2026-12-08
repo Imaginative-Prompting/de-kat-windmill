@@ -1,4 +1,4 @@
-"""Review stills of the grey mill, rendered from the exported GLB (what the app gets). Headless, through the GPU queue:
+"""Review stills of the grey mill, rendered from the exported GLB (what the app gets). Headless:
 
     blender -b --factory-startup -P blender/render_stills.py -- blender/out/mill-grey.glb --out-dir review/model [--only name,...]
 

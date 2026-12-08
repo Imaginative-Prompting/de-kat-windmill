@@ -136,7 +136,7 @@ def main() -> None:
             size = reg_ext.encode_ktx2(png, ROOT / out, kind)
             print(f"  {out}: {size} bytes")
     print(f"  {files['ktx2_2k']['basecolor']}: {(ROOT / files['ktx2_2k']['basecolor']).stat().st_size} bytes")
-    print("drive-wall-notice: his A4 written")
+    print("drive-wall-notice: the A4 written")
 
 
 if __name__ == "__main__":

@@ -2,7 +2,7 @@
 """Render WP-21 footage-derived runner-area PBR proof & side-by-side comparison against IMG_2036.
 
 Two phases:
-  1. Blender Cycles (Metal GPU via gpu.py):
+  1. Blender Cycles on the GPU:
        blender -b -P blender/materials/render_wp21_review.py
      Renders:
        - Studio swatches (sphere + true-scale flat tile) for all 11 WP-21 variants + boosted weathered-oak

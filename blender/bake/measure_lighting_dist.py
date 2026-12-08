@@ -149,7 +149,7 @@ def main() -> None:
         results[area_id] = {"shot": shot_id, "his": his, "app": app}
 
         print(f"\n=== {area_id} ({shot_id}) ===")
-        rows = [("HIS   ", his)]
+        rows = [("REF   ", his)]
         if before and area_id in before:
             rows.append(("BEFORE", before[area_id]["app"]))
             rows.append(("AFTER ", app))
@@ -168,13 +168,13 @@ def main() -> None:
             if before and area_id in before and rname in before[area_id]["app"]["regions"]:
                 rb = before[area_id]["app"]["regions"][rname]
                 print(
-                    f"    {rname:22s}: HIS={rh['p50']:5.1f} (R/B {rh['rb']:.2f})"
+                    f"    {rname:22s}: REF={rh['p50']:5.1f} (R/B {rh['rb']:.2f})"
                     f" | BEFORE={rb['p50']:5.1f} ({rb['rb']:.2f})"
                     f" | AFTER={ra['p50']:5.1f} ({ra['rb']:.2f}) [err {ra['p50']-rh['p50']:+5.1f}]"
                 )
             else:
                 print(
-                    f"    {rname:22s}: HIS={rh['p50']:5.1f} (R/B {rh['rb']:.2f})"
+                    f"    {rname:22s}: REF={rh['p50']:5.1f} (R/B {rh['rb']:.2f})"
                     f" | APP={ra['p50']:5.1f} ({ra['rb']:.2f}) [err {ra['p50']-rh['p50']:+5.1f}]"
                 )
 

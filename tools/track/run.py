@@ -21,10 +21,7 @@ def dense_flow(clip, cfg, first, last):
     folder = TRACK/clip/"dense-flow"
     if all((folder/f"{i}-{j}.npy").is_file() for f in range(first,last) for i,j in [(f,f+1),(f+1,f)]):
         return
-    gpu = ROOT.parent/"pipelines/lyric-video/tools/gpu.py"
-    subprocess.run(["python3",str(gpu),"run","--mac","--kind","stills","--est","2",
-                    "--who","the tracking work","--label",f"windmill {clip} camera motion {first}-{last}","--",
-                    sys.executable,str(HERE/"learned_flow.py"),clip,str(first),str(last),
+    subprocess.run([sys.executable,str(HERE/"learned_flow.py"),clip,str(first),str(last),
                     str(Path(cfg["raft_weights"]).expanduser())],check=True)
 
 

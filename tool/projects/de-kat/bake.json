@@ -2,7 +2,7 @@
   "model": "../../../blender/out/mill.glb",
   "areasConfig": "../../../blender/bake/areas.json",
   "projectRoot": "../../..",
-  "gpuQueue": "../../../../pipelines/lyric-video/tools/gpu.py",
+  "gpuQueue": null,
   "who": "capture-tool-2",
   "maxTicketMinutes": 15,
   "areas": {

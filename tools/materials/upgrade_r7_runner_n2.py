@@ -10,7 +10,7 @@ Diagnosis on review/engine/proof-r6-final/2036-f57 (dE00 12.96):
 This script:
   1. Warms the chalk-stone albedo cleanly to neutral-warm cream (#f3eae0, shifting non-red a* +3.4, b* +2.2)
      and neutralizes any greenish/cyan window-glare patch (G > R * 0.99 or B > R * 0.93).
-  2. Restores authentic chalk-dusted red-oxide stripe chroma (#d66357, matching his Lab [61.3, 22.6, 23.5])
+  2. Restores authentic chalk-dusted red-oxide stripe chroma (#d66357, matching the footage's Lab [61.3, 22.6, 23.5])
      with slightly fuller chalk-scuffed stroke edges so red_share matches ~6% without over-saturating.
   3. Declares `detail: granite/default @ 0.35` on runner-n-2 and runner-n-1 for crisp stone-chalk grain.
 """
@@ -91,7 +91,7 @@ def main() -> None:
     rp = json.loads(rp_p.read_text())
     rp.setdefault("footage_provenance", {})["release7_2036_chroma_fix"] = {
         "method": "Removed greenish #f1f3dc pre-R6 probe bias & cyan window-glare patch on runner-n-2/n-1 (+3.6 a*, +2.4 b*, +1.0 L*), restored chalk-dusted red-oxide stripe chroma (#d46052) for ~6% red share, and declared granite/default @ 0.35 detail partner.",
-        "reference": "review/engine/proof-r6-final/2036-f57 (his Lab [70.4, 4.0, 18.2], red_share 6.45%)",
+        "reference": "review/engine/proof-r6-final/2036-f57 (footage Lab [70.4, 4.0, 18.2], red_share 6.45%)",
     }
     rp_p.write_text(json.dumps(rp, indent=2) + "\n")
     cat_p = ASSETS / "catalog.json"

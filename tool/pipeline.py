@@ -418,7 +418,7 @@ def run_pipeline(cfg, root, work, spec_path=None, skip_slow=False, package_mode=
         verdict = rd.get("verdict", "fail" if rc else "calibration candidate")
         after = rd.get("after") or {}
         bake_status = (rd.get("bake") or {}).get("source_hash_status")
-        record(7, f"light:{area}", ["light", "--input", light_file], "fit unattended; bake via gpu.py; held-out review",
+        record(7, f"light:{area}", ["light", "--input", light_file], "fit unattended; bake on a GPU; held-out review",
                verdict, dt,
                f"{verdict}; {after.get('within_15_count', '?')}/36 cells within 15%; {len(rd.get('held_out', []))} held-out cam(s); bake source hash: {bake_status or 'n/a'}",
                rp, rc)
@@ -461,7 +461,7 @@ def run_pipeline(cfg, root, work, spec_path=None, skip_slow=False, package_mode=
                 "9. Package (live browser)",
                 "Run live quiet-WebKit release-8 reveal, switch-tour and swap-proof checks via, and visually inspect every track start still.",
                 str(pp),
-                owner="gpu.py ticket + human visual review",
+                owner="GPU bake + human visual review",
             ))
         elif rc != 0:
             judgments.append(_judgment(

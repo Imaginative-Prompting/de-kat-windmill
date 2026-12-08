@@ -382,7 +382,7 @@
     {
       "id": "red-room",
       "reason": "far-right corner wall base occluded behind foreground wooden barrels in gf-2053-runners-se (measured in gf-2053-rr-corridor)",
-      "modelShows": "both model and HIS show the upper Red Room corner wall at far right, while its floor-0 base is occluded behind foreground wooden barrels (measured in gf-2053-rr-corridor)"
+      "modelShows": "both model and footage show the upper Red Room corner wall at far right, while its floor-0 base is occluded behind foreground wooden barrels (measured in gf-2053-rr-corridor)"
     },
     {
       "id": "obj:prop-gf-south-accent-props",

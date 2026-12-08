@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
 """Extract crisp 4K reference frames from the 30 Nov footage for material colour sampling & side-by-side QA.
 
-Run through gpu.py:
-  python3 ../pipelines/lyric-video/tools/gpu.py run --who the material library \
-    --label "windmill extract material ref frames" --kind stills -- \
-    python3 tools/materials/extract_refs.py
+Run:
+  python3 tools/materials/extract_refs.py
 """
 from __future__ import annotations
 

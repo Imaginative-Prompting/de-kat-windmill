@@ -3,7 +3,7 @@
 and two-row exterior side-by-side comparison vs IMG_2042 & IMG_2065.
 
 Run:
-  1. Blender Cycles (Metal GPU via gpu.py):
+  1. Blender Cycles on the GPU:
        blender -b -P blender/materials/render_wp21b_review.py
   2. System Python PIL compositor:
        python3 blender/materials/render_wp21b_review.py --compose-only

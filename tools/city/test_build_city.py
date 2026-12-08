@@ -1,6 +1,6 @@
 """A building's roof from its 3D BAG heights: a gable stays a gable, a flat roof with a shaft on it stays flat.
 
-  27-windmill/local/venv/bin/python tools/city/test_build_city.py      (numpy, as build_city.py needs)"""
+  local/venv/bin/python tools/city/test_build_city.py      (numpy, as build_city.py needs)"""
 import unittest
 
 import build_city

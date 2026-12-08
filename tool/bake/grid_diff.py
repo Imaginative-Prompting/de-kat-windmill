@@ -84,7 +84,7 @@ def summarize_diff(his: dict, app: dict) -> dict:
 def print_report(area: str, shot: str, his: dict, app: dict, diff: dict, label: str = "APP") -> None:
     print(f"\n================ {area} ({shot}) [{label}] ================")
     print(
-        f"  HIS : p10={his['p10']:5.1f}  p50={his['p50']:5.1f}  p90={his['p90']:5.1f}  clip={his['clip_pct']:4.2f}%"
+        f"  REF : p10={his['p10']:5.1f}  p50={his['p50']:5.1f}  p90={his['p90']:5.1f}  clip={his['clip_pct']:4.2f}%"
     )
     print(
         f"  {label:4s}: p10={app['p10']:5.1f}  p50={app['p50']:5.1f}  p90={app['p90']:5.1f}  clip={app['clip_pct']:4.2f}%"
@@ -95,14 +95,14 @@ def print_report(area: str, shot: str, his: dict, app: dict, diff: dict, label: 
         f" | mean|err|={diff['mean_abs_pct']:.1f}%  med|err|={diff['median_abs_pct']:.1f}%  max|err|={diff['max_abs_pct']:.1f}%"
         f" | RMS_lum={diff['rms_lum']:.1f}  mean|dRB|={diff['mean_abs_rb_err']:.2f}"
     )
-    print("  Luminance diff % (APP vs HIS) [6x6]:")
+    print("  Luminance diff % (APP vs REF, the source frame) [6x6]:")
     pe = diff["pct_err"]
     hl = his["lum"]
     al = app["lum"]
     for r in range(len(pe)):
         row_s = "  ".join(f"{pe[r][c]:+5.0f}%({al[r][c]:3.0f}/{hl[r][c]:3.0f})" for c in range(len(pe[r])))
         print(f"    r{r}: {row_s}")
-    print("  R/B diff (APP - HIS) [6x6]:")
+    print("  R/B diff (APP - REF) [6x6]:")
     re_ = diff["rb_err"]
     for r in range(len(re_)):
         row_s = "  ".join(f"{re_[r][c]:+5.2f}({app['rb'][r][c]:4.2f}/{his['rb'][r][c]:4.2f})" for c in range(len(re_[r])))

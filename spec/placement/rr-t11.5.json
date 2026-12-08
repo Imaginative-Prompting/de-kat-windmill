@@ -67,7 +67,7 @@
     {
       "id": "red-room",
       "reason": "camera shoots through ENE viewing window at head height; floor-0 wall contacts lie below bottom frame edge or behind bed-n in rr-t11.5 (measured in gf-2053-rr-corridor and gf-2053-kap-machine)",
-      "modelShows": "both model and HIS shoot through the Red Room ENE window at head height showing 40% interior/exterior Red Room wall, while its floor-0 base lies below the bottom frame edge (measured in gf-2053-rr-corridor)"
+      "modelShows": "both model and footage shoot through the Red Room ENE window at head height showing 40% interior/exterior Red Room wall, while its floor-0 base lies below the bottom frame edge (measured in gf-2053-rr-corridor)"
     },
     {
       "id": "obj:cap-model-1",

@@ -7,7 +7,7 @@ nice -n 10 local/venv/bin/python tools/track/run.py 2053
 nice -n 10 local/venv/bin/python tools/track/run.py 2052
 ```
 
-The clip JSON beside the runner records its matching schedule, learned-feature budgets, motion intervals, physical surveys and output bins. The source is the original movie under `data/capture-2026-11-30/`. Each exposure keeps its zero-based presentation ordinal and exact PTS. The local environment uses pycolmap 4.2.1, OpenCV, NumPy, SciPy, Pillow and trimesh. The learned stages use the local HLoc and LightGlue checkouts under `local/track/vendor/`, the cached COLMAP 32K vocabulary and the RAFT checkpoint named in the configuration. Each GPU process runs under a short gpu.py ticket. Image decoding and reconstruction run on CPU.
+The clip JSON beside the runner records its matching schedule, learned-feature budgets, motion intervals, physical surveys and output bins. The source is the original movie under `data/capture-2026-11-30/`. Each exposure keeps its zero-based presentation ordinal and exact PTS. The local environment uses pycolmap 4.2.1, OpenCV, NumPy, SciPy, Pillow and trimesh. The learned stages use the local HLoc and LightGlue checkouts under `local/track/vendor/`, the cached COLMAP 32K vocabulary and the RAFT checkpoint named in the configuration. Each GPU process is a short batch. Image decoding and reconstruction run on CPU.
 
 Use `--from` and `--through` to rerun a stage against existing intermediate files. Use `--destination` to verify a candidate in a separate directory. The standard run exposes verified files through `local/track/<clip>/release-current`, with `cameras.json`, `keyframes.json`, `points.ply` and `report.json` at their stable paths. The plan is in `review/audit/<clip>-track-plan.png`.
 

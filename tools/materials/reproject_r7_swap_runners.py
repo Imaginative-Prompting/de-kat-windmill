@@ -389,7 +389,7 @@ def project_redroom_north(gltf: dict, bin_data: bytes) -> dict[str, int]:
     g_bc, g_nm, g_rg, g_ao = tile2(gran_bc), tile2(gran_nm), tile2(gran_rg), tile2(gran_ao)
 
     # Rich golden ochre-yellow dusted granite base matching the rr-t11.5 (the review 1 Dec:
-    # "in rr-t11.5 his Red Room stones read golden ochre-yellow with orange in the light ... make the
+    # "in rr-t11.5 the footage's Red Room stones read golden ochre-yellow with orange in the light ... make the
     # base ochre variant match the golden ochre too, for the faces no frame covers")!
     ochre_gran_med = np.median(g_bc.reshape(-1, 3), axis=0)
     tgt_gran = np.array([0.765, 0.595, 0.315], dtype=np.float32)  # warm golden ochre-yellow granite (#c39850)

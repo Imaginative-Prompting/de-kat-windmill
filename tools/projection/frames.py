@@ -1,4 +1,4 @@
-"""Choose sharp source frames per second; run through gpu.py on the local Mac."""
+"""Choose sharp source frames per second."""
 import argparse
 import json
 from pathlib import Path

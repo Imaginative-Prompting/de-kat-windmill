@@ -1,6 +1,5 @@
 // Stage 9 (Package): verify shipped model fidelity/parity, phone/loading budgets, zero-pop-in reveal and track switches.
-// Default mode is 'static' (CPU-only, safe outside the GPU queue). Use '--mode live' or '--mode full' inside a
-// short ticket to run real quiet-browser reveal, switch and tier-swap checks.
+// Default mode is 'static' (CPU only). Use '--mode live' or '--mode full' to run real quiet-browser reveal, switch and tier-swap checks.
 import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, realpathSync, statSync } from 'node:fs';
 import { mkdtemp, mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';

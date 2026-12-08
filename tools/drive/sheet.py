@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Before/after sheets at the source cameras (drive-floor work).
 
-    local/venv/bin/python lanes/drive-r13/tools/drive/sheet.py <out> --render "before=<dir>" --render "after=<dir>" \\
-        1367:1450,350,3550,1400 1383:0,500,3200,1400            (run from 27-windmill)
+    local/venv/bin/python tools/drive/sheet.py <out> --render "before=<dir>" --render "after=<dir>" \\
+        1367:1450,350,3550,1400 1383:0,500,3200,1400            (from the repo root)
 
 Each argument is a frame and the crop (the pixels, 3840x2160) round what changed.  <dir> holds app renders made by
 app/tools/track-render.mjs at the same frames (2052-f<frame>-app.png, 1920x1080).  Writes per frame:

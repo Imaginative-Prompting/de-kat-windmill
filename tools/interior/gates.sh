@@ -9,8 +9,8 @@
 # check_mesh.json, clash/, SUMMARY (one line per step: name exit) and DONE.
 set -u
 LANE=${1:A}; TAG=$2; WHAT=${3:-all}
-MAIN=${LANE:h:h}                       # 27-windmill
-GPU=(python3 $MAIN/../pipelines/lyric-video/tools/gpu.py run --who the stage-door work --class cpu --cores 1 --kind stills)
+MAIN=$LANE                             # the checkout (local/ holds the pack lock and the venv)
+GPU=()                                 # an optional queue prefix for each step; empty runs it directly
 OUT=$LANE/blender/out/gates-$TAG; mkdir -p $OUT; rm -f $OUT/DONE
 cd $LANE
 step() { local name=$1; shift; "$@" > $OUT/$name.log 2>&1; local rc=$?; echo "$name $rc" >> $OUT/SUMMARY; return $rc }

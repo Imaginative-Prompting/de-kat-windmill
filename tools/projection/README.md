@@ -33,20 +33,14 @@ From the project root, with the selected frames and manifest in `local/projectio
 local/venv/bin/python tools/projection/runner_camera.py local/projection/2036
 local/venv/bin/python tools/projection/runner_motion.py local/projection/2036
 
-python3 ../pipelines/lyric-video/tools/gpu.py run --mac --who the grind work \
-  --label "windmill runner footage UVs" --kind render --est 8 -- \
-  blender -b --factory-startup --python-exit-code 1 -P blender/projection/project.py -- \
+blender -b --factory-startup --python-exit-code 1 -P blender/projection/project.py -- \
   --glb blender/out/mill.glb --out local/projection/runner-area --size 1024
 
-python3 ../pipelines/lyric-video/tools/gpu.py run --mac --who the grind work \
-  --label "windmill runner atlas fusion" --kind render --est 3 -- \
-  local/venv/bin/python tools/projection/fuse.py local/projection/runner-area
+local/venv/bin/python tools/projection/fuse.py local/projection/runner-area
 
 local/venv/bin/python tools/projection/verify.py local/projection/runner-area
 local/venv/bin/python -m unittest discover -s tools/projection
 
-python3 ../pipelines/lyric-video/tools/gpu.py run --mac --who the grind work \
-  --label "windmill runner atlas proof" --kind render --est 3 -- \
-  blender -b local/projection/runner-area/runner-uv.blend --python-exit-code 1 \
+blender -b local/projection/runner-area/runner-uv.blend --python-exit-code 1 \
   -P blender/projection/proof.py --
 ```

@@ -4,7 +4,7 @@ and pixel-aligned Cycles proof from the review-solved IMG_2037 camera (local/bak
 against the real 4K footage (local/material-refs/ref_2037_drive.png & frame-00492.png).
 
 Run:
-  1. Blender Cycles (Metal GPU via gpu.py):
+  1. Blender Cycles on the GPU:
        blender -b -P blender/materials/render_wp21c_drivefloor_review.py
   2. System Python PIL compositor:
        python3 blender/materials/render_wp21c_drivefloor_review.py --compose-only

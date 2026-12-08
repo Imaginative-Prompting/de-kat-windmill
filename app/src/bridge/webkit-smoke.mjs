@@ -1,4 +1,4 @@
-// From the project root, run through gpu.py run --kind parallel (see BRIDGE.md).
+// Run from the project root: node app/src/bridge/webkit-smoke.mjs (see BRIDGE.md).
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
 import { cpus, release } from "node:os";

@@ -12,14 +12,10 @@ Headless Cycles (Metal GPU + OpenImageDenoise) lightmap and spherical-harmonics 
 | `stage-exterior` | `anchor:stage-floor` | `IMG_2065` (`blender/out/match_cameras.json` key `2065`, wireframe proof `review/model/match-2065.png`) |
 | `upper-cap` | `anchor:cap-centre` | Upper floors (`shaft-up`) & cap interior (`cap-orbit`, `between-cogs`); exposure marked `estimated`, calibrated to `IMG_2037` drive floor + cap gap light (`review/bake/upper_cap_vs_img2037_cal.png`) |
 
-Run any area through `gpu.py` (queue `windmill`, `--who the bake`, sandbox off, tickets ≤ 15 min):
+Bake one area at a time (each run takes a few minutes on a GPU with Cycles):
 
 ```bash
-python3 ../pipelines/lyric-video/tools/gpu.py run \
-  --who the bake \
-  --label "windmill wp22 bake <area>" \
-  --kind stills --est 2 -- \
-  blender -b --factory-startup -P blender/bake/bake_area.py -- \
+blender -b --factory-startup -P blender/bake/bake_area.py -- \
     --area <area> \
     --glb blender/out/mill.glb \
     --out app/public/bake/<area> \

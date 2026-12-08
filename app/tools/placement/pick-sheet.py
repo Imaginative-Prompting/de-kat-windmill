@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The pick sheet: every placement pick drawn on HIS frame alone, for a person to look at before a label is committed.
+"""The pick sheet: every placement pick drawn on the source frame alone, for a person to look at before a label is committed.
 
   python3 tools/placement/pick-sheet.py --labels <spec/placement> --sheets <review/placement> --out <dir> [--camera id ...]
 

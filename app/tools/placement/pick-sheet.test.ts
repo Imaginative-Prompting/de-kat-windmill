@@ -1,4 +1,4 @@
-// node --test tools/placement/pick-sheet.test.ts : the pick sheet shows each pick on HIS frame, its crop centred on the pick.
+// node --test tools/placement/pick-sheet.test.ts : the pick sheet shows each pick on the source frame, its crop centred on the pick.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";

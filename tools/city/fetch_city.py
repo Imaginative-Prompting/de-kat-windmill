@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Downloads the open data build_city.py reads, into one folder (kept out of git: 27-windmill/local/osm/).
+"""Downloads the open data build_city.py reads, into one folder (kept out of git: local/osm/).
 
   fetch_city.py <folder>
 

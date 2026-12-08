@@ -5,6 +5,7 @@ The detached CPU job prints its result to run.log and writes its exit code to DO
 """
 import argparse
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -126,7 +127,7 @@ def score(out):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("run_dir", type=Path)
-    parser.add_argument("--score", action="store_true", help="inside a Forge CPU lease")
+    parser.add_argument("--score", action="store_true", help="score here, in this process")
     args = parser.parse_args()
     out = args.run_dir.resolve()
     if not (out / "pixels/frames.json").is_file():
@@ -136,10 +137,7 @@ def main():
     lane = Path(__file__).resolve().parents[3]
     ticket = Path(tempfile.mkdtemp(prefix="windmill-js-pixels-"))
     label = "com.imaginativeprompting." + ticket.name
-    argv = [sys.executable, str(lane / "../../../pipelines/lyric-video/tools/gpu.py"),
-            "run", "--mac", "--class", "cpu", "--cores", "1", "--est", "0.5",
-            "--who", "the load work", "--label", "windmill score stored startup pixels", "--",
-            sys.executable, str(Path(__file__).resolve()), "--score", str(out)]
+    argv = [sys.executable, str(Path(__file__).resolve()), "--score", str(out)]
     runner = ticket / "job.sh"
     runner.write_text('''#!/bin/bash
 label=$1 ticket=$2 lane=$3
@@ -153,7 +151,7 @@ fi
 ''')
     log = str(ticket / "run.log")
     subprocess.run(["/bin/launchctl", "submit", "-l", label, "-o", log, "-e", log, "--",
-                    "/bin/bash", str(runner), label, str(ticket), str(lane), *argv], check=True)
+                    "/usr/bin/env", "PATH=" + os.environ.get("PATH", ""), "/bin/bash", str(runner), label, str(ticket), str(lane), *argv], check=True)
     print(ticket / "DONE")
     return 0
 

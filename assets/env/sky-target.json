@@ -1,6 +1,6 @@
 {
   "what": "The sky colour target (release 12): the sky's colour against the white paint in the same frame (a phone white-balances each shot, so no frame's absolute sky is a target). Read by app/tools/sky-check.mjs (the gates) and app/tools/sky-stops.mjs (the dome's horizon).",
-  "decided": "the review, 5 Dec 2026: \"the sky gate's targets are DECIDED (the material library's audit, sky-vs-white-paint-audit.jpg): (A) lit WHITE PAINT B/R 1.00 \u00b10.03 in our render at the views (2051-f195 handrail, 2042-f93, the white stile at 2052-t25) ... (B) the visible sky B/R \u00f7 white-paint B/R = 1.14 \u00b10.04, measured as in his CLEANLY EXPOSED frames (2065, 2041-brake, 2051-cap, 2042-f93; exclude highlight-lifted shots). the bake balances the HDR for (A); your dome stops come from the balanced file, with the horizon blend tuned for (B); haze/fog follow the horizon.\"",
+  "decided": "the review, 5 Dec 2026: \"the sky gate's targets are DECIDED (the material library's audit, sky-vs-white-paint-audit.jpg): (A) lit WHITE PAINT B/R 1.00 \u00b10.03 in our render at the views (2051-f195 handrail, 2042-f93, the white stile at 2052-t25) ... (B) the visible sky B/R \u00f7 white-paint B/R = 1.14 \u00b10.04, measured as in the CLEANLY EXPOSED source frames (2065, 2041-brake, 2051-cap, 2042-f93; exclude highlight-lifted shots). the bake balances the HDR for (A); your dome stops come from the balanced file, with the horizon blend tuned for (B); haze/fog follow the horizon.\"",
   "gates": {
     "paint": {
       "views": [

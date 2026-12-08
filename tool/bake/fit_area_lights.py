@@ -10,7 +10,7 @@ each window, each festoon, each bulb/lantern/fixture), then solve globally in Py
 luminance & R/B error + p10/p50/p90 error subject to clip <= his + 0.5%.
 
 Usage:
-  # 1. Render basis inside Blender (via gpu.py):
+  # 1. Render basis inside Blender (GPU):
   blender -b --python tool/bake/fit_area_lights.py -- --mode render-basis --area <id> --config <areas.json> --glb <scene.glb> --out-dir <basis_dir>
   # 2. Solve optimal real-light intensities & colors in system Python:
   python3 tool/bake/fit_area_lights.py --mode solve --area <id> --out-dir <basis_dir>

@@ -13,8 +13,8 @@ Every mode starts from the untouched 30 Nov originals (checked by hash): --orig-
 under /tmp, made from the repo's files only if those still are the originals).
 
 Usage:
-    /Applications/Blender.app/Contents/MacOS/Blender --background \
-        --python lanes/model/blender/bake/white_balance_hdri.py -- --physical-zaan --sky-chroma 1.106 1.277
+    blender --background \
+        --python blender/bake/white_balance_hdri.py -- --physical-zaan --sky-chroma 1.106 1.277
 """
 from __future__ import annotations
 

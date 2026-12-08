@@ -123,7 +123,7 @@
     {
       "id": "obj:spindle-wrap-s-1",
       "reason": "occluded behind lantern pinion on upper left in df-2052-cam-w",
-      "modelShows": "model shows spindle-wrap-s-1 in the gap left of the vertical shaft, whereas in HIS the wider foreground white cam wheel and shaft occlude it (measured in df-2052-wrap-s and df-2052-fence-ne)"
+      "modelShows": "model shows spindle-wrap-s-1 in the gap left of the vertical shaft, whereas in the footage the wider foreground white cam wheel and shaft occlude it (measured in df-2052-wrap-s and df-2052-fence-ne)"
     },
     {
       "id": "obj:spindle-wrap-n-1",
@@ -132,7 +132,7 @@
     {
       "id": "obj:drive-fence-3",
       "reason": "out of frame / behind cam wheel on right in df-2052-cam-w (measured in df-2052-fence-nw)",
-      "modelShows": "model shows drive-fence-3 on the far right past the cam wheel, whereas in HIS the foreground dark vertical drive timber structure occludes the far right (measured in df-2052-fence-nw)"
+      "modelShows": "model shows drive-fence-3 on the far right past the cam wheel, whereas in the footage the foreground dark vertical drive timber structure occludes the far right (measured in df-2052-fence-nw)"
     },
     {
       "id": "obj:sign-drive-exit-light",

@@ -223,7 +223,7 @@
     {
       "id": "obj:prop-gf-west-sw-bench-and-casks",
       "reason": "bench and casks at far-left edge in deep shadow behind SW base post with floor-0 feet clipped outside left/bottom frame edges in gf-2053-kap-fence",
-      "modelShows": "both model and HIS show the edge of the bench/casks at far left in deep shadow behind the SW base post, while their floor-0 feet are clipped outside the left/bottom frame edges"
+      "modelShows": "both model and footage show the edge of the bench/casks at far left in deep shadow behind the SW base post, while their floor-0 feet are clipped outside the left/bottom frame edges"
     },
     {
       "id": "obj:kapperij-barrel-1",
@@ -240,12 +240,12 @@
     {
       "id": "red-room",
       "reason": "floor-0 wall base occluded behind foreground picket fence in gf-2053-kap-fence (measured in gf-2053-rr-corridor and gf-2053-kap-machine)",
-      "modelShows": "both model and HIS show the upper Red Room walls beyond the picket fence, while its floor-0 base is occluded behind foreground obj:runner-rear-fence-1 (measured in gf-2053-rr-corridor)"
+      "modelShows": "both model and footage show the upper Red Room walls beyond the picket fence, while its floor-0 base is occluded behind foreground obj:runner-rear-fence-1 (measured in gf-2053-rr-corridor)"
     },
     {
       "id": "obj:prop-gf-sw-and-kap-details",
       "reason": "multi-zone composite; floor-0 and trough details occluded behind foreground picket fence obj:runner-rear-fence-1 in gf-2053-kap-fence",
-      "modelShows": "both model and HIS show upper stamperpotten trough details above the picket fence, while floor-0 contacts are occluded behind obj:runner-rear-fence-1"
+      "modelShows": "both model and footage show upper stamperpotten trough details above the picket fence, while floor-0 contacts are occluded behind obj:runner-rear-fence-1"
     },
     {
       "id": "obj:window-shed-wsw-2",

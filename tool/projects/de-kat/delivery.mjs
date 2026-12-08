@@ -153,7 +153,7 @@ export async function inspectPackage({ distReal, modelBuf, modelSHA, mode, budge
     loading: loadingSummary,
     swap_proof: swapSummary,
     live_pending: mode === 'static',
-    live_command: 'python3 ../pipelines/lyric-video/tools/gpu.py run --kind parallel --who capture-tool-2 --label "windmill package live" -- node tool/capture.mjs tool/projects/de-kat package --mode live',
+    live_command: 'node tool/capture.mjs tool/projects/de-kat package --mode live',
     issues,
     verdict: issues.length ? 'fail' : 'pass',
   };

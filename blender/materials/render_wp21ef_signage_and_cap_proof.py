@@ -9,9 +9,8 @@ the bake's exact calibrated lighting (blender/bake/areas.json + bake_area.py):
      on mill.blend under calibrated `upper-cap` lighting, alongside licensed Wikimedia Commons
      De Kat interior references (with author & licence attribution + ESTIMATED callouts).
 
-Run via gpu.py:
-  python3 ../pipelines/lyric-video/tools/gpu.py run --who the material library --label "windmill wp21ef proof" --kind stills -- \
-    /Applications/Blender.app/Contents/MacOS/Blender --background --python blender/materials/render_wp21ef_signage_and_cap_proof.py
+Run:
+  blender --background --python blender/materials/render_wp21ef_signage_and_cap_proof.py
   python3 blender/materials/render_wp21ef_signage_and_cap_proof.py --compose-only
 """
 from __future__ import annotations

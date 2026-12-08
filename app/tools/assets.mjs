@@ -49,8 +49,8 @@ if (!fromBlender) {
 }
 // The shipped model goes through the packer's clash-safe packer (tools/pack/pack.mjs, WP-31): it picks the
 // smallest pack the clash gate passes on the exact output bytes (checked against the source with --reference) and exits
-// nonzero otherwise, which fails this step and the build. It is CPU work at nice 10, never on the GPU queue, and one pack
-// runs at a time across every session (tools/pack/lock.mjs): this step takes the lock BEFORE it checks the stamp, so a
+// nonzero otherwise, which fails this step and the build. It is CPU work at nice 10, and one pack
+// runs at a time across every checkout (tools/pack/lock.mjs): this step takes the lock BEFORE it checks the stamp, so a
 // run that waited behind another session's pack of the same source finds it done and skips it. Other GLBs (not shipped)
 // are copied as they are. The pack is redone when the source, the packer or the clash gate changes (a stamp beside it).
 const SHIPPED = "mill-grey.glb";

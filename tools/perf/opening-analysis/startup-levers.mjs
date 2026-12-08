@@ -30,17 +30,15 @@ if(!arg?.startsWith("--")){
   mkdirSync(out,{recursive:true});
   writeFileSync(script,[
     '#!/bin/bash','set -u','label=$1 job=$2 lane=$3 script=$4 out=$5 node=$6',
-    'export PATH="/opt/homebrew/opt/node@24/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"',
-    'q=../../../pipelines/lyric-video/tools/gpu.py',
-    'forge(){ local kind=$1 estimate=$2 desc=$3; shift 3; python3 "$q" run --mac --class "$kind" --est "$estimate" --who the load work --label "windmill $desc" -- "$@"; }',
-    'measure(){ local name=$1; python3 "$q" run --mac --class cpu --timing --est 1.2 --who the load work --label "windmill twelve phone links $name" -- "$node" tools/perf/check.mjs "$out/$name" --profile phone-cdn --public-openings-only --opening-breakdown --browsers webkit --out "$out/timing-$name"; local status=$?; [[ $status -le 1 && -s "$out/timing-$name/public-openings.json" ]]; }',
-    'work(){ cd "$lane" || return 2; forge cpu-heavy 3 "build isolated startup factors" "$node" "$script" --prepare "$out" "$job" || return 2;',
+    'step(){ shift 3; "$@"; }   # step <class> <minutes> <title> <command...>',
+    'measure(){ local name=$1; "$node" tools/perf/check.mjs "$out/$name" --profile phone-cdn --public-openings-only --opening-breakdown --browsers webkit --out "$out/timing-$name"; local status=$?; [[ $status -le 1 && -s "$out/timing-$name/public-openings.json" ]]; }',
+    'work(){ cd "$lane" || return 2; step cpu-heavy 3 "build isolated startup factors" "$node" "$script" --prepare "$out" "$job" || return 2;',
     '  for name in all js probes both; do measure "$name" || return 3; done',
-    '  forge cpu 0.1 "report route bytes and time" "$node" "$script" --report "$out" || return 4',
-    '  forge stills 1 "compare frozen opening pixels through six directions" "$node" "$script" --pixels "$out" || return 5; }',
+    '  step cpu 0.1 "report route bytes and time" "$node" "$script" --report "$out" || return 4',
+    '  step stills 1 "compare frozen opening pixels through six directions" "$node" "$script" --pixels "$out" || return 5; }',
     'if [[ ! -e "$job/DONE" ]]; then work; status=$?; echo "$status" > "$job/DONE.tmp" && mv "$job/DONE.tmp" "$job/DONE"; fi',
     '/bin/launchctl remove "$label"',''].join("\n"));
-  execFileSync("/bin/launchctl",["submit","-l",label,"-o",join(job,"run.log"),"-e",join(job,"run.log"),"--","/bin/bash",script,label,job,lane,self,out,node]);
+  execFileSync("/bin/launchctl",["submit","-l",label,"-o",join(job,"run.log"),"-e",join(job,"run.log"),"--","/usr/bin/env",`PATH=${process.env.PATH}`,"/bin/bash",script,label,job,lane,self,out,node]);
   console.log(join(job,"DONE"));
 }else if(arg==="--prepare")await prepare(dest,ticket);
 else if(arg==="--report")report(dest);

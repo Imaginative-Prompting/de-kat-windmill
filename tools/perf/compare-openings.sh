@@ -1,5 +1,5 @@
 #!/bin/bash
-# From lanes/load-r12:
+# From the repo root (macOS: it detaches through launchctl, so it outlives the terminal):
 # bash tools/perf/compare-openings.sh LIGHT_COMMIT LIGHT_DIST MAT_COMMIT MAT_DIST NEW_OUTPUT [ATLAS_PLAN_JSON]
 # Rebuild the selected interior tiers and run all public timings, colours and movies.
 set -u
@@ -25,18 +25,16 @@ if [[ ${1:-} != --run ]]; then
   ticket=$(mktemp -d "${TMPDIR%/}/windmill-openings.XXXXXX") || exit 2
   label="com.imaginativeprompting.windmill-openings-${ticket##*.}"
   cp "$0" "$ticket/runner.sh" || exit 2
-  /bin/launchctl submit -l "$label" -o "$ticket/run.log" -e "$ticket/run.log" -- /bin/bash "$ticket/runner.sh" --run "$label" "$ticket" "$lane" "$light" "$engine" "$mat" "$roof" "$out" "$selection" || exit 2
+  /bin/launchctl submit -l "$label" -o "$ticket/run.log" -e "$ticket/run.log" -- /usr/bin/env PATH="$PATH" /bin/bash "$ticket/runner.sh" --run "$label" "$ticket" "$lane" "$light" "$engine" "$mat" "$roof" "$out" "$selection" || exit 2
   echo "$ticket/DONE"
   exit 0
 fi
 
 shift
 label=$1 ticket=$2 lane=$3 light=$4 engine=$5 mat=$6 roof=$7 out=$8 selection=$9
-export PATH="/opt/homebrew/opt/node@24/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
-q="../../../pipelines/lyric-video/tools/gpu.py"
-assets(){ local estimate=1; [[ $1 == pack ]] && estimate=4; python3 "$q" run --class cpu-heavy --mac --est "$estimate" --who the load work --label "windmill release opening $1" -- node tools/perf/opening-release.mjs "$1" "$out" "$light" "$engine" "$mat" "$roof" "$selection"; }
-stills(){ local title=$1; shift; python3 "$q" run --class stills --mac --est 2 --who the load work --label "windmill $title" -- node "$@"; }
-measure(){ local title=$1 estimate=$2; shift 2; python3 "$q" run --class cpu --mac --timing --est "$estimate" --who the load work --label "windmill $title" -- node tools/perf/check.mjs "$@"; }
+assets(){ local estimate=1; [[ $1 == pack ]] && estimate=4; node tools/perf/opening-release.mjs "$1" "$out" "$light" "$engine" "$mat" "$roof" "$selection"; }
+stills(){ local title=$1; shift; node "$@"; }
+measure(){ local title=$1 estimate=$2; shift 2; node tools/perf/check.mjs "$@"; }
 
 run_checks() {
   cd "$lane" || return 2

@@ -19,8 +19,7 @@ npx tsc --noEmit   # the shared typecheck (other lanes gate on it: keep it green
 
 ```sh
 npm run build:check     # → dist-check/ (never the live dist/)
-python3 ../../pipelines/lyric-video/tools/gpu.py run --kind parallel --who the app --label "windmill app check" -- \
-  node tools/check.mjs --dist dist-check --out ../review/engine/<name>
+node tools/check.mjs --dist dist-check --out ../review/engine/<name>
 ```
 
 In iPhone-size WebKit (390×844, touch) and desktop Chrome for Testing (1440×900), through tools/browser.mjs (muted Chrome for Testing and WebKit),

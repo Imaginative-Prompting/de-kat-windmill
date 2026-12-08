@@ -3,8 +3,8 @@
 // camera tracks against their near-plane box; then report.json, report.md (worst first) and a still of each top clash
 // (review/clash/). Exit code 1 if anything not on tools/clash/allowed.json clashes, or if the model fails integrity: a
 // contract part missing or empty, a gear pair unmeasured or never near, and (with --reference, the GLB it was packed from)
-// mesh, closed-mesh or triangle counts or part bounds drifting from the source. Run it through gpu.py (the stills
-// open a quiet browser): python3 ../../pipelines/lyric-video/tools/gpu.py run --kind stills --who <you> --label "windmill clash gate" -- node tools/clash/check.mjs ../blender/out/mill-grey.glb
+// mesh, closed-mesh or triangle counts or part bounds drifting from the source. Its stills open a muted
+// browser (tools/browser.mjs): node tools/clash/check.mjs ../blender/out/mill-grey.glb
 import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";

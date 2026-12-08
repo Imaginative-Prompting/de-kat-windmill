@@ -1,6 +1,6 @@
 {
   "pack": "2502b57a",
-  "note": "Ground-floor and drive-floor placement baseline for Release 11 pack 2502b57a (lanes/model dfeb21f; 18/18 GF+DF cameras pass controls 1.5-13.0 cm incl. gf-2053-verfwaren at 13.0 cm; all 6 clash-clearance nudges reverted; all fences/guardrails/barriers on features; 0 INCONSISTENT, 0 STRAY, 0 unverified; 1:1 HIS-only pass audit + full 18-camera pick-sheet.py review -> 65 entries).",
+  "note": "Ground-floor and drive-floor placement baseline for Release 11 pack 2502b57a (lanes/model dfeb21f; 18/18 GF+DF cameras pass controls 1.5-13.0 cm incl. gf-2053-verfwaren at 13.0 cm; all 6 clash-clearance nudges reverted; all fences/guardrails/barriers on features; 0 INCONSISTENT, 0 STRAY, 0 unverified; 1:1 footage-only pass audit + full 18-camera pick-sheet.py review -> 65 entries).",
   "known": [
     {
       "camera": "2036-f57",
@@ -169,7 +169,7 @@
       "class": "model-error",
       "owner": "model",
       "release": "r12",
-      "note": "model posts of stage-floor guardrail-stage-door still extend below floor-2 underside, visible across x=404..1234, y=0..314 (1.12%) in APP whereas HIS drive-floor frame shows no guardrail below ceiling joists."
+      "note": "model posts of stage-floor guardrail-stage-door still extend below floor-2 underside, visible across x=404..1234, y=0..314 (1.12%) in APP whereas the footage's drive-floor frame shows no guardrail below ceiling joists."
     },
     {
       "camera": "df-2037-camshaft",

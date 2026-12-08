@@ -1,4 +1,4 @@
-// Run under the project GPU queue. Native browser DSP, exclusively into an OfflineAudioContext.
+// Native browser DSP, exclusively into an OfflineAudioContext.
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";

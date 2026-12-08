@@ -1,5 +1,5 @@
 // Measure the native phone base-map footprint in a settled release frame, including real cutouts and baked batches.
-// Usage: node app/tools/opening-coverage.mjs DIST TRACK PACK_MANIFEST OUTPUT_JSON (quiet WebKit through gpu.py).
+// Usage: node app/tools/opening-coverage.mjs DIST TRACK PACK_MANIFEST OUTPUT_JSON (opens a muted WebKit).
 import { openingServer } from "./opening-server.mjs";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";

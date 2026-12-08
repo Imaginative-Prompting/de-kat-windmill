@@ -7,10 +7,8 @@ Also usable as an importable Python module from other blender scripts:
 
     from materials.build_materials import build_all_materials, load_material_library
 
-Run headless via gpu.py:
-  python3 ../pipelines/lyric-video/tools/gpu.py run --who the material library \
-    --label "windmill build blender material library" --kind stills -- \
-    blender -b -P blender/materials/build_materials.py
+Run headless:
+  blender -b -P blender/materials/build_materials.py
 """
 from __future__ import annotations
 

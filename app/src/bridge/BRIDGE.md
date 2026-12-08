@@ -44,9 +44,7 @@ Run both checks from the repository root.
 
 ```sh
 node --test 'app/src/bridge/*.test.ts'
-python3 ../pipelines/lyric-video/tools/gpu.py run --who the simulation work \
-  --label "windmill WP-12 WebKit worker budget" --kind parallel --est 2 --mac \
-  -- node app/src/bridge/webkit-smoke.mjs
+node app/src/bridge/webkit-smoke.mjs
 ```
 
 The smoke builds the client and separate worker into memory using Vite, serves them temporarily on loopback, and launches the project's quiet WebKit wrapper. It prints both timing trials and closes the browser and server.

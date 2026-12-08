@@ -18,10 +18,8 @@ Outputs:
   - app/public/env/backdrop/zaanse_schans_backdrop.glb  (phone-friendly <200 KB GLB, out of git)
   - review/env/backdrop_horizon_side_by_side.png        (stage view vs IMG_2043 + elevated overview)
 
-Run via gpu.py:
-  python3 ../pipelines/lyric-video/tools/gpu.py run --who the material library \
-    --label "windmill wp15 horizon backdrop" --kind stills -- \
-    blender -b -P blender/props/build_backdrop.py
+Run:
+  blender -b -P blender/props/build_backdrop.py
   python3 blender/props/build_backdrop.py --compose-only
 """
 from __future__ import annotations

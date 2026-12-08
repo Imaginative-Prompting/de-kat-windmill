@@ -561,7 +561,7 @@
     {
       "id": "obj:drive-fence-1",
       "reason": "floor foot hidden behind cam wheel and below frame edge in 2037 (measured in df-2052-wrap-s & df-2037-camshaft)",
-      "modelShows": "both model and HIS show the upper picket rail of drive-fence-1 at lower right/center, while its floor-1 feet lie below the bottom frame edge (y>2160)"
+      "modelShows": "both model and footage show the upper picket rail of drive-fence-1 at lower right/center, while its floor-1 feet lie below the bottom frame edge (y>2160)"
     },
     {
       "id": "obj:drive-corner-stair-fence",

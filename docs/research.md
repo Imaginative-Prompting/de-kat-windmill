@@ -1,7 +1,7 @@
 # De Kat: research (identification, history, every mechanism, pigments, operation)
 
 the review, Mon 30 Nov 2026. Sources are numbered [n] and listed at the end. Copies of everything fetched are in
-`27-windmill/local/sources/` (third-party, out of git, never published). Where sources disagree, both are given.
+`local/sources/` (third-party, out of git, never published). Where sources disagree, both are given.
 
 ## 1. Identification: it is De Kat
 
@@ -208,7 +208,7 @@ Mechanisms one by one:
    - A wooden tub with **chisel-stampers** (stampermessen), each 400 kg. Cams on the camshaft one floor up lift each
      chisel, which drops into the tub and chops dyewood to chips [1][3].
    - Ropes (schorttouwen) hang chisels out of work [8].
-   - His IMG_2053 shows it: red-stained tub, chisel stems, ropes.
+   - IMG_2053 shows it: red-stained tub, chisel stems, ropes.
 9. **Chipping mortar (stamperpotten).** Next to the chopping tub; it reduces very hard woods to fine chips [3]
    (Commons: "kantstenen stampers stamperpotten" [8]).
 10. **Millstones.** A horizontal millstone with its rynd is **displayed in the yard**, with an old cog wheel (Commons

@@ -5,10 +5,8 @@ Exercises the exact integration path (opening mill-grey.blend read-only, replaci
 with build_sails(dims, ...)), renders all 8 real Dutch sail settings from the stage, renders angle-matched
 views for IMG_2038, IMG_2039 and IMG_2051, and verifies LOD0 vs LOD1 GLB export budgets.
 
-Run via gpu.py:
-  python3 ../pipelines/lyric-video/tools/gpu.py run --who the material library \
-    --label "windmill wp20 sails preview + 8 settings" --kind stills -- \
-    blender -b -P blender/sails/preview_sails.py
+Run:
+  blender -b -P blender/sails/preview_sails.py
   python3 blender/sails/preview_sails.py --compose-only
 """
 from __future__ import annotations

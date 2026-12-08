@@ -178,7 +178,7 @@
       "class": "model-error",
       "owner": "model",
       "release": "r13",
-      "note": "listed in release 11; model posts of stage-floor guardrail-stage-door still extend below floor-2 underside, visible across x=404..1234, y=0..314 (1.12%) in APP whereas HIS drive-floor frame shows no guardrail below ceiling"
+      "note": "listed in release 11; model posts of stage-floor guardrail-stage-door still extend below floor-2 underside, visible across x=404..1234, y=0..314 (1.12%) in APP whereas the footage's drive-floor frame shows no guardrail below ceiling"
     },
     {
       "camera": "df-2037-camshaft",

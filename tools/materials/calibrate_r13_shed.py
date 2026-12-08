@@ -2,9 +2,9 @@
 each, written to app/src/render/shed-calibration.json, which the app (app/src/render/shed-surface.ts) and the bake
 (blender/bake/shed_calibration.py) read.
 
-    python3 tools/materials/calibrate_r13_shed.py --probe <stills> --repo <27-windmill, with data/ and local/>
+    python3 tools/materials/calibrate_r13_shed.py --probe <stills> --repo <the checkout with data/ and local/>
 
-WHY: both albedos were recovered from his STILLS (tools/materials/delight_exterior_projected.py), whose tone curve pushes
+WHY: both albedos were recovered from the source STILLS (tools/materials/delight_exterior_projected.py), whose tone curve pushes
 darks far down; the videos are the target (director). The tar came out at about 0.007 linear, darker than any paint.
 
 <stills> is what app/tools/surface-light.mjs wrote from a build with both gains at 1, on a model and bake that match, with

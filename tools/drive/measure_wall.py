@@ -2,7 +2,7 @@
 """Wall-hung items: picks/2052-wall.json -> raw v4 points in blender/measured/drive-floor.json ("wall").
 A corner picked in two far-apart views is triangulated; the others are cut with the surface they lie on.
 
-    local/venv/bin/python lanes/drive-r13/tools/drive/measure_wall.py [--write]     (run from 27-windmill)
+    local/venv/bin/python tools/drive/measure_wall.py [--write]     (from the repo root)
 
 Each pick's ray is cut with the surface it lies on: a flat's leaning board face, or the E corner post's inside face, pulled
 `inset` into the room (recon's true-metre shell, truemetres.SHELL, and the post section from the shell's dimensions).

@@ -61,7 +61,7 @@
     {
       "id": "stair-0-1-up",
       "reason": "floor-0 feet of foreground stair-0-1-up lie below bottom edge of the frame (measured in gf-2053-runners-se)",
-      "modelShows": "both model and HIS show the upper foreground stair stringers/treads across 30% of the frame, while its floor-0 feet lie below the bottom frame edge (measured in gf-2053-runners-se)"
+      "modelShows": "both model and footage show the upper foreground stair stringers/treads across 30% of the frame, while its floor-0 feet lie below the bottom frame edge (measured in gf-2053-runners-se)"
     },
     {
       "id": "stair-0-1-down",
@@ -91,7 +91,7 @@
     {
       "id": "red-room",
       "reason": "floor-0 wall base occluded behind foreground stair-0-1-up tread, sack, and dark wooden bench in gf-2053-runners-ne (measured in gf-2053-rr-corridor)",
-      "modelShows": "both model and HIS show the upper Red Room walls, while its floor-0 wall base is occluded behind foreground stair-0-1-up, sack, and wooden bench (measured in gf-2053-rr-corridor)"
+      "modelShows": "both model and footage show the upper Red Room walls, while its floor-0 wall base is occluded behind foreground stair-0-1-up, sack, and wooden bench (measured in gf-2053-rr-corridor)"
     },
     {
       "id": "obj:prop-gf-redroom-east-accents",

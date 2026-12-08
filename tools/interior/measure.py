@@ -1,5 +1,5 @@
 """Measure from picks on the 4K frames with a chosen camera set: points, straight edges, and face planes. Picks are made on
-HIS frame (nothing of the model drawn on it) and committed in a text file, so a new camera set is a re-run, not a re-pick.
+the source frame (nothing of the model drawn on it) and committed in a text file, so a new camera set is a re-run, not a re-pick.
 
 picks file (JSON): {"cameras": "<cameras.json, relative to the main tree>", "planes": {name: plane}, "features": {label:
 spec}} with spec one of

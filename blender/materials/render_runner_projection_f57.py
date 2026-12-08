@@ -9,7 +9,7 @@ and the exact runner pose from:
   local/projection/2036/motion.json
 
 Run:
-  1. Blender Cycles (Metal GPU via gpu.py):
+  1. Blender Cycles on the GPU:
        blender -b local/projection/runner-area/runner-uv.blend -P blender/materials/render_runner_projection_f57.py
   2. System Python PIL compositor:
        python3 blender/materials/render_runner_projection_f57.py --compose-only

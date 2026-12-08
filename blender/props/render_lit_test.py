@@ -6,10 +6,8 @@ in-memory, poses the exact IMG_2065 camera from match_cameras.json, renders both
 presets (overcast_30nov + clearer_day) in Cycles Metal GPU, and composites a 3-way side-by-side:
   review/env/lighting_vs_img2065.png
 
-Run via gpu.py:
-  python3 ../pipelines/lyric-video/tools/gpu.py run --who the material library \
-    --label "windmill wp15 lighting test vs IMG_2065" --kind stills -- \
-    blender -b -P blender/props/render_lit_test.py
+Run:
+  blender -b -P blender/props/render_lit_test.py
 """
 from __future__ import annotations
 

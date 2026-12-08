@@ -5,10 +5,8 @@ Outputs one studio gallery still per material into review/materials/<id>.png.
 For multi-variant materials (e.g. reed-thatch + netted, cotton-sailcloth brown/ochre/orange-white,
 mill-paint-greens dark/light/red/white), renders every variant cleanly in the same gallery image.
 
-Run headless via gpu.py:
-  python3 ../pipelines/lyric-video/tools/gpu.py run --who the material library \
-    --label "windmill material gallery batch 1" --kind stills -- \
-    blender -b -P blender/materials/render_gallery.py -- --batch 1
+Run headless:
+  blender -b -P blender/materials/render_gallery.py -- --batch 1
 """
 from __future__ import annotations
 

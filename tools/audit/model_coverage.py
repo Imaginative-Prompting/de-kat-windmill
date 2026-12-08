@@ -1183,7 +1183,7 @@ def main() -> None:
             lines.append(f"| **Kept trades (same-measure)** | **{len(ktrade)}** | Large gain on primary cameras trading a secondary camera |")
         lines.append(f"| **Newly flagged (`present → misplaced`) — total** | **{p2m}** | Breakdown below |")
         lines.append(
-            f"| ↳ **False `{prev_label}` passes (pick-sheet / stricter audit, unmoved on floor)** | **{len(fpp)}** | Reported `present (measured)` in `{prev_label}`, unmoved relative to floor/shell, now `FAIL` on audited HIS-only picks |"
+            f"| ↳ **False `{prev_label}` passes (pick-sheet / stricter audit, unmoved on floor)** | **{len(fpp)}** | Reported `present (measured)` in `{prev_label}`, unmoved relative to floor/shell, now `FAIL` on audited footage-only picks |"
         )
         lines.append(f"| ↳ Newly measured (was unmeasured / unverified present) | {len(nm)} | Newly measured on settled cameras in `{rel_title}` |")
         if sm:

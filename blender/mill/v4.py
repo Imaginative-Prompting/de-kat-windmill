@@ -29,7 +29,7 @@ import numpy as np
 
 
 def _truemetres():
-    """recon's module, from this checkout or else the main one above lanes/ (it is on main only).  Its tools also use
+    """recon's module (tools/recon/truemetres.py), from this checkout, else from the main checkout two levels up.  Its tools also use
     cv2, which Blender's Python lacks; the converter itself is numpy alone, so cv2 is stood in for while it loads."""
     here = Path(__file__).resolve()
     roots = [here.parents[2], here.parents[4]]

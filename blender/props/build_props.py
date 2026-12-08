@@ -17,10 +17,8 @@ Outputs:
   - app/public/env/props/<prop>.glb                 (phone-friendly GLBs with LOD0 + LOD1, out of git)
   - review/env/props_sheet_1.png & props_sheet_2.png (Cycles studio renders with metric scale bars)
 
-Run via gpu.py:
-  python3 ../pipelines/lyric-video/tools/gpu.py run --who the material library \
-    --label "windmill wp15 props build + sheets" --kind stills -- \
-    blender -b -P blender/props/build_props.py
+Run:
+  blender -b -P blender/props/build_props.py
   python3 blender/props/build_props.py --compose-only
 """
 from __future__ import annotations

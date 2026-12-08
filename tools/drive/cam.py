@@ -25,7 +25,18 @@ import cv2
 import numpy as np
 
 LANE = Path(__file__).resolve().parents[2]
-PROJ = LANE.parents[1]                                         # 27-windmill
+
+def _main_checkout(here):
+    """The main checkout, whose local/ every worktree shares: git's common dir's parent; a plain clone is its own."""
+    import subprocess
+    try:
+        common = subprocess.run(["git", "rev-parse", "--path-format=absolute", "--git-common-dir"], cwd=here,
+                                capture_output=True, text=True, check=True).stdout.strip()
+        return Path(common).parent
+    except (OSError, subprocess.CalledProcessError):
+        return here
+
+PROJ = _main_checkout(LANE)                                    # holds local/ (the footage tracks)
 FRAMES = LANE / "local/f2052"
 CAMERAS = PROJ / "local/track/2052/world-candidate-r13-v4/cameras.json"
 

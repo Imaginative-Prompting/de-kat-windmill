@@ -735,7 +735,7 @@ class CaptureTest(unittest.TestCase):
                 }
             },
         }))
-        # Stub gpu.py and Blender executables so we test exact ticket wrapping, early-stop, and verify_bake on CPU!
+        # Stub the GPU queue (gpuQueue) and Blender executables so we test exact ticket wrapping, early-stop, and verify_bake on CPU!
         ticket_log = self.project / "gpu_tickets.log"
         fake_gpu = self.project / "fake_gpu.py"
         fake_gpu.write_text(
@@ -776,7 +776,7 @@ class CaptureTest(unittest.TestCase):
             "    (out / 'manifest.json').write_text(json.dumps(m))\n"
         )
         fake_blender.chmod(0o755)
-        # 1. --dry-run produces exact queued gpu.py commands with 0 GPU tickets submitted
+        # 1. --dry-run produces exact queued commands with 0 GPU tickets submitted
         bake_cfg = {
             "model": "room.glb",
             "areasConfig": "areas.json",
@@ -794,7 +794,7 @@ class CaptureTest(unittest.TestCase):
         self.assertEqual(dry["verdict"], "dry-run")
         self.assertEqual(dry["gpu_tickets_submitted"], 0)
         self.assertFalse(ticket_log.exists())
-        # 2. Full stubbed run executes separate bake + probes gpu.py tickets and passes verify_bake.py
+        # 2. Full stubbed run executes separate bake + probes queue tickets and passes verify_bake.py
         self.run_cli("bake", "--area", "studio", "--steps", "plan,bake,probes,verify")
         run_path = sorted((self.project / ".capture/bake/studio").glob("run-*/bake.json"), key=lambda p: p.stat().st_mtime_ns)[-1]
         rep = json.loads(run_path.read_text())

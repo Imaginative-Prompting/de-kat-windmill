@@ -149,7 +149,7 @@
     {
       "id": "red-room",
       "reason": "camera tilts upward +44 deg at ceiling and Verfwaren board; red-room floor-0 contacts lie far below frame (measured in gf-2053-rr-corridor)",
-      "modelShows": "both model and HIS show the upper Red Room wall and ceiling (+44 deg upward tilt), while its floor-0 base lies far below the bottom frame edge (measured in gf-2053-rr-corridor)"
+      "modelShows": "both model and footage show the upper Red Room wall and ceiling (+44 deg upward tilt), while its floor-0 base lies far below the bottom frame edge (measured in gf-2053-rr-corridor)"
     },
     {
       "id": "obj:prop-gf-ceiling-lamps",

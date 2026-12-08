@@ -108,7 +108,7 @@
     {
       "id": "obj:cap-model-1",
       "reason": "floor-0 base of cap-model-1 lies below bottom frame edge in gf-2053-kap-bridge (measured in gf-2053-kap-machine)",
-      "modelShows": "both model and HIS show the upper cap-model-1 display, while its floor-0 pedestal foot lies below the bottom frame edge (measured in gf-2053-kap-machine)"
+      "modelShows": "both model and footage show the upper cap-model-1 display, while its floor-0 pedestal foot lies below the bottom frame edge (measured in gf-2053-kap-machine)"
     },
     {
       "id": "obj:kapperij-rope-1",
@@ -125,7 +125,7 @@
     {
       "id": "obj:runner-rear-fence-1",
       "reason": "floor-0 foot of foreground picket fence extends below bottom frame edge (measured in gf-2053-kap-fence)",
-      "modelShows": "both model and HIS show the upper pickets of the foreground fence, while its floor-0 feet extend below the bottom frame edge (measured in gf-2053-kap-fence)"
+      "modelShows": "both model and footage show the upper pickets of the foreground fence, while its floor-0 feet extend below the bottom frame edge (measured in gf-2053-kap-fence)"
     },
     {
       "id": "stair-0-1-up",
@@ -134,12 +134,12 @@
     {
       "id": "red-room",
       "reason": "floor-0 wall base occluded behind stamperpotten bin, shovel, two barrels, and deep shadow in gf-2053-kap-bridge (measured in gf-2053-rr-corridor and gf-2053-kap-machine)",
-      "modelShows": "both model and HIS show the upper Red Room walls, while its floor-0 base is occluded behind the stamperpotten bin, shovel, barrels, and deep shadow (measured in gf-2053-rr-corridor)"
+      "modelShows": "both model and footage show the upper Red Room walls, while its floor-0 base is occluded behind the stamperpotten bin, shovel, barrels, and deep shadow (measured in gf-2053-rr-corridor)"
     },
     {
       "id": "obj:prop-gf-sw-and-kap-details",
       "reason": "multi-zone composite (9x10 m); visible snippet consists of small tools/trough details raised inside stamperpotten box above floor-0 while rest of composite is outside frame",
-      "modelShows": "both model and HIS show raised trough/tool details inside the stamperpotten box above floor-0, while the rest of this multi-zone composite lies outside the frame"
+      "modelShows": "both model and footage show raised trough/tool details inside the stamperpotten box above floor-0, while the rest of this multi-zone composite lies outside the frame"
     },
     {
       "id": "obj:door-gf-east-green-diamond",

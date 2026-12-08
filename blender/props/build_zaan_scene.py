@@ -2,10 +2,8 @@
 """Build Blender Zaan environment library (water + grass + reed card clusters with LOD0/LOD1),
 export app/public/env/foliage/reed_clusters.glb, and render a side-by-side diorama vs IMG_2065/2058.
 
-Run via gpu.py:
-  python3 ../pipelines/lyric-video/tools/gpu.py run --who the material library \
-    --label "windmill wp15 zaan water+reeds+grass" --kind stills -- \
-    blender -b -P blender/props/build_zaan_scene.py
+Run:
+  blender -b -P blender/props/build_zaan_scene.py
   python3 blender/props/build_zaan_scene.py --compose-only
 """
 from __future__ import annotations

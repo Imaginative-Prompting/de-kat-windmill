@@ -14,8 +14,8 @@ const out=resolve(outArg),base=join(out,"base"),start=Date.now();
 const read=p=>JSON.parse(readFileSync(p));
 const write=(p,obj)=>writeFileSync(p,JSON.stringify(obj,null,2)+"\n");
 function run(kind,minutes,label,file,args,score=false){
-  const result=spawnSync("python3",["../../../pipelines/lyric-video/tools/gpu.py","run","--mac","--class",kind,
-    "--est",String(minutes),"--who","the load work","--label","windmill atlas "+label,"--",process.execPath,file,...args],{stdio:"inherit"});
+  console.log(`atlas: ${label} (${kind}, ~${minutes} min)`);
+  const result=spawnSync(process.execPath,[file,...args],{stdio:"inherit"});
   if(result.error || !(result.status===0 || (score && result.status===1)))throw result.error??Error(file+" exit "+(result.status??result.signal));
 }
 run("cpu-heavy",1,"assemble checked bake and surface inputs","tools/perf/opening-release.mjs",["prepare-atlas",out,light,engine,mat,materials]);
@@ -78,6 +78,6 @@ for(const [id,c] of Object.entries(choices)){
   const predicted=(c.packetBr+242893)/375000+.85,miss=Math.max(0,predicted-5);
   lines.push(`- ${id} — ${c.passed?"smallest passing packet":"all four miss; closest measured look"} ${c.variant}. Worst block ${pair(c.worstBlock)}. Worst region ${pair(c.worstRegion)}. Estimated time above 5 s: ${miss.toFixed(3)} s. ${miss?"The timed run must recover about "+Math.ceil(miss*375000).toLocaleString("en-US")+" more wire bytes at this throughput.":""} ${c.passed?"":"Test the next full-resolution source mip on the failing surface alone to separate atlas error from material or geometry error."}`);
 }
-lines.push("",`Elapsed time including Forge waits: ${((Date.now()-start)/60000).toFixed(1)} min.`);
+lines.push("",`Elapsed time: ${((Date.now()-start)/60000).toFixed(1)} min.`);
 writeFileSync(join(out,"atlas-report.md"),lines.join("\n")+"\n");
 process.exitCode=passed?0:1;

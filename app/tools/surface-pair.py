@@ -177,7 +177,7 @@ def main():
     sheet.save(out / f"{a.id}-side-by-side.jpg", quality=85)
     lines = [f"# The masked pair: {a.id}", "", f"The frame: {frame_path}; masks shrunk by {a.erode} px; PASS = Y within "
              f"±{a.y * 100:.0f}% and R/B within ±{a.rb} of his.", "",
-             "| region | px | the sRGB | his Y | his R/B | variant | sRGB | Y (vs his) | R/B (vs his) | |", "|---|---|---|---|---|---|---|---|---|---|"]
+             "| region | px | the sRGB | footage Y | footage R/B | variant | sRGB | Y (vs footage) | R/B (vs footage) | |", "|---|---|---|---|---|---|---|---|---|---|"]
     for name, row in report["regions"].items():
         if "his" not in row:
             lines.append(f"| {name} | {row['pixels']} | – | – | – | – | – | – | – | {row.get('note', '')} |")

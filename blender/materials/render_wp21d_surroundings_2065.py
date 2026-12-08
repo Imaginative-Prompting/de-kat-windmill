@@ -4,7 +4,7 @@ and pixel-aligned Cycles proofs from BOTH solved IMG_2065 and IMG_2058 cameras c
 blender/surroundings/surroundings.py module (`build_surroundings(V, ...)`).
 
 Run:
-  1. Blender Cycles (Metal GPU via gpu.py):
+  1. Blender Cycles on the GPU:
        blender -b -P blender/materials/render_wp21d_surroundings_2065.py
   2. System Python PIL compositor:
        python3 blender/materials/render_wp21d_surroundings_2065.py --compose-only

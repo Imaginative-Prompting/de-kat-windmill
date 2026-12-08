@@ -99,7 +99,7 @@
       "class": "model-error",
       "owner": "model",
       "release": "r11",
-      "note": "model posts of stage-floor guardrail-stage-door still extend down to Z=5.48 m (1.22 m below floor-2 underside Z=6.697 m), visible across x=552..1272, y=0..334 (1.19%) in APP whereas HIS drive-floor frame shows no guardrail below ceiling joists."
+      "note": "model posts of stage-floor guardrail-stage-door still extend down to Z=5.48 m (1.22 m below floor-2 underside Z=6.697 m), visible across x=552..1272, y=0..334 (1.19%) in APP whereas the footage's drive-floor frame shows no guardrail below ceiling joists."
     },
     {
       "camera": "df-2037-camshaft",
@@ -288,7 +288,7 @@
       "class": "model-error",
       "owner": "model",
       "release": "r11",
-      "note": "ground-floor wall-gf-south-partition still leaks through the perimeter gap between floor-1 and part:base at x=0..400, y=1100..1260 (0.20%) in APP, absent in HIS."
+      "note": "ground-floor wall-gf-south-partition still leaks through the perimeter gap between floor-1 and part:base at x=0..400, y=1100..1260 (0.20%) in APP, absent in the footage."
     },
     {
       "camera": "df-2052-fence-nw",
@@ -347,7 +347,7 @@
       "class": "model-error",
       "owner": "model",
       "release": "r11",
-      "note": "ground-floor wall-gf-east-partition extends up to Z=4.863 m (1.15 m above floor-1) and peeks through the stairwell opening at x=0..1172, y=1466..2150 (0.96%) in APP where HIS shows the stairwell enclosure."
+      "note": "ground-floor wall-gf-east-partition extends up to Z=4.863 m (1.15 m above floor-1) and peeks through the stairwell opening at x=0..1172, y=1466..2150 (0.96%) in APP where the footage shows the stairwell enclosure."
     },
     {
       "camera": "df-2052-fence-nw",

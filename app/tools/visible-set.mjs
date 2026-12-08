@@ -10,8 +10,7 @@
 // - counts each track's main-pass draws with the set hidden and shown.
 // Writes the set for the model's sha-256 (the app uses it only for those bytes) with every measure, to --out (an explicit
 // target: the release's models/mill-grey.visible.json). Exit 1 when a proof fails even after shrinking (each failing
-// point's shown and hidden frames are kept in <out>.fail/). Through gpu.py
-// --kind parallel.
+// point's shown and hidden frames are kept in <out>.fail/).
 import { createHash } from "node:crypto";
 import { createServer } from "node:http";
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";

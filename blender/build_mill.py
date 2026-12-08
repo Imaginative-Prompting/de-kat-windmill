@@ -1,6 +1,6 @@
 """Build De Kat's grey mill from blender/dimensions.json and export it as one GLB.
 
-Run headless (through the GPU queue, sandbox off):
+Run headless:
     blender -b --factory-startup -P blender/build_mill.py -- --out blender/out/mill-grey.glb
 
 Writes the GLB, a .blend beside it (inspection only) and a JSON report (part list, triangle count, layout numbers).

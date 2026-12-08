@@ -22,7 +22,7 @@ def label(im, text):
 
 def row(f, before, after):
     his = cv2.imread(str(FRAMES / f"f{f:06d}.jpg"))
-    tiles = [label(cv2.resize(his, (W, H), interpolation=cv2.INTER_AREA), f"HIS  2053 f{f}")]
+    tiles = [label(cv2.resize(his, (W, H), interpolation=cv2.INTER_AREA), f"REF  2053 f{f}")]
     for tag, d in (("BEFORE", before), ("AFTER", after)):
         im = cv2.imread(str(d / f"2053-f{f:06d}-app.png"))
         if im is None:

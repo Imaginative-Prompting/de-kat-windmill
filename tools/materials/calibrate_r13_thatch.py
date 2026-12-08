@@ -2,7 +2,7 @@
 draws, written to app/src/render/reed-calibration.json (read by the shader; bare and net also by the bake). Three of them:
 the bare reed above, the netted band below, and the extra tint of the net on the west flat.
 
-    python3 tools/materials/calibrate_r13_thatch.py --probe <stills> --repo <27-windmill, with data/ and local/>
+    python3 tools/materials/calibrate_r13_thatch.py --probe <stills> --repo <the checkout with data/ and local/>
 
 BARE AND NET ARE HELD (HELD below), by the review's choice; the run solves WEST so that the west flat matches his
 stage frame of it with the net held. The level is that of the first fit (commit 1807265). Why not the stage fit

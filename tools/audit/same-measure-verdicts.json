@@ -13,17 +13,17 @@
     },
     "df-board-krommenie-and-notices": {
       "verdict": "improved",
-      "by": "audit pass D + --pack",
+      "by": "audit-d + --pack",
       "note": "Cleared: --pack confirms improved in all 3 cameras (df-2037-camshaft 59.4 -> 35.9 cm, df-2052-barrels 42.6 -> 22.9 cm, df-2052-fence-nw 64.1 -> 41.2 cm)."
     },
     "df-prop-ne-clogs-dustpan-brooms": {
       "verdict": "improved",
-      "by": "audit pass D + --pack",
+      "by": "audit-d + --pack",
       "note": "Cleared: --pack confirms df-2052-barrels improved 49.1 -> 40.5 cm (-8.6 cm)."
     },
     "df-prop-ne-barrels-9stack": {
       "verdict": "improved",
-      "by": "audit pass D + --pack",
+      "by": "audit-d + --pack",
       "note": "Cleared: --pack confirms df-2052-barrels obj:drive-barrel-6 improved 13.9 -> 10.6 cm (-3.3 cm)."
     },
     "window-ext-shed-south-attic": {
@@ -33,7 +33,7 @@
     },
     "prop-df-extinguisher-1": {
       "verdict": "regressed",
-      "by": "audit pass D + --pack",
+      "by": "audit-d + --pack",
       "note": "Confirmed 5-6 cm regression on df-2052-fence-ne (9.6 cm ok -> 15.2 cm FAIL, +5.6 cm; rigid move 8.9 cm); 2037 improved 19.7 -> 10.8 cm."
     },
     "st-window-weeg-flat0-and-flat3": {

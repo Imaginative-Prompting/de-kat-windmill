@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Share of the measured points round each drive part that have a surface of ours within 5 cm, before and after.
 
-    local/venv/bin/python lanes/drive-r13/tools/drive/within.py --before <glb> --after <glb> [--json <out>]
-    (run from 27-windmill)
+    local/venv/bin/python tools/drive/within.py --before <glb> --after <glb> [--json <out>]
+    (from the repo root)
 
 Points: recon's dense stereo points in true metres (local/recon/2052-door-drive/v4-true/points.ply), above floor 1.
 A part's region is the bounding box of each separate piece of its objects in the AFTER build (that is where the thing

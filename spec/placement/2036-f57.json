@@ -356,7 +356,7 @@
     {
       "id": "red-room",
       "reason": "lower floor-0 wall contacts of red-room are occluded behind the bed-s curb and handcart in 2036-f57 (measured in gf-2053-rr-corridor)",
-      "modelShows": "both model and HIS show the upper Red Room walls across the room, while its floor-0 base is occluded behind the foreground bed-s curb and handcart"
+      "modelShows": "both model and footage show the upper Red Room walls across the room, while its floor-0 base is occluded behind the foreground bed-s curb and handcart"
     },
     {
       "id": "obj:prop-gf-redroom-east-accents",

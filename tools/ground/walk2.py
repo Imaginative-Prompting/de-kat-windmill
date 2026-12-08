@@ -1,7 +1,7 @@
 """Walk 2 (IMG_2053) in the ground-floor work's tools: where recon's converter is, and the raw inputs every measurement reads.
 
-The one converter is recon's tools/recon/truemetres.py (the review, 7 Dec): IMPORTED, never copied. It is on `main` only until
-the wall shell lands in `model`, so it is taken from this checkout if it is there, else from the main checkout above lanes/.
+The one converter is recon's tools/recon/truemetres.py (the review, 7 Dec): IMPORTED, never copied. It is taken from this
+checkout if it is there, else from the main checkout (a worktree's git common dir).
 
 Measurements are made and stored RAW, in walk 2's own coordinates (the frame of local/track/2053/release-current: X east, Y north,
 Z up, metres of walk 2), and converted only at export (export_measured.py) with walk2_place / walk2_az / W2_K."""
@@ -10,7 +10,18 @@ import sys
 from pathlib import Path
 
 LANE = Path(__file__).resolve().parents[2]
-MAIN = LANE if (LANE / "data").exists() else LANE.parents[1]
+
+def _main_checkout(here):
+    """The main checkout, whose local/ every worktree shares: git's common dir's parent; a plain clone is its own."""
+    import subprocess
+    try:
+        common = subprocess.run(["git", "rev-parse", "--path-format=absolute", "--git-common-dir"], cwd=here,
+                                capture_output=True, text=True, check=True).stdout.strip()
+        return Path(common).parent
+    except (OSError, subprocess.CalledProcessError):
+        return here
+
+MAIN = LANE if (LANE / "data").exists() else _main_checkout(LANE)
 
 
 def _truemetres():

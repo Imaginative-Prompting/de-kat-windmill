@@ -1,7 +1,7 @@
 """Fits the three drive-floor barrels to their picks (tools/drive/picks/2052-barrels.json) and prints the raw-v4 values
 that blender/measured/drive-floor.json carries.
 
-    local/venv/bin/python lanes/drive-r13/tools/drive/measure_barrels.py        (from 27-windmill)
+    local/venv/bin/python tools/drive/measure_barrels.py        (from the repo root)
 
 Each barrel is one upright axis; each picked ring is a level circle round it with its own radius and height above the
 drive floor (v4 z 5.270).  Priors, where given, are the mill's keg (radius, height of that hoop), in model metres.

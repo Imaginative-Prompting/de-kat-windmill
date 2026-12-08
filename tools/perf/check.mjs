@@ -17,10 +17,8 @@
  *     decimal MB), writes `review/perf/report.md` (worst track first) + JSON, and exits 1
  *     on any breach.
  *
- * Run browser checks through gpu.py (`--kind parallel`):
- *   python3 ../pipelines/lyric-video/tools/gpu.py run \
- *     --kind parallel --who the bake --label "windmill wp29 perf check" -- \
- *     node tools/perf/check.mjs local/release/current
+ * Run (muted browsers, tools/browser.mjs):
+ *   node tools/perf/check.mjs local/release/current
  */
 
 import { createHash } from "node:crypto";

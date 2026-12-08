@@ -5,7 +5,7 @@
 // (sky-vs-white-paint-audit.jpg), both gates in --target's "gates":
 //  (A) "lit WHITE PAINT B/R 1.00 ±0.03 in our render at the views (2051-f195 handrail, 2042-f93, the white stile at
 //      2052-t25)": every one of those views;
-//  (B) "the visible sky B/R ÷ white-paint B/R = 1.14 ±0.04, measured as in his CLEANLY EXPOSED frames (2065,
+//  (B) "the visible sky B/R ÷ white-paint B/R = 1.14 ±0.04, measured as in the CLEANLY EXPOSED source frames (2065,
 //      2041-brake, 2051-cap, 2042-f93)": the median over those views (more than half of them judged).
 // A phone white-balances each shot, so no frame's absolute sky colour is a target; the sky against the paint in the same
 // frame is. For each view, the solved camera (by id, from local/bake/cameras_coverage.json, local/bake/cameras_r6.json and

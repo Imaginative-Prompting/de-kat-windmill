@@ -1,11 +1,10 @@
-// The WP-03 gate check, in real browsers through tools/browser.mjs (muted Chrome for Testing and WebKit) (never his Chrome, never sound):
+// The WP-03 gate check, in real browsers through tools/browser.mjs (muted Chrome for Testing and WebKit) (never an everyday Chrome, never sound):
 //   iPhone-size WebKit (390×844, touch) and desktop Chrome for Testing (1440×900, mouse).
 // For each: a clean still of every track, UI stills, touch/mouse/keyboard gestures (both schemes), the on-track
 // invariant, node angles read back from the scene against spec/drive.json, track clearance and line of sight, and
-// frame time. Serves app/dist itself (dies with the check). Run from app/, after `npm run build`, through gpu.py:
+// frame time. Serves app/dist itself (dies with the check). Run from app/, after `npm run build`:
 //   npm run build:check   (builds dist-check/, never the live dist/)
-//   python3 ../../pipelines/lyric-video/tools/gpu.py run --kind parallel --who the app --label "windmill app check" -- \
-//     node tools/check.mjs --out ../review/engine/<name> [--dist dist-check] [--browsers webkit,chromium] [--model standin|mill-grey.glb]
+//   node tools/check.mjs --out ../review/engine/<name> [--dist dist-check] [--browsers webkit,chromium] [--model standin|mill-grey.glb]
 import { createServer } from "node:http";
 import { mkdirSync, readFileSync, existsSync, statSync, writeFileSync } from "node:fs";
 import { extname, join, resolve, dirname } from "node:path";

@@ -1,6 +1,6 @@
 """Measures tools/thatch-light.mjs' stills against the photographs inside the same masks.
 
-    python3 tools/thatch-light.py <stills folder> --repo <27-windmill, with data/ and local/>
+    python3 tools/thatch-light.py <stills folder> --repo <the checkout with data/ and local/>
 
 Brightness is Rec.709 luma of the 8-bit sRGB values (0..255), its spread the standard deviation; colour the mean RGB.
 Masks are shrunk by a few pixels first (the cameras are solved to about 10 px at this size, and edges belong to neither).

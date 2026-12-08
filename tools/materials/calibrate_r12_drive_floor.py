@@ -23,10 +23,8 @@ profiles (`desktop_color`, `phone_color`, `preview_color`), and syncs `material.
 `catalog.json`, and `app/public/textures/library.json`.
 
 Memory budget: <= 512 MiB peak RSS (single 2K float32 image = 48 MiB).
-Run via Forge:
-  python3 ../pipelines/lyric-video/tools/gpu.py run --class cpu \
-    --who the material library --label "windmill r12 drive floor-1 neutral" \
-    -- /usr/bin/time -l python3 lanes/model/tools/materials/calibrate_r12_drive_floor.py
+Run:
+  python3 tools/materials/calibrate_r12_drive_floor.py
 """
 from __future__ import annotations
 

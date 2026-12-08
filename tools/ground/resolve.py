@@ -1,4 +1,4 @@
-"""Re-solve his UNRELIABLE doorway / descent cameras by PnP on points already triangulated from reliable cameras of one
+"""Re-solve the UNRELIABLE doorway / descent cameras by PnP on points already triangulated from reliable cameras of one
 certified segment (dense2 tracks that reach into the frame). Intrinsics and distortion are the clip's measured ones
 (not re-fitted). solvePnPRansac (2.5 px) then LM refinement on the inliers; a pose is kept only with >= 25 inliers spread
 over >= 3 of 4 image quadrants and median reprojection <= 1.5 px. Writes local/entry-r13/resolve-<seg>.json beside (never

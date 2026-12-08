@@ -8,7 +8,7 @@ each window, each festoon, each bulb/lantern/fixture), then solve globally in Py
 luminance & R/B error + p10/p50/p90 error subject to clip <= his + 0.5%.
 
 Usage:
-  # 1. Render basis inside Blender (via gpu.py):
+  # 1. Render basis inside Blender (GPU):
   Blender -b --python blender/bake/fit_area_lights.py -- --mode render-basis --area ground-floor-rest
   # 2. Solve optimal real-light intensities & colors in system Python:
   python3 blender/bake/fit_area_lights.py --mode solve --area ground-floor-rest
@@ -272,7 +272,7 @@ def run_solve(args: argparse.Namespace) -> None:
             his_rb[r, c] = float(m[0] / max(float(m[2]), 1e-3))
 
     # Stream emissive baseline one basis file at a time in float32 (never hold a full float64 stack in RAM;
-    # peak memory budget <= 256 MB RSS for width <= 640, single-threaded BLAS/OpenMP via gpu.py).
+    # peak memory budget <= 256 MB RSS for width <= 640, single-threaded BLAS/OpenMP).
     sky_raw = np.load(bdir / "world_sky.npy").astype(np.float32)
     emissive_est = sky_raw.copy()
     for e in meta["basis"]:

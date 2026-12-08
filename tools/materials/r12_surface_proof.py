@@ -1,4 +1,4 @@
-"""Director-run, local-only R12 proofs. Each invocation detaches one receipt-bearing Forge chain."""
+"""Local R12 surface proofs: each phase (build, stills, gate) runs as its own process and records its exit."""
 import hashlib
 import json
 import os
@@ -8,7 +8,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT/'review/r12-mat'
-FORGE = ROOT/'../../../pipelines/lyric-video/tools/gpu.py'
 ROUND = '9485e5519e68ac912ad74383d2127c586b540e5a4cc4b511c474964809f8e2fe'
 FLAT = 'ef6de825eff9af7ff66f8ae27f7da4e21c4b01a1a2235ce386e4aac6ded61d4f'
 ROLL_DIR = ROOT/'local/roll-9485e551'
@@ -249,8 +248,7 @@ def ticket(case, phase, out):
     else:
         args=['--class','cpu' if phase=='build' else 'stills']
         cmd=[sys.executable,SCRIPT,case,phase]
-    code=subprocess.call([sys.executable,FORGE,'run','--who','materials-2',*args,
-                          '--label',f'windmill {case} R12 {phase}','--',*cmd],cwd=ROOT)
+    code=subprocess.call([str(c) for c in cmd],cwd=ROOT)
     (out/(phase+'.exit')).write_text(f'{code}\n')
     if code:raise subprocess.CalledProcessError(code,cmd)
 

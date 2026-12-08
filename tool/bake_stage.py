@@ -1,4 +1,4 @@
-"""One-command room light-bake orchestrator with short gpu.py tickets and pre-GPU held-out light gate.
+"""One-command room light-bake orchestrator with short GPU tickets (optional queue: gpuQueue) and a pre-GPU held-out light gate.
 
 Wraps the generalized Cycles lightmap/probe baker and verifier in tool/bake/ (adapted from
 the bake's WP-22 pipeline) into an atomic, SHA-pinned, queue-safe capture stage:
@@ -47,19 +47,18 @@ def _resolve_gpu_queue(spec, spec_dir):
         if not val:
             return None
         return (spec_dir / val).resolve(strict=True)
-    default_q = (Path(__file__).resolve().parents[2] / "pipelines/lyric-video/tools/gpu.py")
-    return default_q.resolve() if default_q.exists() else None
+    return None
 
 
 def _wrap_gpu(gpu_queue, who, label, cmd):
-    """Wrap a Cycles GPU command in a single queued gpu.py ticket (never --kind parallel)."""
+    """Wrap a Cycles GPU command in one ticket of the project's queue (gpuQueue); without one it runs directly."""
     if not gpu_queue:
         return list(cmd)
     return ["python3", str(gpu_queue), "run", "--who", who, "--label", label, "--", *cmd]
 
 
 def _encode_deferred_ktx2(out_dir, skip_basisu=False):
-    """Encode deferred 2K/1K lightmap PNGs into UASTC+Zstd KTX2 on CPU outside the GPU queue."""
+    """Encode deferred 2K/1K lightmap PNGs into UASTC+Zstd KTX2 on the CPU, after the GPU steps."""
     sys.path.insert(0, str(BAKE_DIR))
     import ktx2_util
 
@@ -122,7 +121,7 @@ def run_bake_stage(cfg, root, work, area_id, input_path=None, steps=None, dry_ru
     who_id = who or spec.get("who") or "capture-tool"
     max_ticket_min = float(spec.get("maxTicketMinutes", 15))
     if max_ticket_min <= 0 or max_ticket_min > 15.0:
-        raise ValueError("maxTicketMinutes must be in (0, 15] per GPU queue policy")
+        raise ValueError("maxTicketMinutes must be in (0, 15] (short tickets keep a shared GPU fair)")
 
     fit_recipe = (spec_dir / acfg["fitRecipe"]).resolve(strict=True) if acfg.get("fitRecipe") else None
     phone_budget_kb = float(acfg.get("phoneBudgetKB", 1200.0))
