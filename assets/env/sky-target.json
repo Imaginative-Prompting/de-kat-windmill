@@ -41,7 +41,7 @@
       "GR": 0.9937
     }
   },
-  "measured_by": "the material library, 5 Dec 2026 (mean sRGB in full-resolution pixel boxes; paint crops inside lit, zero-bleed cores, std 2.8-9.7, no clipping; sheet lanes/model/review/materials/r12-mat-review/sky-vs-white-paint-audit.jpg). Ratios and medians recomputed from those means by the app.",
+  "measured_by": "the material library, 5 Dec 2026 (mean sRGB in full-resolution pixel boxes; paint crops inside lit, zero-bleed cores, std 2.8-9.7, no clipping; the review sheet is not published). Ratios and medians recomputed from those means by the app.",
   "per_frame": {
     "2042-f93": {
       "file": "i2042_w2_f0093.png (3840x2160, video)",
@@ -281,7 +281,7 @@
     }
   },
   "supporting": {
-    "what": "SUPPORTING data, not a gate (the review, 5 Dec 2026: \"ONE sky target only ... the material library's new 6-camera numbers ... are SUPPORTING data ... they're not a second gate. 1.102 sits inside 1.14 \u00b10.04, so nothing conflicts\"). the material library's second measurement, 5 Dec 2026, on the six solved cameras of the first sky check (per-channel MEDIANS of display sRGB in full-resolution pixel boxes; sheet lanes/model/review/materials/r12-mat-review/sky-target-6frames.jpg). Note the luma ratio moves with the paint face cropped (2051-f195: 1.317 inner face, 0.940 top face; the six-frame median 1.106 or 0.991), so the horizon's brightness comes from the HDR, not from it.",
+    "what": "SUPPORTING data, not a gate (the review, 5 Dec 2026: \"ONE sky target only ... the material library's new 6-camera numbers ... are SUPPORTING data ... they're not a second gate. 1.102 sits inside 1.14 \u00b10.04, so nothing conflicts\"). the material library's second measurement, 5 Dec 2026, on the six solved cameras of the first sky check (per-channel MEDIANS of display sRGB in full-resolution pixel boxes; the review sheet is not published). Note the luma ratio moves with the paint face cropped (2051-f195: 1.317 inner face, 0.940 top face; the six-frame median 1.106 or 0.991), so the horizon's brightness comes from the HDR, not from it.",
     "six_cameras": {
       "frames": [
         "2042-f93",

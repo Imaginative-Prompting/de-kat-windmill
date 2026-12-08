@@ -68,7 +68,7 @@ test("the materials writers' targets under the checkout: assets/materials or a t
   rmSync(root, { recursive: true });
 });
 
-test("a file-level link inside a real written folder is refused (2 Dec: lanes/model/assets/materials held 1,257), at any depth", async () => {
+test("a file-level link inside a real written folder is refused (2 Dec: a worktree's assets/materials held 1,257), at any depth", async () => {
   const { MATERIAL_TARGETS, linkProblems } = await import("./public-guard.ts");
   const root = mkdtempSync(join(tmpdir(), "public-guard-files-"));
   const lane = join(root, "lane"), main = join(root, "main");

@@ -1,0 +1,32 @@
+De Kat windmill
+Copyright (c) 2026 Imaginative Prompting
+
+This repository holds work under three licenses, and third-party work under its own.
+
+1. The code (the app, the tools, the Blender scripts and the tests) is under the MIT License: LICENSE.
+
+2. The models and media are under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+   LICENSE-CC-BY-4.0.txt, or https://creativecommons.org/licenses/by/4.0/. That covers the models, the baked light,
+   the textures (those made from Imaginative Prompting's footage of De Kat included), the material cards, the
+   measurements and the records of how they were made. To credit them: "De Kat windmill by Imaginative Prompting,
+   CC BY 4.0", with a link to this repository.
+
+   The textures, skies and recordings made by others keep their own licenses (CC0 1.0 for all of those that ship).
+   ATTRIBUTION.md lists every one.
+
+3. The city round the mill, app/public/city/city.json and app/public/city/city.bin, is a database derived from
+   OpenStreetMap, made available under the Open Database License 1.0:
+   https://opendatacommons.org/licenses/odbl/1-0/. Any rights in its individual contents are licensed under the
+   Database Contents License: https://opendatacommons.org/licenses/dbcl/1-0/.
+     (c) OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+   It also carries building heights from 3DBAG by tudelft3d and 3DGI (CC BY 4.0, simplified here) and ground
+   elevation from AHN via PDOK (CC0 1.0). tools/city/ rebuilds it from those sources.
+
+Third-party code in a build of the app:
+
+- three.js, its addons and the meshopt decoder: MIT License (node_modules/three/LICENSE).
+- three-mesh-bvh: MIT License (node_modules/three-mesh-bvh/LICENSE).
+- The Basis Universal transcoder (app/public/basis/, copied from three.js by the asset step):
+  Copyright Binomial LLC, Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0.
+
+The weather the app shows comes from Open-Meteo (https://open-meteo.com), under CC BY 4.0.

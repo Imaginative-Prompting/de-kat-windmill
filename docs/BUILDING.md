@@ -16,7 +16,7 @@ Some steps run from a clone. Others need the footage the mill was measured from,
 | Blender | 5.2 (`blender` on the PATH) | the model, its checks and the bake. Scripts under `blender/` run in Blender's own Python |
 | Basis Universal | `basisu` 2.x on the PATH | encoding and checking the KTX2 textures and lightmaps |
 | Playwright's browsers | `cd app && npm run browsers` | the browser checks, the visible set and the opening packets (Chrome for Testing and WebKit) |
-| The measuring tools' extras | `local/venv/bin/pip install -r requirements-recon.txt`, then `tools/track/setup-vendor.sh` | COLMAP, LightGlue and hloc. Read SuperPoint's licence first ([LICENSES-AUDIT.md](LICENSES-AUDIT.md)) |
+| The measuring tools' extras | `local/venv/bin/pip install -r requirements-recon.txt`, then `tools/track/setup-vendor.sh` | COLMAP, LightGlue and hloc. Read SuperPoint's license first ([LICENSES-AUDIT.md](LICENSES-AUDIT.md)) |
 
 ## The chain
 
@@ -63,7 +63,7 @@ blender -b --factory-startup -P blender/check_mesh.py -- blender/out/mill-grey.g
 
 ## 3. The textures (needs the footage for 39 of the 54 materials)
 
-The material cards are tracked, with every source and its licence: `assets/materials/<id>/material.json`, gathered
+The material cards are tracked, with every source and its license: `assets/materials/<id>/material.json`, gathered
 in `assets/materials/catalog.json`. The source library is not: its 2K PNG maps come to 1.7 GB.
 
 - **What the cards come from.** 35 materials come partly or wholly from the footage. 15 come from CC0 downloads alone

@@ -1,6 +1,6 @@
 {
   "pack": "2502b57a",
-  "note": "Stage and exterior placement baseline for Release 11 pack 2502b57a (lanes/model dfeb21f; ALL 15/15 stage & exterior cameras pick-sheet audited on the source frame, 0 INCONSISTENT & 0 STRAY; 2052-t29 re-solve 20.2 cm with 2 objects unverified).",
+  "note": "Stage and exterior placement baseline for Release 11 pack 2502b57a (ALL 15/15 stage & exterior cameras pick-sheet audited on the source frame, 0 INCONSISTENT & 0 STRAY; 2052-t29 re-solve 20.2 cm with 2 objects unverified).",
   "known": [
     {
       "camera": "2042-f93",

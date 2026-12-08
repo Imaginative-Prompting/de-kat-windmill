@@ -1,6 +1,6 @@
 {
   "pack": "dd97c9bc",
-  "note": "Stage and exterior placement baseline re-keyed on final Release-10 pack dd97c9bc (lanes/r10-int d97c83a; after north-yard s_lo decoupling, window-thatch-flat-0 & weeg-bracket-flat-7-1 reverts, door-flat-2 & features read_on carry, and ext-2068 shutter contact fix).",
+  "note": "Stage and exterior placement baseline re-keyed on final Release-10 pack dd97c9bc (after north-yard s_lo decoupling, window-thatch-flat-0 & weeg-bracket-flat-7-1 reverts, door-flat-2 & features read_on carry, and ext-2068 shutter contact fix).",
   "known": [
     {
       "camera": "2042-f93",

@@ -1,9 +1,9 @@
-// The asset step writes only into this checkout's own public/ (release 10; the review, 2 Dec). On 2 Dec a lane
-// worktree (lanes/model) whose public/textures* were symlinks into main's ran the asset step: its library.json and
+// The asset step writes only into this checkout's own public/ (release 10; the review, 2 Dec). On 2 Dec a second
+// worktree whose public/textures* were symlinks into the main checkout's ran the asset step: its library.json and
 // ship.json went through the links into main, and a build of main would have shipped without the baked light.
 // linkProblems lists every way a write could leave a checkout: the root itself a link, a written folder that is a link
 // or resolves outside the root, a written file that is a link, and ANY link anywhere inside a written folder (2 Dec, the
-// director: lanes/model/assets/materials held 1,257 file-level links into main inside real folders, and a writer
+// review: a worktree's assets/materials held 1,257 file-level links into main inside real folders, and a writer
 // opening one of them follows it into main). The asset step (writeTargetProblems, under app/public)
 // and the materials writers (MATERIAL_TARGETS, under the checkout: the review, 2 Dec) refuse to run while any is listed.
 //

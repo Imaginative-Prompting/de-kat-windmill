@@ -1,6 +1,6 @@
 {
   "pack": "dd97c9bc",
-  "note": "Ground-floor and drive-floor placement baseline measured on final Release-10 pack dd97c9bc (lanes/r10-int d97c83a). All 18/18 GF+DF cameras pass static controls (1.5-11.7 cm median, 0 re-solve, 0 spread, 0 unverified, 0 refused).",
+  "note": "Ground-floor and drive-floor placement baseline measured on final Release-10 pack dd97c9bc. All 18/18 GF+DF cameras pass static controls (1.5-11.7 cm median, 0 re-solve, 0 spread, 0 unverified, 0 refused).",
   "known": [
     {
       "camera": "2036-f57",
