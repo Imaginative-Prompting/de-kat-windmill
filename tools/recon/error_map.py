@@ -163,7 +163,7 @@ def main():
     cv2.imwrite(str(out / "map-ours.png"), legend(img, OURS_BANDS, shares, f"OUR model against the footage ({a.source} surfaces); shares of the judged surface"))
 
     # what is real and not in ours: confident points, 1 cm thinned, by distance to the surfaces of ours that the cameras
-    # would see (a face buried behind another one is not there for him)
+    # would see (a face buried behind another one is not in the footage)
     shown = S[seen_in_ours(cams, S, NS, model)].astype(np.float32)
     R = P[(conf >= 0.5) & inb(P)]
     _, first = np.unique(np.floor(R / 0.01).astype(np.int64), axis=0, return_index=True)
