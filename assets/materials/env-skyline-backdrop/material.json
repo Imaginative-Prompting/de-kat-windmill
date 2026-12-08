@@ -84,6 +84,7 @@
   "variants": [
     {
       "id": "default",
+      "cleared": "people and pictures by others are removed from this map before it is published: assets/materials/cleared.json, tools/materials/clear_regions.py",
       "label": "Stitched 360\u00b0 Zaanse Schans footage horizon backdrop",
       "blender_name": "mat_env_skyline_backdrop",
       "achieved_median_srgb_hex": "#7d8792",

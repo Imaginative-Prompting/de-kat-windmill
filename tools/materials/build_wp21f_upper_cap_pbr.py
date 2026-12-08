@@ -2,9 +2,11 @@
 """De Kat (Zaanse Schans) — WP-21f Upper Floors & Cap Interior PBR Material Builder.
 
 Builds 5 catalog materials (8 variants total) for the unfilmed upper floors (floors 2-4, shaft-up)
-and cap interior (cap-orbit, between-cogs) directly from openly licensed Wikimedia Commons photographs
-of De Kat's interior (Rasbak CC BY-SA 3.0; APK CC BY-SA 4.0), with full per-map author & licence
-provenance recorded in every material.json.
+and cap interior (cap-orbit, between-cogs). Each map is a footage-based reed or timber map (a "carrier")
+re-colored to match an openly licensed Wikimedia Commons photograph of De Kat's interior (Rasbak
+CC BY-SA 3.0; APK CC BY-SA 4.0): the carrier is graded to the mean and spread of each color channel of a
+flash-neutralized patch of the photograph (_color_transfer_from_patch). No pixels of the photographs are
+used. Every material.json credits the photographs it was matched to.
 
 Every map is flash-neutralized, artifact-free (no baked-in 3D cogs/braces/floor edges), 100% seamless,
 and harmonized with our accepted WP-21c drive-floor materials (drive-oak-gears, drive-floor-boards,
@@ -256,7 +258,7 @@ def build_cap_interior_thatch() -> None:
             "license": WIKI_BY_SLUG[src_slug]["license"],
             "estimation_status": "photo-derived",
         },
-        "provenance_note": "Directly sampled and flash-neutralized from Rasbak's openly licensed Wikimedia Commons interior photograph of De Kat's upper octagon reed wall and rietlatten.",
+        "provenance_note": "Colors matched to Rasbak's Wikimedia Commons photograph of De Kat's upper octagon reed wall: the footage-based reed map is graded to the mean and spread of a flash-neutralized patch of it. No pixels of the photograph are used.",
         "sources": [
             _wiki_source(src_slug, "primary interior reed thatch & rietlatten photo (De Kat upper octagon)"),
             _wiki_source("molen_de_kat_achtkantstijl_ondertafelement_veldkruis_jpg.jpg", "context reference (De Kat upper octagon walls & floor)"),
@@ -336,7 +338,7 @@ def build_cap_brake_wheel() -> None:
             "license": WIKI_BY_SLUG[src_bw]["license"],
             "estimation_status": "photo-derived",
         },
-        "provenance_note": "Palette, friction wear, and roughness derived from flash-neutralized Rasbak Wikimedia Commons photos of De Kat's bovenwiel and bovenbonkelaar, carried on seamless oak timber grain.",
+        "provenance_note": "Colors matched to Rasbak's Wikimedia Commons photographs of De Kat's bovenwiel and bovenbonkelaar: footage-based oak grain graded to the mean and spread of flash-neutralized patches of them. No pixels of the photographs are used.",
         "sources": [
             _wiki_source(src_bw, "primary photo of De Kat brake wheel tallow-polished rim"),
             _wiki_source(src_bw1, "primary photo of De Kat upper wallower oak wheel"),
@@ -413,7 +415,7 @@ def build_cap_brake_blocks() -> None:
             "license": WIKI_BY_SLUG[src_vg]["license"],
             "estimation_status": "photo-derived",
         },
-        "provenance_note": "Palette and friction-charred patina derived from flash-neutralized Rasbak Wikimedia Commons photos of De Kat's vangstukken and vangbalk.",
+        "provenance_note": "Colors matched to Rasbak's Wikimedia Commons photographs of De Kat's vangstukken and vangbalk: footage-based oak grain graded to the mean and spread of flash-neutralized patches of them. No pixels of the photographs are used.",
         "sources": [
             _wiki_source(src_vg, "primary photo of De Kat curved willow/elm brake blocks (vangstukken)"),
             _wiki_source(src_vl, "primary photo of De Kat hand-adzed oak brake lever (vangbalk)"),
@@ -472,7 +474,8 @@ def build_cap_structural_timber() -> None:
     ao_curb = np.clip(0.94 - 0.26 * (1.0 - h_curb), 0.56, 1.0).astype(np.float32)
     res_curb = save_pbr_maps("cap-structural-timber", "curb-greased_", bc_curb, r_curb, ao_curb, h_curb, normal_strength=2.0)
 
-    # Variant C: Upper-floor dusty weathered pine planks — perspective-rectified straight from Rasbak's loft photo + blended onto seamless drive-floor plank geometry!
+    # Variant C: upper-floor dusty pine planks. The floor of Rasbak's loft photo, perspective-rectified, gives its color
+    # statistics to the seamless drive-floor plank carrier (no pixels of the photo are used).
     flr_quad = np.array([[Wo * 0.24, Ho * 0.80], [Wo * 0.78, Ho * 0.80], [Wo * 0.92, Ho * 0.99], [Wo * 0.08, Ho * 0.99]], dtype=np.float32)
     dst_q = np.array([[0, 0], [1023, 0], [1023, 1023], [0, 1023]], dtype=np.float32)
     M_flr = cv2.getPerspectiveTransform(flr_quad, dst_q)
@@ -499,7 +502,7 @@ def build_cap_structural_timber() -> None:
             "licenses": ["CC BY-SA 3.0", "CC BY-SA 4.0"],
             "estimation_status": "photo-derived",
         },
-        "provenance_note": "Palette and grain derived from flash-neutralized Rasbak (CC BY-SA 3.0) and APK (CC BY-SA 4.0) Wikimedia Commons interior photographs of De Kat.",
+        "provenance_note": "Colors matched to Rasbak's (CC BY-SA 3.0) and APK's (CC BY-SA 4.0) Wikimedia Commons interior photographs of De Kat: footage-based oak and plank grain graded to the mean and spread of flash-neutralized patches of them. No pixels of the photographs are used.",
         "sources": [
             _wiki_source(src_oct, "primary photo of De Kat upper octagon posts, cross-braces & dusty pine loft boards"),
             _wiki_source(src_curb, "primary photo of De Kat cap truss oak & tallow-greased boventafelement curb ring"),

@@ -25,7 +25,7 @@
       "note": "Calibrated from 2011 Wikimedia Commons RCE interior photos of Molen De Kat (bovenwiel, bovenbonkelaar, vangbalk, boventafelement, pentegel bovenas); the 30 Nov 2026 capture did not ascend above the stage."
     }
   },
-  "provenance_note": "Directly sampled and flash-neutralized from Rasbak's openly licensed Wikimedia Commons interior photograph of De Kat's upper octagon reed wall and rietlatten.",
+  "provenance_note": "Colors matched to Rasbak's Wikimedia Commons photograph of De Kat's upper octagon reed wall: the footage-based reed map is graded to the mean and spread of a flash-neutralized patch of it. No pixels of the photograph are used.",
   "sources": [
     {
       "role": "primary interior reed thatch & rietlatten photo (De Kat upper octagon)",

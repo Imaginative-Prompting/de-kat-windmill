@@ -83,6 +83,22 @@ python3 tools/materials/build_preview_tier.py   # textures-preview/: 128 px prev
 The 1K tier in `app/public/textures/` is written by the pass that builds each material. The 2K tier is built the same
 way, but a build carries it only with `WINDMILL_SHIP_2K=1`.
 
+Then clear what the published maps may not carry, and rebuild the surface relief, whose cells come from the normal maps:
+
+```sh
+python3 tools/materials/clear_regions.py --library assets/materials --public app/public --sheet review/cleared.png
+python3 tools/materials/build_surface_relief.py
+```
+
+- **What is cleared.** The footage caught people and other people's pictures: passers-by in the skyline, and a
+  screen showing a person, photographs, a painting, a tile picture, a logo sign and prints on the mill's walls.
+  `assets/materials/cleared.json` lists each region and how it is cleared. A region becomes a plain surface in the
+  color of the wall or backing around it, or, for a distant passer-by, is filled from its surroundings. No pixel of a
+  region is kept.
+- **Each map's own encoder.** The tool re-encodes every tier of the maps it changes with the settings that map's
+  builder used. `--reproduce` proves this on an uncleared library: it encodes the tiers and compares them with
+  `app/public`.
+
 ## 4. The baked light (runs from a clone with the media, except the source model)
 
 ```sh

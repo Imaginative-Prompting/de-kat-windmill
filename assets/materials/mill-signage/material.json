@@ -500,6 +500,7 @@
     },
     {
       "id": "gf-south-cabinets",
+      "cleared": "people and pictures by others are removed from this map before it is published: assets/materials/cleared.json, tools/materials/clear_regions.py",
       "label": "Ground-floor south display atlas: red apothecary header/shelves, Delft tiles, 3-bay lit cabinet, flip-rack page, blue board & east teal board",
       "blender_name": "mat_sign_gf_south_cabinets",
       "physical_size_m": [
@@ -554,6 +555,7 @@
     },
     {
       "id": "gf-east-ne-boards",
+      "cleared": "people and pictures by others are removed from this map before it is published: assets/materials/cleared.json, tools/materials/clear_regions.py",
       "label": "Ground-floor NE/East/Red-Room boards & signs atlas: De Kat cat plaque, Souvenirs/Exit signs, <- EXIT arrow, TV screen, NE maps, Red Room poster & quarry photo",
       "blender_name": "mat_sign_gf_east_ne_boards",
       "physical_size_m": [
@@ -608,6 +610,7 @@
     },
     {
       "id": "signs-atlas",
+      "cleared": "people and pictures by others are removed from this map before it is published: assets/materials/cleared.json, tools/materials/clear_regions.py",
       "label": "Unified opaque mill signage atlas (8 signs)",
       "blender_name": "mat_sign_r10_atlas",
       "alpha_mode": "OPAQUE",
@@ -659,6 +662,7 @@
     },
     {
       "id": "gf-displays-atlas",
+      "cleared": "people and pictures by others are removed from this map before it is published: assets/materials/cleared.json, tools/materials/clear_regions.py",
       "label": "Ground-floor south cabinets + NE boards combined atlas",
       "blender_name": "mat_sign_gf_displays_atlas",
       "alpha_mode": "OPAQUE",

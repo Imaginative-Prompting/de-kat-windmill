@@ -1,0 +1,90 @@
+{
+ "about": "What tools/materials/clear_regions.py clears from footage-derived maps before they are published: people, and pictures by others that the footage caught on the mill's walls (photographs, a painting, a tile picture, a logo sign, a picture on a screen, prints). Coordinates are pixels of the 2048 x 2048 source PNG, x right and y down, [x0, y0, x1, y1] with x1 and y1 excluded. A plane region becomes a plain surface in the color of its samples (the wall, board or backing around it, never the region itself); an inpaint region is filled from its surroundings. Samples never overlap a region, so a second run changes nothing.",
+ "maps": [
+  {
+   "material": "mill-signage",
+   "variant": "gf-displays-atlas",
+   "recipe": "r10-atlas",
+   "regions": [
+    {"what": "a person: a still of the exhibit's video on a screen", "slot": "ne_tv_screen", "fill": "plane",
+     "rects": [[1028, 1360, 2036, 1555], [1188, 1555, 2036, 1707]],
+     "samples": [[1040, 1352, 2020, 1358], [1200, 1709, 2020, 1716]], "note": "the screen's dark bezel: the screen reads as switched off"},
+    {"what": "the mill's cat logo, its name in script and two paint jars on a sign", "slot": "ne_kat_plaque", "fill": "plane",
+     "rects": [[24, 1050, 988, 1334]],
+     "samples": [[24, 1046, 988, 1050], [24, 1334, 988, 1338], [20, 1050, 24, 1334], [988, 1050, 992, 1334]], "note": "the whole sign, from a ring of its own ground inside the frame"},
+    {"what": "a drawing of a ship on a tile panel", "slot": "delft_tiles", "fill": "plane",
+     "rects": [[108, 698, 1001, 1014]],
+     "samples": [[38, 700, 105, 1012], [1003, 880, 1020, 1012]]},
+    {"what": "a photograph of a mill on an exhibit page", "slot": "flip_photo_page", "fill": "plane",
+     "rects": [[1108, 627, 1431, 763]],
+     "samples": [[1063, 590, 1103, 1000], [1314, 770, 1500, 870]]},
+    {"what": "a drawing of a ship on a card on a board", "slot": "east_teal_board", "fill": "plane",
+     "polys": [[[1602, 836], [1882, 836], [1866, 933], [1587, 933]]],
+     "samples": [[1552, 842, 1584, 910], [1885, 850, 1980, 925]]},
+    {"what": "a second drawing of a ship on a card on the board", "slot": "east_teal_board", "fill": "plane",
+     "polys": [[[1719, 932], [1943, 932], [1925, 1012], [1705, 1012]]],
+     "samples": [[1640, 940, 1700, 950], [1945, 962, 2038, 1012]]},
+    {"what": "the edge of a third card on the board", "slot": "east_teal_board", "fill": "plane",
+     "polys": [[[2000, 864], [2040, 864], [2040, 957], [1985, 957]]],
+     "samples": [[1885, 850, 1980, 925], [1945, 962, 2038, 1012]]},
+    {"what": "a painting of a landscape", "slot": "rr_ene_quarry", "fill": "plane",
+     "rects": [[1192, 1718, 1981, 2024]],
+     "samples": [[1986, 1725, 2036, 2020], [1200, 2027, 1975, 2038]]},
+    {"what": "a print standing in the display case", "slot": "3bay_lit_interior", "fill": "plane",
+     "rects": [[1546, 148, 1681, 261]],
+     "samples": [[1555, 128, 1675, 145], [1684, 150, 1700, 200]]},
+    {"what": "a blue panel with an unclear picture in the display case", "slot": "3bay_lit_interior", "fill": "plane",
+     "rects": [[1811, 33, 1908, 256]],
+     "samples": [[1785, 60, 1808, 240]]},
+    {"what": "a QR code and its caption on a card in the display case", "slot": "3bay_lit_interior", "fill": "plane",
+     "rects": [[1400, 155, 1442, 258]],
+     "samples": [[1394, 140, 1442, 152], [1394, 155, 1399, 258]]},
+    {"what": "a photograph on a sign in the display case", "slot": "3bay_lit_interior", "fill": "plane",
+     "rects": [[1548, 28, 1658, 90]],
+     "samples": [[1660, 35, 1700, 88]], "note": "the sign's white card beside it"},
+    {"what": "a map, faint and blurred, in a frame", "slot": "ne_map_blueprint", "fill": "plane",
+     "rects": [[40, 1592, 680, 2012]],
+     "samples": [[40, 1587, 680, 1592], [40, 2012, 680, 2017], [35, 1592, 40, 2012], [680, 1592, 685, 2012]], "note": "a ring of the print's own paper inside the frame"}
+   ]
+  },
+  {
+   "material": "mill-signage",
+   "variant": "gf-south-cabinets",
+   "recipe": "library-only",
+   "from_atlas": {"variant": "gf-displays-atlas", "box": [8, 8, 2040, 1016]},
+   "note": "The top half of gf-displays-atlas (tools/materials/build_r10_atlases.py pastes it there). Its tiers are not shipped; its relief cell is, so its maps are cleared like the atlas's."
+  },
+  {
+   "material": "mill-signage",
+   "variant": "gf-east-ne-boards",
+   "recipe": "library-only",
+   "from_atlas": {"variant": "gf-displays-atlas", "box": [8, 1032, 2040, 2040]},
+   "note": "The bottom half of gf-displays-atlas, as above."
+  },
+  {
+   "material": "mill-signage",
+   "variant": "signs-atlas",
+   "recipe": "r10-atlas",
+   "regions": [
+    {"what": "a framed photograph of a harbor, its caption panel and two small frames above it", "fill": "plane",
+     "rects": [[708, 724, 1335, 1282]],
+     "samples": [[708, 720, 1335, 724], [708, 1282, 1300, 1286], [704, 724, 708, 1282], [1335, 724, 1339, 1282]], "note": "the whole print inside its frame, from a ring of its cream mount"}
+   ]
+  },
+  {
+   "material": "env-skyline-backdrop",
+   "variant": "default",
+   "recipe": "r13-skyline",
+   "regions": [
+    {"what": "a passer-by on the village path", "fill": "inpaint", "rects": [[1856, 794, 1872, 832]]},
+    {"what": "a passer-by by the gate", "fill": "inpaint", "rects": [[1903, 779, 1919, 808]]},
+    {"what": "a figure in light clothes on the path", "fill": "inpaint", "rects": [[1877, 792, 1894, 811]]},
+    {"what": "a passer-by by the red barn", "fill": "inpaint", "rects": [[1652, 766, 1666, 786]]},
+    {"what": "figures by the house beside the red barn", "fill": "inpaint", "rects": [[1598, 771, 1612, 786], [1620, 770, 1630, 781]]},
+    {"what": "a figure by the long house", "fill": "inpaint", "rects": [[1766, 767, 1776, 786]]},
+    {"what": "a passer-by (or a shrub) by the house beside the other mill", "fill": "inpaint", "rects": [[318, 1150, 346, 1184]]},
+    {"what": "a passer-by by the house beside the other mill", "fill": "inpaint", "rects": [[370, 1147, 392, 1176]]}
+   ]
+  }
+ ]
+}

@@ -71,7 +71,7 @@ def main() -> None:
 
     cat = {
         "project": "De Kat (Zaanse Schans) — WP-08 + WP-21/21b/21c/21d/21e/21f PBR Material Library",
-        "license_summary": "WP-08: CC0 1.0 Universal graded to the 30 Nov footage. WP-21..21e: Rectified from the 4K interior/exterior footage + CC0 fine-grain micro-detail. WP-21f (upper floors & cap): Wikimedia Commons De Kat interior photos (Rasbak CC BY-SA 3.0; APK CC BY-SA 4.0) with per-map provenance + estimated windshaft iron.",
+        "license_summary": "WP-08: CC0 1.0 Universal graded to the 30 Nov footage. WP-21..21e: Rectified from the 4K interior/exterior footage + CC0 fine-grain micro-detail. WP-21f (upper floors & cap): footage-based maps re-colored to match Wikimedia Commons De Kat interior photos (Rasbak CC BY-SA 3.0; APK CC BY-SA 4.0; color statistics only, no pixels) + estimated windshaft iron.",
         "blender_library": "blender/materials/windmill_materials.blend",
         "dust_overlay_groups": ["NG_ChalkDustOverlay", "NG_OchreDustOverlay"],
         "materials": entries,
