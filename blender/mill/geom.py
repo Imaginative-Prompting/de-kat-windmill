@@ -809,8 +809,8 @@ def materials(mode='grey', tex_res='1k'):
         import sys
         from pathlib import Path
         here = Path(__file__).resolve()
-        # Locate blender/materials/build_materials.py (this checkout, else the main checkout two levels up)
-        candidates = [here.parents[2], here.parents[4] if len(here.parents) > 4 else here.parents[2]]
+        # blender/materials/build_materials.py and the source library (assets/materials/*/*.png, not in git: docs/BUILDING.md)
+        candidates = [here.parents[2]]
         lib = {}
         for root in candidates:
             mat_mod = root / 'blender' / 'materials' / 'build_materials.py'
@@ -824,7 +824,7 @@ def materials(mode='grey', tex_res='1k'):
                 lib = bm_lib.build_all_materials(resolution=tex_res)
                 break
         if not lib:
-            raise RuntimeError('PBR mode requested, but blender/materials/build_materials.py + assets/materials/ not found')
+            raise RuntimeError('PBR mode needs the source material library (assets/materials/*/*.png): docs/BUILDING.md')
         for slot, bname in PBR_MAP.items():
             if bname in lib:
                 mats[slot] = lib[bname]

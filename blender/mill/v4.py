@@ -29,13 +29,12 @@ import numpy as np
 
 
 def _truemetres():
-    """recon's module (tools/recon/truemetres.py), from this checkout, else from the main checkout two levels up.  Its tools also use
+    """recon's module (tools/recon/truemetres.py) from this checkout.  Its tools also use
     cv2, which Blender's Python lacks; the converter itself is numpy alone, so cv2 is stood in for while it loads."""
     here = Path(__file__).resolve()
-    roots = [here.parents[2], here.parents[4]]
-    path = next((r / 'tools/recon/truemetres.py' for r in roots if (r / 'tools/recon/truemetres.py').is_file()), None)
-    if path is None:
-        raise SystemExit(f'mill/v4.py: tools/recon/truemetres.py not found under {" or ".join(map(str, roots))}')
+    path = here.parents[2] / 'tools/recon/truemetres.py'
+    if not path.is_file():
+        raise SystemExit(f'mill/v4.py: {path} not found')
     stand_in = importlib.util.find_spec('cv2') is None and 'cv2' not in sys.modules
     if stand_in:
         sys.modules['cv2'] = types.ModuleType('cv2')
