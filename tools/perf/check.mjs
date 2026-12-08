@@ -11,8 +11,7 @@
  *     when present in `<dist dir>/bake/`.
  *  3. Cold download bytes and per-track live WebGL draw calls, triangles, raw rAF intervals,
  *     optional WebGL2 GPU timer queries, JS heap, and actual framebuffer dimensions in quiet
- *     WebKit (390x844 @3x touch) — and optionally Chrome for Testing — via
- *     `../08-lexicommons/app/scripts/quiet-browser.mjs`.
+ *     WebKit (390x844 @3x touch) — and optionally Chrome for Testing — via `tools/browser.mjs`.
  *  4. Compares every gated metric against `tools/perf/budget.json` (inclusive ceilings,
  *     decimal MB), writes `review/perf/report.md` (worst track first) + JSON, and exits 1
  *     on any breach.
