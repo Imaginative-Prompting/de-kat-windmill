@@ -1,11 +1,11 @@
 #!/bin/zsh
-# The stage-door lane's gates, every step's exit recorded (sandbox off). Nothing here draws, so every queued step is a
-# `cpu` ticket of its own, one at a time, filed `--kind stills` (the review, 7 Dec: only the place in line changes).
-#   tools/interior/gates.sh <lane dir> <tag> [model|app]
+# The stage-door work's gates, every step's exit recorded. The steps run one after another (GPU, empty here, can hold a
+# job-queue prefix for each).
+#   tools/interior/gates.sh <checkout dir> <tag> [model|app]
 # model: build the GLB, dump, object gate, check_glb, check_mesh, then the clash gate alone on that GLB.
-# app:   only on a clash gate at zero for this very GLB: pack + build check (never queued while another run holds the
+# app:   only on a clash gate at zero for this very GLB: pack + build check (never started while another run holds the
 #        pack lock), then the app tests.
-# No third argument runs both. Writes <lane>/blender/out/gates-<tag>/: one .log per step, dump.npz, object-gate.md,
+# No third argument runs both. Writes <checkout>/blender/out/gates-<tag>/: one .log per step, dump.npz, object-gate.md,
 # check_mesh.json, clash/, SUMMARY (one line per step: name exit) and DONE.
 set -u
 LANE=${1:A}; TAG=$2; WHAT=${3:-all}
