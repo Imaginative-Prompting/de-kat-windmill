@@ -542,9 +542,7 @@ def do_stage() -> None:
     )
     r_meta = runners_pbr.stage_all_runners_pbr()
 
-    lanes_glb = ROOT / "lanes" / "model" / "blender" / "out" / "mill-grey.glb"
-    main_glb = ROOT / "blender" / "out" / "mill-grey.glb"
-    ref_glb = lanes_glb if lanes_glb.exists() else main_glb
+    ref_glb = ROOT / "blender" / "out" / "mill-grey.glb"
     final_sha = hashlib.sha256(ref_glb.read_bytes()).hexdigest() if ref_glb.exists() else d_meta["source_glb_sha256"]
     summary = {
         "staged_for_glb": str(ref_glb.relative_to(ROOT)),

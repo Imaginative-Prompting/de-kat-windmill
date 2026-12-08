@@ -447,11 +447,9 @@ def discover_prev_files(
         if n > 1:
             prev_rel = f"r{n - 1}"
             if prev_json is None:
-                for base in (ROOT, ROOT.parent.parent):
-                    cand = base / f"review/audit/coverage-{prev_rel}.json"
-                    if cand.exists():
-                        prev_json = cand
-                        break
+                cand = ROOT / f"review/audit/coverage-{prev_rel}.json"
+                if cand.exists():
+                    prev_json = cand
             if same_meas is None:
                 cand_sm = ROOT / f"review/placement/{prev_rel}-same-measure/report.json"
                 if cand_sm.exists():
@@ -460,10 +458,7 @@ def discover_prev_files(
     if prev_json is not None and prev_glb is None:
         pj = json.loads(prev_json.read_text())
         want_sha = pj.get("glb_sha256")
-        search_roots = [prev_json.parents[2], ROOT.parent.parent, ROOT]
-        if prev_rel:
-            search_roots.append(ROOT.parent / f"{prev_rel}-int")
-            search_roots.append(ROOT.parent.parent / "lanes" / f"{prev_rel}-int")
+        search_roots = [prev_json.parents[2], ROOT]
         for base in search_roots:
             cand = base / "app/public/models/mill-grey.glb"
             if cand.exists():

@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-LANES_GLB = ROOT / "lanes" / "model" / "blender" / "out" / "mill-grey.glb"
+MODEL_GLB = ROOT / "blender" / "out" / "mill-grey.glb"
 STAGED_MAT = ROOT / "local" / "projection" / "release2" / "staged" / "assets" / "materials"
 ASSETS_MAT = ROOT / "assets" / "materials"
 TMP_DIR = ROOT / "local" / "projection" / "release2" / "_proof_tmp"
@@ -41,10 +41,10 @@ def compose_sheet() -> None:
     from PIL import Image, ImageDraw
 
     REVIEW_DIR.mkdir(parents=True, exist_ok=True)
-    sha = hashlib.sha256(LANES_GLB.read_bytes()).hexdigest()[:12]
+    sha = hashlib.sha256(MODEL_GLB.read_bytes()).hexdigest()[:12]
     try:
         rev = subprocess.check_output(
-            ["git", "-C", str(ROOT / "lanes" / "model"), "rev-parse", "--short", "HEAD"], text=True
+            ["git", "-C", str(ROOT), "rev-parse", "--short", "HEAD"], text=True
         ).strip()
     except Exception:
         rev = "model"
@@ -108,7 +108,7 @@ def run_renders() -> None:
     preset_doc = next(p for p in json.loads((ROOT / "assets/env/lighting.json").read_text())["presets"] if p["id"] == "overcast_30nov")
 
     bpy.ops.wm.read_factory_settings(use_empty=True)
-    bpy.ops.import_scene.gltf(filepath=str(LANES_GLB.resolve()))
+    bpy.ops.import_scene.gltf(filepath=str(MODEL_GLB.resolve()))
     bpy.context.view_layer.update()
 
     # Load all library manifests, overriding drive-projected & kapperij-projected with our STAGED Release 2 manifests!

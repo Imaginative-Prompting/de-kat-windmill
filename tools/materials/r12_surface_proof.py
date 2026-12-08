@@ -1,4 +1,7 @@
-"""Local R12 surface proofs: each phase (build, stills, gate) runs as its own process and records its exit."""
+"""Local R12 surface proofs: each phase (build, stills, gate) runs as its own process and records its exit.
+
+A record of release 12: it rebuilds its builds from commits of the private working history (d59cb3f, 4b24a1b, 084c6b1,
+e49514c), which this repository does not carry, and from local/ folders of that work. It does not run here."""
 import hashlib
 import json
 import os
@@ -15,7 +18,7 @@ WET_DIR = ROOT/'local/wet-stage-v3'
 WET_V4 = ROOT/'local/wet-stage-v4'
 CASES = {'roll':'rolled-9485e551', 'wet':'wet-v3-checks', 'wet-gate':'perf-wet-v3-checks',
          'wet-v4':'wet-v4-checks', 'wet-v4-gate':'perf-wet-v4-checks'}
-MODEL_PUBLIC = ROOT.parent/'model/app/public'
+MODEL_PUBLIC = ROOT/'app/public'
 APP = ROOT/'app'
 SCRIPT = Path(__file__).resolve()
 

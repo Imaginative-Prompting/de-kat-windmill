@@ -1,5 +1,7 @@
 // node tools/perf/opening-analysis/startup-levers.mjs NEW_OUTPUT
 // Two independent factors on the same twelve model-keyed packets and Cloudflare profile.
+// A record of the release 12 load study: it needs that study's frozen inputs (review/load-r12/, not in this repository)
+// and compares against the build at `previous`, a commit of the private working history. It does not run here as is.
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";

@@ -6,7 +6,7 @@ from pathlib import Path
 import cv2
 
 ROOT = Path(__file__).resolve().parents[2]
-MAIN = ROOT if (ROOT / "data").exists() else ROOT.parents[1]
+MAIN = ROOT   # data/ (the footage) and local/ are this checkout's
 clip, out = sys.argv[1], Path(sys.argv[2])
 want = set()
 for spec in sys.argv[3:]:
