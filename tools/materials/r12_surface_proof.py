@@ -243,10 +243,8 @@ def proof(case, out):
 def ticket(case, phase, out):
     if phase=='gate':
         folder={'wet-gate':WET_DIR/'wet','wet-v4-gate':WET_V4/'wet','roll':ROLL_DIR/'rounded'}[case]
-        args=['--class','stills','--timing']
         cmd=['node','tools/perf/check.mjs',folder,'--browsers','webkit','--out',out/'perf']
     else:
-        args=['--class','cpu' if phase=='build' else 'stills']
         cmd=[sys.executable,SCRIPT,case,phase]
     code=subprocess.call([str(c) for c in cmd],cwd=ROOT)
     (out/(phase+'.exit')).write_text(f'{code}\n')
