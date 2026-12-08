@@ -2,12 +2,12 @@
  "schema": "windmill-media-v1",
  "name": "windmill-media-r13.3",
  "about": "The app's media: unpack into app/public (npm run media). Made by tools/media/pack.mjs; rebuilt from source by docs/BUILDING.md.",
- "packed_from_commit": "01cbd008d8e5cabec55715042966648741d95b94",
+ "packed_from_commit": "0f05108a1d96d9f6fbd3a15b7a929b7fefc8aa06",
  "archive": {
   "file": "windmill-media-r13.3.tar.gz",
   "url": null,
   "bytes": 239937948,
-  "sha256": "27b87d5b6c69c102881f9faa5246bfae315ab34258a7bcacc2a927f8e04470d7"
+  "sha256": "5e9ca641c44732afe6b0f73eabda324f053940a6b606328e71fd9bd6a4dfce04"
  },
  "bytes": 265460021,
  "groups": {
