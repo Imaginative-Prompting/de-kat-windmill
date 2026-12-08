@@ -5,7 +5,7 @@ import { createServer } from "node:http";
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { extname, join } from "node:path";
-import { quietBrowser } from "../../../tools/channel.mjs";
+import { quietBrowser } from "../../../tools/browser.mjs";
 
 const { chromium } = await quietBrowser();
 

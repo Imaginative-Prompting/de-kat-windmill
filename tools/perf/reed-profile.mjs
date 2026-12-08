@@ -2,7 +2,7 @@
 import {createServer} from "node:http";
 import {createReadStream, mkdirSync, statSync, writeFileSync} from "node:fs";
 import {dirname, extname, resolve, sep} from "node:path";
-import {quietBrowser} from "../channel.mjs";
+import {quietBrowser} from "../browser.mjs";
 
 const dist = resolve(process.argv[2]), out = resolve(process.argv[3]);
 const types = {".html":"text/html",".js":"text/javascript",".css":"text/css",".json":"application/json",

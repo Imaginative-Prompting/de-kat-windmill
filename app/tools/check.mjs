@@ -10,7 +10,7 @@ import { createServer } from "node:http";
 import { mkdirSync, readFileSync, existsSync, statSync, writeFileSync } from "node:fs";
 import { extname, join, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { quietBrowser } from "../../tools/channel.mjs";
+import { quietBrowser } from "../../tools/browser.mjs";
 import { openSide } from "../src/content/pairs.ts";
 
 const { chromium, webkit } = await quietBrowser();

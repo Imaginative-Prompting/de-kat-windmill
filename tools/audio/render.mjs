@@ -3,7 +3,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createServer } from "../../app/node_modules/vite/dist/node/index.js";
-import { quietBrowser } from "../channel.mjs";
+import { quietBrowser } from "../browser.mjs";
 
 const { chromium, webkit } = await quietBrowser();
 

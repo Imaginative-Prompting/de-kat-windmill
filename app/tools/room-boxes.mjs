@@ -14,7 +14,7 @@
 import { createServer } from "node:http";
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { extname, join, resolve } from "node:path";
-import { quietBrowser } from "../../tools/channel.mjs";
+import { quietBrowser } from "../../tools/browser.mjs";
 
 const [distArg, outArg, ...rest] = process.argv.slice(2);
 if (!distArg || !outArg) { console.error("usage: node tools/room-boxes.mjs <dist> <out dir> [--step 0.25] [--openings openings.json]"); process.exit(2); }

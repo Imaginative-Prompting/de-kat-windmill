@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { build, preview } from "vite";
-import { quietBrowser } from "../../../tools/channel.mjs";
+import { quietBrowser } from "../../../tools/browser.mjs";
 
 const { webkit } = await quietBrowser();
 

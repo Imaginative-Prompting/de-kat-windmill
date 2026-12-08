@@ -12,7 +12,7 @@
 import { createServer } from "node:http";
 import { existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { extname, join, resolve } from "node:path";
-import { quietBrowser } from "../../tools/channel.mjs";
+import { quietBrowser } from "../../tools/browser.mjs";
 
 const args = process.argv.slice(2);
 const [distArg, outArg] = args.filter((a, i) => !a.startsWith("--") && !args[i - 1]?.startsWith("--"));

@@ -7,7 +7,7 @@
 import { createServer } from "node:http";
 import { mkdirSync, readFileSync, existsSync, statSync, writeFileSync } from "node:fs";
 import { extname, join, resolve } from "node:path";
-import { quietBrowser } from "../../tools/channel.mjs";
+import { quietBrowser } from "../../tools/browser.mjs";
 
 const [distArg, outArg, ...rest] = process.argv.slice(2);
 if (!distArg || !outArg) { console.error("usage: node tools/look-around.mjs <dist> <out dir> [--track id] [--u 0..1] [--yaws a,b] [--pitches a,b]"); process.exit(2); }

@@ -178,7 +178,7 @@ function report(out){
 // Capture the native drawing buffer synchronously after setting a frozen opening pose.
 // The live renderer never reaches the handoff during this before/after comparison.
 async function pixels(out){
-  const {quietBrowser}=await import("../../channel.mjs");
+  const {quietBrowser}=await import("../../browser.mjs");
   const {openingServer}=await import("../../../app/tools/opening-server.mjs");
   const browser=await (await quietBrowser()).webkit.launch();
   const servers=await Promise.all(["all","both"].map(v=>openingServer(join(out,v))));

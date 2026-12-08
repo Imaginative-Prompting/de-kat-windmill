@@ -11,7 +11,7 @@ import { createServer } from "node:http";
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { extname, join, resolve } from "node:path";
 import { VIEWS } from "./his-views.mjs";
-import { quietBrowser } from "../../tools/channel.mjs";
+import { quietBrowser } from "../../tools/browser.mjs";
 
 const argv = process.argv.slice(2);
 const opt = (k, d) => { const i = argv.indexOf(`--${k}`); return i >= 0 ? argv[i + 1] : d; };

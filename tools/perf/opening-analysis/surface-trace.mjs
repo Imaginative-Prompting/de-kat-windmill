@@ -2,7 +2,7 @@
 // that pass. Use the same frozen eye/drive as opening-proof. No network clock runs here.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
-import { quietBrowser } from "../../channel.mjs";
+import { quietBrowser } from "../../browser.mjs";
 import { openingServer } from "../../../app/tools/opening-server.mjs";
 const [dist,out]=process.argv.slice(2).map(p=>resolve(p));
 mkdirSync(out,{recursive:true});

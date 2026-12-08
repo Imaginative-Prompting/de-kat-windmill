@@ -4,7 +4,7 @@ import { openingServer } from "./opening-server.mjs";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { quietBrowser } from "../../tools/channel.mjs";
+import { quietBrowser } from "../../tools/browser.mjs";
 import { gzipBody } from "../../tools/serve/encoding.mjs";
 
 const [distArg, track, packPath, out] = process.argv.slice(2);

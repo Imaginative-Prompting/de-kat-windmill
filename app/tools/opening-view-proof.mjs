@@ -2,7 +2,7 @@
 // A second canonical frame at each pose records the local repeat floor.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
-import { quietBrowser } from "../../tools/channel.mjs";
+import { quietBrowser } from "../../tools/browser.mjs";
 import { openingServer } from "./opening-server.mjs";
 const [distArg,viewerArg,packetArg,outArg]=process.argv.slice(2);
 if(!outArg)throw new Error("Expected CANONICAL_DIST VIEWER_DIST PACKET_DIR OUT");

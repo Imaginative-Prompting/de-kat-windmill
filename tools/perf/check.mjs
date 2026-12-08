@@ -49,7 +49,7 @@ import {
   Vector3,
 } from "../../app/node_modules/three/build/three.module.js";
 import { TourCamera, defaultFov, effectiveFov } from "../../app/src/tour/tour-camera.ts";
-import { quietBrowser } from "../channel.mjs";
+import { quietBrowser } from "../browser.mjs";
 import { openingWitnesses } from "./opening-witnesses.mjs";
 
 const { chromium, webkit } = await quietBrowser();

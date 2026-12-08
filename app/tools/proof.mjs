@@ -14,7 +14,7 @@ import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "no
 import { extname, join, resolve } from "node:path";
 import { createHash } from "node:crypto";
 import { materialAlbedos } from "./material-albedo.mjs";
-import { quietBrowser } from "../../tools/channel.mjs";
+import { quietBrowser } from "../../tools/browser.mjs";
 
 const { webkit, chromium } = await quietBrowser();
 const args = process.argv.slice(2);

@@ -36,10 +36,16 @@ const writeIndex = () => {
   writeFileSync(join(dst, "index.json"), JSON.stringify({ models }, null, 2) + "\n");
   return models;
 };
-if (!existsSync(src)) {
-  writeIndex();
-  console.log(`assets: no ${src} yet; the app uses its stand-in`);
-  process.exit(0);
+// Two ways in: a Blender build in ../blender/out (packed here), or the downloaded media (npm run media), whose packed model
+// is already in public/models. With neither, the app draws its stand-in.
+const fromBlender = existsSync(src);
+if (!fromBlender) {
+  if (!existsSync(join(dst, "mill-grey.glb"))) {
+    writeIndex();
+    console.log("assets: no blender/out and no downloaded media (npm run media); the app uses its stand-in");
+    process.exit(0);
+  }
+  console.log("assets: no blender/out; using the downloaded model in public/models");
 }
 // The shipped model goes through the packer's clash-safe packer (tools/pack/pack.mjs, WP-31): it picks the
 // smallest pack the clash gate passes on the exact output bytes (checked against the source with --reference) and exits
@@ -61,7 +67,7 @@ const codeHash = () => {
   }
   return h.digest("hex");
 };
-for (const f of readdirSync(src).filter((f) => f.endsWith(".glb"))) {
+for (const f of fromBlender ? readdirSync(src).filter((f) => f.endsWith(".glb")) : []) {
   const a = join(src, f), b = join(dst, f);
   if (f === SHIPPED) {
     const stampFile = join(dst, `${f}.pack.json`);

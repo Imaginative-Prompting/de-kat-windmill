@@ -4,7 +4,7 @@ import { execFileSync } from "node:child_process";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { quietBrowser } from "../../../tools/channel.mjs";
+import { quietBrowser } from "../../../tools/browser.mjs";
 import { surfaceMasks } from "../surface-masks.mjs";
 import { openingServer } from "../opening-server.mjs";
 const args=process.argv.slice(2), [controlPath,testPath,outArg,selection]=args.filter(arg=>!arg.startsWith("--"));

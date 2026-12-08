@@ -7,7 +7,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync } fr
 import { tmpdir } from "node:os";
 import { dirname, extname, join, resolve } from "node:path";
 import { execFileSync } from "node:child_process";
-import { quietBrowser } from "../../../tools/channel.mjs";
+import { quietBrowser } from "../../../tools/browser.mjs";
 
 const argv = process.argv.slice(2);
 const opt = (k, d) => { const i = argv.indexOf(`--${k}`); return i >= 0 ? argv[i + 1] : d; };

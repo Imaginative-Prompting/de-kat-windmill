@@ -4,7 +4,7 @@ import { createServer } from "node:http";
 import { cpus, release } from "node:os";
 import { fileURLToPath } from "node:url";
 import { build } from "vite";
-import { quietBrowser } from "../../../tools/channel.mjs";
+import { quietBrowser } from "../../../tools/browser.mjs";
 
 const { webkit } = await quietBrowser();
 

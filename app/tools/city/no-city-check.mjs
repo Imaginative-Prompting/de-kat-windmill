@@ -7,7 +7,7 @@
 import { createServer } from "node:http";
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { extname, join, resolve } from "node:path";
-import { quietBrowser } from "../../../tools/channel.mjs";
+import { quietBrowser } from "../../../tools/browser.mjs";
 
 const dist = resolve(process.argv[2]);
 const out = process.argv[3] ? resolve(process.argv[3]) : null;

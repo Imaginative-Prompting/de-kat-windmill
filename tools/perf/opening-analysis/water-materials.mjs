@@ -5,7 +5,7 @@ import {mkdirSync,readFileSync,writeFileSync} from "node:fs";
 import {execFileSync} from "node:child_process";
 import {join,resolve} from "node:path";
 import {openingServer} from "../../../app/tools/opening-server.mjs";
-import {quietBrowser} from "../../channel.mjs";
+import {quietBrowser} from "../../browser.mjs";
 const out=resolve(process.argv[2]),root=resolve("review/load-r12");
 mkdirSync(out);
 const fixed=join(root,"surface-corrections"),dist=join(fixed,"candidate"),proof=join(fixed,"colour/water");

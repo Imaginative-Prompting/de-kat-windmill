@@ -22,7 +22,7 @@
 import { createServer } from "node:http";
 import { mkdirSync, readFileSync, existsSync, statSync, writeFileSync } from "node:fs";
 import { extname, join, resolve } from "node:path";
-import { quietBrowser } from "../../tools/channel.mjs";
+import { quietBrowser } from "../../tools/browser.mjs";
 
 const [distArg, outArg, ...rest] = process.argv.slice(2);
 if (!distArg || !outArg) { console.error("usage: node tools/phone-shots.mjs <dist> <out dir> [--starts all|id,id] [--air u,u] [--overview] [--size WxH]"); process.exit(2); }

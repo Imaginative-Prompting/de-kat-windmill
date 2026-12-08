@@ -41,7 +41,7 @@
 import { createServer } from "node:http";
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { extname, join, resolve } from "node:path";
-import { quietBrowser } from "../../tools/channel.mjs";
+import { quietBrowser } from "../../tools/browser.mjs";
 
 const [distArg, outArg, ...rest] = process.argv.slice(2);
 if (!distArg || !outArg) { console.error("usage: node tools/walk-light.mjs <dist> <out.json> [--tracks a,b] [--steps 120] [--points 5] [--limit 0.10] [--frame 0.02] [--cell 0.5] [--min 40] [--dump dir]"); process.exit(2); }
