@@ -46,6 +46,22 @@ for (const p of JSON.parse(readFileSync(join(repo, "assets/env/lighting.json"), 
 // The textures the build ships, and the registered surfaces' indexes.
 const ship = read("textures/ship.json").files;
 for (const u of ship) want.add(u);
+// And every byte-identical copy of a shipped texture. The asset step lists identical maps once, under the first path (in
+// sort order) among the copies it finds, so a download without the other copies would keep names whose files it lacks.
+const TEXTURE_DIRS = ["textures", "textures-phone", "textures-preview"];
+const walk = (dir) => readdirSync(join(pub, dir), { withFileTypes: true })
+  .flatMap((d) => d.isDirectory() ? walk(`${dir}/${d.name}`) : d.isFile() ? [`${dir}/${d.name}`] : []);
+const byHash = new Map();
+for (const p of TEXTURE_DIRS.filter((d) => existsSync(join(pub, d))).flatMap(walk)) {
+  const h = sha256(join(pub, p));
+  byHash.set(h, [...(byHash.get(h) ?? []), p]);
+}
+let copies = 0;
+for (const u of ship) {
+  if (!TEXTURE_DIRS.some((d) => u.startsWith(`${d}/`))) continue;
+  for (const p of byHash.get(sha256(join(pub, u))) ?? []) if (!want.has(p)) { want.add(p); copies++; }
+}
+console.log(`pack: ${copies} byte-identical copies of shipped textures included`);
 for (const dir of readdirSync(join(pub, "textures"), { withFileTypes: true }).filter((d) => d.isDirectory())) {
   if (existsSync(join(pub, "textures", dir.name, "index.json"))) want.add(`textures/${dir.name}/index.json`);
 }

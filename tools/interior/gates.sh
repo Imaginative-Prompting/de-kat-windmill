@@ -10,7 +10,9 @@
 set -u
 LANE=${1:A}; TAG=$2; WHAT=${3:-all}
 MAIN=$LANE                             # the checkout (local/ holds the pack lock and the venv)
-GPU=()                                 # an optional queue prefix for each step; empty runs it directly
+GPU=()                                 # an optional job-queue command for each step; empty runs it directly
+# q [--est <min>] [--label <text>] -- <command…>: the command, through $GPU (given the estimate and label) when it is set
+q() { local qa=(); while [[ $1 != -- ]]; do qa+=("$1"); shift; done; shift; if (( ${#GPU} )); then "${GPU[@]}" "${qa[@]}" -- "$@"; else "$@"; fi }
 OUT=$LANE/blender/out/gates-$TAG; mkdir -p $OUT; rm -f $OUT/DONE
 cd $LANE
 step() { local name=$1; shift; "$@" > $OUT/$name.log 2>&1; local rc=$?; echo "$name $rc" >> $OUT/SUMMARY; return $rc }
@@ -38,17 +40,17 @@ EOF
 
 if [[ $WHAT != app ]]; then
   rm -f $OUT/SUMMARY $OUT/clash.sha
-  step build $GPU --est 4 --label "windmill entry build $TAG" -- \
+  step build q --est 4 --label "windmill entry build $TAG" -- \
     blender -b --factory-startup --python-exit-code 1 -P blender/build_mill.py -- --out blender/out/mill-grey.glb || finish 1
-  step dump $GPU --est 2 --label "windmill entry dump $TAG" -- \
+  step dump q --est 2 --label "windmill entry dump $TAG" -- \
     blender -b blender/out/mill-grey.blend -P tools/interior/dump_region.py -- $OUT/dump.npz -6 6 -6 6 4.5 9.6
-  step object_gate $GPU --est 1 --label "windmill entry object gate $TAG" -- \
+  step object_gate q --est 1 --label "windmill entry object gate $TAG" -- \
     $MAIN/local/venv/bin/python tools/interior/object_gate.py blender/measured/stage-door.json \
     blender/measured/stage-door-gate.json $OUT/dump.npz $OUT/object-gate.md
   step check_glb python3 blender/check_glb.py blender/out/mill-grey.glb
-  step check_mesh $GPU --est 5 --label "windmill entry check_mesh $TAG" -- \
+  step check_mesh q --est 5 --label "windmill entry check_mesh $TAG" -- \
     blender -b --factory-startup -P blender/check_mesh.py -- blender/out/mill-grey.glb --connectivity --joinery --json $OUT/check_mesh.json
-  step clash $GPU --est 7 --label "windmill entry clash $TAG" -- \
+  step clash q --est 7 --label "windmill entry clash $TAG" -- \
     zsh -c "cd app && node tools/clash/check.mjs ../blender/out/mill-grey.glb --out $OUT/clash --no-stills" && glb_sha > $OUT/clash.sha
 fi
 if [[ $WHAT != model ]]; then
@@ -59,8 +61,8 @@ if [[ $WHAT != model ]]; then
     echo "pack_not_run lock held by $holder" >> $OUT/SUMMARY; finish 75
   fi
   # the app's asset step packs the shipped GLB with tools/pack/pack.mjs (clash gate on the exact bytes)
-  step build_check $GPU --est 20 --label "windmill entry pack + build check $TAG" -- zsh -c "cd app && npm run build:check" || finish 1
-  step app_test $GPU --est 3 --label "windmill entry app tests $TAG" -- zsh -c "cd app && npm test" || finish 1
+  step build_check q --est 20 --label "windmill entry pack + build check $TAG" -- zsh -c "cd app && npm run build:check" || finish 1
+  step app_test q --est 3 --label "windmill entry app tests $TAG" -- zsh -c "cd app && npm test" || finish 1
   shasum -a 256 app/public/models/mill-grey.glb | sed 's/^/packed /' >> $OUT/SUMMARY
 fi
 finish 0
