@@ -1,0 +1,79 @@
+{
+  "floors": {
+    "ground-floor": {
+      "z_floor_m": 0.0,
+      "height_band_m": [0.40, 2.60],
+      "tracks": [
+        {
+          "clip": "IMG_2053",
+          "points": "../../../local/track/2053/release-current/points.ply",
+          "cameras": "../../../local/track/2053/release-current/cameras.json"
+        }
+      ],
+      "inventory": "../../../spec/inventory/ground-floor.json",
+      "fallback_inventories": [
+        "../../../spec/inventory/a/ground-floor.json",
+        "../../../spec/inventory/b/ground-floor.json"
+      ],
+      "local_frame": {
+        "label": "shed/octagon (u, v)",
+        "bearing_deg": 24.6,
+        "origin_xy": [0.0, 0.0]
+      },
+      "opening_points": {
+        "gf-window-redroom-south-4x3": [
+          {
+            "clip": "IMG_2053",
+            "frame": 941,
+            "image_size": [3840, 2160],
+            "non_floor": true,
+            "pixels": [[2370, 795], [2825, 790], [2820, 1165], [2365, 1140]],
+            "labels": ["top_left", "top_right", "bottom_right", "bottom_left"]
+          }
+        ]
+      }
+    },
+    "drive-floor": {
+      "z_floor_m": 3.70,
+      "height_band_m": [0.40, 2.60],
+      "tracks": [
+        {
+          "clip": "IMG_2052",
+          "points": "../../../local/track/2052/release-current/points.ply",
+          "cameras": "../../../local/track/2052/release-current/cameras.json"
+        }
+      ],
+      "inventory": "../../../spec/inventory/drive-floor.json",
+      "fallback_inventories": [
+        "../../../spec/inventory/a/drive-floor.json",
+        "../../../spec/inventory/b/drive-floor.json"
+      ],
+      "local_frame": {
+        "label": "shed/octagon (u, v)",
+        "bearing_deg": 24.6,
+        "origin_xy": [0.0, 0.0]
+      }
+    },
+    "stage": {
+      "z_floor_m": 7.10,
+      "height_band_m": [0.30, 2.40],
+      "tracks": [
+        {
+          "clip": "IMG_2052",
+          "points": "../../../local/track/2052/release-current/points.ply",
+          "cameras": "../../../local/track/2052/release-current/cameras.json"
+        }
+      ],
+      "inventory": "../../../spec/inventory/stage.json",
+      "fallback_inventories": [
+        "../../../spec/inventory/a/stage.json",
+        "../../../spec/inventory/b/stage.json"
+      ],
+      "local_frame": {
+        "label": "shed/octagon (u, v)",
+        "bearing_deg": 24.6,
+        "origin_xy": [0.0, 0.0]
+      }
+    }
+  }
+}

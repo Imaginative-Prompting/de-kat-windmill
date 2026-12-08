@@ -1,0 +1,8 @@
+{
+ "note": "IMG_2052 drive-floor fences: pixel polygons on B keyframes (local/recon/2052-door-drive/B/ws/images), hold-out for the A-B registration (7 Dec)",
+ "fences": {
+  "near fence": [1170, [[0, 800], [900, 810], [900, 1075], [0, 1075]]],
+  "right fence": [1170, [[920, 720], [1420, 545], [1915, 525], [1915, 700], [1420, 720], [920, 900]]],
+  "left fence": [1526, [[0, 520], [170, 420], [270, 640], [0, 800]]]
+ }
+}

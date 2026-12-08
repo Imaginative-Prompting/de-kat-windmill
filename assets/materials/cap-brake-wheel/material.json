@@ -1,0 +1,166 @@
+{
+  "index": 44,
+  "wp": "WP-21f",
+  "id": "cap-brake-wheel",
+  "name": "Cap brake wheel (bovenwiel) & upper wallower (bovenbonkelaar) aged oak",
+  "where_used": "Brake wheel rim/spokes (part:brake-wheel) and upper wallower gear (part:wallower) inside cap (cap-orbit & between-cogs tracks)",
+  "contract_parts": [
+    "brake-wheel",
+    "wallower"
+  ],
+  "scale_m": [
+    1.5,
+    1.5
+  ],
+  "scale_notes": "Seamless 1.5 x 1.5 m tiles harmonized with accepted WP-21c drive-oak-gears",
+  "estimation_status": "photo-derived",
+  "footage_provenance": {
+    "source_type": "Wikimedia Commons De Kat cap interior photos (area unfilmed in the 30 Nov capture)",
+    "commons_files": [
+      "File:Molen De Kat, bovenwiel bovenbonkelaar.jpg",
+      "File:Molen De Kat, bovenwiel bovenbonkelaar (1).jpg"
+    ],
+    "author": "Rasbak",
+    "license": "CC BY-SA 3.0",
+    "estimation_status": "photo-derived",
+    "release6_commons_2011": {
+      "confidence": "estimated",
+      "note": "Calibrated from 2011 Wikimedia Commons RCE interior photos of Molen De Kat (bovenwiel, bovenbonkelaar, vangbalk, boventafelement, pentegel bovenas); the 30 Nov 2026 capture did not ascend above the stage."
+    }
+  },
+  "provenance_note": "Palette, friction wear, and roughness derived from flash-neutralized Rasbak Wikimedia Commons photos of De Kat's bovenwiel and bovenbonkelaar, carried on seamless oak timber grain.",
+  "sources": [
+    {
+      "role": "primary photo of De Kat brake wheel tallow-polished rim",
+      "provider": "Wikimedia Commons",
+      "asset_id": "File:Molen De Kat, bovenwiel bovenbonkelaar.jpg",
+      "author": "Rasbak",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Molen_De_Kat,_bovenwiel_bovenbonkelaar.jpg"
+    },
+    {
+      "role": "primary photo of De Kat upper wallower oak wheel",
+      "provider": "Wikimedia Commons",
+      "asset_id": "File:Molen De Kat, bovenwiel bovenbonkelaar (1).jpg",
+      "author": "Rasbak",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Molen_De_Kat,_bovenwiel_bovenbonkelaar_(1).jpg"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.34,
+      0.86
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.0,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "rim-polished",
+      "label": "Tallow-polished & friction-darkened brake wheel oak rim (photo-derived)",
+      "blender_name": "mat_cap_brake_wheel_rim",
+      "estimation_status": "photo-derived",
+      "achieved_median_srgb_hex": "#3e2d20",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/cap-brake-wheel/rim-polished_basecolor_2k.png",
+          "normal": "assets/materials/cap-brake-wheel/rim-polished_normal_2k.png",
+          "roughness": "assets/materials/cap-brake-wheel/rim-polished_roughness_2k.png",
+          "ao": "assets/materials/cap-brake-wheel/rim-polished_ao_2k.png",
+          "orm": "assets/materials/cap-brake-wheel/rim-polished_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/cap-brake-wheel/rim-polished_basecolor_1k.png",
+          "normal": "assets/materials/cap-brake-wheel/rim-polished_normal_1k.png",
+          "roughness": "assets/materials/cap-brake-wheel/rim-polished_roughness_1k.png",
+          "ao": "assets/materials/cap-brake-wheel/rim-polished_ao_1k.png",
+          "orm": "assets/materials/cap-brake-wheel/rim-polished_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/cap-brake-wheel/rim-polished_basecolor_2k.ktx2",
+          "normal": "app/public/textures/cap-brake-wheel/rim-polished_normal_2k.ktx2",
+          "roughness": "app/public/textures/cap-brake-wheel/rim-polished_roughness_2k.ktx2",
+          "ao": "app/public/textures/cap-brake-wheel/rim-polished_ao_2k.ktx2",
+          "orm": "app/public/textures/cap-brake-wheel/rim-polished_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/cap-brake-wheel/rim-polished_basecolor_1k.ktx2",
+          "normal": "app/public/textures/cap-brake-wheel/rim-polished_normal_1k.ktx2",
+          "roughness": "app/public/textures/cap-brake-wheel/rim-polished_roughness_1k.ktx2",
+          "ao": "app/public/textures/cap-brake-wheel/rim-polished_ao_1k.ktx2",
+          "orm": "app/public/textures/cap-brake-wheel/rim-polished_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/cap-brake-wheel/rim-polished_basecolor.ktx2",
+          "normal": "app/public/textures-phone/cap-brake-wheel/rim-polished_normal.ktx2",
+          "orm": "app/public/textures-phone/cap-brake-wheel/rim-polished_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/cap-brake-wheel/rim-polished_basecolor.ktx2",
+          "orm": "app/public/textures-preview/cap-brake-wheel/rim-polished_orm.ktx2"
+        }
+      },
+      "confidence": "estimated"
+    },
+    {
+      "id": "wallower-oak",
+      "label": "Warm worn oak upper wallower gear body (photo-derived)",
+      "blender_name": "mat_cap_wallower_oak",
+      "estimation_status": "photo-derived",
+      "achieved_median_srgb_hex": "#8f6944",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/cap-brake-wheel/wallower-oak_basecolor_2k.png",
+          "normal": "assets/materials/cap-brake-wheel/wallower-oak_normal_2k.png",
+          "roughness": "assets/materials/cap-brake-wheel/wallower-oak_roughness_2k.png",
+          "ao": "assets/materials/cap-brake-wheel/wallower-oak_ao_2k.png",
+          "orm": "assets/materials/cap-brake-wheel/wallower-oak_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/cap-brake-wheel/wallower-oak_basecolor_1k.png",
+          "normal": "assets/materials/cap-brake-wheel/wallower-oak_normal_1k.png",
+          "roughness": "assets/materials/cap-brake-wheel/wallower-oak_roughness_1k.png",
+          "ao": "assets/materials/cap-brake-wheel/wallower-oak_ao_1k.png",
+          "orm": "assets/materials/cap-brake-wheel/wallower-oak_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/cap-brake-wheel/wallower-oak_basecolor_2k.ktx2",
+          "normal": "app/public/textures/cap-brake-wheel/wallower-oak_normal_2k.ktx2",
+          "roughness": "app/public/textures/cap-brake-wheel/wallower-oak_roughness_2k.ktx2",
+          "ao": "app/public/textures/cap-brake-wheel/wallower-oak_ao_2k.ktx2",
+          "orm": "app/public/textures/cap-brake-wheel/wallower-oak_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/cap-brake-wheel/wallower-oak_basecolor_1k.ktx2",
+          "normal": "app/public/textures/cap-brake-wheel/wallower-oak_normal_1k.ktx2",
+          "roughness": "app/public/textures/cap-brake-wheel/wallower-oak_roughness_1k.ktx2",
+          "ao": "app/public/textures/cap-brake-wheel/wallower-oak_ao_1k.ktx2",
+          "orm": "app/public/textures/cap-brake-wheel/wallower-oak_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/cap-brake-wheel/wallower-oak_basecolor.ktx2",
+          "normal": "app/public/textures-phone/cap-brake-wheel/wallower-oak_normal.ktx2",
+          "orm": "app/public/textures-phone/cap-brake-wheel/wallower-oak_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/cap-brake-wheel/wallower-oak_basecolor.ktx2",
+          "orm": "app/public/textures-preview/cap-brake-wheel/wallower-oak_orm.ktx2"
+        }
+      },
+      "confidence": "estimated"
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "confidence": "estimated"
+}

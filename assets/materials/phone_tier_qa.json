@@ -1,0 +1,170 @@
+{
+  "tone_mapping": "Khronos PBR Neutral",
+  "viewport": "390x844 @3x (displayed 1:1 at 390x844 phone scale)",
+  "disk_mb_phone_catalog": 27.67,
+  "disk_mb_phone_plus_projected": 27.9,
+  "disk_mb_desktop_1k": 281.37,
+  "gpu_vram_mb_phone_mobile_etc2_astc": 97.83,
+  "gpu_vram_mb_phone_plus_projected": 103.83,
+  "gpu_vram_mb_desktop_1k": 528.0,
+  "views_phone_vs_desktop": [
+    {
+      "view": "ext2065",
+      "title": "Exterior 2065 (Surroundings + Skirt + Sails)",
+      "psnr_db_390x844": 39.47,
+      "mae_rgb_255": 1.25
+    },
+    {
+      "view": "drive2037",
+      "title": "Drive Floor 2037 (Calibrated WP-22 Light)",
+      "psnr_db_390x844": 40.46,
+      "mae_rgb_255": 1.59
+    },
+    {
+      "view": "runner2036",
+      "title": "Runner Area 2036 f57 (Projected + Tileable)",
+      "psnr_db_390x844": 42.99,
+      "mae_rgb_255": 1.16
+    }
+  ],
+  "lit_chips": [
+    {
+      "material": "ext-mill-paint:skirt-green",
+      "label": "Skirt Green (IMG_2042)",
+      "phone_res": 512,
+      "frame_hex": "#9acd94",
+      "map_hex": "#98ca93",
+      "desktop_lit_hex": "#84bb95",
+      "phone_lit_hex": "#83bb92",
+      "dE_desktop_vs_frame": 11.63,
+      "dE_phone_vs_frame": 10.44,
+      "dE_phone_vs_desktop": 1.71
+    },
+    {
+      "material": "ext-stage-deck:chevron-wet",
+      "label": "Stage Deck (IMG_2042)",
+      "phone_res": 1024,
+      "frame_hex": "#86583a",
+      "map_hex": "#7c5034",
+      "desktop_lit_hex": "#6c4938",
+      "phone_lit_hex": "#6b4837",
+      "dE_desktop_vs_frame": 11.84,
+      "dE_phone_vs_frame": 12.06,
+      "dE_phone_vs_desktop": 0.42
+    },
+    {
+      "material": "ext-shed-cladding:red-pantiles",
+      "label": "Red Pantiles (IMG_2065)",
+      "phone_res": 1024,
+      "frame_hex": "#c4785c",
+      "map_hex": "#c4785c",
+      "desktop_lit_hex": "#a36656",
+      "phone_lit_hex": "#a16555",
+      "dE_desktop_vs_frame": 12.77,
+      "dE_phone_vs_frame": 13.34,
+      "dE_phone_vs_desktop": 0.65
+    },
+    {
+      "material": "ext-shed-cladding:tarred-boarding",
+      "label": "Tarred Shed (IMG_2065)",
+      "phone_res": 1024,
+      "frame_hex": "#1a1a1f",
+      "map_hex": "#1a1a1f",
+      "desktop_lit_hex": "#141a29",
+      "phone_lit_hex": "#141a2a",
+      "dE_desktop_vs_frame": 7.67,
+      "dE_phone_vs_frame": 8.36,
+      "dE_phone_vs_desktop": 0.75
+    },
+    {
+      "material": "ext-reed-thatch:mossy",
+      "label": "Reed Thatch (IMG_2046)",
+      "phone_res": 1024,
+      "frame_hex": "#3f3a32",
+      "map_hex": "#413d33",
+      "desktop_lit_hex": "#282927",
+      "phone_lit_hex": "#292a27",
+      "dE_desktop_vs_frame": 9.57,
+      "dE_phone_vs_frame": 8.93,
+      "dE_phone_vs_desktop": 0.82
+    },
+    {
+      "material": "ext-sailcloth-brown:default",
+      "label": "Sailcloth WB (IMG_2065)",
+      "phone_res": 512,
+      "frame_hex": "#4f463a",
+      "map_hex": "#4f463a",
+      "desktop_lit_hex": "#37322e",
+      "phone_lit_hex": "#37322d",
+      "dE_desktop_vs_frame": 10.53,
+      "dE_phone_vs_frame": 10.25,
+      "dE_phone_vs_desktop": 0.67
+    },
+    {
+      "material": "drive-oak-gears:warm-rim",
+      "label": "Drive Gear Oak (IMG_2037)",
+      "phone_res": 1024,
+      "frame_hex": "#8c7050",
+      "map_hex": "#8a6e4f",
+      "desktop_lit_hex": "#78634d",
+      "phone_lit_hex": "#76634c",
+      "dE_desktop_vs_frame": 8.65,
+      "dE_phone_vs_frame": 8.86,
+      "dE_phone_vs_desktop": 1.07
+    },
+    {
+      "material": "drive-oak-gears:pale-dusted",
+      "label": "Cam-Wheel Grey (IMG_2037)",
+      "phone_res": 1024,
+      "frame_hex": "#7c7671",
+      "map_hex": "#7d7672",
+      "desktop_lit_hex": "#6a6a72",
+      "phone_lit_hex": "#6b6974",
+      "dE_desktop_vs_frame": 9.44,
+      "dE_phone_vs_frame": 10.86,
+      "dE_phone_vs_desktop": 1.99
+    },
+    {
+      "material": "drive-floor-boards:default",
+      "label": "Drive Floor (IMG_2037)",
+      "phone_res": 1024,
+      "frame_hex": "#746f67",
+      "map_hex": "#716c65",
+      "desktop_lit_hex": "#5c5d61",
+      "phone_lit_hex": "#5e5c61",
+      "dE_desktop_vs_frame": 10.68,
+      "dE_phone_vs_frame": 10.96,
+      "dE_phone_vs_desktop": 1.4
+    },
+    {
+      "material": "runner-granite-red:face",
+      "label": "Runner Stone (IMG_2036)",
+      "phone_res": 1024,
+      "frame_hex": "#a8a291",
+      "map_hex": "#92856f",
+      "desktop_lit_hex": "#7c756d",
+      "phone_lit_hex": "#7b746b",
+      "dE_desktop_vs_frame": 17.68,
+      "dE_phone_vs_frame": 17.95,
+      "dE_phone_vs_desktop": 0.73
+    }
+  ],
+  "max_dE_phone_vs_desktop": 1.99,
+  "mean_dE_phone_vs_desktop": 1.02,
+  "hero_normal_closeups": [
+    {
+      "tag": "granite",
+      "before_kb": 1067.2,
+      "after_kb": 646.7,
+      "psnr_after_vs_before_db": 28.76,
+      "psnr_after_vs_desktop_db": 27.0
+    },
+    {
+      "tag": "cogs",
+      "before_kb": 609.5,
+      "after_kb": 527.8,
+      "psnr_after_vs_before_db": 41.07,
+      "psnr_after_vs_desktop_db": 37.94
+    }
+  ]
+}

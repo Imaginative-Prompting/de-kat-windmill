@@ -1,0 +1,60 @@
+{
+ "about": "IMG_2053 ground floor: the corner posts' vertical edges, picked on the 1920x1080 track frames (continuous pixel coordinates). Each edge is a rough polyline (+-8 px); posts.py moves it onto the image gradient and works out which corner of the post it is. az is the model's corner bearing, r0 the dense points' first reading of the post's centre radius (only a starting value).",
+ "cameras": "local/track/2053/release-current/cameras.json",
+ "frames": "local/track/2053/frames",
+ "points": "local/recon/2053-ground/points-2053.ply",
+ "model_corner_r": 4.265,
+ "model_side": 0.34,
+ "note_c1": "the east post is boxed in planks up to about z 2.0; the dense points are taken only below that",
+ "posts": {
+  "c1": {
+   "side": "east, with the EXIT arrow",
+   "az": 87.9,
+   "r0": 4.5,
+   "xy0": [4.48, -0.21],
+   "z": [0.6, 1.9],
+   "views": {
+    "766": [[[1337, 365], [1330, 876]], [[1386.5, 457], [1376, 918]], [[1662, 422], [1643, 677]]],
+    "761": [[[1380, 393], [1368, 727], [1358, 938]], [[1418, 420], [1402, 727], [1387, 956]], [[1692, 376], [1670, 595], [1652, 692]]]
+   },
+   "corners": {"766": ["outer left", "inner left", "inner right"], "761": ["outer left", "inner left", "inner right"]}
+  },
+  "c2": {
+   "side": "south-east, behind the stair with the rope; its far side carries the notice and the pictogram",
+   "az": 132.9,
+   "r0": 4.26,
+   "views": {
+    "657": [[[723, 120], [754, 400], [801, 820]]],
+    "726": [[[815, 120], [830, 460], [850, 660]]],
+    "290": [[[177, 150], [222, 450], [268, 720]]],
+    "954": [[[749, 150], [720, 550], [691, 900]]],
+    "923": [[[303, 108], [300, 539], [314, 960]]]
+   },
+   "corners": {"657": ["inner right"], "726": ["inner right"], "290": ["inner right"], "954": ["inner left"], "923": ["inner left"]},
+   "sigma_px": {"290": 2.5, "923": 3, "954": 4}
+  },
+  "c3": {
+   "side": "south, with the lamp (only one direction sees its edges well: the lamp holds the distance)",
+   "az": 177.9,
+   "r0": 4.2,
+   "xy0": [-0.12, -4.2],
+   "views": {
+    "863": [[[400, 524], [397, 668], [397.5, 812]], [[458, 495], [456, 535], [455, 575]], [[506, 505], [507, 540], [508, 575]]]
+   },
+   "corners": {"863": ["outer left", "inner left", "inner right"]},
+   "mount": {"kind": "bright", "face": "left", "off_m": 0.11, "sigma_m": [0.05, 0.08],
+            "views": {"817": [534, 418], "826": [484, 434], "843": [546, 440], "853": [540, 430], "863": [432, 442], "909": [505, 368], "918": [462, 420], "923": [355, 420]}}
+  },
+  "c4": {
+   "side": "south-west, with the framed notice",
+   "az": 222.9,
+   "r0": 4.26,
+   "views": {
+    "1134": [[[547, 400], [572, 520], [598, 640]], [[648, 330], [680, 480], [705, 620]]],
+    "1149": [[[316, 520], [369, 700], [404, 820]], [[525, 560], [558, 690]]]
+   },
+   "corners": {"1134": ["outer left", "inner right"], "1149": ["outer left", "inner right"]},
+   "sigma_px": {"1134": 2.5, "1149": 3}
+  }
+ }
+}

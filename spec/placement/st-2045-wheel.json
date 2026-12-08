@@ -1,0 +1,141 @@
+{
+  "camera": "st-2045-wheel",
+  "controls": [
+    {
+      "on": "part:thatch",
+      "his": [
+        3005,
+        1676
+      ],
+      "model_xyz": [
+        -0.1632,
+        4.4498,
+        8.225
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:weeg",
+      "his": [
+        3054,
+        2080
+      ],
+      "model_xyz": [
+        -0.167,
+        4.2521,
+        7.473
+      ],
+      "note": "Unoccluded c1 green clapboard corner notch below thatch eave",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:stage",
+      "his": [
+        1170,
+        1680
+      ],
+      "model_xyz": [
+        8.3947,
+        0.3529,
+        6.988
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:railing-stage-c7-c0",
+      "features": [
+        {
+          "his": [
+            1202,
+            1468
+          ],
+          "model_xyz": [
+            8.4252,
+            0.3473,
+            7.849
+          ],
+          "note": "corner c7 top white handrail"
+        },
+        {
+          "his": [
+            1036,
+            1518
+          ],
+          "model_xyz": [
+            7.5977,
+            1.9618,
+            7.7983
+          ],
+          "note": "far middle post top meeting white handrail"
+        },
+        {
+          "his": [
+            834,
+            1574
+          ],
+          "model_xyz": [
+            7.0386,
+            3.1829,
+            7.7976
+          ],
+          "note": "near middle post top meeting white handrail"
+        },
+        {
+          "his": [
+            810,
+            1756
+          ],
+          "model_xyz": [
+            6.7931,
+            3.0705,
+            7.1376
+          ],
+          "note": "near middle post inner foot at deck rim"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:stage-weeg-red-eye-plate-0",
+      "on": "part:weeg",
+      "contacts": [
+        [
+          3029,
+          1682
+        ],
+        [
+          3234,
+          1685
+        ],
+        [
+          3264,
+          1819
+        ],
+        [
+          3052,
+          1825
+        ]
+      ]
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:railing-stage-c0-c1",
+      "reason": "Only the corner c0 end enters the bottom-left corner; the deck-contact middle-post span lies off-frame to the left (measured at 1.8 cm in 2042-f93)."
+    },
+    {
+      "id": "obj:window-thatch-flat-0",
+      "reason": "Occluded directly behind the foreground green winding-wheel spokes and diagonal tailpole brace (measured in st-2040-tail and st-2041-brake)."
+    },
+    {
+      "id": "obj:window-flat-0",
+      "reason": "Occluded directly behind the foreground vertical green tailpole, white timber cleat, and winding-wheel spoke (measured in 2042-f93 and st-2040-tail)."
+    },
+    {
+      "id": "obj:stage-tail-anchor-rope-1",
+      "reason": "Lower tail-anchor rope and stage-deck attachment are occluded behind the foreground green tailpole and lower winding-wheel spokes."
+    }
+  ]
+}

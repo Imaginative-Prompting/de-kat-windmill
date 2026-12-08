@@ -1,0 +1,992 @@
+{
+  "schema": "windmill-bake-v1",
+  "area": "ground-floor-rest",
+  "label": "Ground floor: NORTH Red Room (with glazed viewing panes) and WEST chopping tub (kapperij)",
+  "anchor": "anchor:kapperij",
+  "source_glb": "app/public/models/mill.glb",
+  "preset": "overcast_30nov",
+  "cycles_device": "METAL GPU",
+  "bake_settings": {
+    "samples_diffuse": 256,
+    "samples_ao": 64,
+    "ao_distance_m": 1.25,
+    "ao_blend": 0.12,
+    "margin_px_2k": 10,
+    "exposure_scale": 4.05
+  },
+  "glb": {
+    "url": "bake/ground-floor-rest/mill-ground-floor-rest.glb",
+    "bytes": 20921932,
+    "lightmap_uv_attribute": "TEXCOORD_1",
+    "lightmap_uv_channel": 1
+  },
+  "lightmap": {
+    "uv_channel": 1,
+    "color_space": "srgb",
+    "hdr_scale": 6.5,
+    "threejs_lightMapIntensity": 20.420352,
+    "clipped_fraction": 0.00615,
+    "phone_1k": {
+      "url": "bake/ground-floor-rest/lightmap_1k.ktx2",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "KTX2 UASTC+Zstd rdo_l=2.0 mipmaps sRGB",
+      "bytes": 735156
+    },
+    "desktop_2k": {
+      "url": "bake/ground-floor-rest/lightmap_2k.ktx2",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "KTX2 UASTC LDR 4x4 + Zstd mipmaps sRGB",
+      "bytes": 2310830
+    }
+  },
+  "probes": {
+    "url": "bake/ground-floor-rest/probes.json",
+    "bytes": 19547,
+    "coord_space": "gltf_y_up",
+    "sh_convention": "threejs_sh3_l2_radiance",
+    "bounds_min": [
+      -4.6,
+      0.95,
+      -0.25
+    ],
+    "bounds_max": [
+      -0.6,
+      3.05,
+      3.0
+    ],
+    "resolution": [
+      5,
+      3,
+      5
+    ],
+    "probe_count": 75
+  },
+  "extra_probes": [
+    {
+      "id": "red-room",
+      "url": "bake/ground-floor-rest/probes_red-room.json",
+      "bytes": 35685,
+      "coord_space": "gltf_y_up",
+      "sh_convention": "threejs_sh3_l2_radiance",
+      "bounds_min": [
+        -1.95,
+        1.28,
+        -2.85
+      ],
+      "bounds_max": [
+        0.85,
+        3.15,
+        -0.3
+      ],
+      "resolution": [
+        6,
+        4,
+        6
+      ],
+      "probe_count": 144,
+      "owns_bounds": true
+    }
+  ],
+  "exposure": {
+    "toneMapping": "Neutral",
+    "toneMappingExposure": 0.92,
+    "calibration_scale": 4.05,
+    "calibration_rgb": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "calibration": "footage-matched",
+    "note": "Baked irradiance scaled to match the footage exposure under Neutral tone mapping."
+  },
+  "static_objects": [
+    "part:bed-n",
+    "part:red-room",
+    "part:kapperij-frame",
+    "part:stamperpotten",
+    "part:tub-ratchet",
+    "part:floor-0",
+    "part:floor-1",
+    "part:base",
+    "part:shed",
+    "part:bed-s",
+    "part:runner-barrier",
+    "part:runner-plaque",
+    "part:runner-lamps",
+    "part:stair-0-1",
+    "part:spoorbalk",
+    "part:kapperij-barrels",
+    "part:kapperij-ropes",
+    "part:cap-model",
+    "part:runner-rear-fence",
+    "part:mill-signage",
+    "part:ground-displays"
+  ],
+  "static_meshes": [
+    "part:bed-n",
+    "part:red-room",
+    "part:kapperij-frame",
+    "part:stamperpotten",
+    "part:tub-ratchet",
+    "part:floor-0",
+    "part:floor-1",
+    "part:base",
+    "obj:lantern-drive-2",
+    "obj:lantern-drive-1",
+    "part:shed",
+    "obj:window-shed-wsw-3",
+    "obj:window-shed-wsw-2",
+    "obj:window-shed-wsw-1",
+    "obj:window-shed-south-shutter",
+    "obj:window-shed-south-se-vent",
+    "obj:window-shed-south-se-small",
+    "obj:window-shed-south-attic",
+    "obj:window-shed-north-3",
+    "obj:window-shed-north-2",
+    "obj:window-shed-north-1",
+    "obj:window-shed-east-1",
+    "obj:window-gf-north-transom",
+    "obj:window-gf-north-scrollwork",
+    "obj:wall-gf-south-partition",
+    "obj:wall-gf-east-partition",
+    "obj:wall-gf-east-alcove",
+    "obj:sign-dekat",
+    "obj:fence-gf-ne-picket",
+    "obj:door-shed-south-loading",
+    "obj:door-shed-south-east",
+    "obj:door-shed-north",
+    "obj:door-shed-east-entry",
+    "obj:door-gf-south-prive",
+    "obj:door-gf-south-brown-diamond",
+    "obj:door-gf-ne-souvenir-exit",
+    "obj:door-gf-east-green-diamond",
+    "obj:door-gf-east-entree-frosted",
+    "obj:display-case-gf-south-windmill-model",
+    "obj:cabinet-gf-sw-red-apothecary",
+    "obj:cabinet-gf-south-plinth-shelf",
+    "obj:cabinet-gf-south-3bay-lit",
+    "obj:bench-gf-ne-tv-wall",
+    "obj:aframe-open",
+    "part:bed-s",
+    "part:runner-barrier",
+    "part:runner-plaque",
+    "part:runner-lamps",
+    "obj:stair-0-1-up",
+    "obj:stair-0-1-down",
+    "obj:guardrail-stair-0-1-down",
+    "obj:drive-corner-stair-fence",
+    "part:spoorbalk",
+    "obj:kapperij-white-shovel-1",
+    "obj:kapperij-tool-1",
+    "obj:kapperij-shovel-1",
+    "obj:kapperij-pole-1",
+    "obj:kapperij-lid-1",
+    "obj:kapperij-drum-1",
+    "obj:kapperij-bucket-1",
+    "obj:kapperij-barrel-1",
+    "obj:kapperij-rope-1",
+    "obj:cap-model-1",
+    "obj:runner-rear-fence-1",
+    "obj:runner-handcart-1",
+    "obj:sign-stage-door-danger",
+    "obj:sign-ground-verfwaren",
+    "obj:sign-gf-south-exit-light",
+    "obj:sign-drive-panorama",
+    "obj:sign-drive-notice",
+    "obj:sign-drive-krommenie",
+    "obj:sign-drive-exit-light-n",
+    "obj:sign-drive-exit-light",
+    "obj:sign-drive-exit-board",
+    "obj:runner-wall-notice-left",
+    "obj:drive-fire-alarm-cee",
+    "obj:prop-gf-west-sw-bench-and-casks",
+    "obj:prop-gf-sw-and-kap-details",
+    "obj:prop-gf-south-floor-props",
+    "obj:prop-gf-south-accent-props",
+    "obj:prop-gf-redroom-roof-wheel",
+    "obj:prop-gf-redroom-east-displays",
+    "obj:prop-gf-redroom-east-accents",
+    "obj:prop-gf-north-ne-cabinets-and-signs",
+    "obj:prop-gf-ne-tv-garland-and-boards",
+    "obj:prop-gf-giant-spare-cogwheel",
+    "obj:prop-gf-ceiling-lamps",
+    "obj:prop-gf-barrels-redroom-sw-pair",
+    "obj:display-gf-sw-apothecary-art",
+    "obj:display-gf-south-windmill-miniature",
+    "obj:display-gf-south-3bay-art",
+    "obj:board-gf-south-gallery"
+  ],
+  "moving_objects": [
+    "part:spindle-n",
+    "part:stone-wheel-n",
+    "part:runner-frame-n",
+    "part:runner-n-1",
+    "part:runner-n-2",
+    "part:sweeps-n",
+    "part:tub",
+    "part:chisel-1",
+    "part:chisel-2",
+    "part:chisel-3",
+    "part:chisel-4",
+    "part:pestle-1",
+    "part:pestle-2"
+  ],
+  "uv_atlas": {
+    "utilization": 0.1338,
+    "objects": {
+      "part:bed-n": {
+        "uv_weight": 2.4,
+        "world_area_m2": 35.64,
+        "uv_area_frac": 0.0474,
+        "texels_per_m_2k": 74.7,
+        "texels_per_m_1k": 37.3
+      },
+      "part:red-room": {
+        "uv_weight": 2.0,
+        "world_area_m2": 66.11,
+        "uv_area_frac": 0.0047,
+        "texels_per_m_2k": 17.3,
+        "texels_per_m_1k": 8.6
+      },
+      "part:kapperij-frame": {
+        "uv_weight": 2.6,
+        "world_area_m2": 20.12,
+        "uv_area_frac": 0.0024,
+        "texels_per_m_2k": 22.5,
+        "texels_per_m_1k": 11.2
+      },
+      "part:stamperpotten": {
+        "uv_weight": 2.2,
+        "world_area_m2": 8.0,
+        "uv_area_frac": 0.0007,
+        "texels_per_m_2k": 19.0,
+        "texels_per_m_1k": 9.5
+      },
+      "part:tub-ratchet": {
+        "uv_weight": 2.4,
+        "world_area_m2": 0.41,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 20.7,
+        "texels_per_m_1k": 10.4
+      },
+      "part:floor-0": {
+        "uv_weight": 0.95,
+        "world_area_m2": 654.76,
+        "uv_area_frac": 0.0105,
+        "texels_per_m_2k": 8.2,
+        "texels_per_m_1k": 4.1
+      },
+      "part:floor-1": {
+        "uv_weight": 1.0,
+        "world_area_m2": 158.02,
+        "uv_area_frac": 0.0028,
+        "texels_per_m_2k": 8.6,
+        "texels_per_m_1k": 4.3
+      },
+      "part:base": {
+        "uv_weight": 0.9,
+        "world_area_m2": 449.83,
+        "uv_area_frac": 0.0065,
+        "texels_per_m_2k": 7.8,
+        "texels_per_m_1k": 3.9
+      },
+      "obj:lantern-drive-2": {
+        "uv_weight": 0.9,
+        "world_area_m2": 0.48,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 7.8,
+        "texels_per_m_1k": 3.9
+      },
+      "obj:lantern-drive-1": {
+        "uv_weight": 0.9,
+        "world_area_m2": 0.48,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 7.8,
+        "texels_per_m_1k": 3.9
+      },
+      "part:shed": {
+        "uv_weight": 0.5,
+        "world_area_m2": 3284.29,
+        "uv_area_frac": 0.0146,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:window-shed-wsw-3": {
+        "uv_weight": 0.5,
+        "world_area_m2": 3.38,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:window-shed-wsw-2": {
+        "uv_weight": 0.5,
+        "world_area_m2": 2.63,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:window-shed-wsw-1": {
+        "uv_weight": 0.5,
+        "world_area_m2": 2.74,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:window-shed-south-shutter": {
+        "uv_weight": 0.5,
+        "world_area_m2": 2.13,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:window-shed-south-se-vent": {
+        "uv_weight": 0.5,
+        "world_area_m2": 0.35,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:window-shed-south-se-small": {
+        "uv_weight": 0.5,
+        "world_area_m2": 0.61,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:window-shed-south-attic": {
+        "uv_weight": 0.5,
+        "world_area_m2": 2.41,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:window-shed-north-3": {
+        "uv_weight": 0.5,
+        "world_area_m2": 1.9,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:window-shed-north-2": {
+        "uv_weight": 0.5,
+        "world_area_m2": 1.82,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:window-shed-north-1": {
+        "uv_weight": 0.5,
+        "world_area_m2": 1.98,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:window-shed-east-1": {
+        "uv_weight": 0.5,
+        "world_area_m2": 1.71,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:window-gf-north-transom": {
+        "uv_weight": 0.5,
+        "world_area_m2": 0.59,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:window-gf-north-scrollwork": {
+        "uv_weight": 0.5,
+        "world_area_m2": 2.28,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:wall-gf-south-partition": {
+        "uv_weight": 0.5,
+        "world_area_m2": 61.32,
+        "uv_area_frac": 0.0003,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:wall-gf-east-partition": {
+        "uv_weight": 0.5,
+        "world_area_m2": 44.4,
+        "uv_area_frac": 0.0002,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:wall-gf-east-alcove": {
+        "uv_weight": 0.5,
+        "world_area_m2": 21.79,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:sign-dekat": {
+        "uv_weight": 0.5,
+        "world_area_m2": 1.38,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:fence-gf-ne-picket": {
+        "uv_weight": 0.5,
+        "world_area_m2": 2.37,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:door-shed-south-loading": {
+        "uv_weight": 0.5,
+        "world_area_m2": 9.41,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:door-shed-south-east": {
+        "uv_weight": 0.5,
+        "world_area_m2": 5.68,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:door-shed-north": {
+        "uv_weight": 0.5,
+        "world_area_m2": 8.93,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:door-shed-east-entry": {
+        "uv_weight": 0.5,
+        "world_area_m2": 10.6,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:door-gf-south-prive": {
+        "uv_weight": 0.5,
+        "world_area_m2": 2.7,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:door-gf-south-brown-diamond": {
+        "uv_weight": 0.5,
+        "world_area_m2": 3.92,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:door-gf-ne-souvenir-exit": {
+        "uv_weight": 0.5,
+        "world_area_m2": 5.24,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:door-gf-east-green-diamond": {
+        "uv_weight": 0.5,
+        "world_area_m2": 3.92,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:door-gf-east-entree-frosted": {
+        "uv_weight": 0.5,
+        "world_area_m2": 6.43,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:display-case-gf-south-windmill-model": {
+        "uv_weight": 0.5,
+        "world_area_m2": 2.63,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:cabinet-gf-sw-red-apothecary": {
+        "uv_weight": 0.5,
+        "world_area_m2": 17.67,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:cabinet-gf-south-plinth-shelf": {
+        "uv_weight": 0.5,
+        "world_area_m2": 2.66,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:cabinet-gf-south-3bay-lit": {
+        "uv_weight": 0.5,
+        "world_area_m2": 17.73,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:bench-gf-ne-tv-wall": {
+        "uv_weight": 0.5,
+        "world_area_m2": 2.64,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "obj:aframe-open": {
+        "uv_weight": 0.5,
+        "world_area_m2": 1.48,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.3,
+        "texels_per_m_1k": 2.2
+      },
+      "part:bed-s": {
+        "uv_weight": 1.0,
+        "world_area_m2": 44.61,
+        "uv_area_frac": 0.039,
+        "texels_per_m_2k": 60.6,
+        "texels_per_m_1k": 30.3
+      },
+      "part:runner-barrier": {
+        "uv_weight": 2.5,
+        "world_area_m2": 2.1,
+        "uv_area_frac": 0.001,
+        "texels_per_m_2k": 44.4,
+        "texels_per_m_1k": 22.2
+      },
+      "part:runner-plaque": {
+        "uv_weight": 1.0,
+        "world_area_m2": 0.94,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.6,
+        "texels_per_m_1k": 4.3
+      },
+      "part:runner-lamps": {
+        "uv_weight": 0.8,
+        "world_area_m2": 1.28,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 6.9,
+        "texels_per_m_1k": 3.5
+      },
+      "obj:stair-0-1-up": {
+        "uv_weight": 0.9,
+        "world_area_m2": 8.63,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 7.8,
+        "texels_per_m_1k": 3.9
+      },
+      "obj:stair-0-1-down": {
+        "uv_weight": 0.9,
+        "world_area_m2": 12.16,
+        "uv_area_frac": 0.0002,
+        "texels_per_m_2k": 7.8,
+        "texels_per_m_1k": 3.9
+      },
+      "obj:guardrail-stair-0-1-down": {
+        "uv_weight": 0.9,
+        "world_area_m2": 2.07,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 7.8,
+        "texels_per_m_1k": 3.9
+      },
+      "obj:drive-corner-stair-fence": {
+        "uv_weight": 0.9,
+        "world_area_m2": 1.75,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 7.8,
+        "texels_per_m_1k": 3.9
+      },
+      "part:spoorbalk": {
+        "uv_weight": 0.9,
+        "world_area_m2": 2.48,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 7.8,
+        "texels_per_m_1k": 3.9
+      },
+      "obj:kapperij-white-shovel-1": {
+        "uv_weight": 1.8,
+        "world_area_m2": 0.21,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 15.6,
+        "texels_per_m_1k": 7.8
+      },
+      "obj:kapperij-tool-1": {
+        "uv_weight": 1.8,
+        "world_area_m2": 0.28,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 15.6,
+        "texels_per_m_1k": 7.8
+      },
+      "obj:kapperij-shovel-1": {
+        "uv_weight": 1.8,
+        "world_area_m2": 0.26,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 15.6,
+        "texels_per_m_1k": 7.8
+      },
+      "obj:kapperij-pole-1": {
+        "uv_weight": 1.8,
+        "world_area_m2": 0.14,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 15.6,
+        "texels_per_m_1k": 7.8
+      },
+      "obj:kapperij-lid-1": {
+        "uv_weight": 1.8,
+        "world_area_m2": 0.4,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 15.6,
+        "texels_per_m_1k": 7.8
+      },
+      "obj:kapperij-drum-1": {
+        "uv_weight": 1.8,
+        "world_area_m2": 0.78,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 15.6,
+        "texels_per_m_1k": 7.8
+      },
+      "obj:kapperij-bucket-1": {
+        "uv_weight": 1.8,
+        "world_area_m2": 0.49,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 15.6,
+        "texels_per_m_1k": 7.8
+      },
+      "obj:kapperij-barrel-1": {
+        "uv_weight": 1.8,
+        "world_area_m2": 1.58,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 15.6,
+        "texels_per_m_1k": 7.8
+      },
+      "obj:kapperij-rope-1": {
+        "uv_weight": 3.0,
+        "world_area_m2": 0.4,
+        "uv_area_frac": 0.0002,
+        "texels_per_m_2k": 47.3,
+        "texels_per_m_1k": 23.7
+      },
+      "obj:cap-model-1": {
+        "uv_weight": 1.6,
+        "world_area_m2": 1.55,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 13.8,
+        "texels_per_m_1k": 6.9
+      },
+      "obj:runner-rear-fence-1": {
+        "uv_weight": 1.0,
+        "world_area_m2": 3.05,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 8.6,
+        "texels_per_m_1k": 4.3
+      },
+      "obj:runner-handcart-1": {
+        "uv_weight": 1.0,
+        "world_area_m2": 0.48,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.6,
+        "texels_per_m_1k": 4.3
+      },
+      "obj:sign-stage-door-danger": {
+        "uv_weight": 1.6,
+        "world_area_m2": 0.08,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 13.8,
+        "texels_per_m_1k": 6.9
+      },
+      "obj:sign-ground-verfwaren": {
+        "uv_weight": 1.6,
+        "world_area_m2": 1.18,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 13.8,
+        "texels_per_m_1k": 6.9
+      },
+      "obj:sign-gf-south-exit-light": {
+        "uv_weight": 1.6,
+        "world_area_m2": 0.15,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 13.8,
+        "texels_per_m_1k": 6.9
+      },
+      "obj:sign-drive-panorama": {
+        "uv_weight": 1.6,
+        "world_area_m2": 1.01,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 13.8,
+        "texels_per_m_1k": 6.9
+      },
+      "obj:sign-drive-notice": {
+        "uv_weight": 1.6,
+        "world_area_m2": 0.27,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 13.8,
+        "texels_per_m_1k": 6.9
+      },
+      "obj:sign-drive-krommenie": {
+        "uv_weight": 1.6,
+        "world_area_m2": 0.97,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 13.8,
+        "texels_per_m_1k": 6.9
+      },
+      "obj:sign-drive-exit-light-n": {
+        "uv_weight": 1.6,
+        "world_area_m2": 0.13,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 13.8,
+        "texels_per_m_1k": 6.9
+      },
+      "obj:sign-drive-exit-light": {
+        "uv_weight": 1.6,
+        "world_area_m2": 0.17,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 13.8,
+        "texels_per_m_1k": 6.9
+      },
+      "obj:sign-drive-exit-board": {
+        "uv_weight": 1.6,
+        "world_area_m2": 1.77,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 13.8,
+        "texels_per_m_1k": 6.9
+      },
+      "obj:runner-wall-notice-left": {
+        "uv_weight": 1.6,
+        "world_area_m2": 0.23,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 13.8,
+        "texels_per_m_1k": 6.9
+      },
+      "obj:drive-fire-alarm-cee": {
+        "uv_weight": 1.6,
+        "world_area_m2": 0.22,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 13.8,
+        "texels_per_m_1k": 6.9
+      },
+      "obj:prop-gf-west-sw-bench-and-casks": {
+        "uv_weight": 1.2,
+        "world_area_m2": 4.67,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      },
+      "obj:prop-gf-sw-and-kap-details": {
+        "uv_weight": 1.2,
+        "world_area_m2": 6.07,
+        "uv_area_frac": 0.0002,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      },
+      "obj:prop-gf-south-floor-props": {
+        "uv_weight": 1.2,
+        "world_area_m2": 10.27,
+        "uv_area_frac": 0.0003,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      },
+      "obj:prop-gf-south-accent-props": {
+        "uv_weight": 1.2,
+        "world_area_m2": 0.87,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      },
+      "obj:prop-gf-redroom-roof-wheel": {
+        "uv_weight": 1.2,
+        "world_area_m2": 0.36,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      },
+      "obj:prop-gf-redroom-east-displays": {
+        "uv_weight": 1.2,
+        "world_area_m2": 0.67,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      },
+      "obj:prop-gf-redroom-east-accents": {
+        "uv_weight": 1.2,
+        "world_area_m2": 1.67,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      },
+      "obj:prop-gf-north-ne-cabinets-and-signs": {
+        "uv_weight": 1.2,
+        "world_area_m2": 9.47,
+        "uv_area_frac": 0.0002,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      },
+      "obj:prop-gf-ne-tv-garland-and-boards": {
+        "uv_weight": 1.2,
+        "world_area_m2": 5.81,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      },
+      "obj:prop-gf-giant-spare-cogwheel": {
+        "uv_weight": 1.2,
+        "world_area_m2": 6.89,
+        "uv_area_frac": 0.0002,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      },
+      "obj:prop-gf-ceiling-lamps": {
+        "uv_weight": 1.2,
+        "world_area_m2": 0.59,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      },
+      "obj:prop-gf-barrels-redroom-sw-pair": {
+        "uv_weight": 1.2,
+        "world_area_m2": 3.04,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      },
+      "obj:display-gf-sw-apothecary-art": {
+        "uv_weight": 1.2,
+        "world_area_m2": 4.73,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      },
+      "obj:display-gf-south-windmill-miniature": {
+        "uv_weight": 1.2,
+        "world_area_m2": 0.68,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      },
+      "obj:display-gf-south-3bay-art": {
+        "uv_weight": 1.2,
+        "world_area_m2": 4.96,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      },
+      "obj:board-gf-south-gallery": {
+        "uv_weight": 1.2,
+        "world_area_m2": 3.15,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 10.4,
+        "texels_per_m_1k": 5.2
+      }
+    }
+  },
+  "lights": [
+    {
+      "id": "kap_win_w1",
+      "kind": "window",
+      "mode": "cycles_portal"
+    },
+    {
+      "id": "kap_win_w2",
+      "kind": "window",
+      "mode": "cycles_portal"
+    },
+    {
+      "id": "kap_win_w3",
+      "kind": "window",
+      "mode": "cycles_portal"
+    },
+    {
+      "id": "shop_win_e1",
+      "kind": "window",
+      "mode": "cycles_portal"
+    },
+    {
+      "id": "east_entrance_door",
+      "kind": "window",
+      "mode": "cycles_portal"
+    },
+    {
+      "id": "redroom_win_nw",
+      "kind": "window",
+      "mode": "sky_fill_area (wall 'part:shed' solid at 0.63m, scale=1.00)"
+    },
+    {
+      "id": "redroom_win_ne",
+      "kind": "window",
+      "mode": "sky_fill_area (wall 'part:base' solid at 0.68m, scale=1.00)"
+    },
+    {
+      "id": "kap_win_w1_glass",
+      "kind": "interior_lamp",
+      "type": "AREA",
+      "power_w": 115.0
+    },
+    {
+      "id": "kap_win_w2_glass",
+      "kind": "interior_lamp",
+      "type": "AREA",
+      "power_w": 110.0
+    },
+    {
+      "id": "kap_win_w3_glass",
+      "kind": "interior_lamp",
+      "type": "AREA",
+      "power_w": 42.0
+    },
+    {
+      "id": "kap_hall_lamp",
+      "kind": "interior_lamp",
+      "type": "AREA",
+      "power_w": 10.0
+    },
+    {
+      "id": "redroom_overhead",
+      "kind": "interior_lamp",
+      "type": "AREA",
+      "power_w": 5.0
+    },
+    {
+      "id": "nb_runners-n_win_n_stair",
+      "kind": "window",
+      "mode": "sky_fill_area (wall 'obj:door-gf-ne-souvenir-exit' solid at 0.84m, scale=0.49)"
+    },
+    {
+      "id": "nb_runners-n_win_e_shop",
+      "kind": "window",
+      "mode": "sky_fill_area (wall 'obj:door-gf-east-entree-frosted' solid at 1.79m, scale=0.49)"
+    },
+    {
+      "id": "nb_runners-n_festoon_overhead_se",
+      "kind": "interior_lamp",
+      "type": "AREA",
+      "power_w": 4.94
+    },
+    {
+      "id": "nb_runners-n_lamp_bulb_left_fg",
+      "kind": "interior_lamp",
+      "type": "POINT",
+      "power_w": 66.67
+    },
+    {
+      "id": "nb_runners-n_lantern_stair_rear",
+      "kind": "interior_lamp",
+      "type": "POINT",
+      "power_w": 3.95
+    },
+    {
+      "id": "nb_runners-n_lantern_east_mid",
+      "kind": "interior_lamp",
+      "type": "POINT",
+      "power_w": 2.47
+    }
+  ],
+  "review": {},
+  "elapsed_s": 197.5
+}

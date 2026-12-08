@@ -1,0 +1,4 @@
+{
+  "c-achtkant": "re-solve: release 11 (the review, 2 Dec): a landmark solve on the 2011 Commons photo against release 10's floors (rms 173.6 px); the re-stack raised floor 3 (10.5 -> 12.2 m), the deck its photographer looked across, so on this model the camera sits under floor 3 and sees its underside. Re-solved in release 12.",
+  "c-bovenwiel": "the review, 1 Dec: no placed object over 0.1% of the view (census); the 2011 Commons photo of the brake wheel shows machinery only. Release 11 (2 Dec, on 2502b57a): with floor 4 removed its pose fits the re-stacked model again (its wallower, brake-wheel rim and cogs land on the photo's), so this is an ordinary exclusion again; its pose is a rough landmark solve (rms 75.0 px)."
+}

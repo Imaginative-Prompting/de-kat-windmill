@@ -1,0 +1,166 @@
+{
+  "wp": "WP-21 + WP-24",
+  "about": "Feathered, colour-harmonized top-layer projection blend maps derived from the grind work's camera-projected runner-area atlases (local/projection/runner-area/manifest.json).",
+  "source_projection_manifest": "local/projection/runner-area/manifest.json",
+  "source_glb_sha256": "04680130bb3d1b4818682c4d7aa01252df7027a5051968d67b4fc5404b585aad",
+  "clip": "IMG_2036.mov",
+  "contributing_frames": [
+    {
+      "frame": 3,
+      "seconds": 0.1,
+      "file": "frame-00003.png",
+      "runner": 2,
+      "sourcePngSha256": "804a62d9a00a602d986a04521393123ca66618c046ace337e2806f6bf192fd49"
+    },
+    {
+      "frame": 57,
+      "seconds": 1.9,
+      "file": "frame-00057.png",
+      "runner": 2,
+      "sourcePngSha256": "8affc5310be4c6cc3a426e4f91e06b195c62b20cadb25284be9bbb0f3c38fd98"
+    },
+    {
+      "frame": 237,
+      "seconds": 7.9,
+      "file": "frame-00237.png",
+      "runner": 1,
+      "sourcePngSha256": "296d3c374218154bc3e8b567da0ac256ebcf87d02b31c546ed7a78a1e7272a86"
+    },
+    {
+      "frame": 252,
+      "seconds": 8.4,
+      "file": "frame-00252.png",
+      "runner": 1,
+      "sourcePngSha256": "5946a5d09fcef20d073d44ae39d344542bb8323afac26073ea91265026e93545"
+    },
+    {
+      "frame": 273,
+      "seconds": 9.1,
+      "file": "frame-00273.png",
+      "runner": 1,
+      "sourcePngSha256": "48487daf512073fbc9d324f63e1ef4056be39dfd14c2de4d6e90cb9eb60a1a21"
+    }
+  ],
+  "uv_layer": "UVMap_Footage",
+  "sampling": {
+    "colorspace": "sRGB",
+    "alpha_mode": "STRAIGHT",
+    "extension": "CLIP"
+  },
+  "blends": {
+    "runner-n-1": {
+      "object": "part:runner-n-1",
+      "uv_layer": "UVMap_Footage",
+      "source_albedo": "local/projection/runner-area/runner-n-1-albedo.png",
+      "source_mask": "local/projection/runner-area/runner-n-1-coverage.png",
+      "feather_px": 14.0,
+      "covered_texels": 197893,
+      "projected_median_srgb_hex": "#cfc19c",
+      "base_material_png": "assets/materials/runner-granite-red/rim_basecolor_1k.png",
+      "base_harmonize_linear_gain": [
+        1.6808,
+        1.5817,
+        1.229
+      ],
+      "albedo_png": "assets/materials/runner-projected/runner-n-1_albedo_1k.png",
+      "normal_png": "assets/materials/runner-projected/runner-n-1_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/runner-projected/runner-n-1_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/runner-projected/runner-n-1_normal_1k.ktx2"
+    },
+    "runner-n-2": {
+      "object": "part:runner-n-2",
+      "uv_layer": "UVMap_Footage",
+      "source_albedo": "local/projection/runner-area/runner-n-2-albedo.png",
+      "source_mask": "local/projection/runner-area/runner-n-2-coverage.png",
+      "feather_px": 14.0,
+      "covered_texels": 163898,
+      "projected_median_srgb_hex": "#ddc7aa",
+      "base_material_png": "assets/materials/runner-granite-red/rim_basecolor_1k.png",
+      "base_harmonize_linear_gain": [
+        1.85,
+        1.6939,
+        1.4861
+      ],
+      "albedo_png": "assets/materials/runner-projected/runner-n-2_albedo_1k.png",
+      "normal_png": "assets/materials/runner-projected/runner-n-2_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/runner-projected/runner-n-2_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/runner-projected/runner-n-2_normal_1k.ktx2"
+    },
+    "bed-n-stone": {
+      "object": "part:bed-n",
+      "uv_layer": "UVMap_Footage",
+      "source_albedo": "local/projection/runner-area/bed-n-albedo.png",
+      "source_mask": "local/projection/runner-area/bed-n-stone-coverage.png",
+      "feather_px": 3.9,
+      "covered_texels": 3822,
+      "projected_median_srgb_hex": "#675946",
+      "base_material_png": "assets/materials/chalk-bed-curb/curb_basecolor_1k.png",
+      "base_harmonize_linear_gain": [
+        0.8532,
+        0.8007,
+        0.7833
+      ],
+      "albedo_png": "assets/materials/runner-projected/bed-n-stone_albedo_1k.png",
+      "normal_png": "assets/materials/runner-projected/bed-n-stone_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/runner-projected/bed-n-stone_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/runner-projected/bed-n-stone_normal_1k.ktx2"
+    },
+    "bed-n-curb": {
+      "object": "part:bed-n",
+      "uv_layer": "UVMap_Footage",
+      "source_albedo": "local/projection/runner-area/bed-n-albedo.png",
+      "source_mask": "local/projection/runner-area/bed-n-curb-coverage.png",
+      "feather_px": 3.0,
+      "covered_texels": 0,
+      "projected_median_srgb_hex": "#959595",
+      "base_material_png": "assets/materials/weathered-oak/chalk-dusted_basecolor_1k.png",
+      "base_harmonize_linear_gain": [
+        1.85,
+        1.85,
+        1.85
+      ],
+      "albedo_png": "assets/materials/runner-projected/bed-n-curb_albedo_1k.png",
+      "normal_png": "assets/materials/runner-projected/bed-n-curb_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/runner-projected/bed-n-curb_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/runner-projected/bed-n-curb_normal_1k.ktx2"
+    },
+    "base-post": {
+      "object": "part:base",
+      "uv_layer": "UVMap_Footage",
+      "source_albedo": "local/projection/runner-area/base-albedo.png",
+      "source_mask": "local/projection/runner-area/base-coverage.png",
+      "feather_px": 12.0,
+      "covered_texels": 32076,
+      "projected_median_srgb_hex": "#8a755c",
+      "base_material_png": "assets/materials/runner-post-timber/basecolor_1k.png",
+      "base_harmonize_linear_gain": [
+        1.85,
+        1.85,
+        1.85
+      ],
+      "albedo_png": "assets/materials/runner-projected/base-post_albedo_1k.png",
+      "normal_png": "assets/materials/runner-projected/base-post_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/runner-projected/base-post_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/runner-projected/base-post_normal_1k.ktx2"
+    },
+    "floor-0": {
+      "object": "part:floor-0",
+      "uv_layer": "UVMap_Footage",
+      "source_albedo": "local/projection/runner-area/floor-0-albedo.png",
+      "source_mask": "local/projection/runner-area/floor-0-coverage.png",
+      "feather_px": 16.0,
+      "covered_texels": 28005,
+      "projected_median_srgb_hex": "#c1b29d",
+      "base_material_png": "assets/materials/runner-floor-boards/basecolor_1k.png",
+      "base_harmonize_linear_gain": [
+        0.9885,
+        0.9754,
+        1.0
+      ],
+      "albedo_png": "assets/materials/runner-projected/floor-0_albedo_1k.png",
+      "normal_png": "assets/materials/runner-projected/floor-0_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/runner-projected/floor-0_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/runner-projected/floor-0_normal_1k.ktx2"
+    }
+  }
+}

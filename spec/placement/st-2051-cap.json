@@ -1,0 +1,137 @@
+{
+  "camera": "st-2051-cap",
+  "controls": [
+    {
+      "on": "part:thatch",
+      "his": [
+        865,
+        895
+      ],
+      "model_xyz": [
+        -0.099,
+        2.6982,
+        16.0459
+      ],
+      "note": "far-left thatch top collar corner c1",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        1045,
+        625
+      ],
+      "model_xyz": [
+        -1.9779,
+        1.8379,
+        16.0459
+      ],
+      "note": "left thatch top collar corner c2",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        1485,
+        600
+      ],
+      "model_xyz": [
+        -2.6982,
+        -0.099,
+        16.0459
+      ],
+      "note": "front thatch hip top collar corner c3",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        1825,
+        815
+      ],
+      "model_xyz": [
+        -1.8379,
+        -1.9779,
+        16.0459
+      ],
+      "note": "right thatch top collar corner c4",
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:window-thatch-flat-3",
+      "on": "part:thatch",
+      "contacts": [
+        [
+          1645,
+          900
+        ],
+        [
+          1725,
+          955
+        ],
+        [
+          1750,
+          1088
+        ],
+        [
+          1670,
+          1052
+        ]
+      ]
+    },
+    {
+      "id": "obj:window-thatch-flat-2",
+      "on": "part:thatch",
+      "contacts": [
+        [
+          925,
+          1380
+        ],
+        [
+          1100,
+          1365
+        ],
+        [
+          965,
+          1690
+        ],
+        [
+          740,
+          1735
+        ]
+      ]
+    }
+  ],
+  "unseen": [
+    {
+      "id": "stage-gate",
+      "reason": "below lower frame edge in st-2051-cap (measured in 2051-f195 and st-2052-door-f2)"
+    },
+    {
+      "id": "ladder-2-3",
+      "reason": "interior ladder behind exterior thatch window glass, not visible from outside in the frame"
+    },
+    {
+      "id": "obj:door-flat-2",
+      "reason": "below lower frame edge in st-2051-cap (photo ends on lower thatch netting above the green weeg wall; measured in 2052-t25 and st-2052-door-f2)"
+    },
+    {
+      "id": "obj:window-flat-3",
+      "reason": "below lower frame edge in st-2051-cap (photo ends on lower thatch netting above the green weeg wall; measured in 2051-f195, 2052-t25, and st-2052-door-f2)"
+    },
+    {
+      "id": "obj:railing-stage-c2-c3",
+      "reason": "below lower frame edge in st-2051-cap (upward cap shot shows only thatch and sky along the bottom edge)"
+    },
+    {
+      "id": "obj:railing-stage-c3-c4",
+      "reason": "below lower frame edge in st-2051-cap (upward cap shot shows only thatch and sky along the bottom edge; measured at 1.5 cm in 2051-f195)"
+    },
+    {
+      "id": "obj:railing-stage-c4-c5",
+      "reason": "below lower frame edge in st-2051-cap (upward cap shot shows only thatch and sky along the bottom edge; measured at 8.4 cm in 2051-f195)"
+    }
+  ]
+}

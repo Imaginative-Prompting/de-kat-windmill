@@ -1,0 +1,956 @@
+{
+  "floor": "exterior",
+  "pass": "A",
+  "auditor": "materials",
+  "clips_audited": [
+    {
+      "clip": "IMG_2058",
+      "file": "data/capture-2026-11-30/IMG_2058.jpeg",
+      "duration_s": 0.0,
+      "resolution": [
+        4032,
+        3024
+      ],
+      "method": "full-resolution still photo inspection plus native 4K coordinate grid (east & north-east exterior)"
+    },
+    {
+      "clip": "IMG_2062",
+      "file": "data/capture-2026-11-30/IMG_2062.jpeg",
+      "duration_s": 0.0,
+      "resolution": [
+        3024,
+        4032
+      ],
+      "method": "full-resolution still photo inspection (north exterior & Dutch flagpole)"
+    },
+    {
+      "clip": "IMG_2065",
+      "file": "data/capture-2026-11-30/IMG_2065.jpeg",
+      "duration_s": 0.0,
+      "resolution": [
+        4032,
+        3024
+      ],
+      "method": "full-resolution still photo inspection plus native 4K coordinate grid (south & south-west exterior)"
+    },
+    {
+      "clip": "IMG_2066",
+      "file": "data/capture-2026-11-30/IMG_2066.mov",
+      "duration_s": 5.0,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "method": "2 fps full end-to-end contact-sheet review (10 frames) plus native 4K coordinate grid"
+    },
+    {
+      "clip": "IMG_2068",
+      "file": "data/capture-2026-11-30/IMG_2068.jpeg",
+      "duration_s": 0.0,
+      "resolution": [
+        4032,
+        3024
+      ],
+      "method": "full-resolution still photo inspection plus native 4K coordinate grid (west & south-west exterior across Zaan)"
+    },
+    {
+      "clip": "IMG_2052",
+      "file": "data/capture-2026-11-30/IMG_2052.mov",
+      "duration_s": 5.75,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "method": "2 fps overhead look-down at north grass peninsula & retired millstones (t=2.25-5.75s)"
+    }
+  ],
+  "boundary": [
+    {
+      "wall": "wall-ext-shed-east",
+      "beyond": "east Zaanse Schans pedestrian footpath, reed ditch, entrance footbridge, and flagpole outside the east entrance facade"
+    },
+    {
+      "wall": "wall-ext-shed-north",
+      "beyond": "north grass lawn peninsula, timber quay piling, retired millstones, and open Zaan river water"
+    },
+    {
+      "wall": "wall-ext-shed-south",
+      "beyond": "south timber pier/quay on wooden pilings over the Zaan inlet and reed bank"
+    },
+    {
+      "wall": "wall-ext-shed-west",
+      "beyond": "open-sided chalk drying shed on pilings and open Zaan river water"
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-ext-shed-east",
+      "kind": "wall",
+      "description": "East dark-black horizontal-clapboard shed wall under a sweeping terracotta-tiled pitched roof with Zaans-green eaves trim, holding the visitor entrance doorway and green/red/white shuttered windows.",
+      "evidence": [
+        {
+          "clip": "IMG_2058",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "lower left long horizontal facade facing footpath"
+        }
+      ],
+      "relative_position": "East entrance facade of the ground-floor shed facing the pedestrian path and Dutch flagpole.",
+      "size_m": "length ~14 m, eave height ~2.6 m",
+      "model": {
+        "status": "present",
+        "node": "part:shed"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2058",
+          "time_s": 0.0,
+          "pixels": [
+            [
+              140,
+              2740
+            ],
+            [
+              1050,
+              2760
+            ],
+            [
+              1640,
+              2780
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "id": "door-ext-shed-east-entry",
+      "kind": "door",
+      "description": "White-trimmed visitor entrance doorway on the east shed facade flanked by open green-and-red painted wooden shutters.",
+      "evidence": [
+        {
+          "clip": "IMG_2058",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "lower left-center in east facade"
+        }
+      ],
+      "relative_position": "Centered along wall-ext-shed-east between the two shuttered east windows.",
+      "size_m": "width ~1.0 m, height ~2.1 m",
+      "model": {
+        "status": "present",
+        "node": "obj:door-shed-east-entry"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2058",
+          "time_s": 0.0,
+          "pixels": [
+            [
+              920,
+              2750
+            ],
+            [
+              1040,
+              2750
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "id": "window-ext-shed-east-shutters",
+      "kind": "window",
+      "description": "Multi-pane east shed windows with Zaans-green outward-opening shutters painted with red-and-white central square/diamond panels and narrow dark horizontal louver vents between them.",
+      "evidence": [
+        {
+          "clip": "IMG_2058",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "flanking door-ext-shed-east-entry along wall-ext-shed-east"
+        }
+      ],
+      "relative_position": "Along wall-ext-shed-east on both sides of door-ext-shed-east-entry.",
+      "size_m": "windows ~0.85 x 0.95 m each",
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "wall-ext-shed-north",
+      "kind": "wall",
+      "description": "North/north-east dark-black horizontal-clapboard shed gable wall with Zaans-green gable bargeboards, braced externally by angled green stage-support struts, containing 3 windows and a white-trimmed glazed north door with green/red shutter.",
+      "evidence": [
+        {
+          "clip": "IMG_2058",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "lower center-right gable facing camera and Zaan"
+        },
+        {
+          "clip": "IMG_2062",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "right half beneath stage and diagonal struts"
+        }
+      ],
+      "relative_position": "North gable facade overlooking the north grass lawn peninsula and Zaan river.",
+      "size_m": "width ~11 m, peak height ~5.9 m",
+      "model": {
+        "status": "present",
+        "node": "part:shed"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2058",
+          "time_s": 0.0,
+          "pixels": [
+            [
+              1640,
+              2780
+            ],
+            [
+              2360,
+              2810
+            ],
+            [
+              2860,
+              2820
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "id": "door-ext-shed-north",
+      "kind": "door",
+      "description": "White-trimmed half-glazed north shed door (interior Exit door) paired with an open green-framed red-and-white panelled shutter on the north gable wall.",
+      "evidence": [
+        {
+          "clip": "IMG_2058",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "lower center on north gable wall"
+        },
+        {
+          "clip": "IMG_2062",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "bottom right edge"
+        }
+      ],
+      "relative_position": "Left of center on wall-ext-shed-north, immediately left of prop-ext-north-box.",
+      "size_m": "width ~0.95 m, height ~2.05 m",
+      "model": {
+        "status": "present",
+        "node": "obj:door-shed-north"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2058",
+          "time_s": 0.0,
+          "pixels": [
+            [
+              2040,
+              2790
+            ],
+            [
+              2160,
+              2790
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "id": "window-ext-shed-north-pair",
+      "kind": "window",
+      "description": "Three dark-framed 3x3 exterior windows set across the north gable wall (one left of door-ext-shed-north, two right of it behind the angled green stage struts).",
+      "evidence": [
+        {
+          "clip": "IMG_2058",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "across wall-ext-shed-north"
+        },
+        {
+          "clip": "IMG_2062",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "across north gable wall behind green struts"
+        }
+      ],
+      "relative_position": "Spaced horizontally across wall-ext-shed-north.",
+      "size_m": "each ~0.85 x 0.90 m",
+      "model": {
+        "status": "present",
+        "node": "obj:window-shed-north-1"
+      }
+    },
+    {
+      "id": "prop-ext-north-box-and-bench",
+      "kind": "prop",
+      "description": "Small standalone dark-timber utility/garbage enclosure box with slanted green-trimmed roof and an adjacent wooden bench standing outside the north gable wall.",
+      "evidence": [
+        {
+          "clip": "IMG_2058",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "bottom center-right right beside door-ext-shed-north"
+        }
+      ],
+      "relative_position": "Standing on the north lawn immediately outside wall-ext-shed-north right of door-ext-shed-north.",
+      "size_m": "box ~0.9 x 0.8 x 1.5 m; bench ~1.5 m long",
+      "model": {
+        "status": "missing",
+        "node": null
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2058",
+          "time_s": 0.0,
+          "pixels": [
+            [
+              2240,
+              2860
+            ],
+            [
+              2540,
+              2840
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "id": "prop-ext-yard-millstones",
+      "kind": "prop",
+      "description": "Two retired circular stone millstones (one intact flat stone with central axle eye, one broken crescent half-stone) lying flat on the grass lawn at the north-west water corner peninsula.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 2.75,
+          "end_s": 5.25,
+          "where": "straight down view from stage corner showing both stones on bright green grass"
+        },
+        {
+          "clip": "IMG_2058",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "lower right resting on north grass point beside Zaan"
+        },
+        {
+          "clip": "IMG_2062",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "lower far right on grass peninsula"
+        }
+      ],
+      "relative_position": "Resting on the north-west grass corner peninsula immediately north-west of wall-ext-shed-north.",
+      "size_m": "intact stone diameter ~1.45 m, thickness ~0.28 m",
+      "model": {
+        "status": "missing",
+        "node": null
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2058",
+          "time_s": 0.0,
+          "pixels": [
+            [
+              3060,
+              2810
+            ],
+            [
+              3210,
+              2810
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "id": "wall-ext-shed-south",
+      "kind": "wall",
+      "description": "South dark-black horizontal-clapboard shed gable wall facing the south Zaan inlet, crowned by Zaans-green gable trim and a tall ridge weathervane/lightning rod, with attic window, double loading doors, red/green shutter, small window, and SE green door.",
+      "evidence": [
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "center foreground full south gable elevation"
+        },
+        {
+          "clip": "IMG_2066",
+          "time_s": 0.25,
+          "end_s": 4.75,
+          "where": "full south elevation zooming in across water"
+        },
+        {
+          "clip": "IMG_2068",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "right side oblique south gable"
+        }
+      ],
+      "relative_position": "South gable facade of the shed overlooking prop-ext-south-quay and the Zaan inlet.",
+      "size_m": "width ~14.5 m, gable peak height ~6.8 m",
+      "model": {
+        "status": "present",
+        "node": "part:shed"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "pixels": [
+            [
+              1540,
+              2380
+            ],
+            [
+              2110,
+              2380
+            ],
+            [
+              2800,
+              2380
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "frame": 0
+        },
+        {
+          "clip": "IMG_2066",
+          "time_s": 2.266667,
+          "pixels": [
+            [
+              1600,
+              2000
+            ],
+            [
+              2160,
+              2000
+            ],
+            [
+              2950,
+              2000
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 68
+        }
+      ]
+    },
+    {
+      "id": "door-ext-shed-south-loading",
+      "kind": "door",
+      "description": "Green-and-white double loading doors with glazed multi-pane upper half and an open green-framed red-and-white square shutter on the south waterside gable.",
+      "evidence": [
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "lower center of south gable wall"
+        },
+        {
+          "clip": "IMG_2066",
+          "time_s": 0.25,
+          "end_s": 4.75,
+          "where": "lower center of south gable"
+        },
+        {
+          "clip": "IMG_2068",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "far right behind crane"
+        }
+      ],
+      "relative_position": "Centered in wall-ext-shed-south directly below window-ext-shed-south-attic and right of prop-ext-water-hoist-crane.",
+      "size_m": "width ~1.45 m, height ~2.15 m",
+      "model": {
+        "status": "present",
+        "node": "obj:door-shed-south-loading"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "pixels": [
+            [
+              2030,
+              2370
+            ],
+            [
+              2180,
+              2370
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "id": "window-ext-shed-south-attic",
+      "kind": "window",
+      "description": "White-trimmed 4x4 square attic loft window centered high in the south black clapboard gable, plus a small 2x2 green-framed lower window to the right of the loading shutter.",
+      "evidence": [
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "upper center and lower right-center of south gable"
+        },
+        {
+          "clip": "IMG_2066",
+          "time_s": 0.25,
+          "end_s": 4.75,
+          "where": "center of south gable"
+        },
+        {
+          "clip": "IMG_2068",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "far right gable"
+        }
+      ],
+      "relative_position": "Centered in wall-ext-shed-south above door-ext-shed-south-loading.",
+      "size_m": "attic window ~0.95 x 0.90 m; small lower window ~0.50 x 0.50 m",
+      "model": {
+        "status": "present",
+        "node": "obj:window-shed-south-attic"
+      }
+    },
+    {
+      "id": "door-ext-shed-south-east",
+      "kind": "door",
+      "description": "Tall green-painted white-trimmed pedestrian door at the far south-east corner of the south gable wall.",
+      "evidence": [
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "lower far right corner of south gable"
+        },
+        {
+          "clip": "IMG_2066",
+          "time_s": 0.25,
+          "end_s": 4.75,
+          "where": "lower far right of south gable"
+        }
+      ],
+      "relative_position": "At the east end of wall-ext-shed-south.",
+      "size_m": "width ~0.90 m, height ~2.0 m",
+      "model": {
+        "status": "present",
+        "node": "obj:door-shed-south-east"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "pixels": [
+            [
+              2720,
+              2370
+            ],
+            [
+              2820,
+              2370
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "id": "prop-ext-water-hoist-crane",
+      "kind": "prop",
+      "description": "Freestanding Zaans-green and white-painted timber waterside loading crane with diagonal boom, spoked green hand-winch wheel, and painted white 'DE KAT' lettering along the upper green beam.",
+      "evidence": [
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "lower center-left standing on south timber dock"
+        },
+        {
+          "clip": "IMG_2066",
+          "time_s": 0.25,
+          "end_s": 4.75,
+          "where": "lower center standing on south dock"
+        },
+        {
+          "clip": "IMG_2068",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "far right on south dock"
+        }
+      ],
+      "relative_position": "Mounted on prop-ext-south-quay directly in front of wall-ext-shed-south, immediately left of door-ext-shed-south-loading.",
+      "size_m": "height ~2.9 m, boom span ~2.4 m, wheel diameter ~1.3 m",
+      "model": {
+        "status": "present",
+        "node": "obj:sign-dekat"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "pixels": [
+            [
+              1790,
+              2380
+            ],
+            [
+              1890,
+              2380
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "id": "prop-ext-south-quay",
+      "kind": "prop",
+      "description": "Dark-timber waterside loading deck/pier supported on vertical wooden pilings extending along the entire south shed wall and wrapping under the chalk drying shed.",
+      "evidence": [
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "bottom foreground across south wall and drying shed"
+        },
+        {
+          "clip": "IMG_2066",
+          "time_s": 0.25,
+          "end_s": 4.75,
+          "where": "bottom along waterline"
+        }
+      ],
+      "relative_position": "Projects ~1.5 m southward from wall-ext-shed-south over the water.",
+      "size_m": "length ~18 m, depth ~1.5 m",
+      "model": {
+        "status": "missing",
+        "node": null
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "pixels": [
+            [
+              1580,
+              2400
+            ],
+            [
+              2780,
+              2400
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "id": "prop-ext-roof-weathervane",
+      "kind": "prop",
+      "description": "Tall green-and-metal roof finial mast with horizontal crossbar and small weathervane/lightning-rod atop the south gable peak.",
+      "evidence": [
+        {
+          "clip": "IMG_2040",
+          "time_s": 7.75,
+          "end_s": 8.25,
+          "where": "visible rising over shed ridge from stage"
+        },
+        {
+          "clip": "IMG_2051",
+          "time_s": 5.25,
+          "end_s": 5.75,
+          "where": "visible rising over terracotta roof ridge from stage"
+        },
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "center atop south gable apex"
+        },
+        {
+          "clip": "IMG_2066",
+          "time_s": 0.25,
+          "end_s": 4.75,
+          "where": "center atop south gable apex"
+        },
+        {
+          "clip": "IMG_2068",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "right atop south gable apex"
+        }
+      ],
+      "relative_position": "Mounted vertically on the apex of the south gable roof ridge of wall-ext-shed-south.",
+      "size_m": "height ~2.4 m, crossbar width ~1.4 m",
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "wall-ext-drying-shed",
+      "kind": "wall",
+      "description": "Open-sided dark-timber chalk drying shed with green-trimmed gabled terracotta-tile roof standing on timber pilings over the SW water corner, packed with 4 tiers of bright-white chalk blocks on wooden drying racks.",
+      "evidence": [
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "lower left projecting out over water"
+        },
+        {
+          "clip": "IMG_2066",
+          "time_s": 0.25,
+          "end_s": 4.75,
+          "where": "lower left over water"
+        },
+        {
+          "clip": "IMG_2068",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "center-right foreground along water"
+        }
+      ],
+      "relative_position": "Attached at the south-west corner of wall-ext-shed-west projecting out onto the SW timber piling platform.",
+      "size_m": "width ~3.6 m, length ~4.8 m, height ~3.4 m",
+      "model": {
+        "status": "present",
+        "node": "part:drying-shed"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "pixels": [
+            [
+              850,
+              2400
+            ],
+            [
+              1310,
+              2400
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "frame": 0
+        },
+        {
+          "clip": "IMG_2068",
+          "time_s": 0.0,
+          "pixels": [
+            [
+              2520,
+              2170
+            ],
+            [
+              3210,
+              2170
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "id": "wall-ext-shed-west",
+      "kind": "wall",
+      "description": "West/WSW tall dark-black horizontal-clapboard shed wall under the cantilevered green stage posts, holding three multi-pane windows (wsw-1/2/3), narrow vertical louvers near the drying shed, and the green horizontal stage tie-beam.",
+      "evidence": [
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "center-left behind drying shed"
+        },
+        {
+          "clip": "IMG_2068",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "center elevation across Zaan river"
+        }
+      ],
+      "relative_position": "West waterside elevation of the shed between the north grass corner and wall-ext-drying-shed.",
+      "size_m": "length ~9.5 m, height ~5.8 m",
+      "model": {
+        "status": "present",
+        "node": "part:shed"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2068",
+          "time_s": 0.0,
+          "pixels": [
+            [
+              2060,
+              2180
+            ],
+            [
+              2500,
+              2180
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "frame": 0
+        }
+      ]
+    },
+    {
+      "id": "sign-ext-stage-dekat",
+      "kind": "sign",
+      "description": "White horizontal rectangular signboard reading 'DE KAT' in dark letters mounted centered on the green horizontal stage-support tie-beam on the west waterside facade.",
+      "evidence": [
+        {
+          "clip": "IMG_2068",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "center on horizontal green stage tie-beam facing Zaan"
+        }
+      ],
+      "relative_position": "Mounted on the horizontal green stage-support tie-beam spanning the west stage posts outside wall-ext-shed-west.",
+      "size_m": "width ~0.95 m, height ~0.24 m",
+      "model": {
+        "status": "present",
+        "node": "obj:sign-stage-dekat"
+      }
+    },
+    {
+      "id": "sign-ext-cap-beard",
+      "kind": "sign",
+      "description": "Carved decorative wooden windmill beard (baard) mounted directly beneath the sail hub on the front of the cap, painted dark green, white, and red with scroll flourishes and dates '1781 / 1960' (or '1782 / 1960').",
+      "evidence": [
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "upper center directly below sail axle hub"
+        },
+        {
+          "clip": "IMG_2066",
+          "time_s": 0.25,
+          "end_s": 4.75,
+          "where": "upper center below sail hub"
+        },
+        {
+          "clip": "IMG_2068",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "upper center-right directly below sail hub"
+        }
+      ],
+      "relative_position": "Mounted on the windward front face of part:cap directly underneath the iron windshaft bearing.",
+      "size_m": "width ~1.8 m, height ~0.55 m",
+      "model": {
+        "status": "present",
+        "node": "part:cap"
+      }
+    },
+    {
+      "id": "prop-ext-flagpole",
+      "kind": "prop",
+      "description": "Tall white/grey Dutch flagpole flying the red-white-blue national tricolor beside the east entrance path of De Kat.",
+      "evidence": [
+        {
+          "clip": "IMG_2058",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "far left rising above east entrance"
+        },
+        {
+          "clip": "IMG_2062",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "foreground close-up of Dutch flag"
+        },
+        {
+          "clip": "IMG_2065",
+          "time_s": 0.0,
+          "end_s": 0.0,
+          "where": "far right behind south-east corner"
+        },
+        {
+          "clip": "IMG_2066",
+          "time_s": 0.25,
+          "end_s": 4.75,
+          "where": "far right beside east path"
+        }
+      ],
+      "relative_position": "Standing along the east entrance walkway just east of wall-ext-shed-east.",
+      "size_m": "height ~7.5 m",
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    }
+  ]
+}

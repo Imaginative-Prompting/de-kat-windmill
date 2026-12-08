@@ -1,0 +1,89 @@
+{
+  "camera": "rr-t11.0",
+  "controls": [
+    {
+      "on": "part:bed-n",
+      "his": [
+        295,
+        2060
+      ],
+      "model_xyz": [
+        0.20650011855571404,
+        0.7019011588920473,
+        1.4319965743014689
+      ],
+      "note": "seen cleanly through the transparent Red Room ENE viewing window glass",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-n",
+      "his": [
+        495,
+        1900
+      ],
+      "model_xyz": [
+        -0.038299881444286865,
+        0.6427011588920515,
+        1.3119965743014688
+      ],
+      "note": "seen cleanly through the transparent Red Room ENE viewing window glass",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-n",
+      "his": [
+        1010,
+        1365
+      ],
+      "model_xyz": [
+        -1.2057998814442887,
+        0.5272011588920709,
+        1.3589965743014687
+      ],
+      "note": "seen cleanly through the transparent Red Room ENE viewing window glass",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-n",
+      "his": [
+        2910,
+        1915
+      ],
+      "model_xyz": [
+        0.031400118555748646,
+        2.8029011588920505,
+        1.3289965743014687
+      ],
+      "note": "seen cleanly through the transparent Red Room ENE viewing window glass",
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [],
+  "unseen": [
+    {
+      "id": "obj:runner-rear-fence-1",
+      "reason": "distant glimpse outside red-room behind bed-n and red-room wall; floor-0 base occluded behind bed-n in rr-t11.0 (measured at 0.2 cm in gf-2053-kap-fence)"
+    },
+    {
+      "id": "red-room",
+      "reason": "camera shoots through ENE viewing window at head height; floor-0 wall contacts lie below bottom frame edge or behind bed-n in rr-t11.0 (measured in gf-2053-rr-corridor and gf-2053-kap-machine)",
+      "modelShows": "both model and HIS shoot through the Red Room ENE window at head height showing 44% interior/exterior Red Room wall, while its floor-0 base lies below the bottom frame edge (measured in gf-2053-rr-corridor)"
+    },
+    {
+      "id": "obj:cap-model-1",
+      "reason": "distant glimpse outside red-room behind bed-n and red-room wall; floor-0 base occluded behind bed-n in rr-t11.0 (measured at 2.9 cm in gf-2053-kap-machine)"
+    },
+    {
+      "id": "obj:prop-gf-sw-and-kap-details",
+      "reason": "multi-zone composite; distant glimpses behind bed-n and red-room walls in rr-t11.0"
+    },
+    {
+      "id": "obj:prop-gf-redroom-east-accents",
+      "reason": "east corridor accents outside/below red-room viewing window frame in rr-t11.0"
+    },
+    {
+      "id": "obj:window-shed-wsw-2",
+      "reason": "distant WSW window-2 viewed through the Red Room glass partition has its frame, corners, and sill occluded behind the Red Room partition jamb, vertical rope, and foreground cap-model in rr-t11.0 (only a narrow vertical column of blurred panes peeks through)"
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "floor": "exterior",
+  "pass": "d",
+  "auditor": "audit-d",
+  "date": "2026-12-01",
+  "compared_against": "spec/inventory/exterior.json (36 items, 9 open disputes, commit 1283b4f)",
+  "proof_sheets": [
+    "review/audit-d/exterior-disputes-proof.jpg",
+    "review/audit-d/exterior-additions-and-errors-proof.jpg"
+  ],
+  "search_method": {
+    "clips_audited": [
+      {
+        "clip": "IMG_2066.mov",
+        "total_frames": 151,
+        "frames_inspected": 151,
+        "how": "All 151 frames decoded at 1080p (CPU nice -n 10) with exact ffprobe PTS and Laplacian sharpness, rendered into 6 labeled contact sheets and visually inspected in full, plus native 4K frames (f0028, f0078) examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2058.jpeg",
+        "total_frames": 1,
+        "frames_inspected": 1,
+        "how": "Native 4032x3024 EXIF-transposed still inspected across 1:1 crops of east wall, east roof & gutter, north gable, outhouse, NW quay millstones, and rear cap/tail."
+      },
+      {
+        "clip": "IMG_2062.jpeg",
+        "total_frames": 1,
+        "frames_inspected": 1,
+        "how": "Native 3024x4032 EXIF-transposed portrait still inspected at 1:1 crop across the north gable (all 4 windows, NW downspout, under-sill tile stacks, doorstep stoop) and NW quay."
+      },
+      {
+        "clip": "IMG_2065.jpeg",
+        "total_frames": 1,
+        "frames_inspected": 1,
+        "how": "Native 4032x3024 EXIF-transposed still inspected across 1:1 crops of south gable, 3-blade finial wind-turbine, hoist crane, loading doors, SE corner scrolled iron fence, drying shed, WSW wall & SW angled downspout, and cap beard."
+      },
+      {
+        "clip": "IMG_2068.jpeg",
+        "total_frames": 1,
+        "frames_inspected": 1,
+        "how": "Native 4032x3024 EXIF-transposed still inspected across 1:1 crops of cap beard ('Aº / 1781 · 1960'), gilded windshaft rosette, white sail leading edges, WSW wall, drying shed, and all 3 stage doors."
+      },
+      {
+        "clip": "IMG_2040.mov, IMG_2045.mov, IMG_2051.mov, IMG_2052.mov (overhead stage views)",
+        "total_frames": 1409,
+        "frames_inspected": 1409,
+        "how": "Every frame previously inspected across contact sheets plus targeted native 4K frames (IMG_2040 f0174, f0190, f0195; IMG_2045 f0183; IMG_2052 f0085) examined at 1:1 crop looking down over the stage railing into the east entrance yard, NE outhouse/fence, and NW millstone lawn."
+      }
+    ],
+    "summary": "Every exterior video frame (all 151 frames of IMG_2066 + overhead stage clips IMG_2040, IMG_2045, IMG_2051, IMG_2052) and all 4 native high-res stills (IMG_2058, IMG_2062, IMG_2065, IMG_2068) inspected with fresh eyes across 18 native-resolution zone crops. Found 3 genuine new exterior additions missing from the 36-item merged list (the east yard's two long wooden lawn benches, NE brick-patio wooden picnic table with circular prohibition stickers, brick L-path & wooden entrance footbridge; BOTH uninventoried west-side green boxed rainwater downspouts at the SW and NW shed corners; and the stacked spare terracotta clay roof tiles tucked under the north gable sill plus north wooden doorstep stoop & white outhouse side handrail). Confirmed Pass C on all 9/9 open disputes — with a critical fresh-eyes correction on Dispute #8 (ext-window-shed-exterior-windows): the angled green member separating WSW vent slits 1-4 from slit 5 is NOT a 'diagonal green corner strut', it is the angled green square boxed SW rainwater downspout dropping directly from the West eaves gutter to the south dock."
+  },
+  "items": [
+    {
+      "id": "d-ext-prop-east-yard-benches-and-picnic-table",
+      "kind": "prop",
+      "description": "East entrance yard site furniture and paved/timber approach omitted from exterior.json (clearly seen looking down from the NE/E stage railing): (1) two long dark-stained wooden garden benches standing on the east grass lawn parallel to the east dyke fence (one directly north of the entrance bridge and one directly south of it), (2) a dark wooden picnic table/bench unit standing on the brick patio in the NE corner of the east yard carrying two circular red-and-white prohibition stickers on its tabletop, (3) a brick-paved L-shaped garden path linking the entrance walkway to the NE patio, and (4) the dark-timber planked entrance footbridge/walkway crossing the east ditch from the scrolled black wrought-iron double entrance gate.",
+      "relative_position": "Inside the fenced east entrance yard between the east shed facade (wall-ext-shed-east) and the Kalverringdijk path: wooden footbridge leads west from the east double entrance gate; two long wooden benches sit on the grass flanking the footbridge against the east iron fence; brick L-path leads north to the NE patio holding the wooden picnic table.",
+      "size": "lawn benches each ~2.6 m long x 0.45 m wide; NE picnic table ~1.8 m x 1.4 m; entrance footbridge ~2.0 m wide x 3.2 m long (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2040",
+          "frame": 190,
+          "pts": 3800,
+          "time_s": 6.333333,
+          "where": "overhead view looking down from E stage railing showing both long wooden lawn benches flanking the timber entrance footbridge, brick path, and NE wooden picnic table with two red-and-white circular stickers at lower-left"
+        },
+        {
+          "clip": "IMG_2040",
+          "frame": 174,
+          "pts": 3480,
+          "time_s": 5.8,
+          "where": "overhead NE view showing north lawn bench near flagpole, brick L-path, NE picnic table with circular sticker, and wooden entrance footbridge"
+        },
+        {
+          "clip": "IMG_2040",
+          "frame": 195,
+          "pts": 3900,
+          "time_s": 6.5,
+          "where": "overhead E/SE view confirming south lawn bench and wooden entrance footbridge"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2040",
+          "frame": 190,
+          "pts": 3800,
+          "time_s": 6.333333,
+          "pixels": [
+            [840, 625],
+            [1260, 665],
+            [1260, 745],
+            [840, 710]
+          ],
+          "image_size": [3840, 2160]
+        },
+        {
+          "clip": "IMG_2040",
+          "frame": 190,
+          "pts": 3800,
+          "time_s": 6.333333,
+          "pixels": [
+            [2110, 710],
+            [2440, 710],
+            [2440, 780],
+            [2110, 780]
+          ],
+          "image_size": [3840, 2160]
+        },
+        {
+          "clip": "IMG_2040",
+          "frame": 190,
+          "pts": 3800,
+          "time_s": 6.333333,
+          "pixels": [
+            [250, 1520],
+            [670, 1520],
+            [560, 2110],
+            [180, 2110]
+          ],
+          "image_size": [3840, 2160]
+        },
+        {
+          "clip": "IMG_2040",
+          "frame": 190,
+          "pts": 3800,
+          "time_s": 6.333333,
+          "pixels": [
+            [1750, 690],
+            [2160, 690],
+            [2350, 1200],
+            [1860, 1200]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "d-ext-prop-west-corner-downspouts-sw-and-nw",
+      "kind": "prop",
+      "description": "Two Zaans-green painted square boxed wooden/metal rainwater downspouts (regenpijpen) draining the west eaves gutter at opposite corners of the main shed (omitted from c-ext-prop-east-gutter-and-downspouts, which records only the 2 east downspouts and the west gutter): (1) a prominent diagonally-angled green boxed downspout at the SW corner dropping from the west eaves gutter across the 5th WSW vertical vent slit down to the south loading dock (misdescribed in Pass C's Dispute #8 claim as 'the diagonal green corner strut'), and (2) a vertical green boxed downspout descending the NW corner of the main shed from the west eaves gutter down to the north grass quay.",
+      "relative_position": "SW angled downspout drops diagonally along the SW corner of wall-ext-shed-west from the west eaves gutter down to prop-ext-south-quay (separating WSW vent slits 1-4 from slit 5); NW vertical downspout descends along the NW corner where wall-ext-shed-north meets wall-ext-shed-west.",
+      "size": "each square boxed section ~0.12 m x 0.12 m x ~2.4 m tall (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2065.jpeg",
+          "frame": 0,
+          "pts": null,
+          "time_s": null,
+          "where": "1:1 crop of SW shed corner clearly shows angled square green downspout elbowing directly out of the underside of the green west eaves gutter and descending across the 5th WSW vent slit to the south dock"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 78,
+          "pts": 1560,
+          "time_s": 2.6,
+          "where": "lower-left confirms angled green SW corner downspout emerging from west eaves gutter"
+        },
+        {
+          "clip": "IMG_2062.jpeg",
+          "frame": 0,
+          "pts": null,
+          "time_s": null,
+          "where": "right corner of north gable wall clearly shows vertical square green boxed downspout descending the NW corner of the shed"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2065.jpeg",
+          "frame": 0,
+          "pts": null,
+          "time_s": null,
+          "pixels": [
+            [1545, 2060],
+            [1575, 2060],
+            [1535, 2375],
+            [1500, 2375]
+          ],
+          "image_size": [4032, 3024]
+        },
+        {
+          "clip": "IMG_2062.jpeg",
+          "frame": 0,
+          "pts": null,
+          "time_s": null,
+          "pixels": [
+            [1185, 3400],
+            [1215, 3400],
+            [1215, 3755],
+            [1185, 3755]
+          ],
+          "image_size": [3024, 4032]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "d-ext-prop-north-wall-under-eave-tile-stacks-and-stoop",
+      "kind": "prop",
+      "description": "Ground-level storage and threshold features along the base of the North gable wall omitted from exterior.json: (1) neat stacked piles of spare terracotta clay roof tiles tucked beneath the overhanging black clapboard wall sill under the two middle north gable windows, (2) a weathered dark-timber plank doorstep/stoop directly outside door-ext-shed-north, and (3) a short double-rail white horizontal wooden step handrail tucked between the black north picket fence and the side of the dark wooden outhouse (sekreet).",
+      "relative_position": "Along the ground foundation directly beneath wall-ext-shed-north: terracotta tile stacks sit beneath the 2nd and 3rd north gable windows; timber stoop sits immediately outside door-ext-shed-north; white double-rail handrail sits directly beside the outhouse/picket-fence junction.",
+      "size": "tile stacks ~2.8 m combined length x 0.30 m high; wooden stoop ~1.1 m wide x 0.45 m deep; white handrail ~1.0 m long (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2062.jpeg",
+          "frame": 0,
+          "pts": null,
+          "time_s": null,
+          "where": "bottom of north gable wall clearly shows stacked terracotta roof tiles tucked beneath the overhanging black clapboard under the two middle windows, plus weathered timber doorstep stoop directly below door-ext-shed-north"
+        },
+        {
+          "clip": "IMG_2045",
+          "frame": 183,
+          "pts": 3660,
+          "time_s": 6.1,
+          "where": "overhead view looking down at the NE outhouse roof clearly shows the short double-rail white horizontal handrail tucked beside the outhouse and black north picket fence"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2062.jpeg",
+          "frame": 0,
+          "pts": null,
+          "time_s": null,
+          "pixels": [
+            [275, 3710],
+            [775, 3710],
+            [775, 3790],
+            [275, 3790]
+          ],
+          "image_size": [3024, 4032]
+        },
+        {
+          "clip": "IMG_2062.jpeg",
+          "frame": 0,
+          "pts": null,
+          "time_s": null,
+          "pixels": [
+            [55, 3695],
+            [195, 3695],
+            [195, 3785],
+            [55, 3785]
+          ],
+          "image_size": [3024, 4032]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    }
+  ],
+  "dispute_verdicts": [
+    {
+      "merged_id": "ext-wall-shed-main",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "DEDUPLICATE_6_BUNDLED_COMPOSITE_OVERLAPS",
+      "reasoning": "Native IMG_2058.jpeg and IMG_2065.jpeg confirm all 6 composite-vs-individual duplicate overlaps identified by Pass C across exterior.json (ext-wall-shed-main vs wall-ext-shed-north/south/west; ext-door-shed-exterior-doors vs individual doors; ext-window-shed-exterior-windows vs individual windows; ext-wall-stage-and-struts vs sign-ext-stage-dekat; ext-machine-cap-beard-and-sails vs sign-ext-cap-beard; ext-prop-nw-quay-millstones-bench-box vs prop-ext-north-box-and-bench/prop-ext-yard-millstones). Deduplicate canonically.",
+      "evidence": [
+        {"clip": "IMG_2058.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "east and north shed facades and NW quay showing overlapping composite vs individual entries"},
+        {"clip": "IMG_2065.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "south and WSW facades showing overlapping composite vs individual entries"}
+      ]
+    },
+    {
+      "merged_id": "window-ext-shed-east-shutters",
+      "verdict": "PASS_C_RIGHT_WITH_ADDENDUM",
+      "merged_item_status": "FIX_EAST_FACADE_LAYOUT",
+      "reasoning": "1:1 native IMG_2058.jpeg proves Pass C 100% right: the east shed facade does NOT have shuttered windows on both sides of the entrance door. There is ONLY ONE white-trimmed east window (Pass D addendum: 3x4 = 12 panes) located LEFT of door-ext-shed-east-entry with a single left-hinged green/red/white shutter, and ONE right-hinged green/red/white shutter on the right side of the entrance doorway (carrying a small round white sticker and white notice sheet, with NO window behind it), plus FOUR narrow horizontal 4-pane high vent windows spaced along the upper east wall.",
+      "evidence": [
+        {"clip": "IMG_2058.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "1:1 crop of east wall proves 1 shuttered 3x4 window left of door, 1 right-hinged door shutter right of door, and 4 narrow horizontal high vent windows"}
+      ]
+    },
+    {
+      "merged_id": "window-ext-shed-north-pair",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "FIX_COUNT_4_NORTH_WINDOWS",
+      "reasoning": "1:1 native IMG_2062.jpeg and IMG_2058.jpeg prove Pass C 100% right: IMG_2062.jpeg clearly shows THREE dark-framed 3x3 windows to the right of door-ext-shed-north, and IMG_2058.jpeg shows ONE matching 3x3 window to the left of door-ext-shed-north — proving FOUR (4) north gable windows total (not 3; one was occluded behind the outhouse in IMG_2058.jpeg).",
+      "evidence": [
+        {"clip": "IMG_2062.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "1:1 north gable crop clearly shows 3 dark-framed 3x3 windows to the right of the white-trimmed north door"},
+        {"clip": "IMG_2058.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "1:1 north gable crop shows the 4th 3x3 window to the left of the white-trimmed north door"}
+      ]
+    },
+    {
+      "merged_id": "prop-ext-yard-millstones",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "FIX_COUNT_3_MILLSTONES_AND_OUTHOUSE_AND_DEDUPLICATE",
+      "reasoning": "1:1 native IMG_2058.jpeg, IMG_2062.jpeg, IMG_2052 f0085, and IMG_2045 f0183 confirm Pass C 100%: there are THREE retired circular millstones on the NW quay point — (1) a broken ~3/4-circle millstone flush in the west grass edge (IMG_2052 f0085), (2) an intact circular millstone with rusted central iron hub and bolted black metal plaque on the grass (IMG_2052 f0085, IMG_2058.jpeg), and (3) a thick circular millstone drum resting directly beneath the NW corner green vertical stage support post (IMG_2058.jpeg, IMG_2062.jpeg). Also confirms prop-ext-north-box-and-bench is a traditional Dutch outhouse (sekreet) roofed with terracotta clay tiles (confirmed directly overhead in IMG_2045 f0183) with a diamond-shaped cutout in its east side wall (IMG_2058.jpeg). Deduplicate with ext-prop-nw-quay-millstones-bench-box (#24).",
+      "evidence": [
+        {"clip": "IMG_2058.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "lower-right shows post-base millstone drum + intact hubbed millstone side-by-side, plus terracotta-tiled outhouse with diamond cutout"},
+        {"clip": "IMG_2052", "frame": 85, "pts": 2295, "time_s": 3.825, "where": "overhead 4K view of intact hubbed stone with black plaque and broken ~3/4-circle stone flush in west grass"},
+        {"clip": "IMG_2045", "frame": 183, "pts": 3660, "time_s": 6.1, "where": "overhead 4K view directly onto the terracotta clay tiles roofing the outhouse"}
+      ]
+    },
+    {
+      "merged_id": "ext-prop-south-gable-finial-cross",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "FIX_MISID_3BLADE_WIND_TURBINE_WEATHERVANE",
+      "reasoning": "1:1 native IMG_2065.jpeg, IMG_2068.jpeg, and IMG_2066 f0078 prove Pass C 100% right: the tall green south gable finial mast is topped by a 3-blade metal miniature wind-turbine/anemometer rotor paired with a white horizontal tail fin/vane (with small vertical tip pin), NOT a wooden horizontal crossbar.",
+      "evidence": [
+        {"clip": "IMG_2065.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "1:1 crop of south gable apex clearly shows 3-blade metal propeller rotor and white horizontal tail vane atop green finial mast"},
+        {"clip": "IMG_2068.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "confirms 3-blade rotor and tail vane from SW angle"},
+        {"clip": "IMG_2066", "frame": 78, "pts": 1560, "time_s": 2.6, "where": "4K video frame confirming 3-blade rotor and tail vane"}
+      ]
+    },
+    {
+      "merged_id": "ext-wall-drying-shed",
+      "verdict": "PASS_C_RIGHT_WITH_ADDENDUM",
+      "merged_item_status": "ADD_STRUCTURAL_DETAILS",
+      "reasoning": "1:1 native IMG_2065.jpeg and IMG_2068.jpeg confirm all of Pass C's structural details: the chalk drying shed sits on brick masonry pier footings on a timber-revetted grassy spit (not open water pilings), carries hinged black wooden weather flaps propped open with diagonal stays along both its south front and west side, and connects to the south timber loading dock via a short wooden boardwalk bridge (Pass D addendum: descending via 2 wooden steps from the south dock in IMG_2065.jpeg).",
+      "evidence": [
+        {"clip": "IMG_2065.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "1:1 crop clearly shows brick pier footings, timber-revetted grassy spit, propped black weather flaps with diagonal stays, and connecting wooden boardwalk with 2 steps up to the south dock"},
+        {"clip": "IMG_2068.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "confirms west propped weather flap with stays and brick pier footings"}
+      ]
+    },
+    {
+      "merged_id": "sign-ext-cap-beard",
+      "verdict": "PASS_C_RIGHT_WITH_ADDENDUM",
+      "merged_item_status": "DEDUPLICATE_AND_FIX_EXACT_INSCRIPTION_AND_SAILS",
+      "reasoning": "1:1 native IMG_2068.jpeg and IMG_2065.jpeg confirm Pass C 100%: sign-ext-cap-beard duplicates ext-machine-cap-beard-and-sails (#22), and the exact beard inscription reads 'Aº' (on both left and right sides) flanking a red-white-blue Dutch tricolor motif beneath a bright-blue painted upper sky/cloud band, directly above '1781 · 1960' in crisp white above symmetrical white double-spiral scrollwork on dark green. Directly above sits the green horizontal-clapboard front cap gable with curved white bargeboards and a gilded rosette star on the pale-mint square windshaft poll; all 4 sails feature crisp white painted outer leading-edge strips along the black windboards.",
+      "evidence": [
+        {"clip": "IMG_2068.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "1:1 crop of front cap beard clearly reads 'Aº' flanking Dutch tricolor above '1781 · 1960' and white spiral scrollwork, gilded windshaft star, and white outer leading-edge trim on all 4 sails"},
+        {"clip": "IMG_2065.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "2nd angle confirming beard motif, gilded rosette star, and white sail leading edges"}
+      ]
+    },
+    {
+      "merged_id": "ext-window-shed-exterior-windows",
+      "verdict": "PASS_C_RIGHT_WITH_CRITICAL_CORRECTION",
+      "merged_item_status": "FIX_SOUTH_SHUTTER_AND_5_WSW_SLITS_AND_CORNER_DOWNSPOUT",
+      "reasoning": "1:1 native IMG_2065.jpeg and IMG_2066 f0078 confirm BOTH factual errors Pass C caught: (1) the green-and-red shutter on the south gable is hinged directly to the right jamb of the double south loading door (covering its 4x4 glazed upper half) with NO separate window behind it; and (2) there are FIVE (5) narrow vertical green-shuttered vent slits on the WSW wall (not 4). CRITICAL PASS D CORRECTION to Pass C's description: the angled green member separating slits 1-4 from slit 5 is NOT a 'diagonal green corner strut' — 1:1 native IMG_2065.jpeg proves it elbows directly out of the underside of the green West eaves gutter and descends to the south dock as the angled green square boxed SW corner rainwater downspout (now cataloged with the NW corner downspout in d-ext-prop-west-corner-downspouts-sw-and-nw).",
+      "evidence": [
+        {"clip": "IMG_2065.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "1:1 crop confirms south shutter hinged to loading door jamb, 5 WSW vertical vent slits, AND proves the angled green member separating slits 1-4 from slit 5 is the SW rainwater downspout from the West eaves gutter (not a stage strut)"},
+        {"clip": "IMG_2066", "frame": 78, "pts": 1560, "time_s": 2.6, "where": "4K frame confirming 5 WSW vent slits, SW angled downspout, and single south loading-door shutter"}
+      ]
+    },
+    {
+      "merged_id": "ext-fence-east-yard-and-signpost",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "FIX_FENCE_MATERIAL_BLACK_SCROLLED_WROUGHT_IRON",
+      "reasoning": "1:1 native IMG_2058.jpeg and IMG_2065.jpeg prove Pass C 100% right: the east entrance yard perimeter fence and double entrance gate are BLACK WROUGHT IRON with decorative scrolled spiral finials on top, NOT dark-green iron/wooden railings.",
+      "evidence": [
+        {"clip": "IMG_2058.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "lower-left shows black wrought-iron fence with scrolled spiral finials along east yard"},
+        {"clip": "IMG_2065.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "far-right shows black wrought-iron fence and scrolled double entrance gate"}
+      ]
+    }
+  ],
+  "wrong_or_duplicate_items": [
+    {
+      "merged_id": "door-ext-shed-north",
+      "verdict": "MINOR DESCRIPTION OMISSIONS (also applies to ext-machine-south-hoist-crane, sign-ext-stage-dekat, and ext-wall-stage-and-struts)",
+      "reason": "1:1 native exterior stills refine four existing items: (1) door-ext-shed-north carries a white-trimmed horizontal rectangular transom window directly above the half-glazed green door leaf (IMG_2058.jpeg, IMG_2062.jpeg); (2) ext-machine-south-hoist-crane has an 8-spoke green winch wheel with 8 white-tipped handles and a bright-red hub collar, white vertical main mast, white base sill block, white-capped green jib arm reading 'DE KAT', and hanging black hoist cable (IMG_2065.jpeg, IMG_2066 f0078); (3) sign-ext-stage-dekat literally reads 'DE KAT.' (with a trailing period; IMG_2068.jpeg); (4) ext-wall-stage-and-struts vertical green stage posts standing on the east terracotta roof rest on metal roof-mounting pin pedestals penetrating the tiles (IMG_2058.jpeg), and the SW stage weeg above it carries the uninventoried 3rd stage door (cross-referenced as d-st-door-sw-flat4-closed in spec/inventory/d/stage-additions.json).",
+      "evidence": [
+        {"clip": "IMG_2058.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "north door upper white transom window and metal pin pedestals under east roof stage posts"},
+        {"clip": "IMG_2065.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "8-spoke green hoist winch wheel with 8 white handles and bright-red hub collar"},
+        {"clip": "IMG_2068.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "WSW stage signboard reading 'DE KAT.' with period and closed SW Flat 4 third stage door above"}
+      ]
+    }
+  ]
+}

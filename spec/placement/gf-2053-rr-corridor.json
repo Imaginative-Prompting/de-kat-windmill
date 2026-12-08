@@ -1,0 +1,179 @@
+{
+  "camera": "gf-2053-rr-corridor",
+  "controls": [
+    {
+      "on": "part:bed-s",
+      "his": [
+        1845,
+        1445
+      ],
+      "model_xyz": [
+        0.4714005163723185,
+        -0.32510159830943586,
+        1.508002889223518
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-s",
+      "his": [
+        1735,
+        1455
+      ],
+      "model_xyz": [
+        0.48070050163617556,
+        -0.42620159966498505,
+        1.508002889223518
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-s",
+      "his": [
+        1645,
+        1960
+      ],
+      "model_xyz": [
+        0.8686005117226312,
+        -0.3570016562045488,
+        1.292702889223518
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:shed",
+      "his": [
+        1805,
+        1085
+      ],
+      "model_xyz": [
+        -4.5251,
+        -1.8752,
+        1.1835
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "red-room",
+      "on": "floor-0",
+      "contacts": [
+        [
+          2220,
+          1875
+        ],
+        [
+          2275,
+          1970
+        ],
+        [
+          2330,
+          2075
+        ],
+        [
+          2365,
+          2135
+        ]
+      ]
+    },
+    {
+      "id": "obj:prop-gf-barrels-redroom-sw-pair",
+      "on": "floor-0",
+      "contacts": [
+        [
+          1910,
+          1935
+        ],
+        [
+          2015,
+          1955
+        ],
+        [
+          2120,
+          1900
+        ],
+        [
+          1855,
+          1780
+        ]
+      ]
+    },
+    {
+      "id": "obj:window-shed-wsw-2",
+      "features": [
+        {
+          "his": [
+            1598,
+            868
+          ],
+          "model_xyz": [
+            -4.3941,
+            -2.5701,
+            2.2425
+          ],
+          "note": "sash top-left corner"
+        },
+        {
+          "his": [
+            1752,
+            852
+          ],
+          "model_xyz": [
+            -4.7292,
+            -1.8031,
+            2.2385
+          ],
+          "note": "sash top-right corner"
+        },
+        {
+          "his": [
+            1768,
+            1026
+          ],
+          "model_xyz": [
+            -4.7255,
+            -1.8015,
+            1.3315
+          ],
+          "note": "sash bottom-right corner"
+        },
+        {
+          "his": [
+            1626,
+            1054
+          ],
+          "model_xyz": [
+            -4.3904,
+            -2.5685,
+            1.2825
+          ],
+          "note": "sash bottom-left corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:runner-rear-fence-1",
+      "reason": "distant background fence behind bed-s and barrels in gf-2053-rr-corridor (measured at 0.2 cm in gf-2053-kap-fence)"
+    },
+    {
+      "id": "sign-ground-verfwaren",
+      "reason": "above top edge of the frame in gf-2053-rr-corridor (measured in gf-2053-verfwaren)"
+    },
+    {
+      "id": "obj:cap-model-1",
+      "reason": "floor-0 base occluded behind foreground wooden barrels in corridor in gf-2053-rr-corridor (measured in gf-2053-kap-machine)"
+    },
+    {
+      "id": "obj:kapperij-rope-1",
+      "reason": "distant background sliver behind hanging lantern and ceiling timbers in gf-2053-rr-corridor (measured in 2053 and gf-2053-kap-machine)"
+    },
+    {
+      "id": "obj:prop-gf-sw-and-kap-details",
+      "reason": "multi-zone composite; distant background details behind bed-s and barrels in gf-2053-rr-corridor"
+    }
+  ]
+}

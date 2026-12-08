@@ -1,0 +1,1779 @@
+{
+  "floor": "drive-floor",
+  "pass": "b",
+  "auditor": "audit-b",
+  "date": "2026-12-01",
+  "clips_audited": [
+    {
+      "file": "IMG_2037.mov",
+      "duration_s": 18.75,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (37 frames inspected) + 2 native 4K gridded frames"
+    },
+    {
+      "file": "IMG_2052.mov",
+      "duration_s": 91.89,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (184 frames inspected, drive-floor segment t=27-91.5s) + 5 native 4K gridded frames"
+    }
+  ],
+  "boundary": [
+    {
+      "side": "octagonal timber perimeter walls (all 8 flats of floor 1, part:base)",
+      "description": "Eight-sided timber-framed and horizontal-plank wall enclosing the drive floor (floor-1, z\u22483.5-6.9 m), with diagonal wind braces, perimeter windows, north DOWN stair hatch, east/SE UP stair well, east stair to floor 2, and NW stage-door stair.",
+      "beyond": "exterior (seen through upper-level windows) and stage (accessible via NW stage-door stair and east stair)",
+      "wall": "df-wall-octagon-perimeter"
+    },
+    {
+      "side": "central machinery enclosure (picket fence loop)",
+      "description": "Continuous multi-segment wooden picket fence enclosing the central upright shaft, lower wallower, vertical cam wheel, horizontal camshaft, north spindle-n, and south spindle-s.",
+      "beyond": "central moving gear pit and floor openings down to ground floor (visitors walk around the outside perimeter walkway only)",
+      "wall": "df-fence-machinery-loop"
+    }
+  ],
+  "items": [
+    {
+      "id": "df-wall-octagon-perimeter",
+      "kind": "wall",
+      "description": "Eight-sided horizontal-plank timber octagon perimeter wall with heavy vertical corner posts and diagonal cross-braces enclosing the drive floor.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5
+          ],
+          "frame_region": "background across N, NE, E, and SE octagon flats"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            30.0,
+            35.0,
+            47.0,
+            48.0,
+            49.0,
+            50.0,
+            51.0,
+            52.0,
+            53.0,
+            54.0,
+            55.0,
+            56.0,
+            57.0,
+            58.0,
+            59.0,
+            60.0,
+            61.0,
+            61.5,
+            62.0,
+            62.5,
+            63.0,
+            63.5,
+            64.0,
+            64.5,
+            65.0,
+            66.0,
+            71.0,
+            72.0,
+            73.0,
+            74.0,
+            75.0,
+            83.0,
+            84.0,
+            86.0
+          ],
+          "frame_region": "full 360-degree coverage of N, NE, E, SE, S, SW, W, and NW flats"
+        }
+      ],
+      "relative_position": "Outer boundary of the drive floor (floor-1) around the entire octagon.",
+      "size": "inner flat-to-flat diameter ~7.8 m, floor-1 to floor-2 height ~3.4 m (measured/record)",
+      "model": {
+        "status": "present",
+        "node": "part:base",
+        "note": "Present in part:base and part:floor-1."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 61.515,
+          "nominal_time_s": 61.5,
+          "frame": 1367,
+          "pixels": [
+            [
+              1340,
+              2140
+            ],
+            [
+              3150,
+              1940
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "ne_post_base_by_extinguisher",
+            "ne_wall_base_behind_rightmost_barrel"
+          ]
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 63.495,
+          "nominal_time_s": 63.5,
+          "frame": 1411,
+          "pixels": [
+            [
+              1080,
+              1020
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "north_wall_base_left_of_exit_board"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-machine-upright-shaft-and-gears",
+      "kind": "machine",
+      "description": "Central vertical wooden upright shaft with horizontal lower wallower gear (meshing with cam wheel) and lantern pinion (meshing with both stone wheels), seated on the central floor spoorbalk cross-beam.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5
+          ],
+          "frame_region": "center-upper (t=0-1.5s, 6-10.5s)"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            30.0,
+            32.0,
+            35.0,
+            38.0,
+            48.0,
+            49.0,
+            50.0,
+            51.0,
+            52.0,
+            54.0,
+            55.0,
+            55.5,
+            56.0,
+            57.0,
+            58.0,
+            59.0,
+            59.5,
+            66.0,
+            67.0,
+            68.0,
+            69.0,
+            70.0,
+            71.0,
+            72.0,
+            73.0,
+            82.0,
+            83.0,
+            84.0,
+            85.0,
+            86.0,
+            87.0,
+            88.0,
+            89.0,
+            90.0,
+            91.0,
+            91.5
+          ],
+          "frame_region": "center foreground/midground"
+        }
+      ],
+      "relative_position": "Exact center of the drive floor octagon, directly between spindle-n (north) and spindle-s (south), immediately east of the vertical cam wheel.",
+      "size": "upright shaft ~0.55 m thick; lower wallower ~1.25 m diam; lantern ~0.88 m diam (record/measured)",
+      "model": {
+        "status": "present",
+        "node": "part:upright-shaft",
+        "note": "Present with part:lower-wallower, part:lantern, and part:spoorbalk."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 89.01,
+          "nominal_time_s": 89.0,
+          "frame": 1978,
+          "pixels": [
+            [
+              2320,
+              1340
+            ],
+            [
+              1320,
+              940
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "upright_shaft_foot_on_spoorbalk",
+            "spoorbalk_east_end_floor_contact"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-machine-cam-wheel-and-camshaft",
+      "kind": "machine",
+      "description": "Large chalk-white vertical wooden cogged cam wheel mounted on the heavy horizontal camshaft with protruding lifting cams driving the kapperij chisels and stamperpotten pestles below, plus iron-strapped 4-chisel guide frame on the west side.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5,
+            12.0,
+            12.5,
+            13.0,
+            13.5,
+            14.0,
+            14.5,
+            15.0
+          ],
+          "frame_region": "left-center foreground (all frames)"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            28.0,
+            30.0,
+            33.0,
+            35.0,
+            38.0,
+            40.0,
+            47.0,
+            48.0,
+            49.5,
+            50.5,
+            51.5,
+            52.5,
+            54.5,
+            55.5,
+            56.5,
+            57.5,
+            58.5,
+            59.5,
+            65.5,
+            66.5,
+            67.5,
+            68.5,
+            69.5,
+            70.5,
+            71.5,
+            72.5,
+            73.5,
+            74.5,
+            75.5,
+            76.5,
+            77.5,
+            81.5,
+            82.5,
+            83.5,
+            84.5,
+            85.5,
+            86.5,
+            87.5,
+            88.5,
+            89.5,
+            90.5,
+            91.5
+          ],
+          "frame_region": "center foreground/midground"
+        }
+      ],
+      "relative_position": "Immediately west of the central upright shaft, with the cam wheel running roughly N-S/NNW-SSE in a floor slot and the camshaft extending WSW across the west side of floor-1.",
+      "size": "cam wheel ~2.1 m diam; camshaft ~3.5 m long x 0.45 m diam (measured)",
+      "model": {
+        "status": "present",
+        "node": "part:cam-wheel",
+        "note": "Present with part:camshaft, part:chisel-1..4, part:pestle-1..2, part:kapperij-frame."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.5,
+          "nominal_time_s": 0.5,
+          "frame": 15,
+          "pixels": [
+            [
+              1320,
+              1980
+            ],
+            [
+              1960,
+              2060
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "camshaft_bearing_post_base",
+            "cam_wheel_floor_slot_front"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-machine-stone-wheel-s-and-spindle-s",
+      "kind": "machine",
+      "description": "Large horizontal south stone wheel (80 cogs) overhead on vertical wooden spindle-s, wrapped in a bright yellow upper tarp and grey lower cloth wrap above a pegged wooden collar passing through a circular yellow-lit floor opening.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5,
+            12.0,
+            12.5,
+            13.0,
+            13.5,
+            14.0,
+            14.5,
+            15.0,
+            15.5,
+            16.0,
+            16.5,
+            17.0,
+            17.5,
+            18.0
+          ],
+          "frame_region": "right foreground (all frames t=5.5-18s)"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            33.0,
+            35.0,
+            37.0,
+            39.0,
+            55.0,
+            55.5,
+            56.0,
+            57.0,
+            58.0,
+            59.0,
+            59.5,
+            67.0,
+            69.5,
+            70.0,
+            70.5,
+            71.0,
+            71.5,
+            72.0,
+            82.0,
+            82.5,
+            83.0,
+            83.5,
+            84.0,
+            84.5,
+            87.5,
+            88.0,
+            88.5,
+            89.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0,
+            91.5
+          ],
+          "frame_region": "far background center-right (t=33-39s); left-center (t=55-59.5s, 70-72s, 82-91.5s)"
+        }
+      ],
+      "relative_position": "South-southeast of the central upright shaft (above the open chalk runner pair on ground floor).",
+      "size": "stone wheel ~3.1 m diam; spindle ~0.50 m sq; circular floor opening ~0.85 m diam (measured)",
+      "model": {
+        "status": "present",
+        "node": "part:stone-wheel-s",
+        "note": "Present with part:spindle-s and obj:spindle-wrap-s-1; verify pegged wooden wedge collar and glowing round floor opening below wrap."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 8.5067,
+          "nominal_time_s": 8.5,
+          "frame": 255,
+          "pixels": [
+            [
+              2380,
+              2120
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "spindle_s_center_at_floor_approx"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-machine-stone-wheel-n-and-spindle-n",
+      "kind": "machine",
+      "description": "Large horizontal chalk-dusted north stone wheel (80 cogs) overhead on vertical wooden spindle-n, wrapped in a two-tier grey cloth/tarp wrap above a pegged wooden collar passing through a polygonal floor opening.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0
+          ],
+          "frame_region": "upper-left overhead"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            27.0,
+            28.0,
+            29.0,
+            30.0,
+            31.0,
+            32.0,
+            33.0,
+            34.0,
+            35.0,
+            36.0,
+            37.0,
+            38.0,
+            39.0,
+            40.0,
+            41.0,
+            47.0,
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            51.0,
+            51.5,
+            52.0,
+            52.5,
+            53.0,
+            53.5,
+            54.0,
+            54.5,
+            55.0,
+            55.5,
+            56.0,
+            56.5,
+            57.0,
+            57.5,
+            64.5,
+            65.0,
+            65.5,
+            66.0,
+            73.5,
+            74.0,
+            74.5,
+            75.0,
+            75.5,
+            76.0,
+            76.5,
+            77.0,
+            77.5,
+            78.0,
+            78.5,
+            79.0,
+            79.5,
+            80.0,
+            80.5,
+            81.0
+          ],
+          "frame_region": "top left from stage stair (t=27-41s); foreground right (t=47-57.5s, 73.5-81s)"
+        }
+      ],
+      "relative_position": "North-northwest of the central upright shaft (above the enclosed Red Room ochre pair on ground floor).",
+      "size": "stone wheel ~3.1 m diam; spindle ~0.45 m sq (measured)",
+      "model": {
+        "status": "present",
+        "node": "part:stone-wheel-n",
+        "note": "Present with part:spindle-n and obj:spindle-wrap-n-1."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 55.485,
+          "nominal_time_s": 55.5,
+          "frame": 1233,
+          "pixels": [
+            [
+              2900,
+              1980
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "spindle_n_base_behind_fence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-fence-machinery-loop",
+      "kind": "fence",
+      "description": "Continuous multi-segment wooden picket fence enclosing the entire central gear pit (camshaft, cam wheel, upright shaft, spindle-n, and spindle-s), including the SW segment protecting the camshaft.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5,
+            12.0,
+            12.5,
+            13.0,
+            13.5,
+            14.0,
+            14.5,
+            15.0,
+            15.5,
+            16.0,
+            16.5,
+            17.0,
+            17.5,
+            18.0
+          ],
+          "frame_region": "foreground SW/S and midground E/NE around all gears"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            45.0,
+            47.0,
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            51.0,
+            51.5,
+            52.0,
+            52.5,
+            53.0,
+            53.5,
+            54.0,
+            54.5,
+            55.0,
+            55.5,
+            56.0,
+            56.5,
+            57.0,
+            57.5,
+            58.0,
+            58.5,
+            59.0,
+            59.5,
+            64.5,
+            65.0,
+            65.5,
+            66.0,
+            66.5,
+            67.0,
+            67.5,
+            68.0,
+            68.5,
+            69.0,
+            69.5,
+            70.0,
+            70.5,
+            71.0,
+            71.5,
+            72.5,
+            73.0,
+            73.5,
+            74.0,
+            74.5,
+            75.0,
+            75.5,
+            76.0,
+            76.5,
+            77.0,
+            77.5,
+            78.0,
+            78.5,
+            79.0,
+            79.5,
+            80.0,
+            80.5,
+            82.0,
+            82.5,
+            83.0,
+            83.5,
+            84.0,
+            84.5,
+            85.5,
+            86.0,
+            86.5,
+            87.0,
+            87.5,
+            88.0,
+            88.5,
+            89.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0,
+            91.5
+          ],
+          "frame_region": "foreground wrapping around spindle-n, upright shaft, cam wheel, and spindle-s"
+        }
+      ],
+      "relative_position": "Loops tightly around spindle-n, cam wheel, camshaft, upright shaft, and spindle-s, leaving a ~0.9-1.2 m visitor walkway around the N, E, S, and W perimeter.",
+      "size": "approx 0.78 m tall wooden vertical slats on top/bottom rails (estimated)",
+      "model": {
+        "status": "misplaced",
+        "node": "obj:drive-fence-1",
+        "note": "obj:drive-fence-1..3 cover parts of the central loop, but miss/misalign the SW camshaft fence segment seen in IMG_2037 t=0.5-3.5s and need exact floor-plan check against the tight corner around spindle-s (review noted the fence enclosing the wrong thing in IMG_2037)."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 55.485,
+          "nominal_time_s": 55.5,
+          "frame": 1233,
+          "pixels": [
+            [
+              560,
+              1890
+            ],
+            [
+              1580,
+              2130
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "fence_ne_corner_post_foot",
+            "fence_north_mid_post_foot"
+          ]
+        },
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.5,
+          "nominal_time_s": 0.5,
+          "frame": 15,
+          "pixels": [
+            [
+              2880,
+              1460
+            ],
+            [
+              2980,
+              1290
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "fence_spindle_s_corner_foot",
+            "fence_east_post_foot"
+          ]
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 89.01,
+          "nominal_time_s": 89.0,
+          "frame": 1978,
+          "pixels": [
+            [
+              900,
+              1340
+            ],
+            [
+              1120,
+              1980
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "fence_se_corner_foot",
+            "fence_east_mid_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-fence-up-stair-well",
+      "kind": "fence",
+      "description": "Wooden picket fence and angled stair handrail guarding the SE floor opening for the UP stair arriving from the ground floor, with a white 'NO ...' (NO EXIT/ENTRY) sign mounted on its east/north side.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5,
+            12.0
+          ],
+          "frame_region": "far right edge below green EXIT light"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            53.5,
+            54.0,
+            54.5,
+            55.0,
+            55.5,
+            56.0,
+            56.5,
+            57.0,
+            57.5,
+            58.0,
+            58.5,
+            59.0,
+            59.5
+          ],
+          "frame_region": "left background by east stair and SE corner"
+        }
+      ],
+      "relative_position": "At the SE corner of the drive floor directly beneath the SE green EXIT light and right next to the SE fire extinguisher and east stair.",
+      "size": "approx 1.3 m long x 0.80 m tall picket guard + angled rail (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing picket guard and 'NO ...' sign around the SE UP-stair well (obj:stair-0-1-up arrives here)."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 8.5067,
+          "nominal_time_s": 8.5,
+          "frame": 255,
+          "pixels": [
+            [
+              3410,
+              2130
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "up_stair_fence_west_end_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-stair-down-well-and-rail",
+      "kind": "stair",
+      "description": "North floor hatch opening for the DOWN stair to the ground floor, enclosed on three sides by a 2-rail wooden guardrail and topped by the upright hinged white 'EXIT / CAUTION WALK DOWN STAIRS BACKWARDS' trapdoor board.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5
+          ],
+          "frame_region": "upper center-right background showing EXIT board and hatch rail"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            47.0,
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            62.0,
+            62.5,
+            63.0,
+            63.5,
+            64.0,
+            64.5
+          ],
+          "frame_region": "left midground (t=47-50.5s); full foreground close-up (t=62.5-64.5s)"
+        }
+      ],
+      "relative_position": "At the North octagon flat directly below the Krommenie sign and green EXIT light, immediately left (west) of the NE extinguisher post and barrels.",
+      "size": "hatch approx 0.85 m x 1.35 m; guardrail ~0.85 m tall; EXIT trapdoor ~0.75 m wide x 1.05 m tall (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:sign-drive-exit-board",
+        "note": "obj:stair-0-1-down and obj:sign-drive-exit-board exist, but the 3-sided wooden hatch guardrail around the opening is missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 63.495,
+          "nominal_time_s": 63.5,
+          "frame": 1411,
+          "pixels": [
+            [
+              1960,
+              2060
+            ],
+            [
+              2840,
+              1680
+            ],
+            [
+              1600,
+              1280
+            ],
+            [
+              2160,
+              1180
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "down_hatch_south_west_post_foot",
+            "down_hatch_south_east_post_foot",
+            "exit_board_base_left",
+            "exit_board_base_right"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-stair-east-to-floor2",
+      "kind": "stair",
+      "description": "Steep open-riser wooden stair with dual handrails rising from the East side of the drive floor up toward floor 2 / east stage access.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5
+          ],
+          "frame_region": "center-right background beside panorama and yellow clogs"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            33.0,
+            34.0,
+            35.0,
+            36.0,
+            37.0,
+            38.0,
+            39.0,
+            40.0,
+            47.0,
+            48.0,
+            49.0,
+            50.0,
+            51.0,
+            53.0,
+            53.5,
+            54.0,
+            54.5,
+            55.0,
+            55.5,
+            56.0,
+            56.5,
+            57.0,
+            57.5,
+            58.0,
+            58.5,
+            59.0,
+            59.5,
+            60.5,
+            61.0,
+            61.5
+          ],
+          "frame_region": "right background (t=33-40s); far left (t=53-59.5s); right edge (t=60.5-61.5s)"
+        }
+      ],
+      "relative_position": "At the East/ESE side of the drive floor immediately south (right) of the stacked NE barrels and broom/dustpan.",
+      "size": "approx 0.75 m wide, ~3.4 m rise (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:stair-1-2-east",
+        "note": "Present at x=[1.97,3.49], y=[-1.67,0.50]."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 61.515,
+          "nominal_time_s": 61.5,
+          "frame": 1367,
+          "pixels": [
+            [
+              3410,
+              1960
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "east_stair_left_stringer_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-stair-nw-stage-door",
+      "kind": "stair",
+      "description": "Steep wooden stair descending from the NW stage door (flat-2) landing down to the NW/W walkway of the drive floor, with upper 2-rail landing guardrail and round red/white 'DANGER WALK DOWN STAIRS BACKWARDS' sign.",
+      "evidence": [
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            22.0,
+            23.0,
+            24.0,
+            25.0,
+            26.0,
+            27.0,
+            28.0,
+            29.0,
+            30.0,
+            31.0,
+            32.0,
+            41.5,
+            42.0,
+            42.5,
+            43.0,
+            43.5,
+            44.0,
+            44.5,
+            45.0,
+            45.5,
+            46.0,
+            46.5,
+            72.5,
+            73.0,
+            73.5,
+            74.0,
+            74.5,
+            75.0,
+            75.5,
+            76.0,
+            76.5,
+            86.0,
+            86.5
+          ],
+          "frame_region": "descending stair (t=24-46.5s); upper-right landing and stair seen from below (t=72.5-76.5s, 86-86.5s)"
+        }
+      ],
+      "relative_position": "Against the NW/W octagon flat, connecting the NW stage door at z\u22487.1 m down to the west walkway beside the camshaft and spindle-n.",
+      "size": "approx 0.75 m wide, ~3.4 m rise (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:stair-1-2-stage-door",
+        "note": "Present with obj:guardrail-stage-door and obj:sign-stage-door-danger."
+      }
+    },
+    {
+      "id": "df-cabinet-ne-pigment-jars",
+      "kind": "cabinet",
+      "description": "Wall-mounted rectangular dark-green-framed glass-fronted spice/pigment specimen cabinet with 6 shelves holding ~60 small labeled glass bottles of colored pigments.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            1.0,
+            1.5
+          ],
+          "frame_region": "far upper-right corner"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            51.0,
+            51.5,
+            60.5,
+            61.0,
+            61.5,
+            62.0,
+            62.5
+          ],
+          "frame_region": "background (t=48-51.5s); center-left close-up above barrels (t=61-62s)"
+        }
+      ],
+      "relative_position": "Mounted on the NE octagon wall above the left side of the stacked barrels, directly between the NE fire extinguisher post (left) and the panoramic print (right).",
+      "size": "approx 0.50 m wide x 0.78 m tall x 0.14 m deep (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:drive-cabinet-1",
+        "note": "Present at x=[2.72,3.07], y=[2.06,2.63], z=[5.16,5.94]; texture currently looks like plain horizontal orange stripes rather than 6 shelves of pigment bottles."
+      }
+    },
+    {
+      "id": "df-prop-ne-barrels-9stack",
+      "kind": "prop",
+      "description": "Nine labeled historical pigment barrels stacked in two tiers (6 on floor + 3 on top: 'Kalk rood...', 'Geel oker citroen', 'Kalkgroen' with green top band, 'Venetiaans...', 'Omber ongebrand', 'Lak rood', 'Siena aarde', etc.) against the NE octagon wall.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5
+          ],
+          "frame_region": "center background beneath panorama"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            48.0,
+            49.0,
+            50.0,
+            51.0,
+            51.5,
+            52.0,
+            52.5,
+            53.0,
+            53.5,
+            60.5,
+            61.0,
+            61.5,
+            62.0,
+            62.5
+          ],
+          "frame_region": "center foreground close-up (t=61-62s)"
+        }
+      ],
+      "relative_position": "Lined up against the NE octagon wall directly beneath the pigment jar cabinet and panoramic print, between the NE extinguisher post (left) and the east stair (right).",
+      "size": "each barrel ~0.42-0.48 m diam x 0.55-0.60 m tall; full stack ~2.3 m wide x 1.15 m tall (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:drive-barrel-1",
+        "note": "All 9 stacked barrels present as obj:drive-barrel-1 through obj:drive-barrel-9."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 61.515,
+          "nominal_time_s": 61.5,
+          "frame": 1367,
+          "pixels": [
+            [
+              1680,
+              2140
+            ],
+            [
+              2540,
+              2000
+            ],
+            [
+              3000,
+              1870
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "barrel_1_front_left_base",
+            "barrel_4_front_base",
+            "barrel_6_rightmost_base"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-prop-se-corner-barrel",
+      "kind": "prop",
+      "description": "Single wooden barrel standing on the floor at the SE corner beside the SE fire extinguisher post and wall rope.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5,
+            12.0
+          ],
+          "frame_region": "lower-right background directly left of SE fire extinguisher post"
+        }
+      ],
+      "relative_position": "On the floor at the SE octagon wall immediately left (north/east) of the SE fire extinguisher post and directly beneath the white notice and draped wall rope.",
+      "size": "approx 0.45 m diam x 0.56 m tall (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:drive-barrel-10",
+        "note": "Present at x=[2.34,2.86], y=[-2.54,-2.02]; verify position relative to SE extinguisher post."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 8.5067,
+          "nominal_time_s": 8.5,
+          "frame": 255,
+          "pixels": [
+            [
+              2880,
+              1980
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "se_barrel_base_center"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-prop-north-trash-barrel",
+      "kind": "prop",
+      "description": "Small wooden barrel lined with a black plastic garbage bag (trash bin) standing beside the east railing of the North DOWN stair hatch.",
+      "evidence": [
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            62.0,
+            62.5,
+            63.0,
+            63.5,
+            64.0
+          ],
+          "frame_region": "lower-left (t=62.0s); right side of DOWN stair hatch (t=63-64s)"
+        }
+      ],
+      "relative_position": "Standing on the floor immediately east of the North DOWN stair hatch guardrail, directly under the white notice below the Krommenie sign.",
+      "size": "approx 0.40 m diam x 0.58 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing from drive floor."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 63.495,
+          "nominal_time_s": 63.5,
+          "frame": 1411,
+          "pixels": [
+            [
+              2840,
+              1400
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "trash_barrel_base_approx"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-prop-ne-clogs-dustpan-brooms",
+      "kind": "prop",
+      "description": "Pair of bright yellow wooden clogs, metal/white dustpan, long-handled broom, and small hand brush hanging on the NE/E octagon wall and post right of the panoramic print.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0
+          ],
+          "frame_region": "center background right of panorama"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            52.0,
+            52.5,
+            53.0,
+            53.5,
+            61.0,
+            61.5,
+            62.0
+          ],
+          "frame_region": "right side of NE wall beside east stair (t=61-62s)"
+        }
+      ],
+      "relative_position": "Yellow clogs hang immediately right of the panorama board; dustpan hangs below-right on the brace; broom and hand brush hang on the adjacent right timber post just left of the east stair.",
+      "size": "clogs ~0.30 m tall; dustpan ~0.30 m; broom ~0.90 m (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:drive-clog-1",
+        "note": "Present with obj:drive-dustpan-1 and obj:drive-broom-1."
+      }
+    },
+    {
+      "id": "df-prop-fire-extinguishers-and-hose-reel",
+      "kind": "prop",
+      "description": "Two red wall-mounted fire extinguishers (one on NE corner post left of barrels with red pictogram above; one on SE post below SE window), plus a red circular fire hose reel mounted low on the S/SE octagon wall behind the SE stair railing, plus a draped white rope on the SE wall.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5,
+            12.0
+          ],
+          "frame_region": "NE extinguisher far right (t=0-1s); SE extinguisher & rope right (t=6-12s)"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            51.0,
+            55.0,
+            55.5,
+            56.0,
+            56.5,
+            57.0,
+            57.5,
+            58.0,
+            58.5,
+            59.0,
+            59.5,
+            60.5,
+            61.0,
+            61.5,
+            62.0,
+            62.5,
+            67.5,
+            68.0,
+            68.5,
+            69.0,
+            69.5,
+            82.0,
+            82.5,
+            83.0,
+            83.5,
+            84.0,
+            84.5,
+            88.0,
+            88.5,
+            89.0,
+            89.5,
+            90.0
+          ],
+          "frame_region": "NE extinguisher (t=47.5-51s, 61-62.5s); SE extinguisher + red hose reel behind stair rail (t=55-59.5s, 67.5-69.5s, 82-90s)"
+        }
+      ],
+      "relative_position": "NE extinguisher on post between Krommenie and barrels; SE extinguisher on post right of SE barrel; red hose reel mounted low on wall behind the SE stair well; white rope draped horizontally across SE wall above barrel.",
+      "size": "extinguishers ~0.55 m tall; hose reel ~0.50 m diam (estimated)",
+      "model": {
+        "status": "misplaced",
+        "node": "obj:drive-hose-reel-1",
+        "note": "obj:drive-extinguisher-1, obj:drive-extinguisher-2, and obj:drive-wall-rope-1 are present; obj:drive-hose-reel-1 is misplaced on a freestanding stick in the foreground of 2037 instead of mounted low on the SE wall behind the stair railing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 89.01,
+          "nominal_time_s": 89.0,
+          "frame": 1978,
+          "pixels": [
+            [
+              460,
+              740
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "hose_reel_wall_center_approx"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df-board-krommenie-and-notices",
+      "kind": "board",
+      "description": "Blue-grey 'KROMMENIE (K)' sign board on the North octagon wall, white text notice sheet directly below it, framed B&W photo + red fire-extinguisher icon on the NE post above extinguisher, wide panoramic print on the NE wall, and a second white notice sheet + small round prohibition sticker on the SE wall.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0
+          ],
+          "frame_region": "Krommenie + north notice upper-right (t=0-1s); panorama + SE notice center/right (t=6-10s)"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            51.0,
+            51.5,
+            52.0,
+            52.5,
+            60.5,
+            61.0,
+            61.5,
+            62.0,
+            62.5
+          ],
+          "frame_region": "full close-up of Krommenie, north notice, B&W photo, fire icon, panorama (t=61-62s)"
+        }
+      ],
+      "relative_position": "Krommenie + north white notice on North wall right of DOWN stair; framed B&W photo + fire icon on NE corner post above extinguisher; panorama on NE wall above barrels; SE white notice + small round sticker on SE wall left of SE extinguisher.",
+      "size": "Krommenie ~0.75 m x 0.55 m; panorama ~0.95 m x 0.52 m; framed B&W photo ~0.35 m x 0.28 m; white notices ~0.30 m x 0.35 m (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:sign-drive-krommenie",
+        "note": "Krommenie, panorama, and SE white notice (obj:sign-drive-notice) exist; missing the second white notice below Krommenie, the framed B&W photo and red fire icon above NE extinguisher, and the small round prohibition sticker on the SE post."
+      }
+    },
+    {
+      "id": "df-sign-exit-lights-and-arrows",
+      "kind": "sign",
+      "description": "Two green illuminated EXIT signs (one on North wall beside DOWN stair with a dark-green painted downward arrow on the post beside it; one on SE wall above the UP stair well with downward arrow), plus the white 'NO ...' sign at the SE UP-stair well railing.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0
+          ],
+          "frame_region": "North EXIT light & green downward arrow (t=0-1.5s); SE EXIT light far right (t=8-11s)"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            47.0,
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            53.5,
+            54.0,
+            54.5,
+            55.0,
+            55.5,
+            56.0,
+            56.5,
+            57.0,
+            57.5,
+            58.0,
+            58.5,
+            59.0,
+            59.5,
+            62.0,
+            62.5,
+            70.0,
+            70.5,
+            71.0,
+            71.5,
+            82.0,
+            82.5,
+            83.0,
+            83.5,
+            84.0,
+            84.5,
+            88.0
+          ],
+          "frame_region": "North EXIT light & green arrow (t=47-50.5s, 62-62.5s); SE EXIT light & 'NO ...' sign (t=53.5-59.5s, 70-71.5s, 82-88s)"
+        }
+      ],
+      "relative_position": "North EXIT light & green downward arrow immediately east of the DOWN stair hatch; SE EXIT light directly above the SE UP stair well; 'NO ...' sign mounted on the railing at the SE UP stair well.",
+      "size": "EXIT lights ~0.35 m x 0.16 m; green painted arrow ~0.55 m tall; 'NO ...' sign ~0.45 m x 0.25 m (estimated)",
+      "model": {
+        "status": "misplaced",
+        "node": "obj:sign-drive-exit-light",
+        "note": "Only SE EXIT light (obj:sign-drive-exit-light) exists; missing the North EXIT light, the painted green downward arrow by Krommenie, and the 'NO ...' sign by the SE stair well."
+      }
+    },
+    {
+      "id": "df-window-perimeter-windows",
+      "kind": "window",
+      "description": "Four multi-pane perimeter daylight windows high on the drive floor octagon walls: North (above DOWN stair), NW (above camshaft/stage stair), East/SE (above east stair & SE EXIT light), and SW/W (above west walkway).",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5
+          ],
+          "frame_region": "NW window top-left & North window top-right (t=0-1s); SE/E window far right (t=8-10.5s)"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            30.0,
+            35.0,
+            38.0,
+            50.5,
+            53.0,
+            53.5,
+            54.0,
+            54.5,
+            58.0,
+            59.5,
+            60.0,
+            71.0,
+            71.5,
+            72.0,
+            72.5,
+            73.0,
+            73.5,
+            74.0,
+            74.5,
+            75.0,
+            75.5,
+            82.5,
+            83.0,
+            83.5,
+            84.0,
+            84.5,
+            86.0,
+            86.5
+          ],
+          "frame_region": "all four daylight openings seen around perimeter"
+        }
+      ],
+      "relative_position": "Set high (~1.7-2.7 m above floor-1) in the N, NW, E/SE, and SW/W octagon flats.",
+      "size": "each approx 0.90 m wide x 0.95 m tall (estimated)",
+      "model": {
+        "status": "present",
+        "node": "part:base",
+        "note": "Drive-floor windows are cut into part:base; verify all four flats (N, NW, SE, SW/W) match footage."
+      }
+    },
+    {
+      "id": "df-prop-west-camshaft-shelf",
+      "kind": "prop",
+      "description": "Small wooden shelf/ledge with bottles/cans and a white label card on the far west post next to the camshaft.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            2.5,
+            3.0,
+            3.5
+          ],
+          "frame_region": "far left edge behind camshaft fence"
+        }
+      ],
+      "relative_position": "Mounted on the far west timber framing beside the west end of the camshaft.",
+      "size": "approx 0.45 m wide (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing."
+      }
+    },
+    {
+      "id": "df-lamp-hanging-lanterns",
+      "kind": "lamp",
+      "description": "Two warm glowing vertical rectangular glass-and-wood hanging lanterns suspended from floor-2 beams: one on the NE/E side above the barrels/panorama, and one on the SW/W side beside the cam wheel / stone wheel.",
+      "evidence": [
+        {
+          "clip": "IMG_2037.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0
+          ],
+          "frame_region": "NE lantern center above panorama (t=6-11s)"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            29.0,
+            30.0,
+            31.0,
+            32.0,
+            33.0,
+            34.0,
+            35.0,
+            36.0,
+            37.0,
+            38.0,
+            39.0,
+            40.0,
+            41.0,
+            49.0,
+            49.5,
+            56.5,
+            57.0,
+            57.5,
+            58.0,
+            58.5,
+            59.0,
+            59.5,
+            66.0,
+            66.5,
+            71.5,
+            72.0,
+            72.5
+          ],
+          "frame_region": "both hanging lanterns clearly visible from stage stair (t=30-41s) and floor-1 (t=57-59.5s, 71.5-72.5s)"
+        }
+      ],
+      "relative_position": "NE lantern hangs in front of the panorama wall; SW/W lantern hangs near the west side of the upright shaft / cam wheel.",
+      "size": "each approx 0.22 m x 0.36 m (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:lantern-drive-1",
+        "note": "Both lanterns present as obj:lantern-drive-1 and obj:lantern-drive-2."
+      }
+    }
+  ],
+  "methodology": {
+    "watched_at_fps": 2.0,
+    "sheet_command": "ffmpeg -i <clip>.mov -vf 'fps=2:start_time=0,scale=1280:720:force_original_aspect_ratio=decrease' -q:v 3 f_%04d.jpg; tiled 2x3 (6 frames/sheet at 1280x720 each)",
+    "sheet_timing_note": "ffmpeg fps=2 defaults to round=near sampling near (k+0.5)/2 s, so nominal tile t=k*0.5 s can sit ~0.2-0.25 s earlier than the actual VFR frame PTS (e.g. IMG_2053 nominal t=0.5s -> frame 12 / ~0.7s).",
+    "plan_points_method": "Selected clearest unblurred frames showing floor contacts and wall/door/cabinet corners; extracted native 4K (3840x2160) frames via `ffmpeg -ss <t> -i <clip>.mov -frames:v 1`, overlaid a 100px/200px native-pixel coordinate grid, and read pixel coordinates directly; verified 4K sign/door crops at 1:1 native pixels.",
+    "what_was_hard": [
+      "Handheld whip pans and dim interior light in IMG_2053 and IMG_2052 caused motion blur in many 2-fps tiles, requiring frame-by-frame inspection across adjacent tiles and native 4K single-frame extraction for sharp corners.",
+      "Variable frame rate (~17 fps in IMG_2053, ~22 fps in IMG_2052) makes nominal timestamps drift from exact presentation ordinals; indexing every frame by zero-based presentation ordinal (from ffprobe / tracker frames.json) is essential.",
+      "Glass reflections in the Red Room East viewing window (IMG_2053 t=10.5-11.5s) show the exterior scrollwork window and EXIT sign behind the camera and must be distinguished from real Red Room interior features.",
+      "Visitors standing in front of wall bases, doors, and stair feet occluded several floor contacts in single frames, requiring cross-referencing multiple angles along the walkthrough."
+    ]
+  }
+}

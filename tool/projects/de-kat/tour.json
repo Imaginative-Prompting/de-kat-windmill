@@ -1,0 +1,7 @@
+{
+  "adapter": "tour.mjs",
+  "model": "../../../app/public/models/mill-grey.glb",
+  "tracksFile": "../../../app/public/models/mill-grey.tracks.json",
+  "languages": ["en", "nl"],
+  "root": "../../.."
+}

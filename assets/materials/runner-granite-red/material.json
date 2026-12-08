@@ -1,0 +1,274 @@
+{
+  "index": 16,
+  "wp": "WP-21",
+  "id": "runner-granite-red",
+  "name": "Runner granite with red X cross & axle block (traced from footage)",
+  "where_used": "Ground floor open chalk edge runners (runner-n-1, runner-n-2): disc faces traced directly from IMG_2053/IMG_2036 with broad red X cross + red axle collar on pale cream-grey stone + rolling rim",
+  "contract_parts": [
+    "runner-n-1",
+    "runner-n-2"
+  ],
+  "scale_m": [
+    1.65,
+    1.65
+  ],
+  "scale_notes": "face & face-a map 1:1 planar onto \u00d8 1.65 m granite runner discs (both stones); rim tiles seamlessly at 1.0 x 1.0 m along rolling circumference",
+  "footage_provenance": {
+    "basecolor_face_and_face_a": {
+      "clips": [
+        {
+          "clip": "IMG_2053.mov",
+          "time_s": 50.3,
+          "quad_px": [
+            [
+              998,
+              -213
+            ],
+            [
+              2734,
+              -213
+            ],
+            [
+              2734,
+              1523
+            ],
+            [
+              998,
+              1523
+            ]
+          ],
+          "role": "dead-on circular stone disc + exact filmed broad red 90\u00b0 X cross & red axle block"
+        },
+        {
+          "clip": "IMG_2036.mov",
+          "time_s": 0.97,
+          "role": "Runner A orientation & pale cream-grey stone albedo calibration"
+        },
+        {
+          "clip": "IMG_2036.mov",
+          "time_s": 8.97,
+          "role": "Runner B orientation & red X crossing verification"
+        }
+      ],
+      "method": "Perspective circular disc rectification + 180\u00b0 same-stone occlusion completion (zero synthetic lines) + pale cream-grey stone calibration (#a8a291)"
+    },
+    "basecolor_rim": {
+      "clip": "IMG_2036.mov",
+      "frame": 144,
+      "time_s": 4.8,
+      "quad_px": [
+        [
+          1006,
+          659
+        ],
+        [
+          1236,
+          644
+        ],
+        [
+          1275,
+          1058
+        ],
+        [
+          1052,
+          1076
+        ]
+      ],
+      "method": "rectify_pixels + pale cream-grey calibration (#a49e8e) + seamless cross-feather"
+    },
+    "normal_and_roughness": "Multi-scale Scharr gradients from rectified IMG_2053/IMG_2036 granite + CC0 Granite001A micro-grain",
+    "release12_runner_stone_refit": {
+      "method": "Refit edge-runner stone faces and rims against IMG_2036 (f57, f144, runnerA/B) and IMG_2053 (runner_deadon, redroom): hewn chalk-caked south rolling rim, velvety cream-chalk south faces with weathered brick-red crosses on BOTH runner-s-1 and runner-s-2 (~3% red share), hub crevice AO + chipped bevel relief; pale dressed cream-buff Red Room faces with brick-red cross & golden-ochre rim/bevel crust.",
+      "variants": {
+        "runner-granite-red/rim": {
+          "hex": "#c9c1b0",
+          "linY": 0.5367,
+          "R_B": 1.33
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "role": "primary footage (traced red X, axle collar, pale cream-grey stone)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2053.mov (50.30 s) & IMG_2036.mov (0.97 s, 4.80 s, 8.97 s)",
+      "license": "Project-owned capture"
+    },
+    {
+      "role": "fine-grain high-pass detail",
+      "provider": "ambientCG",
+      "asset_id": "Granite001A",
+      "url": "https://ambientcg.com/view?id=Granite001A",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.8,
+      0.97
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.15,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "face",
+      "label": "Runner B granite face \u2014 traced broad red X + axle block (1:1 disc UV)",
+      "blender_name": "mat_runner_granite_face_red",
+      "achieved_median_srgb_hex": "#92856f",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-granite-red/face_basecolor_2k.png",
+          "normal": "assets/materials/runner-granite-red/face_normal_2k.png",
+          "roughness": "assets/materials/runner-granite-red/face_roughness_2k.png",
+          "ao": "assets/materials/runner-granite-red/face_ao_2k.png",
+          "orm": "assets/materials/runner-granite-red/face_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-granite-red/face_basecolor_1k.png",
+          "normal": "assets/materials/runner-granite-red/face_normal_1k.png",
+          "roughness": "assets/materials/runner-granite-red/face_roughness_1k.png",
+          "ao": "assets/materials/runner-granite-red/face_ao_1k.png",
+          "orm": "assets/materials/runner-granite-red/face_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-granite-red/face_basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-granite-red/face_normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-granite-red/face_roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-granite-red/face_ao_2k.ktx2",
+          "orm": "app/public/textures/runner-granite-red/face_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-granite-red/face_basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-granite-red/face_normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-granite-red/face_roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-granite-red/face_ao_1k.ktx2",
+          "orm": "app/public/textures/runner-granite-red/face_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 1024,
+          "basecolor": "app/public/textures-phone/runner-granite-red/face_basecolor.ktx2",
+          "normal": "app/public/textures-phone/runner-granite-red/face_normal.ktx2",
+          "orm": "app/public/textures-phone/runner-granite-red/face_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-granite-red/face_basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-granite-red/face_orm.ktx2"
+        }
+      },
+      "frame_swatch_hex": "#a8a291",
+      "frame_swatch_note": "IMG_2036/2053 pale cream-grey stone + red X"
+    },
+    {
+      "id": "face-a",
+      "label": "Runner A granite face \u2014 traced broad red X + axle block (1:1 disc UV)",
+      "blender_name": "mat_runner_granite_face_a",
+      "achieved_median_srgb_hex": "#91846e",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-granite-red/face-a_basecolor_2k.png",
+          "normal": "assets/materials/runner-granite-red/face-a_normal_2k.png",
+          "roughness": "assets/materials/runner-granite-red/face-a_roughness_2k.png",
+          "ao": "assets/materials/runner-granite-red/face-a_ao_2k.png",
+          "orm": "assets/materials/runner-granite-red/face-a_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-granite-red/face-a_basecolor_1k.png",
+          "normal": "assets/materials/runner-granite-red/face-a_normal_1k.png",
+          "roughness": "assets/materials/runner-granite-red/face-a_roughness_1k.png",
+          "ao": "assets/materials/runner-granite-red/face-a_ao_1k.png",
+          "orm": "assets/materials/runner-granite-red/face-a_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-granite-red/face-a_basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-granite-red/face-a_normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-granite-red/face-a_roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-granite-red/face-a_ao_2k.ktx2",
+          "orm": "app/public/textures/runner-granite-red/face-a_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-granite-red/face-a_basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-granite-red/face-a_normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-granite-red/face-a_roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-granite-red/face-a_ao_1k.ktx2",
+          "orm": "app/public/textures/runner-granite-red/face-a_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/runner-granite-red/face-a_basecolor.ktx2",
+          "normal": "app/public/textures-phone/runner-granite-red/face-a_normal.ktx2",
+          "orm": "app/public/textures-phone/runner-granite-red/face-a_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-granite-red/face-a_basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-granite-red/face-a_orm.ktx2"
+        }
+      },
+      "frame_swatch_hex": "#a39d8d",
+      "frame_swatch_note": "IMG_2036 0.97s Runner A stone + red X"
+    },
+    {
+      "id": "rim",
+      "label": "Runner rolling pale cream-grey granite rim (tileable 1.0 m)",
+      "blender_name": "mat_runner_granite_rim",
+      "achieved_median_srgb_hex": "#c9c1b0",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-granite-red/rim_basecolor_2k.png",
+          "normal": "assets/materials/runner-granite-red/rim_normal_2k.png",
+          "roughness": "assets/materials/runner-granite-red/rim_roughness_2k.png",
+          "ao": "assets/materials/runner-granite-red/rim_ao_2k.png",
+          "orm": "assets/materials/runner-granite-red/rim_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-granite-red/rim_basecolor_1k.png",
+          "normal": "assets/materials/runner-granite-red/rim_normal_1k.png",
+          "roughness": "assets/materials/runner-granite-red/rim_roughness_1k.png",
+          "ao": "assets/materials/runner-granite-red/rim_ao_1k.png",
+          "orm": "assets/materials/runner-granite-red/rim_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-granite-red/rim_basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-granite-red/rim_normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-granite-red/rim_roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-granite-red/rim_ao_2k.ktx2",
+          "orm": "app/public/textures/runner-granite-red/rim_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-granite-red/rim_basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-granite-red/rim_normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-granite-red/rim_roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-granite-red/rim_ao_1k.ktx2",
+          "orm": "app/public/textures/runner-granite-red/rim_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/runner-granite-red/rim_basecolor.ktx2",
+          "normal": "app/public/textures-phone/runner-granite-red/rim_normal.ktx2",
+          "orm": "app/public/textures-phone/runner-granite-red/rim_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-granite-red/rim_basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-granite-red/rim_orm.ktx2"
+        }
+      },
+      "frame_swatch_hex": "#a49e8e",
+      "frame_swatch_note": "IMG_2036 4.80s pale cream-grey granite rim",
+      "target_srgb_hex": "#c9c1b0"
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "dust": "in-texture"
+}

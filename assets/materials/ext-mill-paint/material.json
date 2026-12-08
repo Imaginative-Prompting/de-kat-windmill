@@ -1,0 +1,582 @@
+{
+  "index": 27,
+  "wp": "WP-21b",
+  "id": "ext-mill-paint",
+  "name": "Exterior Zaans painted timber: green, sage skirt, white rails, red rim (IMG_2040/2045/2046)",
+  "where_used": "Tail beam, struts, winding wheel (green + red rim + white grips), stage railings (white cap + green slats), octagon skirt & shed gable trim, recessed blue cap soffit bays",
+  "contract_parts": [
+    "tail-beam",
+    "tail-struts",
+    "winding-wheel",
+    "stage",
+    "shed",
+    "cap"
+  ],
+  "scale_m": [
+    1.0,
+    1.0
+  ],
+  "scale_notes": "Tileable 1.0 x 1.0 m painted exterior mill timber (gloss-satin Dutch linseed oil paint, roughness 0.32..0.60)",
+  "footage_provenance": {
+    "zaans_green": {
+      "clip": "IMG_2040.mov",
+      "time_s": 2.97,
+      "quad_px": [
+        [
+          2400,
+          950
+        ],
+        [
+          2504,
+          912
+        ],
+        [
+          2822,
+          1339
+        ],
+        [
+          2719,
+          1382
+        ]
+      ],
+      "sampled_hex": "#006656"
+    },
+    "skirt_green": {
+      "clip": "IMG_2042.mov",
+      "time_s": 3.0,
+      "white_ref_rail_hex": "#f1ece9",
+      "wb_gain": [
+        0.982,
+        1.0028,
+        1.0157
+      ],
+      "sampled_raw_hex": "#9dcc92",
+      "sampled_wb_hex": "#9acd94",
+      "note": "Matched directly to IMG_2042 WB light green (#9acd94) for Khronos PBR Neutral (removed AgX chroma boost that gave dE 17.5)."
+    },
+    "rail_white": {
+      "clip": "IMG_2045.mov",
+      "time_s": 0.55,
+      "quad_px": [
+        [
+          3552,
+          616
+        ],
+        [
+          3744,
+          588
+        ],
+        [
+          3763,
+          652
+        ],
+        [
+          3571,
+          680
+        ]
+      ],
+      "sampled_hex": "#d9e0e4"
+    },
+    "wheel_red": {
+      "clips": [
+        {
+          "clip": "IMG_2045.mov",
+          "time_s": 0.55,
+          "quad_px": [
+            [
+              1402,
+              1199
+            ],
+            [
+              1555,
+              1199
+            ],
+            [
+              1555,
+              1361
+            ],
+            [
+              1402,
+              1361
+            ]
+          ]
+        },
+        {
+          "clip": "IMG_2046.mov",
+          "time_s": 0.6,
+          "quad_px": [
+            [
+              1413,
+              1387
+            ],
+            [
+              1544,
+              1387
+            ],
+            [
+              1544,
+              1460
+            ],
+            [
+              1413,
+              1460
+            ]
+          ]
+        }
+      ],
+      "sampled_hex": "#b1363b"
+    },
+    "stage_door_blue": {
+      "file": "local/bake/r6_refs/2052_t25.png",
+      "region_norm": [
+        0.02,
+        0.25,
+        0.14,
+        0.75
+      ],
+      "sampled_hex": "#a9b8c1"
+    },
+    "cap_blue": {
+      "file": "local/bake/coverage_refs/st-2051-cap.png",
+      "sampled_hex": "#021730",
+      "delit_hex": "#0d3854",
+      "shading_reference": "Exposure-normalized to the adjacent rail-white ribs in IMG_2051 at 1.4, 8.1 and 9.2 s and IMG_2041 at 3.5 s. See cap-soffit-spec.md at model 1044bb2.",
+      "grain": "rail-white_basecolor_2k.png at one metre per repeat; screened paint grain supplies the height and tangent normal."
+    }
+  },
+  "sources": [
+    {
+      "role": "primary footage (Zaans exterior paints)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2040.mov (2.97 s), IMG_2045.mov (0.55 s), IMG_2046.mov (0.60 s)",
+      "license": "Project-owned capture"
+    },
+    {
+      "role": "fine painted wood grain",
+      "provider": "Poly Haven",
+      "asset_id": "dark_wood + weathered_brown_planks",
+      "url": "https://polyhaven.com/a/dark_wood",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.32,
+      0.6
+    ],
+    "metallic": 0.0,
+    "normal_strength": 0.9,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "zaans-green",
+      "label": "Zaans emerald green paint (tail, struts, wheel, trim)",
+      "blender_name": "mat_ext_zaans_green",
+      "achieved_median_srgb_hex": "#126a58",
+      "frame_swatch_hex": "#006656",
+      "frame_swatch_note": "IMG_2040 2.97s tail beam green",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-mill-paint/zaans-green_basecolor_2k.png",
+          "normal": "assets/materials/ext-mill-paint/zaans-green_normal_2k.png",
+          "roughness": "assets/materials/ext-mill-paint/zaans-green_roughness_2k.png",
+          "ao": "assets/materials/ext-mill-paint/zaans-green_ao_2k.png",
+          "orm": "assets/materials/ext-mill-paint/zaans-green_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-mill-paint/zaans-green_basecolor_1k.png",
+          "normal": "assets/materials/ext-mill-paint/zaans-green_normal_1k.png",
+          "roughness": "assets/materials/ext-mill-paint/zaans-green_roughness_1k.png",
+          "ao": "assets/materials/ext-mill-paint/zaans-green_ao_1k.png",
+          "orm": "assets/materials/ext-mill-paint/zaans-green_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-mill-paint/zaans-green_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/zaans-green_normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-mill-paint/zaans-green_roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-mill-paint/zaans-green_ao_2k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/zaans-green_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-mill-paint/zaans-green_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/zaans-green_normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-mill-paint/zaans-green_roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-mill-paint/zaans-green_ao_1k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/zaans-green_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/ext-mill-paint/zaans-green_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-mill-paint/zaans-green_normal.ktx2",
+          "orm": "app/public/textures-phone/ext-mill-paint/zaans-green_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-mill-paint/zaans-green_basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-mill-paint/zaans-green_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "skirt-green",
+      "label": "Zaans pastel sage-green clapboard skirt & rail slats",
+      "blender_name": "mat_ext_skirt_green",
+      "achieved_median_srgb_hex": "#a2d49b",
+      "frame_swatch_hex": "#9acd94",
+      "frame_swatch_note": "IMG_2042 light green skirt (white rail WB #9acd94)",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-mill-paint/skirt-green_basecolor_2k.png",
+          "normal": "assets/materials/ext-mill-paint/skirt-green_normal_2k.png",
+          "roughness": "assets/materials/ext-mill-paint/skirt-green_roughness_2k.png",
+          "ao": "assets/materials/ext-mill-paint/skirt-green_ao_2k.png",
+          "orm": "assets/materials/ext-mill-paint/skirt-green_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-mill-paint/skirt-green_basecolor_1k.png",
+          "normal": "assets/materials/ext-mill-paint/skirt-green_normal_1k.png",
+          "roughness": "assets/materials/ext-mill-paint/skirt-green_roughness_1k.png",
+          "ao": "assets/materials/ext-mill-paint/skirt-green_ao_1k.png",
+          "orm": "assets/materials/ext-mill-paint/skirt-green_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-mill-paint/skirt-green_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/skirt-green_normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-mill-paint/skirt-green_roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-mill-paint/skirt-green_ao_2k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/skirt-green_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-mill-paint/skirt-green_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/skirt-green_normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-mill-paint/skirt-green_roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-mill-paint/skirt-green_ao_1k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/skirt-green_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/ext-mill-paint/skirt-green_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-mill-paint/skirt-green_normal.ktx2",
+          "orm": "app/public/textures-phone/ext-mill-paint/skirt-green_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-mill-paint/skirt-green_basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-mill-paint/skirt-green_orm.ktx2"
+        }
+      },
+      "name": "Zaans light green skirt boarding & lower stage rails (IMG_2042, Neutral-matched)"
+    },
+    {
+      "id": "rail-white",
+      "label": "Weathered off-white rail caps & spoke handles",
+      "blender_name": "mat_ext_rail_white",
+      "achieved_median_srgb_hex": "#eae1d4",
+      "frame_swatch_hex": "#d9e0e4",
+      "frame_swatch_note": "IMG_2045 0.55s white spoke/rail paint",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-mill-paint/rail-white_basecolor_2k.png",
+          "normal": "assets/materials/ext-mill-paint/rail-white_normal_2k.png",
+          "roughness": "assets/materials/ext-mill-paint/rail-white_roughness_2k.png",
+          "ao": "assets/materials/ext-mill-paint/rail-white_ao_2k.png",
+          "orm": "assets/materials/ext-mill-paint/rail-white_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-mill-paint/rail-white_basecolor_1k.png",
+          "normal": "assets/materials/ext-mill-paint/rail-white_normal_1k.png",
+          "roughness": "assets/materials/ext-mill-paint/rail-white_roughness_1k.png",
+          "ao": "assets/materials/ext-mill-paint/rail-white_ao_1k.png",
+          "orm": "assets/materials/ext-mill-paint/rail-white_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-mill-paint/rail-white_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/rail-white_normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-mill-paint/rail-white_roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-mill-paint/rail-white_ao_2k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/rail-white_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-mill-paint/rail-white_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/rail-white_normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-mill-paint/rail-white_roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-mill-paint/rail-white_ao_1k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/rail-white_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/ext-mill-paint/rail-white_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-mill-paint/rail-white_normal.ktx2",
+          "orm": "app/public/textures-phone/ext-mill-paint/rail-white_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-mill-paint/rail-white_basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-mill-paint/rail-white_orm.ktx2"
+        }
+      },
+      "calibration_note": "R13 physical broken white (gebroken wit, docs/release-13-c-light.md): linear G/R=0.910, B/R=0.790 at preserved Y=0.758 (med #eae1d4); derived from the 4 unclipped frames' sky/paint B/R=1.351 and ground-bounce factor 0.940."
+    },
+    {
+      "id": "wheel-red",
+      "label": "Zaans crimson-red winding wheel rim & hub accent",
+      "blender_name": "mat_ext_wheel_red",
+      "achieved_median_srgb_hex": "#7c3638",
+      "frame_swatch_hex": "#7c3638",
+      "frame_swatch_note": "IMG_2058 4K weathered dark Dutch oxide-red winding wheel rim & shutter paint",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-mill-paint/wheel-red_basecolor_2k.png",
+          "normal": "assets/materials/ext-mill-paint/wheel-red_normal_2k.png",
+          "roughness": "assets/materials/ext-mill-paint/wheel-red_roughness_2k.png",
+          "ao": "assets/materials/ext-mill-paint/wheel-red_ao_2k.png",
+          "orm": "assets/materials/ext-mill-paint/wheel-red_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-mill-paint/wheel-red_basecolor_1k.png",
+          "normal": "assets/materials/ext-mill-paint/wheel-red_normal_1k.png",
+          "roughness": "assets/materials/ext-mill-paint/wheel-red_roughness_1k.png",
+          "ao": "assets/materials/ext-mill-paint/wheel-red_ao_1k.png",
+          "orm": "assets/materials/ext-mill-paint/wheel-red_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-mill-paint/wheel-red_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/wheel-red_normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-mill-paint/wheel-red_roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-mill-paint/wheel-red_ao_2k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/wheel-red_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-mill-paint/wheel-red_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/wheel-red_normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-mill-paint/wheel-red_roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-mill-paint/wheel-red_ao_1k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/wheel-red_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/ext-mill-paint/wheel-red_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-mill-paint/wheel-red_normal.ktx2",
+          "orm": "app/public/textures-phone/ext-mill-paint/wheel-red_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-mill-paint/wheel-red_basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-mill-paint/wheel-red_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "stage-door-blue",
+      "label": "Stage door leaf pale sky-blue/grey painted timber (IMG_2052 t=25s)",
+      "blender_name": "mat_ext_stage_door_blue",
+      "achieved_median_srgb_hex": "#a9b8c0",
+      "frame_swatch_hex": "#a9b8c1",
+      "frame_swatch_note": "IMG_2052 t=25s open stage door leaf (x=2..14%, y=25..75%)",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-mill-paint/stage-door-blue_basecolor_2k.png",
+          "normal": "assets/materials/ext-mill-paint/stage-door-blue_normal_2k.png",
+          "roughness": "assets/materials/ext-mill-paint/stage-door-blue_roughness_2k.png",
+          "ao": "assets/materials/ext-mill-paint/stage-door-blue_ao_2k.png",
+          "orm": "assets/materials/ext-mill-paint/stage-door-blue_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-mill-paint/stage-door-blue_basecolor_1k.png",
+          "normal": "assets/materials/ext-mill-paint/stage-door-blue_normal_1k.png",
+          "roughness": "assets/materials/ext-mill-paint/stage-door-blue_roughness_1k.png",
+          "ao": "assets/materials/ext-mill-paint/stage-door-blue_ao_1k.png",
+          "orm": "assets/materials/ext-mill-paint/stage-door-blue_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-mill-paint/stage-door-blue_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/stage-door-blue_normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-mill-paint/stage-door-blue_roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-mill-paint/stage-door-blue_ao_2k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/stage-door-blue_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-mill-paint/stage-door-blue_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/stage-door-blue_normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-mill-paint/stage-door-blue_roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-mill-paint/stage-door-blue_ao_1k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/stage-door-blue_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/ext-mill-paint/stage-door-blue_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-mill-paint/stage-door-blue_normal.ktx2",
+          "orm": "app/public/textures-phone/ext-mill-paint/stage-door-blue_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-mill-paint/stage-door-blue_basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-mill-paint/stage-door-blue_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "cap-blue",
+      "label": "Solid maritime teal-blue painted timber in the recessed cap soffit bays",
+      "blender_name": "mat_ext_cap_blue",
+      "target_srgb_hex": "#0d3854",
+      "frame_swatch_hex": "#021730",
+      "frame_swatch_note": "Original shaded swatch from IMG_2051 #243; the four closest 4K frames show solid bays, with shaded p50..p75 RGB (3,20,44)..(13,31,50).",
+      "roughness_range": [
+        0.55,
+        0.72
+      ],
+      "orm_height_mm": 0.6,
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-mill-paint/cap-blue_basecolor_2k.png",
+          "normal": "assets/materials/ext-mill-paint/cap-blue_normal_2k.png",
+          "roughness": "assets/materials/ext-mill-paint/cap-blue_roughness_2k.png",
+          "ao": "assets/materials/ext-mill-paint/cap-blue_ao_2k.png",
+          "orm": "assets/materials/ext-mill-paint/cap-blue_orm_2k.png",
+          "height": "assets/materials/ext-mill-paint/cap-blue_height_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-mill-paint/cap-blue_basecolor_1k.png",
+          "normal": "assets/materials/ext-mill-paint/cap-blue_normal_1k.png",
+          "roughness": "assets/materials/ext-mill-paint/cap-blue_roughness_1k.png",
+          "ao": "assets/materials/ext-mill-paint/cap-blue_ao_1k.png",
+          "orm": "assets/materials/ext-mill-paint/cap-blue_orm_1k.png",
+          "height": "assets/materials/ext-mill-paint/cap-blue_height_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-mill-paint/cap-blue_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/cap-blue_normal_2k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/cap-blue_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-mill-paint/cap-blue_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/cap-blue_normal_1k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/cap-blue_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/ext-mill-paint/cap-blue_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-mill-paint/cap-blue_normal.ktx2",
+          "orm": "app/public/textures-phone/ext-mill-paint/cap-blue_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-mill-paint/cap-blue_basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-mill-paint/cap-blue_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "door-cheek-green",
+      "label": "Stage door cheek: dark olive gloss green (IMG_2052)",
+      "blender_name": "mat_ext_door_cheek_green",
+      "target_srgb_hex": "#3e5b47",
+      "achieved_median_srgb_hex": "#3e5b47",
+      "frame_swatch_hex": "#385036",
+      "frame_swatch_note": "IMG_2052, the stage door's cheek under the netted eave end",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-mill-paint/door-cheek-green_basecolor_2k.png",
+          "normal": "assets/materials/ext-mill-paint/door-cheek-green_normal_2k.png",
+          "roughness": "assets/materials/ext-mill-paint/door-cheek-green_roughness_2k.png",
+          "ao": "assets/materials/ext-mill-paint/door-cheek-green_ao_2k.png",
+          "orm": "assets/materials/ext-mill-paint/door-cheek-green_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-mill-paint/door-cheek-green_basecolor_1k.png",
+          "normal": "assets/materials/ext-mill-paint/door-cheek-green_normal_1k.png",
+          "roughness": "assets/materials/ext-mill-paint/door-cheek-green_roughness_1k.png",
+          "ao": "assets/materials/ext-mill-paint/door-cheek-green_ao_1k.png",
+          "orm": "assets/materials/ext-mill-paint/door-cheek-green_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-mill-paint/door-cheek-green_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/door-cheek-green_normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-mill-paint/door-cheek-green_roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-mill-paint/door-cheek-green_ao_2k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/door-cheek-green_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-mill-paint/door-cheek-green_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/door-cheek-green_normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-mill-paint/door-cheek-green_roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-mill-paint/door-cheek-green_ao_1k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/door-cheek-green_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/ext-mill-paint/door-cheek-green_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-mill-paint/door-cheek-green_normal.ktx2",
+          "orm": "app/public/textures-phone/ext-mill-paint/door-cheek-green_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-mill-paint/door-cheek-green_basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-mill-paint/door-cheek-green_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "door-cheek-red",
+      "label": "Stage door cheek: bright red edge band (IMG_2052)",
+      "blender_name": "mat_ext_door_cheek_red",
+      "target_srgb_hex": "#cc121d",
+      "achieved_median_srgb_hex": "#cc121d",
+      "frame_swatch_hex": "#a60b1c",
+      "frame_swatch_note": "IMG_2052, the stage door's cheek under the netted eave end",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-mill-paint/door-cheek-red_basecolor_2k.png",
+          "normal": "assets/materials/ext-mill-paint/door-cheek-red_normal_2k.png",
+          "roughness": "assets/materials/ext-mill-paint/door-cheek-red_roughness_2k.png",
+          "ao": "assets/materials/ext-mill-paint/door-cheek-red_ao_2k.png",
+          "orm": "assets/materials/ext-mill-paint/door-cheek-red_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-mill-paint/door-cheek-red_basecolor_1k.png",
+          "normal": "assets/materials/ext-mill-paint/door-cheek-red_normal_1k.png",
+          "roughness": "assets/materials/ext-mill-paint/door-cheek-red_roughness_1k.png",
+          "ao": "assets/materials/ext-mill-paint/door-cheek-red_ao_1k.png",
+          "orm": "assets/materials/ext-mill-paint/door-cheek-red_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-mill-paint/door-cheek-red_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/door-cheek-red_normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-mill-paint/door-cheek-red_roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-mill-paint/door-cheek-red_ao_2k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/door-cheek-red_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-mill-paint/door-cheek-red_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-mill-paint/door-cheek-red_normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-mill-paint/door-cheek-red_roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-mill-paint/door-cheek-red_ao_1k.ktx2",
+          "orm": "app/public/textures/ext-mill-paint/door-cheek-red_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/ext-mill-paint/door-cheek-red_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-mill-paint/door-cheek-red_normal.ktx2",
+          "orm": "app/public/textures-phone/ext-mill-paint/door-cheek-red_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-mill-paint/door-cheek-red_basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-mill-paint/door-cheek-red_orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

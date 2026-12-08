@@ -1,0 +1,25 @@
+{
+ "cameras": "local/track/2052/world-candidate-r13-v4/cameras.json",
+ "note": "The pigment kegs under the panorama board, NE end (keg 1) to the stair (keg 6), 7-9 on top. lid: centre of the lid's ellipse; foot: where the near side meets the floor; width: the lid's width in px. Height of a lid above the floor and the keg's plan centre follow from lid + foot + width (floor-1 at v4 5.270).",
+ "lid_width_px": {"keg1": {"1356": 289, "1368": 295}, "keg2": {"1356": 253, "1368": 260}, "keg3": {"1368": 240}, "keg4": {"1368": 245}, "keg5": {"1368": 200}, "keg6": {"1368": 282}, "keg7": {"1368": 263}, "keg8": {"1368": 273}, "keg9": {"1368": 260}},
+ "features": {
+  "keg1.lid": {"point": [[1356, 1563, 1619], [1368, 1727, 1736]]},
+  "keg1.foot": {"point": [[1356, 1565, 2072]]},
+  "keg2.lid": {"point": [[1356, 1812, 1555], [1368, 1982, 1649]]},
+  "keg2.foot": {"point": [[1356, 1850, 1915], [1368, 2020, 2075]]},
+  "keg3.lid": {"point": [[1368, 2305, 1628]]},
+  "keg3.foot": {"point": [[1368, 2312, 2015]]},
+  "keg4.lid": {"point": [[1368, 2617, 1605]]},
+  "keg4.foot": {"point": [[1368, 2615, 2003]]},
+  "keg5.lid": {"point": [[1368, 2828, 1528]]},
+  "keg5.foot": {"point": [[1368, 2830, 1906]]},
+  "keg6.lid": {"point": [[1368, 3061, 1504]]},
+  "keg6.foot": {"point": [[1368, 3080, 1883]]},
+  "keg7.lid": {"point": [[1368, 2093, 1269]]},
+  "keg7.foot": {"point": [[1368, 2105, 1663]]},
+  "keg8.lid": {"point": [[1368, 2390, 1244]]},
+  "keg8.foot": {"point": [[1368, 2415, 1628]]},
+  "keg9.lid": {"point": [[1368, 2642, 1218]]},
+  "keg9.foot": {"point": [[1368, 2670, 1575]]}
+ }
+}

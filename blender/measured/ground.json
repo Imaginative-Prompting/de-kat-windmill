@@ -1,0 +1,145 @@
+{
+ "frame": "walk 2 (IMG_2053), the release solve local/track/2053/release-current: metres of walk 2, X east, Y north, Z up. Raw readings only; tools/ground/export_measured.py converts them (truemetres.walk2_*).",
+ "objects": {
+  "lantern-gf-kapperij-red": {
+   "points": {
+    "centre": [
+     -2.0263,
+     -1.7185,
+     2.7925
+    ]
+   },
+   "lengths": {
+    "size": [
+     0.1659,
+     0.1491,
+     0.3832
+    ],
+    "bar": 0.021,
+    "dome_d": 0.095,
+    "dome_h": 0.055,
+    "bail_rise": 0.11
+   },
+   "az": {
+    "yaw_az": 71.09,
+    "cable_az": 110.0
+   },
+   "meta": {
+    "row": "P03",
+    "confidence": "measured",
+    "method": "box fitted to 17 frame corners picked at 4K on 2053 f1192/f1200/f1330 (tools/ground/boxfit.py, picks blender/measured/picks/): median residual 11 px at ~1 m (about 7 mm), spread under 1 cm; dome, bail from f584-608; cable side from f1326-1334",
+    "note": "the walk's far frames f584-608 put it about 11 cm lower and left (camera drift along the walk): the close frames are used. The chain and cable are seen to ~0.4 m above the lantern; their run on up to the floor-1 planks is an estimate",
+    "pm_cm": 1.5
+   }
+  },
+  "runner-rear-fence-1": {
+   "polylines": {
+    "polyline": [
+     [
+      -3.07,
+      -2.65
+     ],
+     [
+      -2.84,
+      -2.1
+     ],
+     [
+      -0.58,
+      -1.25
+     ]
+    ]
+   },
+   "lengths": {
+    "height": 0.9
+   },
+   "meta": {
+    "row": "P04",
+    "confidence": "measured",
+    "method": "the dense points at picket height (z 0.65-1.45, 3,476): main run traced by 15 cm x-bins (median y, spread 2.4-5.2 cm), straight from (-2.82,-2.09) to (-0.58,-1.25) (az 69); west wing by y-bins from the corner (-2.84,-2.10) to (-3.07,-2.65); top z p98 1.40",
+    "pm_cm": 5,
+    "note": "the end of the run (-0.58, -1.25) on the south bed; the build stops the end post short of the bed's wall (no clash)"
+   }
+  },
+  "cask-gf-se-red-lidded": {
+   "plan": {
+    "centre": [
+     3.549,
+     -4.186
+    ]
+   },
+   "lengths": {
+    "radius": 0.173,
+    "height": 0.441
+   },
+   "ccw": {
+    "stick_deg": 67.6
+   },
+   "meta": {
+    "row": "P17",
+    "confidence": "measured",
+    "method": "floor-standing cylinders fitted on the 2053 f972 (56.7 s, camera ~1 m away): top-rim left/right/far/near extremes and the base contact traced at 4K, base on the measured floor (z 0.506), least squares (residuals 33-60 px at 4K, ~2 cm at 1 m); checked on f978 (not fitted): rims overlay his. Sheet review/ground-r13/fit/barrels-f972.json; the lid stick by its two ends on the lid plane (f972)",
+    "pm_cm": 2
+   }
+  },
+  "tub-gf-se-yellow-pigment": {
+   "plan": {
+    "centre": [
+     3.797,
+     -3.953
+    ]
+   },
+   "lengths": {
+    "radius": 0.149,
+    "height": 0.451
+   },
+   "meta": {
+    "row": "P18",
+    "confidence": "measured",
+    "method": "floor-standing cylinders fitted on the 2053 f972 (56.7 s, camera ~1 m away): top-rim left/right/far/near extremes and the base contact traced at 4K, base on the measured floor (z 0.506), least squares (residuals 33-60 px at 4K, ~2 cm at 1 m); checked on f978 (not fitted): rims overlay his. Sheet review/ground-r13/fit/barrels-f972.json; the lid stick by its two ends on the lid plane (f972)",
+    "pm_cm": 2
+   }
+  },
+  "barrel-gf-east-exit-post": {
+   "plan": {
+    "centre": [
+     4.302,
+     -0.614
+    ]
+   },
+   "lengths": {
+    "radius": 0.19
+   },
+   "heights": {
+    "height": 0.447
+   },
+   "meta": {
+    "row": "gf-prop-trash-barrel-east-column",
+    "confidence": "measured",
+    "method": "circle fitted to the 2053 dense points 0.10-0.45 m above the floor (1,297 and 1,649 points, 93-100 % within 1.5 cm); rim height from the points' top band, checked on f766 (0.48 m above the floor). Black bin liner folded over the rim (f766)",
+    "pm_cm": 3
+   }
+  },
+  "sign-gf-east-exit-arrow": {
+   "points": {
+    "centre": [
+     4.2653,
+     -0.2065,
+     1.7991
+    ]
+   },
+   "lengths": {
+    "length": 0.362,
+    "height": 0.145
+   },
+   "az": {
+    "face_az": 272.0
+   },
+   "meta": {
+    "row": "gf-sign-east-exit-arrow",
+    "confidence": "measured",
+    "method": "the f766 corners intersected with the post's west face as the points place it (offset fitted on 13,000 points). The model's post stands ~38 cm west of that face (the ground octagon is too small, recon): the build puts the sign flat on the BUILT post along face_az, same height and same left-right",
+    "pm_cm": 3
+   }
+  }
+ }
+}

@@ -1,0 +1,204 @@
+{
+  "index": 53,
+  "batch": 12,
+  "wp": "WP-25b",
+  "id": "ground-projected",
+  "name": "Ground-floor projected interior partition walls",
+  "where_used": "Ground-floor East numbered-plank TV partition wall and South display-gallery partition wall",
+  "contract_parts": [
+    "shed"
+  ],
+  "category": "wood",
+  "scale_m": [
+    1.0,
+    1.0
+  ],
+  "scale_notes": "1:1 non-tiled projected wall atlas UV [0..1] spanning full inner wall face; omit uv_scale_m on extras.library.",
+  "uv_mode": "projected",
+  "sources": [
+    {
+      "role": "Metric multi-view ground-floor wall projections (capture-tool-2)",
+      "provider": "Imaginative Prompting footage (De Kat, Zaanse Schans)",
+      "asset_id": "IMG_2053.mov (run-5e45e8802e12)",
+      "url": "local://data/capture-2026-11-30/IMG_2053.mov",
+      "license": "CC0 (project footage, Imaginative Prompting, 2026-11-30)"
+    }
+  ],
+  "colour_references": [
+    {
+      "source": "IMG_2053.mov (capture-tool-2 run-5e45e8802e12)",
+      "note": "Metric multi-view de-lit ground-floor East & South partition wall albedos"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.7,
+      0.95
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.0,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "description": "Metric multi-view projected interior partition wall atlases adopted from capture-tool-2 (run-5e45e8802e12), cleaned of visitors and proud 3D props with matched weathered plank fill.",
+  "footage_provenance": {
+    "source": "tool/projects/de-kat/.capture/project/ground-floor/run-5e45e8802e12/{east-partition,south-partition}/albedo.png",
+    "clips": [
+      "IMG_2053.mov"
+    ],
+    "method": "Adopted metric multi-view de-lit wall projections; masked out visitors, proud 3D furniture/props, and occlusion gaps; filled with zone-matched horizontal weathered planks from kapperij-timber/wall-boards."
+  },
+  "variants": [
+    {
+      "id": "gf-east-partition",
+      "label": "Ground-floor East partition wall (numbered planks, projected)",
+      "blender_name": "mat_proj_gf_east_partition",
+      "target_srgb_hex": "#624a34",
+      "achieved_median_srgb_hex": "#5c4631",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ground-projected/gf-east-partition_basecolor_2k.png",
+          "normal": "assets/materials/ground-projected/gf-east-partition_normal_2k.png",
+          "roughness": "assets/materials/ground-projected/gf-east-partition_roughness_2k.png",
+          "ao": "assets/materials/ground-projected/gf-east-partition_ao_2k.png",
+          "orm": "assets/materials/ground-projected/gf-east-partition_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ground-projected/gf-east-partition_basecolor_1k.png",
+          "normal": "assets/materials/ground-projected/gf-east-partition_normal_1k.png",
+          "roughness": "assets/materials/ground-projected/gf-east-partition_roughness_1k.png",
+          "ao": "assets/materials/ground-projected/gf-east-partition_ao_1k.png",
+          "orm": "assets/materials/ground-projected/gf-east-partition_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ground-projected/gf-east-partition_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ground-projected/gf-east-partition_normal_2k.ktx2",
+          "roughness": "app/public/textures/ground-projected/gf-east-partition_roughness_2k.ktx2",
+          "ao": "app/public/textures/ground-projected/gf-east-partition_ao_2k.ktx2",
+          "orm": "app/public/textures/ground-projected/gf-east-partition_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ground-projected/gf-east-partition_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ground-projected/gf-east-partition_normal_1k.ktx2",
+          "roughness": "app/public/textures/ground-projected/gf-east-partition_roughness_1k.ktx2",
+          "ao": "app/public/textures/ground-projected/gf-east-partition_ao_1k.ktx2",
+          "orm": "app/public/textures/ground-projected/gf-east-partition_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 256,
+          "basecolor": "app/public/textures-phone/ground-projected/gf-east-partition_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ground-projected/gf-east-partition_normal.ktx2",
+          "orm": "app/public/textures-phone/ground-projected/gf-east-partition_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ground-projected/gf-east-partition_basecolor.ktx2",
+          "normal": "app/public/textures-preview/ground-projected/gf-east-partition_normal.ktx2",
+          "orm": "app/public/textures-preview/ground-projected/gf-east-partition_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "gf-south-partition",
+      "label": "Ground-floor South partition wall (weathered planks, projected)",
+      "blender_name": "mat_proj_gf_south_partition",
+      "target_srgb_hex": "#68553f",
+      "achieved_median_srgb_hex": "#6d5a41",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ground-projected/gf-south-partition_basecolor_2k.png",
+          "normal": "assets/materials/ground-projected/gf-south-partition_normal_2k.png",
+          "roughness": "assets/materials/ground-projected/gf-south-partition_roughness_2k.png",
+          "ao": "assets/materials/ground-projected/gf-south-partition_ao_2k.png",
+          "orm": "assets/materials/ground-projected/gf-south-partition_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ground-projected/gf-south-partition_basecolor_1k.png",
+          "normal": "assets/materials/ground-projected/gf-south-partition_normal_1k.png",
+          "roughness": "assets/materials/ground-projected/gf-south-partition_roughness_1k.png",
+          "ao": "assets/materials/ground-projected/gf-south-partition_ao_1k.png",
+          "orm": "assets/materials/ground-projected/gf-south-partition_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ground-projected/gf-south-partition_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ground-projected/gf-south-partition_normal_2k.ktx2",
+          "roughness": "app/public/textures/ground-projected/gf-south-partition_roughness_2k.ktx2",
+          "ao": "app/public/textures/ground-projected/gf-south-partition_ao_2k.ktx2",
+          "orm": "app/public/textures/ground-projected/gf-south-partition_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ground-projected/gf-south-partition_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ground-projected/gf-south-partition_normal_1k.ktx2",
+          "roughness": "app/public/textures/ground-projected/gf-south-partition_roughness_1k.ktx2",
+          "ao": "app/public/textures/ground-projected/gf-south-partition_ao_1k.ktx2",
+          "orm": "app/public/textures/ground-projected/gf-south-partition_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 256,
+          "basecolor": "app/public/textures-phone/ground-projected/gf-south-partition_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ground-projected/gf-south-partition_normal.ktx2",
+          "orm": "app/public/textures-phone/ground-projected/gf-south-partition_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ground-projected/gf-south-partition_basecolor.ktx2",
+          "normal": "app/public/textures-preview/ground-projected/gf-south-partition_normal.ktx2",
+          "orm": "app/public/textures-preview/ground-projected/gf-south-partition_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "gf-partitions",
+      "label": "Ground-floor projected East + South partition walls atlas",
+      "blender_name": "mat_proj_gf_partitions",
+      "alpha_mode": "OPAQUE",
+      "achieved_median_srgb_hex": "#65543c",
+      "median_hex": "#65543c",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ground-projected/gf-partitions_basecolor_2k.png",
+          "normal": "assets/materials/ground-projected/gf-partitions_normal_2k.png",
+          "roughness": "assets/materials/ground-projected/gf-partitions_roughness_2k.png",
+          "ao": "assets/materials/ground-projected/gf-partitions_ao_2k.png",
+          "orm": "assets/materials/ground-projected/gf-partitions_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ground-projected/gf-partitions_basecolor_1k.png",
+          "normal": "assets/materials/ground-projected/gf-partitions_normal_1k.png",
+          "roughness": "assets/materials/ground-projected/gf-partitions_roughness_1k.png",
+          "ao": "assets/materials/ground-projected/gf-partitions_ao_1k.png",
+          "orm": "assets/materials/ground-projected/gf-partitions_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ground-projected/gf-partitions_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ground-projected/gf-partitions_normal_2k.ktx2",
+          "roughness": "app/public/textures/ground-projected/gf-partitions_roughness_2k.ktx2",
+          "ao": "app/public/textures/ground-projected/gf-partitions_ao_2k.ktx2",
+          "orm": "app/public/textures/ground-projected/gf-partitions_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ground-projected/gf-partitions_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ground-projected/gf-partitions_normal_1k.ktx2",
+          "roughness": "app/public/textures/ground-projected/gf-partitions_roughness_1k.ktx2",
+          "ao": "app/public/textures/ground-projected/gf-partitions_ao_1k.ktx2",
+          "orm": "app/public/textures/ground-projected/gf-partitions_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "orm_resolution": 512,
+          "basecolor": "app/public/textures-phone/ground-projected/gf-partitions_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ground-projected/gf-partitions_normal.ktx2",
+          "orm": "app/public/textures-phone/ground-projected/gf-partitions_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ground-projected/gf-partitions_basecolor.ktx2",
+          "orm": "app/public/textures-preview/ground-projected/gf-partitions_orm.ktx2"
+        }
+      }
+    }
+  ]
+}

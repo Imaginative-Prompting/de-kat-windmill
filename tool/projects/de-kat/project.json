@@ -1,0 +1,146 @@
+{
+  "floors": {
+    "ground-floor": {
+      "z_floor_m": 0.0,
+      "wall_height_m": 3.24,
+      "pixels_per_metre": 256,
+      "max_atlas_edge": 3072,
+      "delight_strength": 0.45,
+      "mask_people": true,
+      "max_views_per_wall": 18,
+      "tracks": [
+        {
+          "clip": "IMG_2053",
+          "keyframes": "../../../local/track/2053/release-current/keyframes.json",
+          "frames_dir": "../../../local/track/2053/release-current/keyframes"
+        }
+      ],
+      "walls": [
+        {
+          "id": "south-partition",
+          "model_object": "wall-gf-south-partition",
+          "endpoints_xy": [
+            [
+              4.4158,
+              -3.9998
+            ],
+            [
+              -2.267,
+              -7.0595
+            ]
+          ],
+          "inward_normal": [
+            -0.41628,
+            0.90924
+          ],
+          "z_range_m": [
+            0.0,
+            3.24
+          ],
+          "exclude_boxes_m": [
+            [
+              3.47,
+              5.83,
+              0.72,
+              1.96
+            ],
+            [
+              6.25,
+              6.89,
+              1.08,
+              1.8
+            ]
+          ]
+        },
+        {
+          "id": "south-partition-se",
+          "model_object": "wall-gf-south-partition-se",
+          "endpoints_xy": [
+            [
+              8.0451,
+              -3.0146
+            ],
+            [
+              4.6719,
+              -4.559
+            ]
+          ],
+          "inward_normal": [
+            -0.41628,
+            0.90924
+          ],
+          "z_range_m": [
+            0.0,
+            3.24
+          ],
+          "exclude_boxes_m": [
+            [
+              1.16,
+              3.55,
+              0.0,
+              2.32
+            ],
+            [
+              0.08,
+              1.16,
+              0.0,
+              1.72
+            ]
+          ]
+        },
+        {
+          "id": "east-partition",
+          "model_object": "wall-gf-east-partition",
+          "endpoints_xy": [
+            [
+              4.4336,
+              6.2174
+            ],
+            [
+              6.1788,
+              -0.8935
+            ]
+          ],
+          "inward_normal": [
+            -0.97118,
+            -0.23836
+          ],
+          "z_range_m": [
+            0.0,
+            3.24
+          ],
+          "exclude_boxes_m": [
+            [
+              2.82,
+              4.1,
+              1.46,
+              2.32
+            ]
+          ]
+        },
+        {
+          "id": "east-alcove",
+          "model_object": "wall-gf-east-alcove",
+          "endpoints_xy": [
+            [
+              6.8962,
+              -0.5051
+            ],
+            [
+              8.0451,
+              -3.0146
+            ]
+          ],
+          "inward_normal": [
+            -0.90924,
+            -0.41628
+          ],
+          "z_range_m": [
+            0.0,
+            3.24
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+ "space": "IMG_2052: stage walk and drive floor, true metres",
+ "tolerance_cm": 3,
+ "points": "local/recon/2052-door-drive/v4-true/points.ply",
+ "point_views": "local/recon/2052-door-drive/v4-true/point-views.npz",
+ "splat_points": "local/recon/2052-door-drive/v4-true/splat-points.ply",
+ "box": "-6.228,5.092,-5.143,5.199,4.945,9.049",
+ "workspaces": [
+  ["local/recon/2052-door-drive/A/ws", "local/recon/2052-door-drive/v4-true/world-A.json"],
+  ["local/recon/2052-door-drive/B/ws", "local/recon/2052-door-drive/v4-true/world-B.json"]
+ ],
+ "notes": "tools/recon/picks/2052-fit-notes.json",
+ "evidence": "tools/recon/picks/2052-part-evidence.json",
+ "flat_picks": "tools/recon/picks/2052-flat-picks.json",
+ "flat_boards_re": "^obj:(sign-|.*photo|.*notice|.*picture|.*poster)",
+ "moves": "local/recon/2052-door-drive/v4-true/replace/replace.json",
+ "motion": "review/recon/splat/motion.json",
+ "stair_parts": ["obj:guardrail-stage-door", "obj:sign-stage-door-danger", "obj:stair-1-2-flat-4"],
+ "replacement_glb_sha": "40fdf445d98b6aa0",
+ "header": [
+  "Frame: TRUE metres in the MODEL's coordinates (map north) = the v4 recon world x 1.026, turned +2.65 deg onto map north, with the upright at x = y = 0 (tools/recon/truemetres.py model_from_v4; review, 7 Dec). The factor is good to +-0.8 %: +-3 cm at the wall, +-1.5 cm at floor-1. The stage piece (0.983) and the drive piece (0.973) differ by 1.0 +- 0.9 %, so one factor holds.",
+  "The two walks join to 1.2 cm median, 3.0 cm p90. Dense stereo (OpenMVS) against a second stereo (COLMAP): 0.9 cm median apart.",
+  "Drive floor MEASURED 5.22 +- 0.03 (stage deck 7.10, drop 1.88): the joined drive walk 5.225, the stage walk alone 5.19 on its own patch (review/recon/drop/floor1-true.png). The release model has 5.29.",
+  "Second estimator: a Gaussian splat of the same video (frames held out of training: 26.5 dB stage, 22.9 dB drive). Its surfaces are used only within 10 cm of a stereo surface (90 % of its pixels), because it floats nonsense in dark plain areas."
+ ],
+ "patches": [
+  {
+   "id": "near-fence",
+   "title": "Near fence rail, drive floor north side",
+   "select": [{"kind": "view_box", "frame": 1180, "box": [60, 880, 1250, 1060], "max_depth": 0.975}],
+   "real": "A rail running az 67 deg, x -1.34..-0.40, y 1.99..2.46, its top at z 6.35 (1.13 m above floor-1 at 5.22)."
+  },
+  {
+   "id": "spindle-n-hood",
+   "title": "Hood over the north spindle",
+   "select": [{"kind": "cylinder", "axis": [-0.783, 1.846], "r": [0.17, 0.3], "z": [6.03, 6.74]}],
+   "real": "A grey cloth hood, SQUARE in plan: half-width 0.19 m at the waist (z 6.4), 0.22 at z 6.1 and 6.6, its faces looking 81 / 171 / 261 / 351 deg, centred (-0.78, 1.85) on the spindle (square fit rms 0.4-0.8 cm).",
+   "note": "Release-12 and fix b667d26 draw it round (r 0.31-0.38) about the model's spindle-n at (-0.726, 1.663), 19 cm off the measured axis. The south spindle's hood is hardly seen (no claim)."
+  },
+  {
+   "id": "weeg-edge",
+   "title": "Red edge beside the stage door (its curve)",
+   "select": [{"kind": "red_edge", "frame": 594, "x0": 980, "x1": 1320, "y1": 700, "median_depth": "local/recon/2052-door-drive/v4-true/median/out/renders/view-door-f000594.npz"}],
+   "real": "A red-painted edge from z 7.99 to 8.56, bowed 3.4 cm over a 54 cm chord, leaning out from radius 4.20 m at the bottom to 4.35 m at the top.",
+   "note": "Release-12 draws it as a straight upright strip at radius 4.10 (part of part:thatch)."
+  },
+  {
+   "id": "wall-nne",
+   "title": "Base wall radius, NNE flat",
+   "select": [{"kind": "wall_flat", "outward_az": 20.45, "r": 4.180, "half": 0.046, "halfspan": 1.334, "z": [5.458, 6.792]}],
+   "real": "The lapped wall boards behind the braces, 4.14-4.22 m from the axis along the flat's normal (stereo; a wide-baseline plane sweep gives 4.18).",
+   "note": "MODEL item: release-12 shows a flat inner face 3.87 m from the axis, about where the braces stand. The frame is a regular octagon (floor-1 post fit): the board face is the same on NNE, ENE and SSE within 5 cm."
+  },
+  {
+   "id": "wall-ene",
+   "title": "Base wall radius, ENE flat",
+   "select": [{"kind": "wall_flat", "outward_az": 65.45, "r": 4.096, "half": 0.046, "halfspan": 1.334, "z": [5.458, 6.792]}],
+   "real": "The wall boards, 4.05-4.14 m from the axis (stereo; the sweep gives 4.08).",
+   "note": "MODEL item, with the NNE flat."
+  },
+  {
+   "id": "wall-sse",
+   "title": "Base wall radius, SSE flat",
+   "select": [{"kind": "wall_flat", "outward_az": 155.45, "r": 4.129, "half": 0.051, "halfspan": 1.334, "z": [5.458, 6.792]}],
+   "real": "The wall boards on the half toward the south-east post, 4.07-4.18 m from the axis (stereo; the sweep on the fittings there gives 4.03-4.18).",
+   "note": "MODEL item, with the NNE flat. Stereo reads 4.32 on the other half of this flat, but only from one short stretch of the walk, and the yellow spindle hood hides it from every other frame."
+  },
+  {
+   "id": "wall-nnw",
+   "title": "Base wall radius, NNW flat",
+   "select": [{"kind": "wall_flat", "outward_az": 335.45, "r": 4.192, "half": 0.062, "halfspan": 1.334, "z": [5.458, 6.792]}],
+   "real": "Little to go on: a few stereo points at the other flats' radius.",
+   "unproven": "Not checkable from walk 1: its stereo patches come from a 0.38 m camera move (one reads 4.32-4.40) and no second view sees them.",
+   "note": ""
+  },
+  {
+   "id": "floor-2-girder",
+   "title": "Floor-2 beam grid: girder by the stage door",
+   "select": [{"kind": "plane", "centre": [-2.051, 0.395], "normal_az": 246.15, "half": 0.021, "halfspan": 1.488, "z": [8.341, 8.588]}],
+   "real": "A main girder running az 156.2 / 336.2 (NNW), its side face 1.72 m from the axis. Walk B never looked above level, so no other floor-2 beam is measured.",
+   "note": "Release-12's floor-2 beams run az 64 / 244, 88 deg across this one. The entry work builds this girder only."
+  },
+  {
+   "id": "stage-boards-wsw",
+   "title": "Stage wall boards, WSW flat (outer face)",
+   "select": [{"kind": "wall_flat", "outward_az": 246.58, "r": 4.048, "lean": 0.089, "z_ref": 8.25, "z": [7.2, 8.1], "half": 0.035, "halfspan": 1.55, "gap": [-0.5, 0.45], "face": "outer", "align": 0.8}],
+   "real": "The painted lap boards either side of the window: outer face 4.05 m from the axis at z 8.25, coming in 9 cm per metre of height (stereo, rms 1.3 cm).",
+   "note": "The shell: our wall stands inside the real boards. The face reads turned 1.1 deg from the regular octagon; all of it is from one camera piece (f475-598, about 0.9 m of movement), so the turn is not settled and the model should stay regular until a second source shows it."
+  },
+  {
+   "id": "stage-boards-wnw",
+   "title": "Stage wall boards, WNW flat south of the door (outer face)",
+   "select": [{"kind": "wall_flat", "outward_az": 292.7, "r": 4.072, "lean": 0.053, "z_ref": 8.25, "z": [7.2, 8.1], "half": 0.035, "halfspan": 1.75, "gap": [-0.55, 2.0], "face": "outer", "align": 0.8}],
+   "real": "Four lap boards: outer face 4.07 m from the axis at z 8.25, coming in 5 cm per metre (stereo, rms 1.2 cm).",
+   "note": "The shell, with the WSW flat. Reads turned 2.25 deg from the regular octagon (same single camera piece; not settled)."
+  },
+  {
+   "id": "thatch-wsw",
+   "title": "Thatch above the stage, WSW flat",
+   "select": [{"kind": "wall_flat", "outward_az": 246.98, "r": 4.511, "lean": 0.53, "z_ref": 8.25, "z": [8.25, 9.15], "half": 0.04, "halfspan": 1.6, "face": "outer", "align": 0.6}],
+   "real": "The thatch face: 4.51 m from the axis at z 8.25, coming in 53 cm per metre (stereo, rms 0.9 cm, 45,000 points).",
+   "note": "Thatch is a rough surface: the 3 cm rule is meant for its mean face. Turn +1.5 deg (as the boards below)."
+  },
+  {
+   "id": "thatch-wnw",
+   "title": "Thatch above the stage, WNW flat south of the door",
+   "select": [{"kind": "wall_flat", "outward_az": 292.91, "r": 4.488, "lean": 0.437, "z_ref": 8.25, "z": [8.25, 9.15], "half": 0.04, "halfspan": 1.8, "face": "outer", "align": 0.6}],
+   "real": "The thatch face: 4.49 m from the axis at z 8.25, coming in 44 cm per metre (stereo, rms 0.9 cm, 100,000 points).",
+   "note": "Turn +2.5 deg (as the boards below)."
+  },
+  {
+   "id": "floor-1",
+   "title": "Drive floor boards (floor-1)",
+   "select": [{"kind": "floor", "box": [[-1.6, 1.4], [-1.6, 1.6]], "z": [5.17, 5.258], "align": 0.95}],
+   "real": "The floor at z 5.225 (both walks joined, scaled about the 7.10 deck). The stage walk ALONE reads 5.19 on its own patch of floor (one patch, 0.26 x 0.26 m, p10-p90 5.17-5.21). Floor-1 = 5.22 +- 0.03: review/recon/drop/floor1-true.png.",
+   "note": "Release-12 has its floor at 5.29."
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+  "camera": "gf-2053-kap-fence",
+  "controls": [
+    {
+      "on": "part:base",
+      "his": [
+        1145,
+        1795
+      ],
+      "model_xyz": [
+        -2.6677,
+        -3.1204,
+        0.5092
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-s",
+      "his": [
+        3165,
+        745
+      ],
+      "model_xyz": [
+        -0.6301996597617447,
+        -1.533501437742312,
+        1.495202889223518
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-s",
+      "his": [
+        3205,
+        835
+      ],
+      "model_xyz": [
+        -0.5566996384227614,
+        -1.387101448455533,
+        1.341902889223518
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:tub",
+      "his": [
+        1575,
+        865
+      ],
+      "model_xyz": [
+        -3.2814998436446805,
+        -0.9555001134649865,
+        1.3223993374181349
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:kapperij-frame",
+      "his": [
+        1430,
+        440
+      ],
+      "model_xyz": [
+        -3.6492,
+        -0.9919,
+        2.2281
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:runner-rear-fence-1",
+      "features": [
+        {
+          "his": [
+            1902,
+            910
+          ],
+          "model_xyz": [
+            -2.7259997502003763,
+            -1.905999938566004,
+            1.3549970316886903
+          ],
+          "note": "left end post top at gate latch"
+        },
+        {
+          "his": [
+            1915,
+            1410
+          ],
+          "model_xyz": [
+            -2.7259997502003763,
+            -1.905999938566004,
+            0.5049970316886903
+          ],
+          "note": "left end post foot at gate latch"
+        },
+        {
+          "his": [
+            3100,
+            820
+          ],
+          "model_xyz": [
+            -1.145999716371044,
+            -1.686000181522257,
+            1.3549970316886903
+          ],
+          "note": "right end post top near stone curb"
+        },
+        {
+          "his": [
+            3085,
+            1385
+          ],
+          "model_xyz": [
+            -1.145999716371044,
+            -1.686000181522257,
+            0.5049970316886903
+          ],
+          "note": "right end post foot near stone curb"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:runner-wall-notice-left",
+      "on": "part:base",
+      "contacts": [
+        [
+          400,
+          440
+        ],
+        [
+          755,
+          425
+        ],
+        [
+          815,
+          745
+        ],
+        [
+          495,
+          775
+        ]
+      ]
+    },
+    {
+      "id": "obj:window-shed-wsw-1",
+      "features": [
+        {
+          "his": [
+            874,
+            444
+          ],
+          "model_xyz": [
+            -4.8398,
+            -1.4717,
+            2.2725
+          ],
+          "note": "sash top-left corner"
+        },
+        {
+          "his": [
+            1028,
+            464
+          ],
+          "model_xyz": [
+            -5.2569,
+            -0.5168,
+            2.2685
+          ],
+          "note": "sash top-right corner"
+        },
+        {
+          "his": [
+            1106,
+            804
+          ],
+          "model_xyz": [
+            -5.2569,
+            -0.5168,
+            1.3515
+          ],
+          "note": "sash bottom-right corner"
+        },
+        {
+          "his": [
+            968,
+            858
+          ],
+          "model_xyz": [
+            -4.8398,
+            -1.4717,
+            1.3025
+          ],
+          "note": "sash bottom-left corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:cap-model-1",
+      "reason": "floor-0 base occluded behind foreground picket fence in gf-2053-kap-fence (measured in gf-2053-kap-machine)"
+    },
+    {
+      "id": "obj:ground-rope-coil-1",
+      "reason": "floor-0 coil occluded behind foreground picket fence slats in gf-2053-kap-fence"
+    },
+    {
+      "id": "obj:ground-rope-coil-2",
+      "reason": "floor-0 coil occluded behind foreground picket fence slats in gf-2053-kap-fence"
+    },
+    {
+      "id": "obj:kapperij-rope-1",
+      "reason": "distant rope high in background behind picket fence (measured in gf-2053-kap-machine)"
+    },
+    {
+      "id": "obj:prop-gf-barrels-redroom-sw-pair",
+      "reason": "floor-0 bases occluded behind foreground picket fence obj:runner-rear-fence-1 in gf-2053-kap-fence (measured in gf-2053-kap-bridge and gf-2053-rr-corridor)"
+    },
+    {
+      "id": "obj:prop-gf-west-sw-bench-and-casks",
+      "reason": "bench and casks at far-left edge in deep shadow behind SW base post with floor-0 feet clipped outside left/bottom frame edges in gf-2053-kap-fence",
+      "modelShows": "both model and HIS show the edge of the bench/casks at far left in deep shadow behind the SW base post, while their floor-0 feet are clipped outside the left/bottom frame edges"
+    },
+    {
+      "id": "obj:kapperij-barrel-1",
+      "reason": "floor-0 base occluded behind foreground picket fence obj:runner-rear-fence-1 in gf-2053-kap-fence (measured in 2053 and gf-2053-kap-machine)"
+    },
+    {
+      "id": "obj:kapperij-lid-1",
+      "reason": "distant edge-on lid on back shed wall partly behind left shed post in gf-2053-kap-fence (measured head-on in 2053)"
+    },
+    {
+      "id": "obj:kapperij-white-shovel-1",
+      "reason": "floor-0 base occluded behind foreground picket fence obj:runner-rear-fence-1 in gf-2053-kap-fence (measured in gf-2053-kap-bridge and gf-2053-kap-machine)"
+    },
+    {
+      "id": "red-room",
+      "reason": "floor-0 wall base occluded behind foreground picket fence in gf-2053-kap-fence (measured in gf-2053-rr-corridor and gf-2053-kap-machine)",
+      "modelShows": "both model and HIS show the upper Red Room walls beyond the picket fence, while its floor-0 base is occluded behind foreground obj:runner-rear-fence-1 (measured in gf-2053-rr-corridor)"
+    },
+    {
+      "id": "obj:prop-gf-sw-and-kap-details",
+      "reason": "multi-zone composite; floor-0 and trough details occluded behind foreground picket fence obj:runner-rear-fence-1 in gf-2053-kap-fence",
+      "modelShows": "both model and HIS show upper stamperpotten trough details above the picket fence, while floor-0 contacts are occluded behind obj:runner-rear-fence-1"
+    },
+    {
+      "id": "obj:window-shed-wsw-2",
+      "reason": "WSW window-2 glass and frame lie completely occluded behind the foreground display board and thick octagon post at x=0..860 in gf-2053-kap-fence (only a sliver of outer casing trim peeks in APP)"
+    },
+    {
+      "id": "runner-barrier",
+      "reason": "release 11 listed every piece in view unseen (#1: barrier post foot occluded behind foreground picket fence; #2: barrier post foot occluded behind foreground picket fence; #3: rope and DANGER sign hang mid-air at lower right; post feet outside/behind fence); 6fc20559's outline pass draws the prop whole (its meshes merged, vertices unchanged)"
+    }
+  ]
+}

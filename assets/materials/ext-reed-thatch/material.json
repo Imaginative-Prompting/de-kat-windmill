@@ -1,0 +1,194 @@
+{
+  "index": 28,
+  "wp": "WP-21b",
+  "id": "ext-reed-thatch",
+  "name": "Close-up mossy reed thatch & green netted band (IMG_2046)",
+  "where_used": "Octagon body & cap reed thatch (mossy above, green protective bird-netting band along lower stage skirt)",
+  "contract_parts": [
+    "body",
+    "cap"
+  ],
+  "scale_m": [
+    1.6,
+    1.6
+  ],
+  "scale_notes": "Tileable 1.6 x 1.6 m rectified 4K cut-butt reed thatch with real green moss patches & square-mesh green bird netting",
+  "footage_provenance": {
+    "mossy": {
+      "clip": "IMG_2046.mov",
+      "time_s": 4.75,
+      "quad_px": [
+        [
+          538,
+          259
+        ],
+        [
+          1843,
+          259
+        ],
+        [
+          2074,
+          972
+        ],
+        [
+          307,
+          972
+        ]
+      ],
+      "sampled_hex": "#3f3a32"
+    },
+    "netted": {
+      "clip": "IMG_2046.mov",
+      "time_s": 0.6,
+      "quad_px": [
+        [
+          1613,
+          475
+        ],
+        [
+          3302,
+          432
+        ],
+        [
+          3379,
+          1339
+        ],
+        [
+          1459,
+          1339
+        ]
+      ],
+      "sampled_hex": "#54664f"
+    }
+  },
+  "sources": [
+    {
+      "role": "primary footage (4K close-up mossy & netted thatch)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2046.mov (0.60 s & 4.75 s)",
+      "license": "Project-owned capture"
+    },
+    {
+      "role": "fine directional stem relief",
+      "provider": "Poly Haven",
+      "asset_id": "thatch_roof_angled",
+      "url": "https://polyhaven.com/a/thatch_roof_angled",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.8,
+      0.99
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.35,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "mossy",
+      "label": "Close-up weathered reed thatch with moss",
+      "blender_name": "mat_ext_thatch_mossy",
+      "achieved_median_srgb_hex": "#413d33",
+      "frame_swatch_hex": "#3f3a32",
+      "frame_swatch_note": "IMG_2046 4.75s mossy cut-butt reed",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-reed-thatch/mossy_basecolor_2k.png",
+          "normal": "assets/materials/ext-reed-thatch/mossy_normal_2k.png",
+          "roughness": "assets/materials/ext-reed-thatch/mossy_roughness_2k.png",
+          "ao": "assets/materials/ext-reed-thatch/mossy_ao_2k.png",
+          "orm": "assets/materials/ext-reed-thatch/mossy_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-reed-thatch/mossy_basecolor_1k.png",
+          "normal": "assets/materials/ext-reed-thatch/mossy_normal_1k.png",
+          "roughness": "assets/materials/ext-reed-thatch/mossy_roughness_1k.png",
+          "ao": "assets/materials/ext-reed-thatch/mossy_ao_1k.png",
+          "orm": "assets/materials/ext-reed-thatch/mossy_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-reed-thatch/mossy_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-reed-thatch/mossy_normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-reed-thatch/mossy_roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-reed-thatch/mossy_ao_2k.ktx2",
+          "orm": "app/public/textures/ext-reed-thatch/mossy_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-reed-thatch/mossy_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-reed-thatch/mossy_normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-reed-thatch/mossy_roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-reed-thatch/mossy_ao_1k.ktx2",
+          "orm": "app/public/textures/ext-reed-thatch/mossy_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/ext-reed-thatch/mossy_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-reed-thatch/mossy_normal.ktx2",
+          "orm": "app/public/textures-phone/ext-reed-thatch/mossy_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-reed-thatch/mossy_basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-reed-thatch/mossy_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "netted",
+      "label": "Reed thatch with green protective netting band",
+      "blender_name": "mat_ext_thatch_netted",
+      "achieved_median_srgb_hex": "#66614f",
+      "frame_swatch_hex": "#54664f",
+      "frame_swatch_note": "IMG_2046 0.60s green netted band",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-reed-thatch/netted_basecolor_2k.png",
+          "normal": "assets/materials/ext-reed-thatch/netted_normal_2k.png",
+          "roughness": "assets/materials/ext-reed-thatch/netted_roughness_2k.png",
+          "ao": "assets/materials/ext-reed-thatch/netted_ao_2k.png",
+          "orm": "assets/materials/ext-reed-thatch/netted_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-reed-thatch/netted_basecolor_1k.png",
+          "normal": "assets/materials/ext-reed-thatch/netted_normal_1k.png",
+          "roughness": "assets/materials/ext-reed-thatch/netted_roughness_1k.png",
+          "ao": "assets/materials/ext-reed-thatch/netted_ao_1k.png",
+          "orm": "assets/materials/ext-reed-thatch/netted_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-reed-thatch/netted_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-reed-thatch/netted_normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-reed-thatch/netted_roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-reed-thatch/netted_ao_2k.ktx2",
+          "orm": "app/public/textures/ext-reed-thatch/netted_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-reed-thatch/netted_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-reed-thatch/netted_normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-reed-thatch/netted_roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-reed-thatch/netted_ao_1k.ktx2",
+          "orm": "app/public/textures/ext-reed-thatch/netted_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/ext-reed-thatch/netted_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-reed-thatch/netted_normal.ktx2",
+          "orm": "app/public/textures-phone/ext-reed-thatch/netted_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-reed-thatch/netted_basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-reed-thatch/netted_orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

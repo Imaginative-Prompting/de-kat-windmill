@@ -1,0 +1,235 @@
+{
+  "index": 46,
+  "wp": "WP-21f",
+  "id": "cap-structural-timber",
+  "name": "Upper floors & cap structural oak, greased curb ring, and dusty loft pine boards",
+  "where_used": "Cap truss frame (part:cap-frame), turning curb (part:curb), upper loft floors (part:floor-2/3), and ladders (part:ladder-2-3/3-cap)",
+  "contract_parts": [
+    "cap-frame",
+    "curb",
+    "floor-2",
+    "floor-3",
+    "ladder-2-3",
+    "ladder-3-cap"
+  ],
+  "scale_m": [
+    2.0,
+    2.0
+  ],
+  "scale_notes": "Seamless 2.0 x 2.0 m tiles harmonized with accepted WP-21c drive-floor-boards and drive-oak-gears",
+  "estimation_status": "photo-derived",
+  "footage_provenance": {
+    "source_type": "Wikimedia Commons De Kat upper-floor & cap interior photos (area unfilmed in the 30 Nov capture)",
+    "commons_files": [
+      "File:Molen De Kat, achtkantstijl ondertafelement veldkruis.jpg",
+      "File:Molen De Kat, bovenwiel bovenbonkelaar boventafelement.jpg",
+      "File:De Kat Zaandam ladder.jpg"
+    ],
+    "authors": [
+      "Rasbak",
+      "APK"
+    ],
+    "licenses": [
+      "CC BY-SA 3.0",
+      "CC BY-SA 4.0"
+    ],
+    "estimation_status": "photo-derived",
+    "release6_commons_2011": {
+      "confidence": "estimated",
+      "note": "Calibrated from 2011 Wikimedia Commons RCE interior photos of Molen De Kat (bovenwiel, bovenbonkelaar, vangbalk, boventafelement, pentegel bovenas); the 30 Nov 2026 capture did not ascend above the stage."
+    }
+  },
+  "provenance_note": "Palette and grain derived from flash-neutralized Rasbak (CC BY-SA 3.0) and APK (CC BY-SA 4.0) Wikimedia Commons interior photographs of De Kat.",
+  "sources": [
+    {
+      "role": "primary photo of De Kat upper octagon posts, cross-braces & dusty pine loft boards",
+      "provider": "Wikimedia Commons",
+      "asset_id": "File:Molen De Kat, achtkantstijl ondertafelement veldkruis.jpg",
+      "author": "Rasbak",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Molen_De_Kat,_achtkantstijl_ondertafelement_veldkruis.jpg"
+    },
+    {
+      "role": "primary photo of De Kat cap truss oak & tallow-greased boventafelement curb ring",
+      "provider": "Wikimedia Commons",
+      "asset_id": "File:Molen De Kat, bovenwiel bovenbonkelaar boventafelement.jpg",
+      "author": "Rasbak",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Molen_De_Kat,_bovenwiel_bovenbonkelaar_boventafelement.jpg"
+    },
+    {
+      "role": "reference photo of De Kat steep wooden mill ladder wear",
+      "provider": "Wikimedia Commons",
+      "asset_id": "File:De Kat Zaandam ladder.jpg",
+      "author": "APK",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:De_Kat_Zaandam_ladder.jpg"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.36,
+      0.92
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.0,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "frame-oak",
+      "label": "Aged structural cap truss, octagon brace & ladder oak (photo-derived)",
+      "blender_name": "mat_cap_frame_oak",
+      "estimation_status": "photo-derived",
+      "achieved_median_srgb_hex": "#634f40",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/cap-structural-timber/frame-oak_basecolor_2k.png",
+          "normal": "assets/materials/cap-structural-timber/frame-oak_normal_2k.png",
+          "roughness": "assets/materials/cap-structural-timber/frame-oak_roughness_2k.png",
+          "ao": "assets/materials/cap-structural-timber/frame-oak_ao_2k.png",
+          "orm": "assets/materials/cap-structural-timber/frame-oak_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/cap-structural-timber/frame-oak_basecolor_1k.png",
+          "normal": "assets/materials/cap-structural-timber/frame-oak_normal_1k.png",
+          "roughness": "assets/materials/cap-structural-timber/frame-oak_roughness_1k.png",
+          "ao": "assets/materials/cap-structural-timber/frame-oak_ao_1k.png",
+          "orm": "assets/materials/cap-structural-timber/frame-oak_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/cap-structural-timber/frame-oak_basecolor_2k.ktx2",
+          "normal": "app/public/textures/cap-structural-timber/frame-oak_normal_2k.ktx2",
+          "roughness": "app/public/textures/cap-structural-timber/frame-oak_roughness_2k.ktx2",
+          "ao": "app/public/textures/cap-structural-timber/frame-oak_ao_2k.ktx2",
+          "orm": "app/public/textures/cap-structural-timber/frame-oak_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/cap-structural-timber/frame-oak_basecolor_1k.ktx2",
+          "normal": "app/public/textures/cap-structural-timber/frame-oak_normal_1k.ktx2",
+          "roughness": "app/public/textures/cap-structural-timber/frame-oak_roughness_1k.ktx2",
+          "ao": "app/public/textures/cap-structural-timber/frame-oak_ao_1k.ktx2",
+          "orm": "app/public/textures/cap-structural-timber/frame-oak_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/cap-structural-timber/frame-oak_basecolor.ktx2",
+          "normal": "app/public/textures-phone/cap-structural-timber/frame-oak_normal.ktx2",
+          "orm": "app/public/textures-phone/cap-structural-timber/frame-oak_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/cap-structural-timber/frame-oak_basecolor.ktx2",
+          "orm": "app/public/textures-preview/cap-structural-timber/frame-oak_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "curb-greased",
+      "label": "Tallow- & graphite-greased cap curb ring oak (photo-derived)",
+      "blender_name": "mat_cap_curb_greased",
+      "estimation_status": "photo-derived",
+      "achieved_median_srgb_hex": "#392e26",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/cap-structural-timber/curb-greased_basecolor_2k.png",
+          "normal": "assets/materials/cap-structural-timber/curb-greased_normal_2k.png",
+          "roughness": "assets/materials/cap-structural-timber/curb-greased_roughness_2k.png",
+          "ao": "assets/materials/cap-structural-timber/curb-greased_ao_2k.png",
+          "orm": "assets/materials/cap-structural-timber/curb-greased_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/cap-structural-timber/curb-greased_basecolor_1k.png",
+          "normal": "assets/materials/cap-structural-timber/curb-greased_normal_1k.png",
+          "roughness": "assets/materials/cap-structural-timber/curb-greased_roughness_1k.png",
+          "ao": "assets/materials/cap-structural-timber/curb-greased_ao_1k.png",
+          "orm": "assets/materials/cap-structural-timber/curb-greased_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/cap-structural-timber/curb-greased_basecolor_2k.ktx2",
+          "normal": "app/public/textures/cap-structural-timber/curb-greased_normal_2k.ktx2",
+          "roughness": "app/public/textures/cap-structural-timber/curb-greased_roughness_2k.ktx2",
+          "ao": "app/public/textures/cap-structural-timber/curb-greased_ao_2k.ktx2",
+          "orm": "app/public/textures/cap-structural-timber/curb-greased_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/cap-structural-timber/curb-greased_basecolor_1k.ktx2",
+          "normal": "app/public/textures/cap-structural-timber/curb-greased_normal_1k.ktx2",
+          "roughness": "app/public/textures/cap-structural-timber/curb-greased_roughness_1k.ktx2",
+          "ao": "app/public/textures/cap-structural-timber/curb-greased_ao_1k.ktx2",
+          "orm": "app/public/textures/cap-structural-timber/curb-greased_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/cap-structural-timber/curb-greased_basecolor.ktx2",
+          "normal": "app/public/textures-phone/cap-structural-timber/curb-greased_normal.ktx2",
+          "orm": "app/public/textures-phone/cap-structural-timber/curb-greased_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/cap-structural-timber/curb-greased_basecolor.ktx2",
+          "orm": "app/public/textures-preview/cap-structural-timber/curb-greased_orm.ktx2"
+        }
+      },
+      "confidence": "estimated"
+    },
+    {
+      "id": "upper-floor-pine",
+      "label": "Dusty weathered upper-loft pine floorboards (photo-derived)",
+      "blender_name": "mat_upper_floor_pine",
+      "estimation_status": "photo-derived",
+      "achieved_median_srgb_hex": "#8c8274",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/cap-structural-timber/upper-floor-pine_basecolor_2k.png",
+          "normal": "assets/materials/cap-structural-timber/upper-floor-pine_normal_2k.png",
+          "roughness": "assets/materials/cap-structural-timber/upper-floor-pine_roughness_2k.png",
+          "ao": "assets/materials/cap-structural-timber/upper-floor-pine_ao_2k.png",
+          "orm": "assets/materials/cap-structural-timber/upper-floor-pine_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/cap-structural-timber/upper-floor-pine_basecolor_1k.png",
+          "normal": "assets/materials/cap-structural-timber/upper-floor-pine_normal_1k.png",
+          "roughness": "assets/materials/cap-structural-timber/upper-floor-pine_roughness_1k.png",
+          "ao": "assets/materials/cap-structural-timber/upper-floor-pine_ao_1k.png",
+          "orm": "assets/materials/cap-structural-timber/upper-floor-pine_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/cap-structural-timber/upper-floor-pine_basecolor_2k.ktx2",
+          "normal": "app/public/textures/cap-structural-timber/upper-floor-pine_normal_2k.ktx2",
+          "roughness": "app/public/textures/cap-structural-timber/upper-floor-pine_roughness_2k.ktx2",
+          "ao": "app/public/textures/cap-structural-timber/upper-floor-pine_ao_2k.ktx2",
+          "orm": "app/public/textures/cap-structural-timber/upper-floor-pine_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/cap-structural-timber/upper-floor-pine_basecolor_1k.ktx2",
+          "normal": "app/public/textures/cap-structural-timber/upper-floor-pine_normal_1k.ktx2",
+          "roughness": "app/public/textures/cap-structural-timber/upper-floor-pine_roughness_1k.ktx2",
+          "ao": "app/public/textures/cap-structural-timber/upper-floor-pine_ao_1k.ktx2",
+          "orm": "app/public/textures/cap-structural-timber/upper-floor-pine_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/cap-structural-timber/upper-floor-pine_basecolor.ktx2",
+          "normal": "app/public/textures-phone/cap-structural-timber/upper-floor-pine_normal.ktx2",
+          "orm": "app/public/textures-phone/cap-structural-timber/upper-floor-pine_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/cap-structural-timber/upper-floor-pine_basecolor.ktx2",
+          "orm": "app/public/textures-preview/cap-structural-timber/upper-floor-pine_orm.ktx2"
+        }
+      },
+      "confidence": "estimated"
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "confidence": "estimated"
+}

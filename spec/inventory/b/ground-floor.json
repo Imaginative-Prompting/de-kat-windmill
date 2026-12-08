@@ -1,0 +1,4307 @@
+{
+  "floor": "ground-floor",
+  "pass": "b",
+  "auditor": "audit-b",
+  "date": "2026-12-01",
+  "clips_audited": [
+    {
+      "file": "IMG_2053.mov",
+      "duration_s": 109.49,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (219 frames inspected) + 12 native 4K gridded frames + 5 native 4K crops"
+    },
+    {
+      "file": "IMG_2036.mov",
+      "duration_s": 10.0,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (20 frames inspected) + native 4K gridded frame at t=1.9s (f57)"
+    },
+    {
+      "file": "IMG_2054.mov",
+      "duration_s": 6.63,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (13 frames inspected)"
+    },
+    {
+      "file": "IMG_2056.jpeg",
+      "resolution": [
+        5712,
+        4284
+      ],
+      "sampling": "full native photo inspected"
+    }
+  ],
+  "boundary": [
+    {
+      "side": "north (NNW exterior wall)",
+      "description": "Exterior timber wall behind the DOWN stair and NE lobby, containing the decorative scrollwork window, dark shutter/cabinet, wide horizontal window, and teal utility box.",
+      "beyond": "exterior yard and neighbouring green Zaanse Schans buildings (seen through windows only)",
+      "wall": "gf-wall-north-exterior"
+    },
+    {
+      "side": "east (ENE gift-shop and entrance partition wall)",
+      "description": "Continuous interior boundary wall running NNW-to-SSE from the Souvenirs shop / Exit door, past the numbered timber plank wall (posts 2 and 3, TV screen), apple-green diamond-window door, frosted ENTREE door, green recessed wall with varnished brown diamond-window door, to the timber plank wall behind the UP stair holding the giant spare cog wheel and green photo board.",
+      "beyond": "gift shop / souvenir shop and entrance vestibule (doors only; the footage does not go beyond this wall)",
+      "wall": "gf-wall-east-partition"
+    },
+    {
+      "side": "south (SSE display-cabinet partition wall)",
+      "description": "Continuous interior boundary wall running ENE-to-WSW south of the open chalk edge-runner pair, holding the EXIT sign, festoon string lights, framed blue painting, 3-bay illuminated display cabinet, cutaway wooden windmill scale model, hinged historical photo rack, Delft-blue windmill tile tableau, and tall red 2-door apothecary pigment cabinet at the SW corner.",
+      "beyond": "south storage shed (wall only; the footage does not go beyond this wall)",
+      "wall": "gf-wall-south-partition"
+    },
+    {
+      "side": "west (WSW exterior river wall)",
+      "description": "Exterior timber wall facing the Zaan, holding the SW 4x4 window with 4-loop garland and bench, structural post with info sheet, and the kapperij double casement window.",
+      "beyond": "river Zaan and quay (seen through windows only)",
+      "wall": "gf-wall-west-exterior"
+    },
+    {
+      "side": "north-west interior enclosure (Red Room)",
+      "description": "Enclosed timber room around the north ochre edge-runner pair (spindle-n), bounded by an East wall (diamond-window door, 4x2 viewing window with 2-wreath garland), South wall (4x3 viewing window, Verfwaren board above), and West wall (small square window opening).",
+      "beyond": "Red Room interior (not entered; ochre stones, bed, frame, sweeps, hanging rope, and two far W exterior windows seen through viewing windows only)",
+      "wall": "gf-wall-redroom-enclosure"
+    },
+    {
+      "side": "west interior fenced zone (Kapperij)",
+      "description": "3-section angled wooden picket fence with gate sealing off the chopping tub, stamperpotten, and cap model from the SW visitor aisle.",
+      "beyond": "kapperij machinery corner up to the WSW/NW exterior walls (filmed over the fence; not stepped into)",
+      "wall": "gf-fence-kapperij-picket"
+    }
+  ],
+  "items": [
+    {
+      "id": "gf-wall-north-exterior",
+      "kind": "wall",
+      "description": "North/NNW exterior horizontal-plank timber wall behind the DOWN stair and NE lobby.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            0.5,
+            1.0,
+            1.5,
+            55.0
+          ],
+          "frame_region": "full frame (t=0.5-1.5s); far right through UP stair (t=55.0s)"
+        },
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            1.9,
+            5.0,
+            9.5
+          ],
+          "frame_region": "far right-center background behind DOWN stair"
+        }
+      ],
+      "relative_position": "North boundary of the ground floor, running WSW-ENE behind the DOWN stair from the Red Room NE corner to the Souvenirs shop / Exit door corner.",
+      "size": "approx 4.5-5.5 m toured width (estimated), floor to floor-1 ceiling (~3.3 m)",
+      "model": {
+        "status": "misplaced",
+        "node": "part:shed",
+        "note": "Shed north wall sits further north (~y=6.5 m) and lacks the toured NE corner junction with the gift-shop partition wall and the two lobby windows flanking the dark shutter."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2036",
+          "time_s": 1.9,
+          "nominal_time_s": 1.9,
+          "frame": 57,
+          "pixels": [
+            [
+              2540,
+              1280
+            ],
+            [
+              2960,
+              1280
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "north_wall_base_left_by_down_stair",
+            "north_wall_base_right_under_window"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-wall-east-partition",
+      "kind": "wall",
+      "description": "East/ENE gift-shop and entrance boundary wall (numbered timber planks '2'/'3', green door bay, ENTREE frosted door, green alcove with varnished door, and plank wall behind UP stair).",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            0.0,
+            38.0,
+            38.5,
+            39.0,
+            39.5,
+            40.0,
+            40.5,
+            41.0,
+            41.5,
+            42.0,
+            43.5,
+            44.0,
+            44.5,
+            45.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0
+          ],
+          "frame_region": "full frame at t=0.0s, 39-45s; far background center-right at t=89.5-91.0s"
+        },
+        {
+          "clip": "IMG_2056.jpeg",
+          "times_s": [],
+          "frame_region": "plank wall behind giant spare cog wheel"
+        }
+      ],
+      "relative_position": "Forms the entire EAST toured boundary just east of the NE lobby, timber column, and UP stair, separating the mill floor from the gift shop and entrance.",
+      "size": "approx 7-8 m long NNW-SSE, full ground-floor height (~3.3 m), with a ~0.5 m jog/alcove around the green painted door section (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing from the model; model leaves a huge non-existent open room extending east to x=+15.4 m."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 0.0,
+          "nominal_time_s": 0.0,
+          "frame": 0,
+          "pixels": [
+            [
+              1420,
+              1690
+            ],
+            [
+              1940,
+              2060
+            ],
+            [
+              3060,
+              1730
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "ne_corner_by_souvenir_door",
+            "numbered_plank_wall_post2_base",
+            "numbered_plank_wall_post3_base"
+          ]
+        },
+        {
+          "clip": "IMG_2053",
+          "time_s": 44.0417,
+          "nominal_time_s": 44.0,
+          "frame": 755,
+          "pixels": [
+            [
+              1160,
+              1440
+            ],
+            [
+              2600,
+              1275
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "numbered_plank_wall_left_base",
+            "numbered_plank_wall_right_at_green_door"
+          ]
+        },
+        {
+          "clip": "IMG_2053",
+          "time_s": 40.0167,
+          "nominal_time_s": 40.0,
+          "frame": 686,
+          "pixels": [
+            [
+              930,
+              1480
+            ],
+            [
+              1120,
+              1410
+            ],
+            [
+              1380,
+              1300
+            ],
+            [
+              2380,
+              1340
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "entree_door_south_jamb_base",
+            "green_alcove_corner_base",
+            "cogwheel_wall_north_end_base",
+            "cogwheel_wall_behind_up_stair_base"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-wall-south-partition",
+      "kind": "wall",
+      "description": "South/SSE horizontal-plank interior partition wall running east-west south of the open chalk pair, carrying the EXIT sign, 3-bay illuminated display cabinet, scale model, photo rack, tile tableau, and tall red apothecary cabinet.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            16.0,
+            16.5,
+            17.0,
+            18.0,
+            29.5,
+            30.0,
+            30.5,
+            31.0,
+            37.5,
+            38.0,
+            40.0,
+            41.0,
+            42.0,
+            46.0,
+            46.5,
+            47.0,
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            56.5,
+            57.0,
+            57.5,
+            58.0,
+            58.5,
+            59.0,
+            59.5,
+            60.0,
+            60.5,
+            61.0,
+            61.5,
+            62.0,
+            62.5,
+            63.0,
+            63.5,
+            64.0,
+            64.5,
+            65.0,
+            99.0,
+            99.5,
+            100.0,
+            100.5,
+            101.0,
+            101.5,
+            102.0,
+            102.5,
+            103.0,
+            103.5,
+            104.0,
+            104.5,
+            105.0,
+            105.5,
+            106.0,
+            106.5,
+            107.0,
+            107.5,
+            108.0,
+            108.5,
+            109.0
+          ],
+          "frame_region": "background left (t=16-50.5s); left wall during walk (t=56.5-65.0s); full wall (t=99.0-109.0s)"
+        },
+        {
+          "clip": "IMG_2054.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0
+          ],
+          "frame_region": "close-up of 3-bay cabinet mounted on this wall"
+        }
+      ],
+      "relative_position": "Forms the entire SOUTH toured boundary ~2.0-2.5 m south of the open chalk bed, meeting the East partition wall at the SE corner and the WSW exterior wall at the SW corner beside the red cabinet.",
+      "size": "approx 7.5-8.5 m long ENE-WSW, full ground-floor height (~3.3 m) (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing from the model; model leaves open shed floor extending south to y=-18.2 m."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 100.5083,
+          "nominal_time_s": 100.5,
+          "frame": 1723,
+          "pixels": [
+            [
+              200,
+              1460
+            ],
+            [
+              1100,
+              1290
+            ],
+            [
+              1940,
+              1170
+            ],
+            [
+              2420,
+              1340
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "south_wall_base_left_under_3bay",
+            "south_wall_base_behind_white_cogwheel",
+            "south_wall_base_by_red_cabinet_left",
+            "sw_corner_floor_behind_red_cabinet"
+          ]
+        },
+        {
+          "clip": "IMG_2053",
+          "time_s": 61.5417,
+          "nominal_time_s": 61.5,
+          "frame": 1055,
+          "pixels": [
+            [
+              2660,
+              1160
+            ],
+            [
+              3100,
+              960
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "south_wall_base_under_3bay_right",
+            "south_wall_base_at_red_cabinet_left"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-wall-west-exterior",
+      "kind": "wall",
+      "description": "West/WSW exterior timber plank wall facing the Zaan, from the SW corner bench/window past the structural post to the kapperij double window and NW corner.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            16.0,
+            16.5,
+            17.0,
+            17.5,
+            18.0,
+            18.5,
+            19.0,
+            19.5,
+            34.0,
+            34.5,
+            35.0,
+            35.5,
+            36.0,
+            53.0,
+            53.5,
+            54.0,
+            54.5,
+            55.0,
+            65.0,
+            65.5,
+            66.0,
+            66.5,
+            67.0,
+            67.5,
+            68.0,
+            68.5,
+            69.0,
+            69.5,
+            70.0,
+            70.5,
+            71.0,
+            71.5,
+            72.0,
+            72.5,
+            73.0,
+            73.5,
+            74.0,
+            74.5,
+            75.0,
+            75.5,
+            76.0,
+            76.5,
+            81.5,
+            82.0,
+            84.0,
+            84.5,
+            85.0,
+            85.5,
+            86.0,
+            86.5,
+            87.0,
+            87.5,
+            88.0,
+            88.5,
+            89.0,
+            93.5,
+            94.0,
+            94.5,
+            95.0,
+            95.5,
+            96.0,
+            100.0,
+            100.5,
+            101.0,
+            101.5,
+            102.0,
+            102.5
+          ],
+          "frame_region": "far background (t=16-55s); left wall (t=65.5-96s); right wall (t=100-102.5s)"
+        },
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            1.9,
+            5.0,
+            9.5
+          ],
+          "frame_region": "far left background behind visitors and picket fence"
+        }
+      ],
+      "relative_position": "West boundary of the ground floor, perpendicular to the South partition wall at the SW corner and running NNW past the bench, post, and kapperij.",
+      "size": "approx 7-8 m toured length NNW-SSE, full height (~3.3 m) (estimated)",
+      "model": {
+        "status": "present",
+        "node": "part:shed",
+        "note": "WSW shed wall exists in part:shed with the two kapperij windows, though its interior SW corner and SW 4x4 garland window are not bounded by a south partition wall."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 100.5083,
+          "nominal_time_s": 100.5,
+          "frame": 1723,
+          "pixels": [
+            [
+              2420,
+              1340
+            ],
+            [
+              3560,
+              1880
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "sw_corner_wsw_wall_base",
+            "wsw_wall_base_under_bench_mid"
+          ]
+        },
+        {
+          "clip": "IMG_2053",
+          "time_s": 71.5167,
+          "nominal_time_s": 71.5,
+          "frame": 1226,
+          "pixels": [
+            [
+              600,
+              1740
+            ],
+            [
+              1080,
+              1290
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "wsw_wall_base_under_kap_window",
+            "wsw_wall_base_by_corner_barrel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-wall-redroom-east",
+      "kind": "wall",
+      "description": "Red Room East/ENE horizontal-plank enclosure wall containing the diamond-window door, framed text sign, ochre quarry photo, dark-green 4x2 viewing window with 2-wreath garland, and bench.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5,
+            12.0,
+            12.5,
+            13.0,
+            13.5,
+            14.0,
+            14.5,
+            15.0,
+            54.0,
+            54.5,
+            55.0
+          ],
+          "frame_region": "full frame (t=2-15s); oblique right edge behind UP stair (t=54-55s)"
+        }
+      ],
+      "relative_position": "East wall of the enclosed Red Room (north pair), running NNW-SSE from immediately beside the DOWN stair to the Red Room SE corner.",
+      "size": "approx 3.8-4.2 m long, ~2.8-3.2 m tall (estimated)",
+      "model": {
+        "status": "misplaced",
+        "node": "part:red-room",
+        "note": "Present in part:red-room, but the 4x2 window has solid green wooden circles instead of an evergreen Christmas garland, and lacks the 3-column pigment sample box, black chalkboard on the door, framed poster, and ochre quarry photo."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 3.5,
+          "nominal_time_s": 3.5,
+          "frame": 60,
+          "pixels": [
+            [
+              900,
+              1520
+            ],
+            [
+              2100,
+              1790
+            ],
+            [
+              2900,
+              1980
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "redroom_se_corner_base",
+            "redroom_east_wall_base_at_door_left",
+            "redroom_east_wall_base_at_door_right"
+          ]
+        },
+        {
+          "clip": "IMG_2053",
+          "time_s": 6.0083,
+          "nominal_time_s": 6.0,
+          "frame": 103,
+          "pixels": [
+            [
+              1160,
+              1660
+            ],
+            [
+              2420,
+              2060
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "redroom_se_corner_base",
+            "redroom_east_wall_base_at_door_left"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-wall-redroom-south",
+      "kind": "wall",
+      "description": "Red Room South/SSE horizontal-plank enclosure wall facing the open chalk runner pair, with ONE dark-green 4x3 viewing window and the 'ALLE Verfwaren ... ZUIVER' board above it (solid planks west of the window to the SW corner).",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            16.0,
+            16.5,
+            17.0,
+            17.5,
+            18.0,
+            18.5,
+            19.0,
+            19.5,
+            20.0,
+            20.5,
+            21.0,
+            21.5,
+            22.0,
+            22.5,
+            23.0,
+            23.5,
+            24.0,
+            24.5,
+            25.0,
+            25.5,
+            26.0,
+            26.5,
+            27.0,
+            27.5,
+            28.0,
+            28.5,
+            31.5,
+            32.0,
+            32.5,
+            33.0,
+            33.5,
+            34.0,
+            34.5,
+            35.0,
+            35.5,
+            36.0,
+            36.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            51.0,
+            53.0,
+            53.5,
+            54.0,
+            54.5,
+            55.0,
+            55.5,
+            83.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0,
+            97.0,
+            97.5
+          ],
+          "frame_region": "right side (t=16-36.5s, 48-55.5s); center background (t=83, 89.5-91, 97-97.5s)"
+        },
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            1.9,
+            5.0,
+            9.5
+          ],
+          "frame_region": "right-center behind open chalk runners"
+        }
+      ],
+      "relative_position": "Immediately north of the open chalk bed (~0.8-1.0 m narrow corridor between them), running ENE-WSW from the Red Room SE corner to its SW corner behind the two stacked chalk barrels.",
+      "size": "approx 3.4-3.8 m wide, ~2.8-3.2 m tall (estimated)",
+      "model": {
+        "status": "misplaced",
+        "node": "part:red-room",
+        "note": "Model adds two tall glazed doors/windows west of the 4x3 window on the south wall and extends the wall too far west; footage shows solid horizontal timber planks west of the single 4x3 window to the SW corner."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 34.5333,
+          "nominal_time_s": 34.5,
+          "frame": 592,
+          "pixels": [
+            [
+              2060,
+              1980
+            ],
+            [
+              2440,
+              2150
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "redroom_sw_corner_base_behind_barrels",
+            "redroom_south_wall_base_under_window_left"
+          ]
+        },
+        {
+          "clip": "IMG_2053",
+          "time_s": 54.5417,
+          "nominal_time_s": 54.5,
+          "frame": 935,
+          "pixels": [
+            [
+              2980,
+              1520
+            ],
+            [
+              2420,
+              1520
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "redroom_se_corner_base",
+            "redroom_south_wall_base_left_visible"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-wall-redroom-west",
+      "kind": "wall",
+      "description": "Red Room West/WSW horizontal-plank enclosure wall facing the kapperij and stamperpotten, containing a single small rectangular window opening.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            66.0,
+            66.5,
+            67.0,
+            67.5,
+            68.0,
+            68.5,
+            83.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0,
+            96.5,
+            97.0,
+            97.5
+          ],
+          "frame_region": "upper-right (t=66-68.5s); center behind stamperpotten and chalk barrels (t=83, 89.5-97.5s)"
+        }
+      ],
+      "relative_position": "West face of the Red Room, directly behind/east of the stamperpotten and north of the two stacked chalk barrels.",
+      "size": "approx 3.4-3.8 m long, ~2.8-3.2 m tall (estimated)",
+      "model": {
+        "status": "misplaced",
+        "node": "part:red-room",
+        "note": "Model puts a large tall green-mullioned window on the west wall instead of solid planks with a single small rectangular window opening."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 66.0333,
+          "nominal_time_s": 66.0,
+          "frame": 1132,
+          "pixels": [
+            [
+              2980,
+              1180
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "redroom_west_wall_sw_corner_approx_behind_fence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-door-souvenir-exit",
+      "kind": "door",
+      "description": "Vertical-plank wooden door in the NE corner with pale-yellow 'Souvenirs shop' board, black-framed 'Exit' arrow sign, 'Hot chocolate' notice, and wooden latch.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            0.0,
+            0.5
+          ],
+          "frame_region": "left half of frame (t=0.0s); center-right (t=0.5s)"
+        }
+      ],
+      "relative_position": "At the NE corner of the ground floor, immediately right (east) of the teal box and wide north window, and immediately left (north) of the numbered plank wall (post 2).",
+      "size": "approx 0.90 m wide x 2.00 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing; leads to the un-toured gift shop (model should show closed door only)."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 0.0,
+          "nominal_time_s": 0.0,
+          "frame": 0,
+          "pixels": [
+            [
+              760,
+              1810
+            ],
+            [
+              1380,
+              1690
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "door_left_jamb_foot",
+            "door_right_jamb_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-door-east-green-diamond",
+      "kind": "door",
+      "description": "Bright apple-green painted wooden door with a diamond cutout window and red no-entry sticker.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            43.5,
+            44.0,
+            44.5,
+            45.0
+          ],
+          "frame_region": "right-center behind the timber EXIT column"
+        }
+      ],
+      "relative_position": "On the East partition wall immediately right (south) of the numbered plank wall (post 3) and just behind/north of the timber EXIT column.",
+      "size": "approx 0.85 m wide x 2.00 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing; leads to gift shop / staff corridor (closed door only)."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 44.0417,
+          "nominal_time_s": 44.0,
+          "frame": 755,
+          "pixels": [
+            [
+              2610,
+              1270
+            ],
+            [
+              2830,
+              1265
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "green_door_left_jamb_foot",
+            "green_door_right_jamb_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-door-east-entree-frosted",
+      "kind": "door",
+      "description": "Cream/frosted-glass entrance door showing a mirrored cat logo and 'ENTREE' text from the inside.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            39.0,
+            39.5,
+            40.0,
+            40.5
+          ],
+          "frame_region": "far left of frame"
+        }
+      ],
+      "relative_position": "On the East partition wall immediately south of the timber EXIT column and immediately north of the green recessed alcove.",
+      "size": "approx 0.90 m wide x 2.05 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing; connects from entrance vestibule / gift shop (closed door only)."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 40.0167,
+          "nominal_time_s": 40.0,
+          "frame": 686,
+          "pixels": [
+            [
+              670,
+              1600
+            ],
+            [
+              930,
+              1480
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "entree_door_left_base",
+            "entree_door_right_base"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-door-east-brown-diamond",
+      "kind": "door",
+      "description": "Varnished honey-brown wooden door with a diamond cutout window and small white placard, set into an apple-green painted wall bay.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            39.0,
+            39.5,
+            40.0,
+            40.5,
+            41.0
+          ],
+          "frame_region": "left-center, left of giant spare cog wheel"
+        }
+      ],
+      "relative_position": "Set in the recessed green-painted East partition wall bay between the frosted ENTREE door (left/north) and the giant spare cog wheel (right/south).",
+      "size": "approx 0.85 m wide x 2.00 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing; gift-shop/office door (closed door only)."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 40.0167,
+          "nominal_time_s": 40.0,
+          "frame": 686,
+          "pixels": [
+            [
+              1145,
+              1385
+            ],
+            [
+              1335,
+              1295
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "brown_door_left_jamb_foot",
+            "brown_door_right_jamb_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-door-redroom-diamond",
+      "kind": "door",
+      "description": "Dark-wood plank door into the Red Room with a diamond cutout window, small rectangular black chalkboard below it, and wooden latch.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5
+          ],
+          "frame_region": "center-right on Red Room East wall, directly beside DOWN stair"
+        }
+      ],
+      "relative_position": "On the Red Room East wall immediately left (south) of the DOWN stair and right (north) of the framed text sign and ochre quarry photo.",
+      "size": "approx 0.85 m wide x 1.95 m tall (estimated)",
+      "model": {
+        "status": "present",
+        "node": "part:red-room",
+        "note": "Door with diamond window exists in part:red-room, but is missing the small black chalkboard plaque below the diamond."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 3.5,
+          "nominal_time_s": 3.5,
+          "frame": 60,
+          "pixels": [
+            [
+              2100,
+              1790
+            ],
+            [
+              2900,
+              1980
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "redroom_door_left_jamb_foot",
+            "redroom_door_right_jamb_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-window-north-scrollwork",
+      "kind": "window",
+      "description": "Multi-pane exterior window on the North wall with decorative scrollwork/circle-and-X grille/muntins.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            1.0,
+            1.5,
+            10.5,
+            11.0,
+            11.5,
+            55.0
+          ],
+          "frame_region": "left half (t=1.0s); right half beside DOWN stair (t=1.5s); reflected in Red Room glass (t=10.5-11.5s); far right through UP stair (t=55.0s)"
+        },
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            1.9,
+            5.0,
+            9.5
+          ],
+          "frame_region": "far right-center background right of DOWN stair"
+        }
+      ],
+      "relative_position": "On the North exterior wall immediately east (right) of the DOWN stair and west (left) of the dark rectangular wall cabinet/shutter.",
+      "size": "approx 1.1 m wide x 1.1 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "No matching window with scrollwork beside the DOWN stair in the model (obj:window-shed-north-1 sits far out at x=4.0-4.8, y=6.2-6.6)."
+      }
+    },
+    {
+      "id": "gf-window-north-wide",
+      "kind": "window",
+      "description": "Wide horizontal multi-pane exterior window on the North wall looking out to green Zaanse Schans buildings, above a teal-blue lower wall panel/door.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            0.5,
+            1.0
+          ],
+          "frame_region": "left half (t=0.5s); right edge (t=1.0s)"
+        },
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            1.9,
+            5.0,
+            9.5
+          ],
+          "frame_region": "far right edge behind SE post"
+        }
+      ],
+      "relative_position": "On the North exterior wall immediately right (east) of the dark shutter/cabinet and left (west) of the teal wall utility box and Souvenirs shop door.",
+      "size": "approx 1.4 m wide x 1.0 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing at this location on the north lobby wall."
+      }
+    },
+    {
+      "id": "gf-window-redroom-east-4x2",
+      "kind": "window",
+      "description": "Dark-green-framed 4x2 (8-pane) interior viewing window into the Red Room, decorated with a 2-wreath evergreen Christmas garland and holding a 3-column red/yellow/blue sample box in the lower-right pane.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            2.5,
+            3.0,
+            3.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5,
+            12.0,
+            12.5,
+            13.0,
+            13.5,
+            14.0,
+            14.5,
+            15.0,
+            54.0,
+            54.5,
+            55.0
+          ],
+          "frame_region": "center-left (t=3-9.5s); full frame close-up (t=10-15s); oblique right (t=54-55s)"
+        }
+      ],
+      "relative_position": "On the Red Room East wall directly above the Red Room bench and left (south) of the framed text sign and ochre quarry photo.",
+      "size": "approx 1.25 m wide x 0.90 m tall (estimated)",
+      "model": {
+        "status": "misplaced",
+        "node": "part:red-room",
+        "note": "Model turns the Christmas garland wreaths into rigid green wooden circles in every pane and omits the 3-column red/yellow/blue sample box."
+      }
+    },
+    {
+      "id": "gf-window-redroom-south-4x3",
+      "kind": "window",
+      "description": "Dark-green-framed 4x3 (12-pane) interior viewing window on the Red Room South wall looking north at the ochre stones.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            12.0,
+            12.5,
+            13.0,
+            13.5,
+            14.0,
+            14.5,
+            24.5,
+            25.0,
+            31.5,
+            32.0,
+            32.5,
+            33.0,
+            33.5,
+            34.0,
+            34.5,
+            35.0,
+            35.5,
+            36.0,
+            36.5,
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            51.0,
+            51.5,
+            53.0,
+            53.5,
+            54.0,
+            54.5,
+            55.0,
+            55.5,
+            83.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0,
+            97.0,
+            97.5
+          ],
+          "frame_region": "left edge inside Red Room (t=12-14.5s); right half (t=32-36.5s, 48-55.5s)"
+        },
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            1.9,
+            5.0,
+            9.5
+          ],
+          "frame_region": "right-center behind open chalk stones"
+        }
+      ],
+      "relative_position": "On the Red Room South wall directly beneath the 'ALLE Verfwaren ... ZUIVER' board and directly across the narrow corridor from the open chalk runner bed.",
+      "size": "approx 1.35 m wide x 1.00 m tall (estimated)",
+      "model": {
+        "status": "present",
+        "node": "part:red-room",
+        "note": "Present in part:red-room, though accompanied by two extra glazed doors/windows west of it that do not exist in footage."
+      }
+    },
+    {
+      "id": "gf-window-redroom-west-small",
+      "kind": "window",
+      "description": "Small square/rectangular unmullioned viewing opening in the Red Room West plank wall.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            66.0,
+            66.5,
+            67.0,
+            67.5,
+            68.0,
+            68.5,
+            83.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0,
+            96.5,
+            97.0,
+            97.5
+          ],
+          "frame_region": "upper-right above picket fence (t=66-68.5s); center behind cap-model and barrels (t=89.5-97.5s)"
+        }
+      ],
+      "relative_position": "On the Red Room West wall immediately behind/north-east of the stamperpotten and just above the two stacked chalk barrels.",
+      "size": "approx 0.55 m wide x 0.65 m tall (estimated)",
+      "model": {
+        "status": "misplaced",
+        "node": "part:red-room",
+        "note": "Model replaces this small square opening with a tall green-framed full-height window."
+      }
+    },
+    {
+      "id": "gf-window-west-sw-garland",
+      "kind": "window",
+      "description": "Large 4x4 (16-pane) exterior window on the WSW wall near the SW corner, decorated inside with a 4-loop evergreen Christmas garland and red bow.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            53.0,
+            53.5,
+            54.0,
+            54.5,
+            65.5,
+            100.0,
+            100.5,
+            101.0,
+            101.5,
+            102.0,
+            102.5
+          ],
+          "frame_region": "far left background (t=53-54.5s); far left (t=65.5s); right half (t=100-102.5s)"
+        }
+      ],
+      "relative_position": "On the WSW exterior wall directly above the SW wooden bench and immediately right (north) of the tall red apothecary pigment cabinet.",
+      "size": "approx 1.15 m wide x 1.25 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing from the WSW wall at the SW corner; model's obj:window-shed-wsw-1..3 are far south at y=-13 to -17 m."
+      }
+    },
+    {
+      "id": "gf-window-west-kapperij-double",
+      "kind": "window",
+      "description": "Pair of adjacent 4x4 multi-pane exterior casement windows on the WSW wall beside the kapperij, with a wooden grate/pallet leaning beneath.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            16.0,
+            16.5,
+            17.0,
+            17.5,
+            18.0,
+            18.5,
+            19.0,
+            19.5,
+            34.0,
+            34.5,
+            35.0,
+            35.5,
+            36.0,
+            66.0,
+            66.5,
+            67.0,
+            67.5,
+            68.0,
+            68.5,
+            69.0,
+            69.5,
+            70.0,
+            70.5,
+            71.0,
+            71.5,
+            72.0,
+            73.5,
+            74.0,
+            74.5,
+            75.0,
+            75.5,
+            76.0,
+            76.5,
+            81.5,
+            82.0,
+            84.0,
+            84.5,
+            85.0,
+            85.5,
+            86.0,
+            86.5,
+            93.5,
+            94.0,
+            94.5,
+            95.0,
+            95.5,
+            96.0
+          ],
+          "frame_region": "far right background (t=16-36s); left wall behind picket fence (t=66-96s)"
+        },
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            1.9,
+            5.0,
+            9.5
+          ],
+          "frame_region": "far left background behind visitors"
+        }
+      ],
+      "relative_position": "On the WSW exterior wall north of the WSW structural post and directly west (left) of the kapperij chopping tub.",
+      "size": "two panes each approx 1.0 m wide x 1.1 m tall, separated by a ~0.25 m mullion post (estimated)",
+      "model": {
+        "status": "present",
+        "node": "part:shed",
+        "note": "Two adjacent multi-pane windows are present in part:shed on the WSW wall beside the kapperij (visible in gf-2053-kap-fence/app.png)."
+      }
+    },
+    {
+      "id": "gf-window-nw-behind-kapperij",
+      "kind": "window",
+      "description": "Small square multi-pane exterior window on the NW exterior wall visible directly through the kapperij chopping-tub frame.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            68.0,
+            68.5,
+            70.5,
+            71.0,
+            71.5,
+            72.0,
+            72.5,
+            73.0,
+            73.5,
+            74.0,
+            74.5,
+            75.0,
+            75.5,
+            76.0,
+            82.0,
+            82.5,
+            84.0,
+            84.5,
+            85.0,
+            85.5,
+            86.0,
+            86.5,
+            87.0,
+            87.5,
+            88.0,
+            88.5,
+            89.0,
+            90.0,
+            90.5,
+            91.0,
+            96.0,
+            96.5
+          ],
+          "frame_region": "center background seen between the four chisel stems above the chopping tub"
+        }
+      ],
+      "relative_position": "On the NW exterior wall behind the kapperij frame and above/left of the red cylindrical drum.",
+      "size": "approx 0.7 m wide x 0.7 m tall (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:window-shed-north-2",
+        "note": "Window exists near x=-5.1..-4.3, y=2.0..2.4; check exact alignment behind kapperij frame."
+      }
+    },
+    {
+      "id": "gf-cabinet-south-3bay-lit",
+      "kind": "cabinet",
+      "description": "Large wall-mounted 3-bay dark-wood glass-fronted illuminated pigment and history display cabinet with 2 glass shelves, warm yellow interior lighting, pigments (malachite, smalt, lapis lazuli, ultramarine, chalk), jars, watercolor box, plaques, and 'De Kat' QR sticker.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            21.5,
+            22.0,
+            22.5,
+            23.0,
+            23.5,
+            29.5,
+            30.0,
+            30.5,
+            31.0,
+            41.0,
+            41.5,
+            42.0,
+            42.5,
+            45.5,
+            46.0,
+            46.5,
+            47.0,
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            51.0,
+            61.0,
+            61.5,
+            62.0,
+            62.5,
+            63.0,
+            63.5,
+            64.0,
+            64.5,
+            65.0,
+            99.0,
+            99.5,
+            100.0,
+            100.5,
+            106.0,
+            106.5,
+            108.5,
+            109.0
+          ],
+          "frame_region": "far background left (t=21.5-51s); full close-up (t=61-65s); left edge (t=99-100.5s, 106-109s)"
+        },
+        {
+          "clip": "IMG_2054.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0
+          ],
+          "frame_region": "close-up of right (west) bay: malachite, smalt, lapis lazuli, ultramarine, chalk"
+        }
+      ],
+      "relative_position": "Mounted at waist-to-head height on the center of the South partition wall, between the framed blue painting / chalk boulder (east) and the acrylic windmill scale-model display case (west), directly above 3 small wooden barrels.",
+      "size": "approx 2.6-2.9 m wide x 1.25 m tall x 0.35 m deep, bottom edge ~0.85 m above floor (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing; explicitly called out in review (the cabinets were not there at all)."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 61.5417,
+          "nominal_time_s": 61.5,
+          "frame": 1055,
+          "pixels": [
+            [
+              2100,
+              1980
+            ],
+            [
+              2660,
+              1160
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "3bay_left_end_projected_to_floor",
+            "3bay_right_end_projected_to_floor"
+          ]
+        },
+        {
+          "clip": "IMG_2053",
+          "time_s": 100.5083,
+          "nominal_time_s": 100.5,
+          "frame": 1723,
+          "pixels": [
+            [
+              580,
+              810
+            ],
+            [
+              580,
+              1400
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "3bay_right_end_bottom_corner",
+            "3bay_right_end_wall_floor_below"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-cabinet-sw-red-apothecary",
+      "kind": "cabinet",
+      "description": "Tall red-painted 2-door glass-fronted freestanding apothecary pigment-jar cabinet with 5 lit shelves of labeled pigment jars and white header sign 'VERFMOLEN \"DE KAT\" ANNO 1782' with round cat crest.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            52.0,
+            52.5,
+            61.0,
+            61.5,
+            62.0,
+            65.0,
+            99.5,
+            100.0,
+            100.5,
+            101.0,
+            101.5,
+            102.0,
+            102.5,
+            103.0,
+            103.5,
+            104.0,
+            104.5,
+            105.0,
+            108.0
+          ],
+          "frame_region": "far left background (t=52-52.5s); far right background (t=61-62s); full view (t=100-103.5s)"
+        }
+      ],
+      "relative_position": "Standing on the floor against the West end of the South partition wall, tucked into the SW corner directly beside the corner knee brace and perpendicular to the SW bench and garland window.",
+      "size": "approx 1.05 m wide x 2.15 m tall (incl. header) x 0.40 m deep (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing; major ground-floor landmark cabinet."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 100.5083,
+          "nominal_time_s": 100.5,
+          "frame": 1723,
+          "pixels": [
+            [
+              1940,
+              1170
+            ],
+            [
+              2245,
+              1345
+            ],
+            [
+              2405,
+              1300
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "red_cabinet_front_left_foot",
+            "red_cabinet_front_right_foot",
+            "red_cabinet_back_right_corner"
+          ]
+        },
+        {
+          "clip": "IMG_2053",
+          "time_s": 61.5417,
+          "nominal_time_s": 61.5,
+          "frame": 1055,
+          "pixels": [
+            [
+              3100,
+              955
+            ],
+            [
+              3410,
+              940
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "red_cabinet_front_left_foot",
+            "red_cabinet_front_right_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-case-windmill-model",
+      "kind": "display-case",
+      "description": "Clear acrylic/glass box on a white-edged green-topped wall shelf holding a detailed wooden cutaway/skeleton scale model of De Kat stage windmill.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            61.5,
+            62.5,
+            63.0,
+            63.5,
+            64.0,
+            64.5,
+            100.0,
+            100.5,
+            101.0,
+            104.0,
+            104.5,
+            105.0,
+            105.5,
+            106.0,
+            106.5,
+            107.0,
+            107.5,
+            108.0,
+            108.5,
+            109.0
+          ],
+          "frame_region": "right edge (t=61.5-64.5s); center-left (t=100-101s); close-up left (t=105.5-109s)"
+        },
+        {
+          "clip": "IMG_2054.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "frame_region": "far right edge beside 3-bay cabinet"
+        }
+      ],
+      "relative_position": "Mounted on the South partition wall immediately right (west) of the 3-bay illuminated display cabinet, directly above the leaning white 20-cog wooden wheel and left of the hinged photo rack and Delft tile tableau.",
+      "size": "shelf/case approx 0.55 m wide x 0.65 m tall x 0.45 m deep, shelf ~1.1 m above floor (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 100.5083,
+          "nominal_time_s": 100.5,
+          "frame": 1723,
+          "pixels": [
+            [
+              760,
+              1340
+            ],
+            [
+              1160,
+              1275
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "model_case_left_wall_floor_below",
+            "model_case_right_wall_floor_below"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-cabinet-north-dark-shutter",
+      "kind": "cabinet",
+      "description": "Dark rectangular wall-mounted cabinet, shutter, or electrical panel between the two North exterior windows.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            1.0
+          ],
+          "frame_region": "center of frame between scrollwork window and wide window"
+        },
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            1.9,
+            5.0,
+            9.5
+          ],
+          "frame_region": "far right-center background between the two north windows"
+        }
+      ],
+      "relative_position": "Mounted on the North exterior wall between the scrollwork window (west/left) and the wide horizontal window (east/right).",
+      "size": "approx 0.90 m wide x 1.15 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing."
+      }
+    },
+    {
+      "id": "gf-cabinet-ne-teal-box",
+      "kind": "cabinet",
+      "description": "Small teal/blue wall-mounted wooden box with a red circular emblem/dot.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            0.0,
+            0.5
+          ],
+          "frame_region": "far left edge (t=0.0s); center-right next to wide window (t=0.5s)"
+        }
+      ],
+      "relative_position": "Mounted on the North wall directly between the wide north window (left) and the Souvenirs shop / Exit door corner (right).",
+      "size": "approx 0.40 m wide x 0.50 m tall x 0.20 m deep (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing."
+      }
+    },
+    {
+      "id": "gf-stair-down",
+      "kind": "stair",
+      "description": "Steep wooden ladder-stair (DOWN stair from drive floor) with handrail and small slat side guard at bottom.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            7.0,
+            54.0,
+            54.5,
+            55.0,
+            55.5
+          ],
+          "frame_region": "full frame right (t=1.5-4.5s, 7.0s); far right background seen through UP stair (t=54-55.5s)"
+        },
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            1.9,
+            5.0,
+            9.5
+          ],
+          "frame_region": "right-center background rising up to floor-1 beside Red Room"
+        }
+      ],
+      "relative_position": "At the North end of the ground floor, descending southward directly beside the Red Room East wall (immediately north/right of the Red Room diamond-window door) and west of the north scrollwork window.",
+      "size": "approx 0.75 m wide, ~3.4 m rise (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:stair-0-1-down",
+        "note": "Present at x=[0.37,1.36], y=[2.56,3.70]; missing the small wooden slat side rail visible at its foot in t=4.0-4.5s and IMG_2036."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 3.5,
+          "nominal_time_s": 3.5,
+          "frame": 60,
+          "pixels": [
+            [
+              3560,
+              2100
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "down_stair_west_stringer_foot"
+          ]
+        },
+        {
+          "clip": "IMG_2036",
+          "time_s": 1.9,
+          "nominal_time_s": 1.9,
+          "frame": 57,
+          "pixels": [
+            [
+              2440,
+              1280
+            ],
+            [
+              2580,
+              1280
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "down_stair_foot_left",
+            "down_stair_foot_right"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-stair-up",
+      "kind": "stair",
+      "description": "Steep open-riser wooden ladder-stair (UP stair to drive floor) with grey-painted triangular side barrier frame at its base and green/white QR bracket on its side.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            6.0,
+            16.5,
+            17.0,
+            37.5,
+            38.0,
+            38.5,
+            39.0,
+            39.5,
+            40.0,
+            40.5,
+            41.0,
+            41.5,
+            42.0,
+            42.5,
+            45.5,
+            46.0,
+            46.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            51.0,
+            51.5,
+            52.0,
+            52.5,
+            53.0,
+            53.5,
+            54.0,
+            54.5,
+            55.0,
+            55.5
+          ],
+          "frame_region": "far left (t=6, 16.5-17, 46-51s); center-right full view (t=37.5-42.5s); foreground right (t=51.5-55.5s)"
+        }
+      ],
+      "relative_position": "East/SE of the open chalk edge-runner pair, standing just in front of the East partition wall's giant spare cog wheel and green photo board, rising northward/westward to the drive floor.",
+      "size": "approx 0.75 m wide, ~3.4 m rise (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:stair-0-1-up",
+        "note": "Present at x=[2.44,3.34], y=[-2.00,-0.91]; missing the grey triangular side guard frame at its foot and the QR bracket."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 40.0167,
+          "nominal_time_s": 40.0,
+          "frame": 686,
+          "pixels": [
+            [
+              2380,
+              1730
+            ],
+            [
+              2880,
+              1860
+            ],
+            [
+              2800,
+              2060
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "up_stair_left_stringer_foot",
+            "up_stair_right_stringer_foot",
+            "up_stair_triangle_guard_front_foot"
+          ]
+        },
+        {
+          "clip": "IMG_2053",
+          "time_s": 46.025,
+          "nominal_time_s": 46.0,
+          "frame": 789,
+          "pixels": [
+            [
+              1140,
+              1540
+            ],
+            [
+              790,
+              1980
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "up_stair_triangle_guard_outer_foot",
+            "up_stair_triangle_guard_inner_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-machine-open-runners",
+      "kind": "machine",
+      "description": "Open chalk edge-runner pair (two 3000 kg chalk-white runner stones with painted red X on outer faces, circular raised timber-rimmed stone bed, rotating timber frame and sweeps, vertical spindle).",
+      "evidence": [
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            1.9,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5
+          ],
+          "frame_region": "center full view (all 20 frames)"
+        },
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            3.5,
+            5.5,
+            6.0,
+            15.5,
+            16.0,
+            16.5,
+            17.0,
+            17.5,
+            18.0,
+            18.5,
+            19.0,
+            19.5,
+            20.0,
+            20.5,
+            21.0,
+            21.5,
+            22.0,
+            22.5,
+            23.0,
+            23.5,
+            24.0,
+            24.5,
+            25.0,
+            25.5,
+            26.0,
+            26.5,
+            27.0,
+            27.5,
+            28.0,
+            28.5,
+            29.0,
+            29.5,
+            30.0,
+            30.5,
+            31.0,
+            31.5,
+            32.0,
+            32.5,
+            33.0,
+            33.5,
+            34.0,
+            34.5,
+            35.0,
+            35.5,
+            36.0,
+            36.5,
+            37.0,
+            37.5,
+            38.0,
+            38.5,
+            41.0,
+            41.5,
+            42.0,
+            42.5,
+            45.5,
+            46.0,
+            46.5,
+            47.0,
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            51.0,
+            51.5,
+            52.5,
+            53.0,
+            53.5,
+            54.0,
+            54.5,
+            55.0,
+            55.5,
+            66.0,
+            66.5,
+            67.0,
+            67.5,
+            83.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0,
+            96.5,
+            97.0,
+            97.5,
+            98.0,
+            99.0
+          ],
+          "frame_region": "center foreground (t=16-38s, 46-55.5s); right edge (t=66-67.5s, 83-98s)"
+        }
+      ],
+      "relative_position": "Center-south of the ground floor under spindle-s, immediately south of the Red Room South wall, west of the UP stair, east of the kapperij picket fence, and north of the South display-cabinet wall.",
+      "size": "bed diam 2.46 m (record), runner diam ~1.8 m, bed rim ~0.95 m high (record/measured)",
+      "model": {
+        "status": "present",
+        "node": "part:bed-s",
+        "note": "Present with part:runner-s-1, part:runner-s-2, part:runner-frame-s, part:sweeps-s, part:spindle-s."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2036",
+          "time_s": 1.9,
+          "nominal_time_s": 1.9,
+          "frame": 57,
+          "pixels": [
+            [
+              1080,
+              1790
+            ],
+            [
+              1700,
+              1980
+            ],
+            [
+              2300,
+              1800
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "bed_s_base_left",
+            "bed_s_base_front_center",
+            "bed_s_base_right"
+          ]
+        },
+        {
+          "clip": "IMG_2053",
+          "time_s": 54.5417,
+          "nominal_time_s": 54.5,
+          "frame": 935,
+          "pixels": [
+            [
+              1050,
+              1890
+            ],
+            [
+              1550,
+              2060
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "bed_s_base_left",
+            "bed_s_base_center"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-machine-redroom-runners",
+      "kind": "machine",
+      "description": "Enclosed ochre-stained edge-runner pair inside the Red Room (two stones with painted red stripe, jointed ochre stone bed, wooden curb, sweeps, frame, hanging rope toggle).",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5,
+            12.0,
+            12.5,
+            13.0,
+            13.5,
+            14.0,
+            14.5,
+            15.0,
+            32.0,
+            32.5,
+            33.0,
+            33.5,
+            34.0,
+            34.5,
+            35.0,
+            35.5,
+            36.0,
+            50.0,
+            50.5,
+            53.5,
+            54.0,
+            54.5,
+            55.0
+          ],
+          "frame_region": "seen through Red Room East 4x2 window (t=8.5-15s) and South 4x3 window (t=32-36s, 50-55s)"
+        }
+      ],
+      "relative_position": "Inside the enclosed Red Room under spindle-n, north of the open chalk pair.",
+      "size": "runner diam ~1.6 m, bed diam ~2.4 m (record/estimated)",
+      "model": {
+        "status": "present",
+        "node": "part:bed-n",
+        "note": "Present with part:runner-n-1, part:runner-n-2, part:runner-frame-n, part:sweeps-n, part:spindle-n."
+      }
+    },
+    {
+      "id": "gf-machine-kapperij-tub-frame",
+      "kind": "machine",
+      "description": "Kapperij logwood chopping tub (red-stained wooden stave tub on toothed ratchet ring and raised timber plinth), 4 vertical chisel stems, heavy upright timber frame, and overhead pulley bar with thick white ropes.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            16.5,
+            17.0,
+            17.5,
+            18.0,
+            18.5,
+            19.0,
+            19.5,
+            34.5,
+            35.0,
+            66.0,
+            66.5,
+            67.0,
+            67.5,
+            68.0,
+            68.5,
+            69.0,
+            69.5,
+            70.0,
+            70.5,
+            71.0,
+            71.5,
+            72.0,
+            72.5,
+            73.0,
+            73.5,
+            74.0,
+            74.5,
+            75.0,
+            75.5,
+            76.0,
+            76.5,
+            77.0,
+            77.5,
+            78.0,
+            78.5,
+            79.0,
+            79.5,
+            80.0,
+            80.5,
+            81.0,
+            81.5,
+            82.0,
+            82.5,
+            83.5,
+            84.0,
+            84.5,
+            85.0,
+            85.5,
+            86.0,
+            86.5,
+            87.0,
+            87.5,
+            88.0,
+            88.5,
+            89.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0,
+            92.0,
+            92.5,
+            93.0,
+            93.5,
+            94.0,
+            94.5,
+            95.0,
+            95.5,
+            96.0,
+            96.5
+          ],
+          "frame_region": "center full close-up (t=66-96.5s); far right background (t=16.5-35s)"
+        }
+      ],
+      "relative_position": "West side of the ground floor behind the picket fence, immediately east of the WSW double casement window and west of the stamperpotten and cap model.",
+      "size": "tub ~1.0 m diam x 0.9 m high; frame ~2.4 m wide x full ceiling height (measured/estimated)",
+      "model": {
+        "status": "present",
+        "node": "part:tub",
+        "note": "Present with part:tub-ratchet, part:chisel-1..4, part:kapperij-frame, part:kapperij-ropes; raised wooden floor plinth and red pigment spill around ratchet ring are missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 71.5167,
+          "nominal_time_s": 71.5,
+          "frame": 1226,
+          "pixels": [
+            [
+              1460,
+              1590
+            ],
+            [
+              2740,
+              1790
+            ],
+            [
+              1380,
+              1840
+            ],
+            [
+              2100,
+              1760
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "kap_frame_left_post_foot",
+            "kap_frame_right_post_foot",
+            "tub_plinth_front_left",
+            "tub_ratchet_front_center"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-machine-stamperpotten",
+      "kind": "machine",
+      "description": "Heavy timber stamperpotten (mortar block with two deep round stamping holes and suspended pestles) with rope tied across front.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            67.0,
+            67.5,
+            68.0,
+            68.5,
+            70.5,
+            71.0,
+            71.5,
+            72.0,
+            72.5,
+            73.0,
+            73.5,
+            74.0,
+            74.5,
+            75.0,
+            75.5,
+            76.0,
+            82.0,
+            82.5,
+            84.0,
+            84.5,
+            85.0,
+            85.5,
+            86.0,
+            86.5,
+            87.0,
+            87.5,
+            88.0,
+            88.5,
+            89.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0,
+            96.0,
+            96.5,
+            97.0,
+            97.5
+          ],
+          "frame_region": "right side of kapperij behind the green cap-model stand"
+        }
+      ],
+      "relative_position": "Immediately right (east) of the kapperij chopping tub, directly behind the green cap-model post and immediately west of the Red Room West wall.",
+      "size": "approx 0.9 m wide x 0.8 m deep x 0.95 m tall block (estimated)",
+      "model": {
+        "status": "present",
+        "node": "part:stamperpotten",
+        "note": "Present with part:pestle-1 and part:pestle-2."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 71.5167,
+          "nominal_time_s": 71.5,
+          "frame": 1226,
+          "pixels": [
+            [
+              2880,
+              1650
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "stamperpotten_front_left_base"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-machine-cap-model",
+      "kind": "machine",
+      "description": "Working miniature green-and-white Dutch windmill cap/sail mechanism mounted on a tall green wooden post with a triangular cross-braced wooden base.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            34.5,
+            35.0,
+            66.0,
+            66.5,
+            67.0,
+            67.5,
+            68.0,
+            68.5,
+            69.0,
+            69.5,
+            70.0,
+            70.5,
+            71.0,
+            71.5,
+            72.0,
+            72.5,
+            73.0,
+            73.5,
+            74.0,
+            74.5,
+            75.0,
+            75.5,
+            76.0,
+            76.5,
+            78.5,
+            79.0,
+            79.5,
+            80.0,
+            80.5,
+            81.0,
+            81.5,
+            82.0,
+            82.5,
+            83.0,
+            83.5,
+            84.0,
+            84.5,
+            85.0,
+            85.5,
+            86.0,
+            86.5,
+            87.0,
+            87.5,
+            88.0,
+            88.5,
+            89.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0,
+            91.5,
+            92.0,
+            96.0,
+            96.5,
+            97.0,
+            97.5,
+            98.0
+          ],
+          "frame_region": "right foreground of kapperij (t=66-98s)"
+        }
+      ],
+      "relative_position": "Standing on the floor immediately in front (south) of the stamperpotten and right (east) of the chopping tub, just behind the kapperij picket fence.",
+      "size": "post ~1.3 m tall, model ~0.55 m tall, base ~0.50 m triangle (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:cap-model-1",
+        "note": "Present at x=[-2.45,-1.91], y=[-1.03,-0.54], z=[0,1.75]."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 71.5167,
+          "nominal_time_s": 71.5,
+          "frame": 1226,
+          "pixels": [
+            [
+              3420,
+              1960
+            ],
+            [
+              3060,
+              1950
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "cap_model_post_foot",
+            "cap_model_base_left_corner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-fence-kapperij-picket",
+      "kind": "fence",
+      "description": "Continuous 3-section angled/zigzag wooden picket fence with a diagonal-braced middle gate closing off the entire kapperij corner.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            54.0,
+            54.5,
+            65.5,
+            66.0,
+            66.5,
+            67.0,
+            67.5,
+            68.0,
+            68.5,
+            98.0
+          ],
+          "frame_region": "center full span (t=65.5-68.5s); lower-left edge (t=98.0s)"
+        },
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            1.9,
+            5.0,
+            9.5
+          ],
+          "frame_region": "left background behind visitors"
+        }
+      ],
+      "relative_position": "Spans continuously from the WSW structural post (west) across the front of the kapperij and cap model all the way to the west side of the open chalk bed (east).",
+      "size": "approx 3.8-4.2 m total run across 3 angled segments, ~0.85 m high (estimated)",
+      "model": {
+        "status": "misplaced",
+        "node": "obj:runner-rear-fence-1",
+        "note": "Model only has a single short 1.66 m straight fence segment leaving wide open gaps on both ends instead of the full 3-section zigzag fence + gate."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 66.0333,
+          "nominal_time_s": 66.0,
+          "frame": 1132,
+          "pixels": [
+            [
+              1460,
+              1340
+            ],
+            [
+              1720,
+              1235
+            ],
+            [
+              2050,
+              1220
+            ],
+            [
+              3240,
+              1215
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "fence_west_end_at_wsw_post",
+            "fence_first_angle_corner",
+            "fence_gate_right_hinge_foot",
+            "fence_east_end_at_chalk_bed"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-fence-runner-rope-barrier",
+      "kind": "fence",
+      "description": "Thick twisted hemp rope barrier strung around the east, south, and west visitor sides of the open chalk runner bed between structural timber posts and the UP stair/picket fence, carrying two black skull-and-crossbones 'DANGER' placards.",
+      "evidence": [
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            1.9,
+            5.0,
+            9.5
+          ],
+          "frame_region": "bottom foreground across frame with DANGER placard on left"
+        },
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            6.0,
+            16.0,
+            16.5,
+            17.0,
+            17.5,
+            30.0,
+            30.5,
+            31.0,
+            37.5,
+            38.0,
+            39.0,
+            40.0,
+            41.0,
+            42.0,
+            46.0,
+            46.5,
+            47.0,
+            52.0,
+            52.5,
+            53.0,
+            53.5,
+            54.0,
+            54.5,
+            55.0,
+            55.5,
+            66.0,
+            66.5,
+            67.0,
+            67.5,
+            99.0
+          ],
+          "frame_region": "around open chalk bed on east, south, and southwest sides"
+        }
+      ],
+      "relative_position": "Wraps around the open chalk bed from the UP stair post (E), around the SE plaque post (SE), across the south face, and back to the kapperij picket fence (SW).",
+      "size": "rope height ~0.80 m, ~6-7 m total perimeter run (estimated)",
+      "model": {
+        "status": "present",
+        "node": "part:runner-barrier",
+        "note": "Present, but check east/SW tie-off points against the actual UP stair post and kapperij picket fence."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2036",
+          "time_s": 1.9,
+          "nominal_time_s": 1.9,
+          "frame": 57,
+          "pixels": [
+            [
+              2960,
+              2140
+            ],
+            [
+              550,
+              2140
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "se_plaque_post_base_left",
+            "rope_danger_sign_projected_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-fence-extra-rear-fence-2",
+      "kind": "fence",
+      "description": "Model-only standalone short picket fence standing at the east side of the open chalk bed (NOT present in the footage).",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            37.5,
+            40.0,
+            46.0,
+            54.5
+          ],
+          "frame_region": "absent in all views of the east side of the open chalk bed"
+        },
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            1.9
+          ],
+          "frame_region": "absent on right side of bed"
+        }
+      ],
+      "relative_position": "In model at x=[2.19,2.37], y=[-1.57,-1.07] east of bed-s.",
+      "size": "0.50 m long x 0.86 m tall in model",
+      "model": {
+        "status": "extra",
+        "node": "obj:runner-rear-fence-2",
+        "note": "Extra object not present in footage; remove (replace only with the triangular side guard on the UP stair itself)."
+      }
+    },
+    {
+      "id": "gf-prop-extra-rope-coils",
+      "kind": "prop",
+      "description": "Two model-only flat rope coils lying on the floor in front of the kapperij (NOT present in the footage).",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            66.0,
+            67.0,
+            71.5,
+            94.5
+          ],
+          "frame_region": "floor in front of and inside kapperij is bare planks with no rope coils"
+        }
+      ],
+      "relative_position": "In model at x=-4.2, y=-1.15 and x=-1.9, y=-1.48.",
+      "size": "0.44 m diam in model",
+      "model": {
+        "status": "extra",
+        "node": "obj:ground-rope-coil-1",
+        "note": "Both obj:ground-rope-coil-1 and obj:ground-rope-coil-2 are extra/hallucinated and should be removed."
+      }
+    },
+    {
+      "id": "gf-prop-giant-spare-cogwheel",
+      "kind": "prop",
+      "description": "Giant old wooden cog wheel with cross-arms mounted vertically on the East wall, decorated with Christmas garland, red bows, a small Santa/miller doll in the center hub, and a pair of wooden clogs in the rim.",
+      "evidence": [
+        {
+          "clip": "IMG_2056.jpeg",
+          "times_s": [],
+          "frame_region": "full native photo close-up"
+        },
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            38.0,
+            38.5,
+            39.0,
+            39.5,
+            40.0,
+            40.5,
+            41.0,
+            41.5,
+            42.0,
+            42.5
+          ],
+          "frame_region": "center-left behind visitors and left of UP stair"
+        }
+      ],
+      "relative_position": "Mounted vertically against the East partition plank wall between the varnished brown diamond-window door (north/left) and the UP stair / green photo bulletin board (south/right).",
+      "size": "approx 2.0-2.2 m diameter (estimated from visitors standing beside it in t=40.0s)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing despite having its own dedicated 4K photo IMG_2056.jpeg."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 40.0167,
+          "nominal_time_s": 40.0,
+          "frame": 686,
+          "pixels": [
+            [
+              1900,
+              1340
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "cogwheel_bottom_contact_at_wall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-prop-white-20cog-wheel",
+      "kind": "prop",
+      "description": "White-painted wooden 20-cog lantern/pinion wheel leaning on the floor against the South partition wall.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            61.0,
+            61.5,
+            62.0,
+            62.5,
+            63.0,
+            63.5,
+            64.0,
+            64.5,
+            65.0,
+            99.0,
+            99.5,
+            100.0,
+            100.5,
+            101.0,
+            107.5,
+            108.0,
+            108.5,
+            109.0
+          ],
+          "frame_region": "far background (t=48.5-50.5s); right side (t=61-65s); center-left (t=99-101s, 107.5-109s)"
+        }
+      ],
+      "relative_position": "Leaning on the floor against the South partition wall directly beneath the acrylic wooden windmill scale-model display case, between the 3-bay cabinet barrels (east) and the 'Please Touch' stone stump (west).",
+      "size": "approx 0.70-0.75 m diameter x 0.25 m deep with 20 projecting cogs (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 100.5083,
+          "nominal_time_s": 100.5,
+          "frame": 1723,
+          "pixels": [
+            [
+              1040,
+              1355
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "white_cogwheel_floor_contact"
+          ]
+        },
+        {
+          "clip": "IMG_2053",
+          "time_s": 61.5417,
+          "nominal_time_s": 61.5,
+          "frame": 1055,
+          "pixels": [
+            [
+              2900,
+              1280
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "white_cogwheel_floor_contact"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-prop-please-touch-stump",
+      "kind": "prop",
+      "description": "Short 4-legged wooden stump/pedestal holding a dark wooden 'Please Touch' sample box filled with raw grey-white chalk chunks.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            61.5,
+            100.0,
+            100.5,
+            101.0,
+            101.5,
+            102.0,
+            102.5,
+            103.0,
+            107.5,
+            108.0,
+            108.5,
+            109.0
+          ],
+          "frame_region": "center-right below Delft tile tableau (t=100-103s, 107.5-109s)"
+        }
+      ],
+      "relative_position": "Standing on the floor against the South partition wall directly beneath the right end of the Delft-blue tile tableau, between the leaning white 20-cog wheel (east) and the tall red apothecary cabinet (west).",
+      "size": "approx 0.45 m wide x 0.85 m tall incl. box (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 100.5083,
+          "nominal_time_s": 100.5,
+          "frame": 1723,
+          "pixels": [
+            [
+              1620,
+              1230
+            ],
+            [
+              1890,
+              1185
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "stump_front_left_foot",
+            "stump_front_right_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-prop-bench-redroom-east",
+      "kind": "prop",
+      "description": "Long dark-wood visitor bench standing against the Red Room East wall.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            54.5,
+            55.0
+          ],
+          "frame_region": "lower center beneath 4x2 viewing window (t=3-6.5s); oblique far right (t=54.5-55s)"
+        }
+      ],
+      "relative_position": "Directly beneath the Red Room East 4x2 viewing window, extending from the Red Room SE corner almost to the diamond-window door.",
+      "size": "approx 1.7 m long x 0.35 m deep x 0.45 m high (estimated)",
+      "model": {
+        "status": "present",
+        "node": "part:red-room",
+        "note": "Bench is built inside part:red-room (visible in gf-2053-runners-ne/app.png); verify length and alignment under the 4x2 window."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 3.5,
+          "nominal_time_s": 3.5,
+          "frame": 60,
+          "pixels": [
+            [
+              930,
+              1550
+            ],
+            [
+              1860,
+              1890
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "rr_bench_south_front_foot",
+            "rr_bench_north_front_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-prop-bench-ne-tv-wall",
+      "kind": "prop",
+      "description": "Long wooden visitor bench standing in front of the numbered plank wall and TV screen on the NE partition wall.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            43.5,
+            44.0,
+            44.5
+          ],
+          "frame_region": "lower-left foreground in front of numbered plank wall"
+        }
+      ],
+      "relative_position": "Against/in front of the East partition wall's numbered plank section (posts 2-3) directly beneath the garlanded TV screen.",
+      "size": "approx 1.8 m long x 0.38 m deep x 0.45 m high (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 44.0417,
+          "nominal_time_s": 44.0,
+          "frame": 755,
+          "pixels": [
+            [
+              2020,
+              1980
+            ],
+            [
+              380,
+              2120
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "ne_bench_right_front_foot",
+            "ne_bench_left_front_foot_edge"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-prop-bench-sw-window",
+      "kind": "prop",
+      "description": "Long light-wood visitor bench standing beneath the WSW corner 4x4 garland window.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            53.5,
+            54.0,
+            54.5,
+            65.0,
+            65.5,
+            66.0,
+            99.5,
+            100.0,
+            100.5,
+            101.0
+          ],
+          "frame_region": "far left background (t=53.5-54.5s); lower-left with seated visitor (t=65.5-66s); lower-right (t=99.5-101s)"
+        }
+      ],
+      "relative_position": "Against the WSW exterior wall directly beneath the SW 4x4 garland window, running north from immediately beside the tall red apothecary cabinet to the two horizontal casks.",
+      "size": "approx 2.0 m long x 0.40 m deep x 0.46 m high (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 100.5083,
+          "nominal_time_s": 100.5,
+          "frame": 1723,
+          "pixels": [
+            [
+              2430,
+              1525
+            ],
+            [
+              3560,
+              2150
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "sw_bench_south_front_foot",
+            "sw_bench_north_front_foot"
+          ]
+        },
+        {
+          "clip": "IMG_2053",
+          "time_s": 66.0333,
+          "nominal_time_s": 66.0,
+          "frame": 1132,
+          "pixels": [
+            [
+              820,
+              1780
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "sw_bench_north_end_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-prop-handcart-and-tub",
+      "kind": "prop",
+      "description": "Dark-red wooden handcart/wheelbarrow holding a large round metal/wooden collection tub tucked under the east/northeast rim of the open chalk bed.",
+      "evidence": [
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            1.9,
+            5.0,
+            9.5
+          ],
+          "frame_region": "right side of open chalk bed base"
+        },
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            16.0,
+            16.5,
+            17.0,
+            17.5,
+            46.0,
+            46.5,
+            47.0,
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            51.0,
+            54.0,
+            54.5
+          ],
+          "frame_region": "bottom center-right right beside chalk bed rim"
+        }
+      ],
+      "relative_position": "Resting on the floor directly beneath/beside the east-northeast edge of the open chalk bed, inside the rope barrier.",
+      "size": "approx 1.1 m long incl. handles x 0.65 m wide x 0.55 m tall (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:runner-handcart-1",
+        "note": "Present at x=[1.55,2.15], y=[-0.54,-0.13]; verify round tub sitting inside cart and handle orientation."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 46.025,
+          "nominal_time_s": 46.0,
+          "frame": 789,
+          "pixels": [
+            [
+              2980,
+              2060
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "handcart_rear_left_leg_foot"
+          ]
+        },
+        {
+          "clip": "IMG_2036",
+          "time_s": 1.9,
+          "nominal_time_s": 1.9,
+          "frame": 57,
+          "pixels": [
+            [
+              2540,
+              1490
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "handcart_wheel_contact"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-prop-barrels-redroom-sw-pair",
+      "kind": "prop",
+      "description": "Pair of chalk-dusted wooden barrels (one tall barrel with a folded white cloth/sack on top, one smaller barrel directly in front of it) standing between the Red Room SW corner and the open chalk bed.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            16.0,
+            16.5,
+            17.0,
+            17.5,
+            18.0,
+            18.5,
+            19.0,
+            19.5,
+            32.5,
+            33.0,
+            33.5,
+            34.0,
+            34.5,
+            35.0,
+            35.5,
+            36.0,
+            66.0,
+            66.5,
+            67.0,
+            67.5,
+            68.0,
+            68.5,
+            82.5,
+            83.5,
+            87.0,
+            87.5,
+            88.0,
+            88.5,
+            89.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0,
+            96.5,
+            97.0,
+            97.5,
+            98.0
+          ],
+          "frame_region": "right of open chalk bed (t=16-19.5s); center of narrow corridor (t=32.5-36s); right of stamperpotten (t=87-98s)"
+        }
+      ],
+      "relative_position": "Standing on the floor against the Red Room SW corner, immediately west of the open chalk bed and east of the white shovel and stamperpotten.",
+      "size": "tall barrel ~0.50 m diam x 0.78 m tall; smaller barrel ~0.42 m diam x 0.55 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing from the model."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 34.5333,
+          "nominal_time_s": 34.5,
+          "frame": 592,
+          "pixels": [
+            [
+              1970,
+              1970
+            ],
+            [
+              1800,
+              1820
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "small_barrel_base_center",
+            "tall_barrel_base_left"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-prop-barrels-south-se-trio",
+      "kind": "prop",
+      "description": "Group of three barrels/kegs on the floor against the east end of the South partition wall (one large wooden barrel, one small grey open keg with lid leaned behind it, one reddish-brown keg with a wooden carry handle on its lid).",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            56.5,
+            57.0,
+            57.5
+          ],
+          "frame_region": "lower-left against the South wall as the walk heads west"
+        }
+      ],
+      "relative_position": "Against the east section of the South partition wall, east (left) of the raw chalk boulder and 3-bay display cabinet.",
+      "size": "kegs ~0.35-0.45 m diam x 0.45-0.65 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing."
+      }
+    },
+    {
+      "id": "gf-prop-chalk-boulder-south",
+      "kind": "prop",
+      "description": "Large rough raw grey-white chalk boulder / mineral block sitting on the floor against the South partition wall.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            58.5,
+            59.0,
+            59.5,
+            60.0,
+            60.5,
+            61.0,
+            61.5
+          ],
+          "frame_region": "upper-left floor (t=58.5-60.5s); lower-center right beside 3-bay cabinet (t=61-61.5s)"
+        }
+      ],
+      "relative_position": "On the floor against the South partition wall directly beneath the white horizontal placard and immediately east (left) of the 3-bay illuminated display cabinet.",
+      "size": "approx 0.55 m wide x 0.40 m deep x 0.50 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 61.5417,
+          "nominal_time_s": 61.5,
+          "frame": 1055,
+          "pixels": [
+            [
+              1700,
+              2060
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "chalk_boulder_floor_center"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-prop-barrels-under-3bay",
+      "kind": "prop",
+      "description": "Three small open wooden barrels/half-barrels (reddish-brown stained inside) standing on the floor beneath the 3-bay illuminated display cabinet.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            46.0,
+            46.5,
+            47.0,
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            60.5,
+            61.0,
+            61.5,
+            62.0,
+            99.0,
+            99.5,
+            100.0,
+            108.5,
+            109.0
+          ],
+          "frame_region": "below 3-bay cabinet in background (t=46-50s) and foreground (t=61-61.5s, 99-100s, 108.5-109s)"
+        }
+      ],
+      "relative_position": "Lined up along the South partition wall directly beneath the 3-bay illuminated display cabinet, between the raw chalk boulder (east) and the leaning white 20-cog wheel (west).",
+      "size": "each approx 0.40-0.45 m diam x 0.55-0.65 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 61.5417,
+          "nominal_time_s": 61.5,
+          "frame": 1055,
+          "pixels": [
+            [
+              2780,
+              2140
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "middle_barrel_base_approx"
+          ]
+        },
+        {
+          "clip": "IMG_2053",
+          "time_s": 100.5083,
+          "nominal_time_s": 100.5,
+          "frame": 1723,
+          "pixels": [
+            [
+              150,
+              1450
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "west_barrel_under_3bay_floor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-prop-trash-barrel-east-column",
+      "kind": "prop",
+      "description": "Small wooden barrel lined with a black plastic garbage bag (trash bin) standing at the foot of the East timber EXIT column.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            39.5,
+            40.0,
+            40.5,
+            44.0,
+            44.5,
+            45.0
+          ],
+          "frame_region": "bottom-left (t=39.5-40.5s); bottom-right (t=44-45s)"
+        }
+      ],
+      "relative_position": "Standing on the floor immediately south/front of the heavy East timber column carrying the green EXIT arrow sign.",
+      "size": "approx 0.42 m diam x 0.60 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 44.0417,
+          "nominal_time_s": 44.0,
+          "frame": 755,
+          "pixels": [
+            [
+              2880,
+              1900
+            ],
+            [
+              3360,
+              2000
+            ],
+            [
+              3540,
+              2050
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "east_column_base_left",
+            "east_column_base_right",
+            "trash_barrel_base_center"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-prop-sw-horizontal-casks-and-lid",
+      "kind": "prop",
+      "description": "Two horizontal wooden casks resting on the floor against the WSW wall, with a large round wooden barrel lid/disc hung on the wall above them.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            65.5,
+            66.0,
+            66.5,
+            67.0
+          ],
+          "frame_region": "left side between seated visitor on SW bench and WSW structural post"
+        }
+      ],
+      "relative_position": "Against the WSW exterior wall immediately north (right) of the SW wooden bench and immediately south (left) of the WSW structural post and picket fence.",
+      "size": "casks ~0.55 m diam x 0.80 m long; hanging lid ~0.75 m diam (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 66.0333,
+          "nominal_time_s": 66.0,
+          "frame": 1132,
+          "pixels": [
+            [
+              1100,
+              1520
+            ],
+            [
+              1300,
+              1480
+            ],
+            [
+              1460,
+              1440
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "cask_front_base",
+            "wsw_post_base_left",
+            "wsw_post_base_right"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-prop-kapperij-corner-props",
+      "kind": "prop",
+      "description": "Kapperij WSW/NW corner props: wooden pallet/grate leaning under WSW double window, wooden barrel in NW corner with small wooden paddle/tool leaning against it, round wooden lid hung on WSW wall, tall red cylindrical drum and white plastic bucket behind chopping tub.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            68.0,
+            68.5,
+            69.0,
+            70.5,
+            71.0,
+            71.5,
+            72.0,
+            72.5,
+            73.0,
+            73.5,
+            74.0,
+            74.5,
+            75.0,
+            75.5,
+            76.0,
+            82.0,
+            82.5,
+            84.0,
+            84.5,
+            85.0,
+            85.5,
+            86.0,
+            86.5,
+            87.0,
+            87.5,
+            88.0,
+            88.5,
+            89.0,
+            90.0,
+            90.5,
+            91.0,
+            94.0,
+            94.5,
+            95.0,
+            95.5,
+            96.0
+          ],
+          "frame_region": "left edge (pallet, lid, corner barrel, tool) and center-rear through tub frame (red drum, white bucket)"
+        }
+      ],
+      "relative_position": "Along the WSW wall left of the kapperij frame (pallet under window, hanging lid, corner barrel + tool) and north behind the chopping tub (red drum + white bucket).",
+      "size": "barrel ~0.48 m diam x 0.72 m high; lid ~0.48 m diam; red drum ~0.32 m diam x 0.62 m high (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:kapperij-barrel-1",
+        "note": "Barrel, lid, tool, red drum (obj:kapperij-drum-1), and white bucket (obj:kapperij-bucket-1) exist; wooden pallet/grate under WSW window is missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "time_s": 71.5167,
+          "nominal_time_s": 71.5,
+          "frame": 1226,
+          "pixels": [
+            [
+              1100,
+              1290
+            ],
+            [
+              1340,
+              1210
+            ],
+            [
+              600,
+              1740
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "kap_barrel_base_left",
+            "kap_barrel_base_right",
+            "kap_pallet_front_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gf-prop-kapperij-white-shovel",
+      "kind": "prop",
+      "description": "Chalk-coated white metal scoop shovel leaning against the east/right side of the stamperpotten.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            68.0,
+            73.0,
+            82.0,
+            86.5,
+            87.0,
+            87.5,
+            88.0,
+            88.5,
+            89.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0,
+            97.0,
+            97.5
+          ],
+          "frame_region": "right side between stamperpotten and stacked chalk barrels"
+        }
+      ],
+      "relative_position": "Leaning against the right (east) side of the stamperpotten block, immediately left (west) of the two stacked chalk barrels.",
+      "size": "approx 1.1 m tall x 0.25 m blade width (estimated)",
+      "model": {
+        "status": "misplaced",
+        "node": "obj:kapperij-shovel-1",
+        "note": "Model places obj:kapperij-shovel-1 on the WEST side near the WSW corner barrel (x=-4.2, y=0.9) instead of on the EAST side of the stamperpotten beside the chalk barrels."
+      }
+    },
+    {
+      "id": "gf-board-verfwaren-zuiver",
+      "kind": "board",
+      "description": "Large antique dark painted sign board reading 'ALLE Verfwaren in deze FABRIEK VERVAARDIGD ZIJN chem. ZUIVER'.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            24.0,
+            24.5,
+            25.0,
+            25.5,
+            26.0,
+            26.5,
+            27.0,
+            27.5,
+            28.0,
+            28.5,
+            50.0,
+            50.5,
+            53.5,
+            54.0,
+            54.5,
+            55.0
+          ],
+          "frame_region": "right side tilted up (t=24.5-28.5s); upper right above 4x3 window (t=50-55s)"
+        },
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            1.9,
+            5.0,
+            9.5
+          ],
+          "frame_region": "center-right behind open chalk stones above 4x3 window"
+        }
+      ],
+      "relative_position": "Mounted high on the Red Room South wall directly above the dark-green 4x3 viewing window.",
+      "size": "approx 1.4 m wide x 0.80 m tall (measured/estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:sign-ground-verfwaren",
+        "note": "Present on part:red-room south wall."
+      }
+    },
+    {
+      "id": "gf-board-runner-plaque",
+      "kind": "board",
+      "description": "Large black-framed white English/Dutch informational plaque ('Two stones, each weighing 3000 kg, are used to grind chalk...') mounted on the SE structural timber post.",
+      "evidence": [
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            1.9,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5
+          ],
+          "frame_region": "right foreground mounted on thick vertical timber post"
+        }
+      ],
+      "relative_position": "Mounted at chest height on the heavy SE timber column directly facing the open chalk runner viewing area.",
+      "size": "approx 0.65 m wide x 0.55 m tall (measured/estimated)",
+      "model": {
+        "status": "present",
+        "node": "part:runner-plaque",
+        "note": "Present at x=[2.74,3.09], y=[-3.13,-2.80]."
+      }
+    },
+    {
+      "id": "gf-board-ne-tv-and-numbered-wall",
+      "kind": "board",
+      "description": "Wood-framed wall-mounted TV display screen (playing tour video, surrounded by Christmas garland), 'Verfmolen \"De Kat\" Anno 1782' white painted cat-and-bottles sign, numbered dismantling discs ('2', '2A'-'2F', '3'), tall white framed chart, and 3 small framed plaques on the NE East partition wall.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            43.5,
+            44.0,
+            44.5,
+            45.0,
+            89.5,
+            90.0,
+            90.5,
+            91.0,
+            97.0,
+            97.5
+          ],
+          "frame_region": "right half (t=0.0s); full wall (t=43.5-45s); glowing blue rectangle in far background (t=89.5-97.5s)"
+        }
+      ],
+      "relative_position": "Mounted along the NE section of the East partition wall between the Souvenirs shop door (north) and the bright apple-green diamond-window door (south), directly above the NE wooden bench.",
+      "size": "TV screen ~0.75 m wide x 0.45 m tall; Verfmolen sign ~0.65 m x 0.28 m; white tall chart ~0.65 m x 0.90 m (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing."
+      }
+    },
+    {
+      "id": "gf-board-east-green-photo-board",
+      "kind": "board",
+      "description": "Teal/green-backed rectangular bulletin board displaying historical black-and-white mill photographs.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            37.5,
+            38.0,
+            39.0,
+            40.0,
+            40.5,
+            41.0
+          ],
+          "frame_region": "behind the UP stair treads (t=37.5-41s)"
+        },
+        {
+          "clip": "IMG_2056.jpeg",
+          "times_s": [],
+          "frame_region": "top edge (south side of giant spare cog wheel)"
+        }
+      ],
+      "relative_position": "Mounted on the East partition plank wall immediately right (south) of the giant spare cog wheel, visible directly behind the UP stair.",
+      "size": "approx 0.95 m wide x 0.70 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing."
+      }
+    },
+    {
+      "id": "gf-board-south-hinged-photo-rack",
+      "kind": "board",
+      "description": "Wall-mounted hinged swing-panel display rack holding ~10 black-framed historical B&W photographs and captions of Zaanse mills.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            61.5,
+            62.5,
+            63.0,
+            63.5,
+            64.0,
+            64.5,
+            100.0,
+            100.5,
+            101.0,
+            101.5,
+            102.0,
+            102.5,
+            103.0,
+            103.5,
+            104.0,
+            104.5,
+            105.0,
+            105.5,
+            106.0,
+            106.5,
+            107.0,
+            107.5
+          ],
+          "frame_region": "upper center-right above Delft tile tableau (t=100-107.5s)"
+        }
+      ],
+      "relative_position": "Mounted at eye level on the South partition wall directly above the Delft-blue windmill tile tableau, between the acrylic windmill scale-model case (east) and the tall red apothecary cabinet (west).",
+      "size": "approx 0.85 m wide x 0.70 m tall x 0.45 m projection when panels swing open (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing."
+      }
+    },
+    {
+      "id": "gf-board-south-delft-tiles",
+      "kind": "board",
+      "description": "Black-framed white Delft-blue ceramic tile tableau depicting a Dutch windmill on water.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            99.0,
+            99.5,
+            100.0,
+            100.5,
+            101.0,
+            101.5,
+            102.0,
+            102.5,
+            103.0,
+            103.5,
+            104.0,
+            104.5,
+            105.0,
+            105.5,
+            106.0,
+            106.5,
+            107.0,
+            107.5,
+            108.0,
+            108.5,
+            109.0
+          ],
+          "frame_region": "center below hinged photo rack and above 'Please Touch' stump"
+        }
+      ],
+      "relative_position": "Mounted on the South partition wall directly beneath the hinged historical photo rack and immediately right (west) of the acrylic windmill scale-model case.",
+      "size": "approx 0.80 m wide x 0.55 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing."
+      }
+    },
+    {
+      "id": "gf-board-south-blue-painting",
+      "kind": "board",
+      "description": "Black-framed blue landscape/historical print with a small white horizontal placard below-right of it on the east half of the South partition wall.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            29.5,
+            30.0,
+            30.5,
+            31.0,
+            37.5,
+            38.0,
+            40.5,
+            41.0,
+            61.0,
+            61.5
+          ],
+          "frame_region": "far background between EXIT sign and 3-bay cabinet (t=29.5-41s); far left close-up (t=61-61.5s)"
+        }
+      ],
+      "relative_position": "Mounted on the South partition wall immediately east (left) of the 3-bay illuminated display cabinet and directly above the raw chalk boulder.",
+      "size": "framed print approx 0.65 m wide x 0.50 m tall; placard ~0.35 m x 0.12 m (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Completely missing."
+      }
+    },
+    {
+      "id": "gf-board-redroom-east-poster-and-photo",
+      "kind": "board",
+      "description": "Black-framed vertical white text poster mounted above an unframed color landscape photo of red/yellow ochre cliffs on the Red Room East wall.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5
+          ],
+          "frame_region": "center on Red Room East wall between 4x2 viewing window and diamond-window door"
+        }
+      ],
+      "relative_position": "On the Red Room East wall between the 4x2 viewing window (left/south) and the Red Room diamond-window door (right/north).",
+      "size": "poster ~0.38 m x 0.50 m; landscape photo ~0.42 m x 0.30 m (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing from part:red-room East wall."
+      }
+    },
+    {
+      "id": "gf-board-west-post-sheet-and-print",
+      "kind": "board",
+      "description": "Framed white text info sheet mounted on the WSW structural post, plus a framed B&W print mounted high on the WSW wall beside the kapperij hanging lid.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            66.0,
+            66.5,
+            67.0,
+            67.5,
+            68.0,
+            68.5,
+            70.5,
+            71.0,
+            71.5,
+            73.5,
+            74.0,
+            74.5,
+            75.0,
+            75.5,
+            76.0,
+            94.0,
+            94.5,
+            95.0
+          ],
+          "frame_region": "left-center on WSW post (t=66-67.5s); upper-left above hanging lid (t=68-95s)"
+        }
+      ],
+      "relative_position": "Info sheet on the east face of the WSW timber post at the west end of the picket fence; framed B&W print high on the WSW wall north of the kapperij double window.",
+      "size": "post sheet ~0.35 m x 0.45 m; wall print ~0.30 m x 0.40 m (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing."
+      }
+    },
+    {
+      "id": "gf-sign-east-exit-arrow",
+      "kind": "sign",
+      "description": "Bright green wooden arrow sign reading 'EXIT' pointing left (north toward Souvenirs shop / Exit door) with a dark board above it, mounted on the heavy East timber column.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            44.0,
+            44.5,
+            45.0
+          ],
+          "frame_region": "right side on foreground timber column"
+        }
+      ],
+      "relative_position": "Mounted at eye height on the west face of the East timber column standing in front of the green diamond-window door and above the trash-bin barrel.",
+      "size": "approx 0.45 m wide x 0.16 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing."
+      }
+    },
+    {
+      "id": "gf-sign-south-illuminated-exit",
+      "kind": "sign",
+      "description": "Green illuminated emergency EXIT light box sign mounted high on the east end of the South partition wall (with a small 'PRIV\u00c9' plaque below near the corner).",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            3.5,
+            5.5,
+            6.0,
+            16.0,
+            16.5,
+            18.0,
+            18.5,
+            19.0,
+            29.5,
+            30.0,
+            30.5,
+            31.0,
+            37.0,
+            37.5,
+            38.0,
+            38.5,
+            39.0,
+            40.0,
+            40.5,
+            41.0,
+            41.5,
+            42.0,
+            42.5,
+            47.0
+          ],
+          "frame_region": "glowing green rectangle high on South wall (left in t=3.5-31s, right in t=37.5-42.5s)"
+        }
+      ],
+      "relative_position": "Mounted high on the east section of the South partition wall beneath the festoon string lights and left (east) of the framed blue painting.",
+      "size": "approx 0.35 m wide x 0.15 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing."
+      }
+    },
+    {
+      "id": "gf-sign-upstair-pickpocket-and-qr",
+      "kind": "sign",
+      "description": "White pickpocket warning sign ('LET OP! ZAKKENROLLERS' with black and orange stick figures) + red-lined notice strip on the timber post beside the UP stair, plus a QR-code sticker on a green-and-white board on the UP stair side.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            51.5,
+            52.0,
+            52.5,
+            53.0,
+            53.5,
+            54.0,
+            54.5,
+            55.0,
+            55.5
+          ],
+          "frame_region": "foreground left post and right stair rail"
+        }
+      ],
+      "relative_position": "Warning sign on the heavy vertical timber post immediately south/left of the UP stair (same post anchoring the rope barrier); QR code on the side of the UP stair.",
+      "size": "warning sign ~0.25 m x 0.25 m; QR sticker ~0.12 m x 0.15 m (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing."
+      }
+    },
+    {
+      "id": "gf-lamp-festoon-south-and-east",
+      "kind": "lamp",
+      "description": "Warm yellow festoon string lights draped along the ceiling beam above the South display-cabinet wall and continuing across the beam above the East gift-shop/ENTREE doors.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            5.5,
+            29.5,
+            30.0,
+            30.5,
+            31.0,
+            37.5,
+            38.0,
+            38.5,
+            39.0,
+            39.5,
+            40.0,
+            40.5,
+            41.0,
+            41.5,
+            42.0,
+            46.5,
+            47.0,
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            52.0,
+            52.5,
+            89.5,
+            90.0,
+            90.5
+          ],
+          "frame_region": "upper beam along South wall and East door beam"
+        }
+      ],
+      "relative_position": "Strung along the timber ceiling beams bordering the South partition wall (above EXIT sign and 3-bay cabinet) and the East partition wall (above ENTREE door and cog wheel).",
+      "size": "warm glowing bulbs spaced ~0.25-0.30 m apart over ~8-10 m run (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing; important warm interior light source."
+      }
+    },
+    {
+      "id": "gf-lamp-hanging-lanterns",
+      "kind": "lamp",
+      "description": "Rectangular hanging glass/wood lanterns: (1) red-framed lantern hanging over the kapperij/open-bed west passage; (2) warm vertical lantern hanging by the Red Room SE corner / DOWN stair lobby; (3) metal dome shade hanging just north of Red Room SE corner; (4) ceiling spots near the SW red cabinet.",
+      "evidence": [
+        {
+          "clip": "IMG_2053.mov",
+          "times_s": [
+            6.0,
+            16.0,
+            16.5,
+            17.0,
+            17.5,
+            18.0,
+            34.0,
+            34.5,
+            35.0,
+            35.5,
+            47.5,
+            48.0,
+            48.5,
+            49.0,
+            49.5,
+            50.0,
+            50.5,
+            52.5,
+            53.0,
+            53.5,
+            54.0,
+            54.5,
+            55.0,
+            55.5,
+            69.0,
+            69.5,
+            70.0,
+            77.0,
+            77.5,
+            78.0,
+            78.5,
+            79.0,
+            79.5,
+            80.0,
+            80.5,
+            81.0,
+            83.0,
+            92.0,
+            92.5,
+            101.5
+          ],
+          "frame_region": "upper ceiling across kapperij, lobby, and SW corner"
+        },
+        {
+          "clip": "IMG_2036.mov",
+          "times_s": [
+            0.0,
+            1.9,
+            5.0,
+            9.5
+          ],
+          "frame_region": "upper-right background (lobby lantern) and upper-left (warm bulbs)"
+        }
+      ],
+      "relative_position": "Red-framed lantern hangs just east of the kapperij frame; vertical lobby lantern hangs in front of the DOWN stair / Red Room SE corner; dome shade hangs directly above the Red Room East 4x2 window.",
+      "size": "lanterns ~0.22 m wide x 0.38 m tall (estimated)",
+      "model": {
+        "status": "present",
+        "node": "part:runner-lamps",
+        "note": "Hanging lanterns exist in part:runner-lamps; check red-framed kapperij lantern position and add the metal dome shade + SW ceiling spots."
+      }
+    }
+  ],
+  "methodology": {
+    "watched_at_fps": 2.0,
+    "sheet_command": "ffmpeg -i <clip>.mov -vf 'fps=2:start_time=0,scale=1280:720:force_original_aspect_ratio=decrease' -q:v 3 f_%04d.jpg; tiled 2x3 (6 frames/sheet at 1280x720 each)",
+    "sheet_timing_note": "ffmpeg fps=2 defaults to round=near sampling near (k+0.5)/2 s, so nominal tile t=k*0.5 s can sit ~0.2-0.25 s earlier than the actual VFR frame PTS (e.g. IMG_2053 nominal t=0.5s -> frame 12 / ~0.7s).",
+    "plan_points_method": "Selected clearest unblurred frames showing floor contacts and wall/door/cabinet corners; extracted native 4K (3840x2160) frames via `ffmpeg -ss <t> -i <clip>.mov -frames:v 1`, overlaid a 100px/200px native-pixel coordinate grid, and read pixel coordinates directly; verified 4K sign/door crops at 1:1 native pixels.",
+    "what_was_hard": [
+      "Handheld whip pans and dim interior light in IMG_2053 and IMG_2052 caused motion blur in many 2-fps tiles, requiring frame-by-frame inspection across adjacent tiles and native 4K single-frame extraction for sharp corners.",
+      "Variable frame rate (~17 fps in IMG_2053, ~22 fps in IMG_2052) makes nominal timestamps drift from exact presentation ordinals; indexing every frame by zero-based presentation ordinal (from ffprobe / tracker frames.json) is essential.",
+      "Glass reflections in the Red Room East viewing window (IMG_2053 t=10.5-11.5s) show the exterior scrollwork window and EXIT sign behind the camera and must be distinguished from real Red Room interior features.",
+      "Visitors standing in front of wall bases, doors, and stair feet occluded several floor contacts in single frames, requiring cross-referencing multiple angles along the walkthrough."
+    ]
+  }
+}

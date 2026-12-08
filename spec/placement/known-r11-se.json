@@ -1,0 +1,536 @@
+{
+  "pack": "2502b57a",
+  "note": "Stage and exterior placement baseline for Release 11 pack 2502b57a (lanes/model dfeb21f; ALL 15/15 stage & exterior cameras pick-sheet audited on HIS frame, 0 INCONSISTENT & 0 STRAY; 2052-t29 re-solve 20.2 cm with 2 objects unverified).",
+  "known": [
+    {
+      "camera": "2042-f93",
+      "object": "obj:railing-stage-c0-c1",
+      "kind": "offset",
+      "value": 28.9,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "29 cm off at its worst feature (features 17-29 cm; tolerance 10 cm): move that part 29 cm toward 45\u00b0 (NE) and down"
+    },
+    {
+      "camera": "2051-f195",
+      "object": "obj:railing-stage-c3-c4",
+      "kind": "offset",
+      "value": 48.9,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "49 cm off at its worst feature (features 5-49 cm; tolerance 10 cm): move that part 49 cm toward 93\u00b0 (E)"
+    },
+    {
+      "camera": "2051-f195",
+      "object": "obj:railing-stage-c4-c5",
+      "kind": "offset",
+      "value": 16.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "16 cm off at its worst feature (features 3-16 cm; tolerance 10 cm): move that part 16 cm toward 231\u00b0 (SW) and down"
+    },
+    {
+      "camera": "2051-f195",
+      "object": "obj:railing-stage-c5-c6",
+      "kind": "offset",
+      "value": 20.5,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "21 cm off at its worst feature (features 15-21 cm; tolerance 10 cm): move that part 21 cm toward 229\u00b0 (SW)"
+    },
+    {
+      "camera": "2051-f195",
+      "object": "obj:stage-gate-bracket",
+      "kind": "offset",
+      "value": 16.5,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "16 cm off at its worst feature (features 10-16 cm; tolerance 10 cm): move that part 16 cm toward 359\u00b0 (N) (moved off blank wall to 4-pt features on red plate corners)."
+    },
+    {
+      "camera": "2051-f195",
+      "object": "obj:window-flat-3",
+      "kind": "offset",
+      "value": 14.2,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "14 cm off at its worst feature (features 4-14 cm; tolerance 10 cm): move that part 14 cm toward 179\u00b0 (S) and up"
+    },
+    {
+      "camera": "2051-f195",
+      "object": "stage-gate",
+      "kind": "offset",
+      "value": 12.6,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "13 cm off (tolerance 10 cm): move it 13 cm toward 118\u00b0 (SE)"
+    },
+    {
+      "camera": "2052-t25",
+      "object": "obj:door-flat-2",
+      "kind": "offset",
+      "value": 16.8,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "17 cm off at its worst feature (features 3-17 cm; tolerance 10 cm): move that part 17 cm toward 69\u00b0 (E) and up"
+    },
+    {
+      "camera": "2052-t25",
+      "object": "obj:sign-stage-door-danger",
+      "kind": "offset",
+      "value": 30.9,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "31 cm off at its worst feature (features 28-31 cm; tolerance 10 cm): move that part 31 cm toward 337\u00b0 (NW) (re-picked to 4 cardinal points on circular red/white rim; agrees with st-2052-door-f2 29.4 cm)."
+    },
+    {
+      "camera": "2052-t25",
+      "object": "obj:window-flat-3",
+      "kind": "offset",
+      "value": 30.1,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "30 cm off at its worst feature (features 5-30 cm; tolerance 10 cm): move that part 30 cm toward 148\u00b0 (SE) and up"
+    },
+    {
+      "camera": "2052-t25",
+      "object": "stage-gate",
+      "kind": "offset",
+      "value": 13.9,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "14 cm off (tolerance 10 cm): move it 14 cm toward 168\u00b0 (S)"
+    },
+    {
+      "camera": "2052-t29",
+      "object": "(controls)",
+      "kind": "re-solve",
+      "value": 20.2,
+      "class": "re-solve",
+      "owner": "model",
+      "release": "r12",
+      "note": "2052-t29 controls dropped 175.1 -> 20.2 cm after Release 11 re-stack (view opens into drive floor), still above the 15 cm re-solve limit so its two objects (obj:sign-stage-door-danger, obj:lantern-drive-2) are unverified (not judged); queued for capture-tool-2 / re-solve in Release 12."
+    },
+    {
+      "camera": "2058",
+      "object": "obj:door-shed-east-entry",
+      "kind": "offset",
+      "value": 47.6,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "48 cm off at its worst feature (features 16-48 cm; tolerance 10 cm): move that part 48 cm toward 281\u00b0 (W) and up (doorway lintel 16-29 cm low/left; attached open Zaans shutter ~33 cm too tall at bottom)."
+    },
+    {
+      "camera": "2058",
+      "object": "obj:door-shed-north",
+      "kind": "offset",
+      "value": 16.5,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "12 cm off at its worst feature (features 4-12 cm; tolerance 10 cm): move that part 12 cm toward 293\u00b0 (NW) (re-picked off pick-sheet onto white doorway jamb & attached open Zaans shutter corners)."
+    },
+    {
+      "camera": "2058",
+      "object": "obj:ext-north-outhouse-and-bench-1 piece 2",
+      "kind": "offset",
+      "value": 10.7,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r12",
+      "note": "piece 2 of 3: 11 cm off (tolerance 10 cm): move it 11 cm toward 246\u00b0 (SW)"
+    },
+    {
+      "camera": "2058",
+      "object": "obj:ext-yard-millstones-1 piece 2",
+      "kind": "offset",
+      "value": 23.2,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r12",
+      "note": "piece 2 of 2: 23 cm off (tolerance 10 cm): move it 23 cm toward 59\u00b0 (NE)"
+    },
+    {
+      "camera": "2058",
+      "object": "obj:railing-stage-c0-c1",
+      "kind": "offset",
+      "value": 28.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "28 cm off at its worst feature (features 4-28 cm; tolerance 10 cm): move that part 28 cm toward 298\u00b0 (NW) (tightened on pick-sheet onto white rail miter corners)."
+    },
+    {
+      "camera": "2058",
+      "object": "obj:railing-stage-c1-c2",
+      "kind": "offset",
+      "value": 13.5,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "14 cm off at its worst feature (features 2-14 cm; tolerance 10 cm): move that part 14 cm toward 303\u00b0 (NW) (tightened on pick-sheet onto white rail miter corners)."
+    },
+    {
+      "camera": "2058",
+      "object": "obj:railing-stage-c7-c0",
+      "kind": "offset",
+      "value": 19.8,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "20 cm off at its worst feature (features 8-20 cm; tolerance 10 cm): move that part 20 cm toward 99\u00b0 (E) and up (tightened on pick-sheet off sky/visitor hand onto white rail miter corners)."
+    },
+    {
+      "camera": "2058",
+      "object": "obj:window-shed-north-1",
+      "kind": "offset",
+      "value": 28.9,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "23 cm off (tolerance 10 cm): move it 23 cm toward 248\u00b0 (W) (re-picked off pick-sheet onto actual green window frame corners, previously 42 px too low on blank clapboard)."
+    },
+    {
+      "camera": "2058",
+      "object": "obj:window-shed-north-2",
+      "kind": "offset",
+      "value": 32.5,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "32 cm off at its worst feature (features 31-32 cm; tolerance 10 cm): move that part 32 cm toward 301\u00b0 (NW) and up (tightened on pick-sheet onto true frame corners)."
+    },
+    {
+      "camera": "2058",
+      "object": "obj:window-thatch-flat-7",
+      "kind": "offset",
+      "value": 13.5,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "13 cm off at its worst feature (features 3-13 cm; tolerance 10 cm): move that part 13 cm toward 289\u00b0 (W)"
+    },
+    {
+      "camera": "2065",
+      "object": "crane #2",
+      "kind": "offset",
+      "value": 19.9,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "20 cm off at its worst feature (features 5-20 cm; tolerance 10 cm): move that part 20 cm toward 77\u00b0 (E)"
+    },
+    {
+      "camera": "2065",
+      "object": "crane #3",
+      "kind": "offset",
+      "value": 47.8,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "48 cm off at its worst feature (features 16-48 cm; tolerance 10 cm): move that part 48 cm toward 257\u00b0 (W)"
+    },
+    {
+      "camera": "2065",
+      "object": "obj:ext-drying-shed-racks-1",
+      "kind": "offset",
+      "value": 74.4,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r12",
+      "note": "74 cm off at its worst feature (features 25-74 cm; tolerance 10 cm): move that part 74 cm toward 72\u00b0 (E) and down (top loaf tier ~45 cm too high under gable + 3 chalk bays stop ~50 cm west of east post; old contacts averaged flanking open doors)."
+    },
+    {
+      "camera": "2065",
+      "object": "obj:ext-south-exhaust-cowl-and-light-1 piece 1",
+      "kind": "offset",
+      "value": 23.9,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r12",
+      "note": "piece 1 of 2: 24 cm off (tolerance 10 cm): move it 24 cm toward 66\u00b0 (NE) (re-picked off blank clapboard onto porch lamp on pick-sheet)."
+    },
+    {
+      "camera": "2065",
+      "object": "obj:ext-south-exhaust-cowl-and-light-1 piece 2",
+      "kind": "offset",
+      "value": 31.3,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r12",
+      "note": "piece 2 of 2: 31 cm off (tolerance 10 cm): move it 31 cm toward 66\u00b0 (NE) (re-picked off blank clapboard onto grey exhaust cowl on pick-sheet)."
+    },
+    {
+      "camera": "2065",
+      "object": "obj:ext-west-roof-stovepipe-1",
+      "kind": "offset",
+      "value": 28.4,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r12",
+      "note": "28 cm off at its worst feature (features 0-28 cm; tolerance 10 cm): move that part 28 cm toward 261\u00b0 (W) and down (cap rim tightened +6 px down on pick-sheet)."
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:door-shed-south-loading",
+      "kind": "offset",
+      "value": 31.2,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "31 cm off at its worst feature (features 19-31 cm; tolerance 10 cm): move that part 31 cm toward 288\u00b0 (W) and up (re-picked to 3-pt features on unobstructed white jamb corners clear of visitors)."
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:ext-drying-shed-racks-1",
+      "kind": "offset",
+      "value": 52.8,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r12",
+      "note": "53 cm off at its worst feature (features 36-53 cm; tolerance 10 cm): move that part 53 cm toward 107\u00b0 (E) and down (re-picked to 3-pt features on chalk-rack bays clear of roof gable & visitor jacket; agrees with 2065)."
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:ext-south-exhaust-cowl-and-light-1 piece 1",
+      "kind": "offset",
+      "value": 12.6,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r12",
+      "note": "piece 1 of 2: 13 cm off (tolerance 10 cm): move it 13 cm toward 66\u00b0 (NE)"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:ext-south-exhaust-cowl-and-light-1 piece 2",
+      "kind": "offset",
+      "value": 11.1,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r12",
+      "note": "piece 2 of 2: 11 cm off (tolerance 10 cm): move it 11 cm toward 66\u00b0 (NE)"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:ext-west-roof-stovepipe-1",
+      "kind": "offset",
+      "value": 44.7,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r12",
+      "note": "45 cm off (tolerance 10 cm): move it 45 cm toward 351\u00b0 (N)"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:ext-wsw-window-shutter-1",
+      "kind": "offset",
+      "value": 66.1,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r12",
+      "note": "66 cm off at its worst feature (features 62-66 cm; tolerance 10 cm): move that part 66 cm toward 103\u00b0 (E) and up (re-picked to 4-pt features on shutter edges 5 px clear above visitor head)."
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:window-shed-south-attic",
+      "kind": "offset",
+      "value": 18.8,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "19 cm off at its worst feature (features 17-19 cm; tolerance 10 cm): move that part 19 cm toward 288\u00b0 (W) (re-picked off pick-sheet onto crisp white window frame corners)."
+    },
+    {
+      "camera": "st-2040-deck-e",
+      "object": "obj:railing-stage-c6-c7",
+      "kind": "offset",
+      "value": 21.7,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "22 cm off at its worst feature (features 15-22 cm; tolerance 12 cm): move that part 22 cm toward 267\u00b0 (W) and down"
+    },
+    {
+      "camera": "st-2040-deck-e",
+      "object": "obj:railing-stage-c7-c0",
+      "kind": "offset",
+      "value": 15.1,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "15 cm off at its worst feature (features 2-15 cm; tolerance 12 cm): move that part 15 cm toward 258\u00b0 (W) and down"
+    },
+    {
+      "camera": "st-2040-deck-e",
+      "object": "obj:stage-winding-rope-1",
+      "kind": "offset",
+      "value": 28.8,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r12",
+      "note": "29 cm off (tolerance 12 cm): move it 29 cm toward 173\u00b0 (S)"
+    },
+    {
+      "camera": "st-2040-deck-e",
+      "object": "obj:weeg-bracket-flat-7-2",
+      "kind": "offset",
+      "value": 14.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "14 cm off at its worst feature (features 3-14 cm; tolerance 12 cm): move that part 14 cm toward 67\u00b0 (NE) and down"
+    },
+    {
+      "camera": "st-2040-deck-e",
+      "object": "stage-gate-se",
+      "kind": "offset",
+      "value": 68.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "68 cm off at its worst feature (features 29-68 cm; tolerance 12 cm): move that part 68 cm toward 106\u00b0 (E) and up (old deck contacts hid a ~35-deg gate angle mismatch behind 70/0/70 -> 6 cm; 4-pt features expose the real 68.4 cm error for R12)."
+    },
+    {
+      "camera": "st-2040-tail",
+      "object": "obj:window-flat-0",
+      "kind": "offset",
+      "value": 15.5,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "16 cm off at its worst feature (features 6-16 cm; tolerance 10 cm): move that part 16 cm toward 117\u00b0 (SE) and down (header ~15 cm high, sill ~5.5 cm)."
+    },
+    {
+      "camera": "st-2040-tail",
+      "object": "obj:window-thatch-flat-0",
+      "kind": "offset",
+      "value": 21.2,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "21 cm off at its worst feature (features 10-21 cm; tolerance 10 cm): move that part 21 cm toward 181\u00b0 (S)"
+    },
+    {
+      "camera": "st-2041-brake",
+      "object": "obj:window-thatch-flat-0",
+      "kind": "offset",
+      "value": 32.3,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "32 cm off at its worst feature (features 6-32 cm; tolerance 10 cm): move that part 32 cm toward 146\u00b0 (SE)"
+    },
+    {
+      "camera": "st-2041-brake",
+      "object": "obj:window-thatch-flat-7",
+      "kind": "offset",
+      "value": 16.5,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "16 cm off at its worst feature (features 12-16 cm; tolerance 10 cm): move that part 16 cm toward 310\u00b0 (NW) (agrees with 2058 13.5 cm W; old contacts had 28-50 cm recess-parallax spread)."
+    },
+    {
+      "camera": "st-2045-wheel",
+      "object": "obj:railing-stage-c7-c0",
+      "kind": "offset",
+      "value": 36.3,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "36 cm off at its worst feature (features 26-36 cm; tolerance 10 cm): move that part 36 cm toward 217\u00b0 (SW) and up (re-picked off open background onto white handrail corners on pick-sheet)."
+    },
+    {
+      "camera": "st-2045-wheel",
+      "object": "obj:stage-weeg-red-eye-plate-0",
+      "kind": "offset",
+      "value": 13.1,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r12",
+      "note": "13 cm off (tolerance 10 cm): move it 13 cm toward 248\u00b0 (W) (re-picked off green clapboard onto exact red plate corners on pick-sheet)."
+    },
+    {
+      "camera": "st-2046-thatch",
+      "object": "obj:railing-stage-c7-c0",
+      "kind": "offset",
+      "value": 37.7,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "38 cm off at its worst feature (features 11-38 cm; tolerance 10 cm): move that part 38 cm toward 22\u00b0 (N)"
+    },
+    {
+      "camera": "st-2046-thatch",
+      "object": "obj:window-flat-0",
+      "kind": "offset",
+      "value": 33.6,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "34 cm off at its worst feature (features 17-34 cm; tolerance 10 cm): move that part 34 cm toward 218\u00b0 (SW) and down (sill corners tightened on pick-sheet)."
+    },
+    {
+      "camera": "st-2052-door-f2",
+      "object": "obj:door-flat-2",
+      "kind": "offset",
+      "value": 16.3,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "16 cm off at its worst feature (features 4-16 cm; tolerance 10 cm): move that part 16 cm toward 56\u00b0 (NE) and up"
+    },
+    {
+      "camera": "st-2052-door-f2",
+      "object": "obj:railing-stage-c4-c5",
+      "kind": "offset",
+      "value": 58.7,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "59 cm off at its worst feature (features 19-59 cm; tolerance 10 cm): move that part 59 cm toward 57\u00b0 (NE)"
+    },
+    {
+      "camera": "st-2052-door-f2",
+      "object": "obj:sign-stage-door-danger",
+      "kind": "offset",
+      "value": 29.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "29 cm off at its worst feature (features 27-29 cm; tolerance 10 cm): move that part 29 cm toward 341\u00b0 (N) (re-picked to 4 cardinal points on circular red/white rim; agrees with 2052-t25 30.9 cm)."
+    },
+    {
+      "camera": "st-2052-door-f2",
+      "object": "obj:window-flat-3",
+      "kind": "offset",
+      "value": 26.6,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "27 cm off at its worst feature (features 5-27 cm; tolerance 10 cm): move that part 27 cm toward 182\u00b0 (S) and up"
+    },
+    {
+      "camera": "st-2052-door-f2",
+      "object": "stage-gate",
+      "kind": "offset",
+      "value": 18.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r12",
+      "note": "18 cm off (tolerance 10 cm): move it 18 cm toward 173\u00b0 (S)"
+    }
+  ]
+}

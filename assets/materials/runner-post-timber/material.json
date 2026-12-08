@@ -1,0 +1,132 @@
+{
+  "index": 19,
+  "wp": "WP-21",
+  "id": "runner-post-timber",
+  "name": "Ground-floor rough-hewn oak post (footage-derived)",
+  "where_used": "Heavy vertical structural octagon posts & runner-area beams (IMG_2036 right foreground & background posts)",
+  "contract_parts": [
+    "base"
+  ],
+  "scale_m": [
+    0.8,
+    1.2
+  ],
+  "scale_notes": "Vertical rough-hewn aged oak post with adze marks, checks & chalk dust rubbed into grain (0.8 m wide x 1.2 m tall tile)",
+  "footage_provenance": {
+    "basecolor": {
+      "clip": "IMG_2036.mov",
+      "frame": 57,
+      "time_s": 1.9,
+      "quad_px": [
+        [
+          3018,
+          1685
+        ],
+        [
+          3475,
+          1825
+        ],
+        [
+          3456,
+          2128
+        ],
+        [
+          3026,
+          2128
+        ]
+      ],
+      "method": "rectify_pixels + illumination evening + seamless cross-feather"
+    },
+    "normal_and_roughness": "Multi-scale Scharr normal relief derived directly from rectified IMG_2036 hewn timber + vertical CC0 dark_wood grain",
+    "release12_posts_chalk_oak": {
+      "method": "Lifted & neutralized runner-post-timber/default from dark olive-espresso (#584737, linY=0.0697, sRGB R/B=1.610) to chalk-dusted weathered oak (linY=0.215, sRGB R/B=1.15, G/B=1.08) to fix 2036-f57 posts (-80..-86% Y, R/B 2.17..4.43) and 2053 window posts (-92.6% Y).",
+      "before": {
+        "hex": "#584737",
+        "linY": 0.0699,
+        "sRGB_RB": 1.617
+      },
+      "after": {
+        "hex": "#877e75",
+        "linY": 0.215,
+        "sRGB_RB": 1.143
+      }
+    }
+  },
+  "sources": [
+    {
+      "role": "primary footage (rough-hewn chalk-rubbed post)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2036.mov (frame 57)",
+      "license": "Project-owned capture"
+    },
+    {
+      "role": "fine vertical wood grain",
+      "provider": "Poly Haven",
+      "asset_id": "dark_wood",
+      "url": "https://polyhaven.com/a/dark_wood",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.76,
+      0.95
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.15,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Rough-hewn chalk-rubbed oak post",
+      "blender_name": "mat_runner_post_timber",
+      "achieved_median_srgb_hex": "#877e75",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-post-timber/basecolor_2k.png",
+          "normal": "assets/materials/runner-post-timber/normal_2k.png",
+          "roughness": "assets/materials/runner-post-timber/roughness_2k.png",
+          "ao": "assets/materials/runner-post-timber/ao_2k.png",
+          "orm": "assets/materials/runner-post-timber/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-post-timber/basecolor_1k.png",
+          "normal": "assets/materials/runner-post-timber/normal_1k.png",
+          "roughness": "assets/materials/runner-post-timber/roughness_1k.png",
+          "ao": "assets/materials/runner-post-timber/ao_1k.png",
+          "orm": "assets/materials/runner-post-timber/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-post-timber/basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-post-timber/normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-post-timber/roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-post-timber/ao_2k.ktx2",
+          "orm": "app/public/textures/runner-post-timber/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-post-timber/basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-post-timber/normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-post-timber/roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-post-timber/ao_1k.ktx2",
+          "orm": "app/public/textures/runner-post-timber/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/runner-post-timber/basecolor.ktx2",
+          "normal": "app/public/textures-phone/runner-post-timber/normal.ktx2",
+          "orm": "app/public/textures-phone/runner-post-timber/orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-post-timber/basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-post-timber/orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

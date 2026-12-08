@@ -1,0 +1,383 @@
+{
+  "camera": "2036-f57",
+  "controls": [
+    {
+      "on": "part:base",
+      "his": [
+        395,
+        1410
+      ],
+      "model_xyz": [
+        -2.7644,
+        -3.2246,
+        0.627
+      ],
+      "note": "Wall corner seen unobstructed in the frame; model's runner-barrier v2 post crosses the ray 2.55 m in front.",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:base",
+      "his": [
+        330,
+        520
+      ],
+      "model_xyz": [
+        -2.6836,
+        -3.1377,
+        2.9432
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-s",
+      "his": [
+        2530,
+        1185
+      ],
+      "model_xyz": [
+        2.0659003536479705,
+        -1.4415018307206975,
+        1.508002889223518
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-s",
+      "his": [
+        1730,
+        1340
+      ],
+      "model_xyz": [
+        1.581700176362412,
+        -2.6578017601446176,
+        1.4180028892235181
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-s",
+      "his": [
+        1725,
+        1895
+      ],
+      "model_xyz": [
+        1.415600195106904,
+        -2.5292017359342003,
+        0.5411028892235181
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "runner-plaque",
+      "front": [
+        [
+          3005,
+          1555
+        ],
+        [
+          3565,
+          1825
+        ]
+      ],
+      "features": [
+        {
+          "his": [
+            3030,
+            995
+          ],
+          "model_xyz": [
+            2.7400998091506867,
+            -2.813799921349348,
+            1.9419998807907104
+          ],
+          "note": "top-left frame corner"
+        },
+        {
+          "his": [
+            3660,
+            1030
+          ],
+          "model_xyz": [
+            3.092199922939314,
+            -3.116499788990607,
+            1.9419998807907104
+          ],
+          "note": "top-right frame corner"
+        },
+        {
+          "his": [
+            3575,
+            1815
+          ],
+          "model_xyz": [
+            3.092199922939314,
+            -3.116499788990607,
+            1.4179998807907104
+          ],
+          "note": "bottom-right frame corner"
+        },
+        {
+          "his": [
+            2985,
+            1525
+          ],
+          "model_xyz": [
+            2.7400998091506867,
+            -2.813799921349348,
+            1.4179998807907104
+          ],
+          "note": "bottom-left frame corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:runner-handcart-1",
+      "features": [
+        {
+          "his": [
+            2395,
+            1595
+          ],
+          "model_xyz": [
+            1.6141000870483766,
+            -0.3515000613463178,
+            0.5289993031329298
+          ],
+          "note": "left rear leg/skid foot at floor"
+        },
+        {
+          "his": [
+            2565,
+            1500
+          ],
+          "model_xyz": [
+            1.9710001052057229,
+            -0.48140001145903294,
+            0.5323993031329297
+          ],
+          "note": "front-right leg/skid knee"
+        },
+        {
+          "his": [
+            2725,
+            1400
+          ],
+          "model_xyz": [
+            1.9765000771100545,
+            -0.28040001069024795,
+            0.7659993031329297
+          ],
+          "note": "right handle tip"
+        },
+        {
+          "his": [
+            2410,
+            1465
+          ],
+          "model_xyz": [
+            1.589100088753686,
+            -0.36370006484080386,
+            0.7452993031329297
+          ],
+          "note": "left front bed corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:prop-gf-north-ne-cabinets-and-signs",
+      "on": "part:shed",
+      "contacts": [
+        [
+          2800,
+          810
+        ],
+        [
+          2975,
+          810
+        ],
+        [
+          2975,
+          1005
+        ],
+        [
+          2795,
+          1005
+        ]
+      ]
+    },
+    {
+      "id": "obj:window-shed-wsw-2",
+      "features": [
+        {
+          "his": [
+            388,
+            825
+          ],
+          "model_xyz": [
+            -4.433,
+            -2.406,
+            2.2773
+          ],
+          "note": "top-left frame inner corner"
+        },
+        {
+          "his": [
+            445,
+            822
+          ],
+          "model_xyz": [
+            -4.5113,
+            -2.2321,
+            2.2652
+          ],
+          "note": "1st vertical mullion top"
+        },
+        {
+          "his": [
+            402,
+            1042
+          ],
+          "model_xyz": [
+            -4.4526,
+            -2.404,
+            1.3275
+          ],
+          "note": "bottom-left frame inner corner"
+        },
+        {
+          "his": [
+            465,
+            1038
+          ],
+          "model_xyz": [
+            -4.5292,
+            -2.2501,
+            1.333
+          ],
+          "note": "1st vertical mullion bottom"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:window-gf-north-scrollwork",
+      "features": [
+        {
+          "his": [
+            2642,
+            768
+          ],
+          "model_xyz": [
+            0.8651723798784219,
+            4.940212435666688,
+            2.4734013291835786
+          ],
+          "note": "top-left frame inner corner"
+        },
+        {
+          "his": [
+            2810,
+            768
+          ],
+          "model_xyz": [
+            1.374033369860498,
+            5.145557250245632,
+            2.4562013291835783
+          ],
+          "note": "top-right frame inner corner"
+        },
+        {
+          "his": [
+            2795,
+            950
+          ],
+          "model_xyz": [
+            1.4084005696212534,
+            5.1939805460917885,
+            1.6159013291835784
+          ],
+          "note": "bottom-right frame inner corner"
+        },
+        {
+          "his": [
+            2630,
+            946
+          ],
+          "model_xyz": [
+            0.8922416138979741,
+            4.985630786248747,
+            1.6168013291835786
+          ],
+          "note": "bottom-left frame inner corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "extra:obj:prop-gf-sw-and-kap-details",
+      "on": "ground-displays",
+      "contacts": [],
+      "note": "2.1% here on 6fc20559 (0.77% on 2502b57a; the composite re-built on 1f7a99c9, 884 -> 1004 vertices): piece 8, a tall post with a white sign at the top (x 2600-2700 of the frame, standing between the millstone and the info board), is not in the frame, which shows the far window, wall and rope there; piece 2, the wall panel at the left edge (1.2%), is behind the visitors (release 11's reason: multi-zone composite; distant wall/floor details occluded behind visitors and bed-s in 2036-f57)"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:runner-wall-notice-left",
+      "reason": "partially occluded by standing visitor on far left and shifted off part:base post edge at 7 m range in 2036-f57 (measured at 6.4 cm ok in gf-2053-kap-fence)"
+    },
+    {
+      "id": "obj:runner-rear-fence-1",
+      "reason": "floor-0 base occluded behind standing visitors, foreground barrier rope/sign, and bed-s curb in 2036-f57 (measured head-on at 0.2 cm ok in gf-2053-kap-fence)"
+    },
+    {
+      "id": "obj:cap-model-1",
+      "reason": "standing visitors on far left occlude the cap model"
+    },
+    {
+      "id": "sign-ground-verfwaren",
+      "reason": "mounted on the red-room north wall high above the viewing window, partially clipped behind runner-s-1 frame (measured in gf-2053-verfwaren)"
+    },
+    {
+      "id": "stair-0-1-down",
+      "reason": "floor-0 foot of north stair-0-1-down is occluded behind the bed-s curb and handcart (measured in gf-2053-runners-ne)"
+    },
+    {
+      "id": "obj:kapperij-rope-1",
+      "reason": "upper-left background shadowed and partially behind kapperij beams"
+    },
+    {
+      "id": "obj:prop-gf-west-sw-bench-and-casks",
+      "reason": "occluded behind standing visitors on far left in 2036-f57"
+    },
+    {
+      "id": "red-room",
+      "reason": "lower floor-0 wall contacts of red-room are occluded behind the bed-s curb and handcart in 2036-f57 (measured in gf-2053-rr-corridor)",
+      "modelShows": "both model and HIS show the upper Red Room walls across the room, while its floor-0 base is occluded behind the foreground bed-s curb and handcart"
+    },
+    {
+      "id": "obj:prop-gf-redroom-east-accents",
+      "reason": "east red-room wall/floor accents occluded behind foreground stair-0-1-down, bed-s curb, and runner-handcart-1 in 2036-f57"
+    },
+    {
+      "id": "runner-lamps #3",
+      "reason": "(2502b57a's runner-lamps #4) ceiling attachment point on part:floor-1 (Z=3.30 m) lies out-of-frame above top edge of 2036-f57 (cord exits top edge at y=0)"
+    },
+    {
+      "id": "obj:window-shed-wsw-1",
+      "reason": "occluded behind male visitor standing directly in front of the WSW shed wall at x=530..805 in 2036-f57 (only two small upper-corner glass slivers peek past the shoulders)"
+    },
+    {
+      "id": "runner-barrier",
+      "reason": "release 11 listed every piece in view unseen (#3: standing male visitor at x=540..820 stands directly in front of the left barrier post base on floor-0; #4: suspended rope span (Z=0.44-0.80 m) with zero floor-0 vertices; left post lies outside left frame edge and right post foot lies below bottom edge in 2036-f57; #5: foreground rope barrier post foot lies out-of-frame below bottom edge (y>2160) of 2036-f57; #2: suspended rope span (Z=0.44-0.80 m) behind standing male visitor's legs at x=600..840 with zero floor-0 vertices in 2036-f57; #6: barrier bench/stool tucked behind south chalk bed rim and foreground hand-truck clutter at x=2538..2732 in 2036-f57; #8: eastern barrier stanchion post foot lies below bottom frame edge (y>2160) and behind foreground timber post in 2036-f57); 6fc20559's outline pass draws the prop whole (its meshes merged, vertices unchanged)",
+      "modelShows": "the barrier stands there: the frame hides it behind the standing visitors and below the frame edge (the reasons above); release 11's pieces summed to the same 2.43% of this frame, each under 2%"
+    },
+    {
+      "id": "obj:prop-gf-redroom-roof-wheel",
+      "reason": "0.12% (it moved 75.6 cm on 1f7a99c9; 0.09% on 2502b57a); the frame shows the timber post and beams there and no wheel (gf-2053-verfwaren, which sees it whole, marks it extra)"
+    }
+  ]
+}

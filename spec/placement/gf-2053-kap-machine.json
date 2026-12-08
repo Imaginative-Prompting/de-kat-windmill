@@ -1,0 +1,245 @@
+{
+  "camera": "gf-2053-kap-machine",
+  "controls": [
+    {
+      "on": "part:floor-0",
+      "his": [
+        1355,
+        1915
+      ],
+      "model_xyz": [
+        -3.6143,
+        -0.6724999999999999,
+        0.5
+      ],
+      "note": "Floor-0 seam read right beside the chopping tub rim in the frame; model tub rim grazes the ray 0.27 m in front.",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:tub",
+      "his": [
+        1225,
+        1340
+      ],
+      "model_xyz": [
+        -3.5041998605985176,
+        -0.6936001278812516,
+        1.399999337418135
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:tub",
+      "his": [
+        1630,
+        1455
+      ],
+      "model_xyz": [
+        -2.9749998412106824,
+        -0.993100093624012,
+        1.3427993374181348
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:tub",
+      "his": [
+        2110,
+        1175
+      ],
+      "model_xyz": [
+        -2.5602998653564693,
+        -0.6201000667788181,
+        1.3189993374181348
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:kapperij-frame",
+      "his": [
+        1090,
+        535
+      ],
+      "model_xyz": [
+        -3.3683,
+        -0.8506,
+        2.0235
+      ],
+      "read_on": "6fc20559b682c280",
+      "note": "left kapperij-frame post inner top corner (clear of rope)"
+    },
+    {
+      "on": "part:red-room",
+      "his": [
+        3295,
+        1265
+      ],
+      "model_xyz": [
+        -1.2110004872454168,
+        -0.06960268228406874,
+        0.5841981360001998
+      ],
+      "read_on": "6fc20559b682c280",
+      "note": "bare red-room lower wall corner left of white shovel"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:cap-model-1",
+      "on": "floor-0",
+      "contacts": [
+        [
+          2775,
+          1990
+        ],
+        [
+          3050,
+          1970
+        ],
+        [
+          3380,
+          1910
+        ]
+      ]
+    },
+    {
+      "id": "obj:kapperij-rope-1",
+      "features": [
+        {
+          "his": [
+            580,
+            120
+          ],
+          "model_xyz": [
+            -3.3373,
+            -1.0307,
+            2.2687
+          ],
+          "note": "left hanging hemp rope upper"
+        },
+        {
+          "his": [
+            600,
+            200
+          ],
+          "model_xyz": [
+            -3.3587,
+            -1.0402,
+            2.2277
+          ],
+          "note": "left hanging hemp rope lower"
+        },
+        {
+          "his": [
+            1125,
+            110
+          ],
+          "model_xyz": [
+            -3.118,
+            -0.9362,
+            2.2415
+          ],
+          "note": "center-right rope upper"
+        },
+        {
+          "his": [
+            1220,
+            200
+          ],
+          "model_xyz": [
+            -3.1126,
+            -0.9387,
+            2.1863
+          ],
+          "note": "right crossed rope lower"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:kapperij-barrel-1",
+      "on": "floor-0",
+      "contacts": [
+        [
+          600,
+          1790
+        ],
+        [
+          760,
+          1815
+        ],
+        [
+          910,
+          1690
+        ]
+      ]
+    },
+    {
+      "id": "red-room",
+      "on": "floor-0",
+      "contacts": [
+        [
+          3260,
+          1252
+        ],
+        [
+          3300,
+          1264
+        ],
+        [
+          3510,
+          1322
+        ]
+      ]
+    },
+    {
+      "id": "obj:kapperij-white-shovel-1",
+      "on": "floor-0",
+      "contacts": [
+        [
+          3365,
+          1455
+        ],
+        [
+          3425,
+          1450
+        ],
+        [
+          3495,
+          1405
+        ]
+      ]
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:kapperij-tool-1",
+      "reason": "far-left floor-0 base sits in deep shadow and extends left of model shed wall edge in gf-2053-kap-machine (measured at 3.2 cm ok in 2053)"
+    },
+    {
+      "id": "obj:prop-gf-barrels-redroom-sw-pair",
+      "reason": "front barrel clipped at far-right edge and second barrel outside frame in gf-2053-kap-machine (measured in gf-2053-kap-bridge and gf-2053-rr-corridor)"
+    },
+    {
+      "id": "obj:kapperij-lid-1",
+      "reason": "half-clipped at extreme far-left frame edge in gf-2053-kap-machine (measured in 2053)"
+    },
+    {
+      "id": "obj:kapperij-pole-1",
+      "reason": "occluded behind left wooden barrel and kapperij frame in gf-2053-kap-machine (measured in 2053)"
+    },
+    {
+      "id": "obj:kapperij-shovel-1",
+      "reason": "back-left kapperij shovel is occluded behind the left kapperij frame post and tub in gf-2053-kap-machine (measured in 2053)"
+    },
+    {
+      "id": "obj:prop-gf-sw-and-kap-details",
+      "reason": "multi-zone composite (9x10 m); visible snippet consists of raised trough/wall details around stamperpotten while rest of composite lies outside frame",
+      "modelShows": "both model and HIS show raised trough/wall details around the stamperpotten box, while the rest of this multi-zone composite lies outside the frame"
+    },
+    {
+      "id": "obj:window-shed-wsw-1",
+      "reason": "WSW window-1 opening lies off the left frame edge in HIS (only its outer wooden trim margin peeks behind foreground barrel and wall framing at x=0..212 in APP)"
+    }
+  ]
+}

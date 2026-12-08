@@ -1,0 +1,157 @@
+{
+  "camera": "gf-2053-kap-bridge",
+  "controls": [
+    {
+      "on": "part:bed-s",
+      "his": [
+        2395,
+        975
+      ],
+      "model_xyz": [
+        -0.10409952069395745,
+        -0.579401514425653,
+        1.5079028892235182
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-s",
+      "his": [
+        3400,
+        1170
+      ],
+      "model_xyz": [
+        -0.6229997074392162,
+        -1.8606014387917666,
+        1.4867028892235181
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:kapperij-frame",
+      "his": [
+        720,
+        2060
+      ],
+      "model_xyz": [
+        -2.4986,
+        -0.1859,
+        0.8187
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:tub",
+      "his": [
+        345,
+        1855
+      ],
+      "model_xyz": [
+        -2.565499867395591,
+        -0.5886000671154351,
+        1.339999337418135
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:prop-gf-barrels-redroom-sw-pair",
+      "on": "floor-0",
+      "contacts": [
+        [
+          1985,
+          1775
+        ],
+        [
+          2100,
+          1795
+        ],
+        [
+          2240,
+          1755
+        ],
+        [
+          2285,
+          1585
+        ]
+      ]
+    },
+    {
+      "id": "obj:kapperij-white-shovel-1",
+      "on": "floor-0",
+      "contacts": [
+        [
+          1845,
+          1840
+        ],
+        [
+          1870,
+          1810
+        ],
+        [
+          1905,
+          1775
+        ]
+      ]
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:prop-gf-ne-tv-garland-and-boards",
+      "reason": "distant background NE wall TV and boards partially occluded behind red-room corner and bed-s in gf-2053-kap-bridge"
+    },
+    {
+      "id": "obj:kapperij-bucket-1",
+      "reason": "occluded behind left kapperij-frame post and chopping tub in gf-2053-kap-bridge (measured in 2053)"
+    },
+    {
+      "id": "obj:cap-model-1",
+      "reason": "floor-0 base of cap-model-1 lies below bottom frame edge in gf-2053-kap-bridge (measured in gf-2053-kap-machine)",
+      "modelShows": "both model and HIS show the upper cap-model-1 display, while its floor-0 pedestal foot lies below the bottom frame edge (measured in gf-2053-kap-machine)"
+    },
+    {
+      "id": "obj:kapperij-rope-1",
+      "reason": "partially clipped at top-left edge in gf-2053-kap-bridge (measured in gf-2053-kap-machine)"
+    },
+    {
+      "id": "sign-ground-verfwaren",
+      "reason": "oblique sliver high on red-room wall (measured in gf-2053-verfwaren)"
+    },
+    {
+      "id": "runner-lamps #1",
+      "reason": "clipped above top frame edge in gf-2053-kap-bridge"
+    },
+    {
+      "id": "obj:runner-rear-fence-1",
+      "reason": "floor-0 foot of foreground picket fence extends below bottom frame edge (measured in gf-2053-kap-fence)",
+      "modelShows": "both model and HIS show the upper pickets of the foreground fence, while its floor-0 feet extend below the bottom frame edge (measured in gf-2053-kap-fence)"
+    },
+    {
+      "id": "stair-0-1-up",
+      "reason": "occluded behind foreground runner-s-2 chalk stone in gf-2053-kap-bridge"
+    },
+    {
+      "id": "red-room",
+      "reason": "floor-0 wall base occluded behind stamperpotten bin, shovel, two barrels, and deep shadow in gf-2053-kap-bridge (measured in gf-2053-rr-corridor and gf-2053-kap-machine)",
+      "modelShows": "both model and HIS show the upper Red Room walls, while its floor-0 base is occluded behind the stamperpotten bin, shovel, barrels, and deep shadow (measured in gf-2053-rr-corridor)"
+    },
+    {
+      "id": "obj:prop-gf-sw-and-kap-details",
+      "reason": "multi-zone composite (9x10 m); visible snippet consists of small tools/trough details raised inside stamperpotten box above floor-0 while rest of composite is outside frame",
+      "modelShows": "both model and HIS show raised trough/tool details inside the stamperpotten box above floor-0, while the rest of this multi-zone composite lies outside the frame"
+    },
+    {
+      "id": "obj:door-gf-east-green-diamond",
+      "reason": "completely occluded behind foreground chalk runner stone part:runner-s-2 at x=2400..3840, y=0..1000 in gf-2053-kap-bridge"
+    },
+    {
+      "id": "obj:wall-gf-east-partition",
+      "reason": "completely occluded behind foreground chalk runner stone part:runner-s-2 at x=2300..3840, y=0..1000 in gf-2053-kap-bridge"
+    },
+    {
+      "id": "runner-barrier",
+      "reason": "release 11 listed every piece in view unseen (#1: barrier post foot occluded behind foreground fence post at bottom right; #2: barrier post foot occluded behind foreground fence post at bottom right; #3: barrier rope at bottom right; post feet below frame edge and behind visitor coat); 6fc20559's outline pass draws the prop whole (its meshes merged, vertices unchanged)"
+    }
+  ]
+}

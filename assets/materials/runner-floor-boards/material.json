@@ -1,0 +1,141 @@
+{
+  "index": 18,
+  "wp": "WP-21",
+  "id": "runner-floor-boards",
+  "name": "Ground-floor chalk-dusted pine boards (footage-derived)",
+  "where_used": "Ground floor around the open chalk edge runners (floor-0)",
+  "contract_parts": [
+    "floor-0"
+  ],
+  "scale_m": [
+    2.0,
+    2.0
+  ],
+  "scale_notes": "Tileable 2.0 x 2.0 m wide pine floor boards heavily dusted with ground champagne chalk (IMG_2036)",
+  "footage_provenance": {
+    "basecolor": {
+      "clip": "IMG_2036.mov",
+      "frame": 57,
+      "time_s": 1.9,
+      "quad_px": [
+        [
+          941,
+          1955
+        ],
+        [
+          2458,
+          1933
+        ],
+        [
+          2458,
+          2138
+        ],
+        [
+          922,
+          2143
+        ]
+      ],
+      "method": "rectify_pixels + illumination evening + seamless cross-feather"
+    },
+    "normal_and_roughness": "Derived from rectified IMG_2036 floor + CC0 weathered_brown_planks fine plank grain/joints",
+    "release3_chalk_drifts": "Uneven chalk-dusted ground floor (#c1b9a9): weathered bare pine (#968a78) with domain-warped thick creamy chalk drifts (#ded7c9) half-burying plank seams and darker trodden boot-scuff tracks.",
+    "red_room_gap_hero_rework": "Hero-shot rework vs IMG_2053 f000598 & f001554 (dust: in-texture): light powdery chalk-grey dust over weathered pine floorboards with crisp recessed board seams calibrated to shaded corridor light."
+  },
+  "sources": [
+    {
+      "role": "primary footage (chalk-dusted floor boards)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2036.mov (frame 57)",
+      "license": "Project-owned capture"
+    },
+    {
+      "role": "fine-grain wood & plank joints",
+      "provider": "Poly Haven",
+      "asset_id": "weathered_brown_planks",
+      "url": "https://polyhaven.com/a/weathered_brown_planks",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.78,
+      0.96
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.0,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Chalk-dusted ground-floor pine boards",
+      "blender_name": "mat_runner_floor_boards",
+      "achieved_median_srgb_hex": "#cbc1c3",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-floor-boards/basecolor_2k.png",
+          "normal": "assets/materials/runner-floor-boards/normal_2k.png",
+          "roughness": "assets/materials/runner-floor-boards/roughness_2k.png",
+          "ao": "assets/materials/runner-floor-boards/ao_2k.png",
+          "orm": "assets/materials/runner-floor-boards/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-floor-boards/basecolor_1k.png",
+          "normal": "assets/materials/runner-floor-boards/normal_1k.png",
+          "roughness": "assets/materials/runner-floor-boards/roughness_1k.png",
+          "ao": "assets/materials/runner-floor-boards/ao_1k.png",
+          "orm": "assets/materials/runner-floor-boards/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-floor-boards/basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-floor-boards/normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-floor-boards/roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-floor-boards/ao_2k.ktx2",
+          "orm": "app/public/textures/runner-floor-boards/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-floor-boards/basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-floor-boards/normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-floor-boards/roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-floor-boards/ao_1k.ktx2",
+          "orm": "app/public/textures/runner-floor-boards/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/runner-floor-boards/basecolor.ktx2",
+          "normal": "app/public/textures-phone/runner-floor-boards/normal.ktx2",
+          "orm": "app/public/textures-phone/runner-floor-boards/orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-floor-boards/basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-floor-boards/orm.ktx2"
+        }
+      },
+      "diffuseGain": [
+        1.2241,
+        0.9733,
+        0.5358
+      ],
+      "tintByArea": {
+        "chalk": [
+          1.0529,
+          0.9905,
+          0.9218
+        ],
+        "plain": [
+          -3.8,
+          -0.8,
+          1.6,
+          2.8
+        ],
+        "note": "Hue only, luminance as before. diffuseGain: warm pine (the floor by the partitions against white notice paper, IMG_2053 f756/f766: g/r 0.71, b/r 0.40). chalk: within reach of the open pair (against the white runner stone, f810/f840/f870: 0.84, 0.80). plain [model x, y, full m, gone m]: round the stampers, where the floor stays neutral. The bake multiplies diffuseGain; the other two are the app's."
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "dust": "in-texture"
+}

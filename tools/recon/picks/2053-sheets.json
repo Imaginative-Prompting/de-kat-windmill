@@ -1,0 +1,18 @@
+{
+ "note": "IMG_2053 ground floor: the printed 'De Kat online tour guide' QR sheet on the display case, as a ruler for walk 2 beside the recorded 2.46 m bed stone (7 Dec). Corners on the undistorted workspace frames of local/recon/2053-ground/ws/images: top-left, top-right, bottom-right, bottom-left.",
+ "rects": {
+  "QR sheet on the display case, free": {
+   "frame": 1089,
+   "corners": [[398.2, 202.8], [604.4, 174.1], [690.2, 420.0], [507.1, 465.2]],
+   "bright": false,
+   "channel": "r"
+  },
+  "QR sheet on the display case, held at the A aspect": {
+   "frame": 1089,
+   "corners": [[398.2, 202.8], [604.4, 174.1], [690.2, 420.0], [507.1, 465.2]],
+   "bright": false,
+   "channel": "r",
+   "aspect": 1.41421
+  }
+ }
+}

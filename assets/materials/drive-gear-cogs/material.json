@@ -1,0 +1,137 @@
+{
+  "index": 33,
+  "wp": "WP-21c",
+  "id": "drive-gear-cogs",
+  "name": "Drive-floor worn grimy hardwood gear cogs (IMG_2037)",
+  "where_used": "Wooden cogs (kammen) on cam-wheel, lower-wallower, stone-wheel-n, stone-wheel-s: worn warm-brown/grey hardwood with dark grimy roots via AO",
+  "scale_m": [
+    0.6,
+    0.6
+  ],
+  "sources": [
+    {
+      "provider": "Imaginative Prompting 4K footage",
+      "asset_id": "IMG_2037.mov (f18 0.60s, f246 8.21s, f411 13.71s)",
+      "license": "Project Footage",
+      "url": "local/projection/2037/frame-00018.png"
+    },
+    {
+      "provider": "Poly Haven (soft grain blend)",
+      "asset_id": "weathered-oak",
+      "license": "CC0 1.0 Universal",
+      "url": "https://polyhaven.com/textures"
+    }
+  ],
+  "footage_provenance": {
+    "chalked_flank": {
+      "clip": "IMG_2037.mov",
+      "frame": 18,
+      "time_s": 0.6,
+      "quad_px": [
+        [
+          1966,
+          1242
+        ],
+        [
+          2131,
+          1242
+        ],
+        [
+          2131,
+          1436
+        ],
+        [
+          1966,
+          1436
+        ]
+      ]
+    },
+    "worn_hardwood": {
+      "clips": [
+        "IMG_2037.mov f246 8.21s",
+        "IMG_2037.mov f411 13.71s"
+      ],
+      "quad_px": [
+        [
+          1536,
+          162
+        ],
+        [
+          2208,
+          162
+        ],
+        [
+          2208,
+          313
+        ],
+        [
+          1536,
+          313
+        ]
+      ],
+      "sampled_wb_hex": "#5c4635"
+    }
+  },
+  "pbr": {
+    "metallic": 0.0,
+    "roughness_range": [
+      0.54,
+      0.86
+    ],
+    "normal_convention": "OpenGL",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Worn grimy hardwood gear cogs",
+      "blender_name": "mat_drive_gear_cogs",
+      "achieved_median_srgb_hex": "#5a4433",
+      "frame_swatch_hex": "#5c4635",
+      "frame_swatch_note": "IMG_2037 f246/f411 worn hardwood cogs",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/drive-gear-cogs/basecolor_2k.png",
+          "normal": "assets/materials/drive-gear-cogs/normal_2k.png",
+          "roughness": "assets/materials/drive-gear-cogs/roughness_2k.png",
+          "ao": "assets/materials/drive-gear-cogs/ao_2k.png",
+          "orm": "assets/materials/drive-gear-cogs/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/drive-gear-cogs/basecolor_1k.png",
+          "normal": "assets/materials/drive-gear-cogs/normal_1k.png",
+          "roughness": "assets/materials/drive-gear-cogs/roughness_1k.png",
+          "ao": "assets/materials/drive-gear-cogs/ao_1k.png",
+          "orm": "assets/materials/drive-gear-cogs/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/drive-gear-cogs/basecolor_2k.ktx2",
+          "normal": "app/public/textures/drive-gear-cogs/normal_2k.ktx2",
+          "roughness": "app/public/textures/drive-gear-cogs/roughness_2k.ktx2",
+          "ao": "app/public/textures/drive-gear-cogs/ao_2k.ktx2",
+          "orm": "app/public/textures/drive-gear-cogs/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/drive-gear-cogs/basecolor_1k.ktx2",
+          "normal": "app/public/textures/drive-gear-cogs/normal_1k.ktx2",
+          "roughness": "app/public/textures/drive-gear-cogs/roughness_1k.ktx2",
+          "ao": "app/public/textures/drive-gear-cogs/ao_1k.ktx2",
+          "orm": "app/public/textures/drive-gear-cogs/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/drive-gear-cogs/basecolor.ktx2",
+          "normal": "app/public/textures-phone/drive-gear-cogs/normal.ktx2",
+          "orm": "app/public/textures-phone/drive-gear-cogs/orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/drive-gear-cogs/basecolor.ktx2",
+          "orm": "app/public/textures-preview/drive-gear-cogs/orm.ktx2"
+        }
+      }
+    }
+  ]
+}

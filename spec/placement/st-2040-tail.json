@@ -1,0 +1,181 @@
+{
+  "camera": "st-2040-tail",
+  "controls": [
+    {
+      "on": "part:thatch",
+      "his": [
+        1610,
+        1910
+      ],
+      "model_xyz": [
+        3.0311,
+        3.2619,
+        8.225
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:weeg",
+      "his": [
+        2105,
+        1925
+      ],
+      "model_xyz": [
+        -0.1462,
+        4.2492,
+        7.104
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        2225,
+        1545
+      ],
+      "model_xyz": [
+        -0.1632,
+        4.4498,
+        8.225
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:stage",
+      "his": [
+        3415,
+        1865
+      ],
+      "model_xyz": [
+        -0.3529,
+        8.3947,
+        6.988
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:window-flat-0",
+      "features": [
+        {
+          "his": [
+            1752,
+            1848
+          ],
+          "model_xyz": [
+            2.018280327217936,
+            3.491866863586719,
+            8.08300198222738
+          ],
+          "note": "top-left outer frame corner"
+        },
+        {
+          "his": [
+            1904,
+            1732
+          ],
+          "model_xyz": [
+            1.2003802852722059,
+            3.759766735526167,
+            8.08300198222738
+          ],
+          "note": "top-right outer frame corner"
+        },
+        {
+          "his": [
+            1928,
+            2036
+          ],
+          "model_xyz": [
+            1.1913802845832875,
+            3.764166734117015,
+            7.345001982227379
+          ],
+          "note": "bottom-right outer sill corner"
+        },
+        {
+          "his": [
+            1774,
+            2146
+          ],
+          "model_xyz": [
+            2.0286803273275367,
+            3.491166865215072,
+            7.379001982227379
+          ],
+          "note": "bottom-left outer sill corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:window-thatch-flat-0",
+      "features": [
+        {
+          "his": [
+            1695,
+            650
+          ],
+          "model_xyz": [
+            1.1419,
+            3.2655,
+            10.7279
+          ],
+          "note": "top-left outer frame corner"
+        },
+        {
+          "his": [
+            1755,
+            680
+          ],
+          "model_xyz": [
+            0.5947,
+            3.5442,
+            10.6919
+          ],
+          "note": "top-right outer frame corner"
+        },
+        {
+          "his": [
+            1835,
+            935
+          ],
+          "model_xyz": [
+            0.6549,
+            3.7813,
+            9.9419
+          ],
+          "note": "bottom-right outer frame corner"
+        },
+        {
+          "his": [
+            1780,
+            905
+          ],
+          "model_xyz": [
+            1.2021,
+            3.5026,
+            9.9779
+          ],
+          "note": "bottom-left outer frame corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:railing-stage-c0-c1",
+      "reason": "Only the c1 corner end enters the far bottom-right edge behind the winding wheel; its deck-contact middle-post span lies out of frame past the right/bottom edge (measured at 1.8 cm in 2042-f93)."
+    },
+    {
+      "id": "obj:railing-stage-c1-c2",
+      "reason": "Base along the stage deck between its middle posts is occluded directly behind two foreground visitors standing on the deck (grey jacket/purple hood and beige coat)."
+    },
+    {
+      "id": "obj:stage-weeg-red-eye-plate-3",
+      "reason": "the model shows it (0.15%) below its eave where the frame shows the thatch: 6fc20559 pulled the eave in 26.1 cm (0.06% on 1f7a99c9, the plate itself 2.5 cm lower); the frame shows a red eye plate ~135 px left and lower, on the face past the hip, cut by the frame's bottom edge: the model's plate-3 or a plate the model lacks, so not labelled from this view"
+    }
+  ]
+}

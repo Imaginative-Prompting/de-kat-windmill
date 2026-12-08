@@ -1,0 +1,31 @@
+{
+  "wp": "WP-21d",
+  "source_frames": ["IMG_2065.jpeg", "IMG_2058.jpeg", "IMG_2042.mov", "IMG_2043.mov"],
+  "contract": "docs/contract.md (Materials: the model decides, the app follows)",
+  "solved_camera_ref": "blender/out/match_cameras.json (key 2065)",
+  "description": "Mapping of De Kat exterior surroundings (Zaan water, foreground reeds, quay timber, dyke grass/path, distant footage skyline) to catalog.json material/variant IDs.",
+  "parts": {
+    "part:water": {
+      "surface": { "material": "env-zaan-water", "variant": "default", "blender_name": "mat_env_zaan_water", "uv_scale_m": [3.5, 3.5] },
+      "notes": "Murky peat-olive Zaan absorption (#1f1e15) + anisotropic capillary ripple normal reflecting 30 Nov overcast sky (#969fae); IOR 1.333, roughness 0.06..0.16"
+    },
+    "part:dock": {
+      "quay_deck_and_pilings": { "material": "env-quay-timber", "variant": "default", "blender_name": "mat_env_quay_timber", "uv_scale_m": [2.0, 2.0] },
+      "notes": "Dark wet creosoted quay planks & water-soaked sheet-piling with damp olive algae seams (IMG_2065/2058)"
+    },
+    "part:ground": {
+      "dyke_bank_grass": { "material": "env-dyke-grass-path", "variant": "dyke-grass", "blender_name": "mat_env_dyke_grass", "uv_scale_m": [2.2, 2.2] },
+      "kalverringdijk_walkway": { "material": "env-dyke-grass-path", "variant": "dyke-path", "blender_name": "mat_env_dyke_path", "uv_scale_m": [2.2, 2.2] },
+      "notes": "Wet late-Nov olive dyke grass (#42482c) & damp grey aggregate walkway path (#6b6a66)"
+    },
+    "foreground_and_bank_reeds": {
+      "reed_cards": { "material": "env-foreground-reeds", "variant": "default", "blender_name": "mat_env_foreground_reeds", "uv_scale_m": [1.4, 1.6] },
+      "notes": "RGBA alpha-MASK winter Phragmites reed stems, tawny blades & pale seed plumes sampled from IMG_2065 foreground bank"
+    },
+    "distant_skyline_backdrop": {
+      "horizon_cylinder": { "material": "env-skyline-backdrop", "variant": "default", "blender_name": "mat_env_skyline_backdrop", "uv_scale_m": [1.0, 1.0] },
+      "backdrop_ktx2_1k": "app/public/env/backdrop/zaan_skyline_footage_1k.ktx2",
+      "notes": "Stitched 360-deg Zaanse Schans skyline from our own frames (De Zoeker mill left, misty autumn trees right, across-Zaan bridge/mills west)"
+    }
+  }
+}

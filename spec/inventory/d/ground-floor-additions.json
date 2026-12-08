@@ -1,0 +1,408 @@
+{
+  "floor": "ground-floor",
+  "pass": "d",
+  "auditor": "audit-d",
+  "date": "2026-12-01",
+  "compared_against": "spec/inventory/ground-floor.json (118 items, commit 1d5be0e)",
+  "proof_sheets": [
+    "review/audit-d/disputes-verdict-proof.jpg",
+    "review/audit-d/additions-and-new-errors-proof.jpg"
+  ],
+  "search_method": {
+    "clips_audited": [
+      {
+        "clip": "IMG_2053.mov",
+        "total_frames": 1877,
+        "frames_inspected": 1877,
+        "how": "Every single one of all 1,877 1080p proxy frames in local/track/2053/frames/ rendered into 63 labeled contact sheets (30 frames/sheet, 480x270 per tile with ordinal, PTS-derived time_s, and Laplacian sharpness) and visually inspected in full, plus 70 native 4K (3840x2160) frames extracted by exact presentation ordinal via ffmpeg select=eq(n,k) and examined at 1:1 crop for all 12 disputes and every candidate omission or anomaly."
+      },
+      {
+        "clip": "IMG_2036.mov",
+        "total_frames": 300,
+        "frames_inspected": 300,
+        "how": "All 300 frames decoded at 1080p with exact ffprobe PTS, rendered into 10 labeled contact sheets and inspected in full, plus 4 native 4K frames (incl. f0153, S=72.7) inspected at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2054.mov",
+        "total_frames": 199,
+        "frames_inspected": 199,
+        "how": "All 199 frames decoded at 1080p with exact ffprobe PTS, rendered into 7 labeled contact sheets and inspected in full (close-up of west bay of gf-cabinet-south-3bay-lit ultramarine/lapis lazuli display)."
+      },
+      {
+        "clip": "IMG_2056.jpeg",
+        "total_frames": 1,
+        "frames_inspected": 1,
+        "how": "Native 5712x4284 still EXIF-transposed upright (4284x5712) and inspected in full for giant spare cogwheel, floor chock, East plinth, green photo board, and large iron-hooped barrel on the East wall."
+      }
+    ],
+    "summary": "All 2,376 ground-floor video frames plus IMG_2056.jpeg inspected with fresh eyes; 74 native 4K frames and 40+ 1:1 crops examined. Found 4 additions (3 newly spotted items + 1 split-out TV monitor currently collapsed into wall-gf-ne-tv-panel aliases), confirmed Pass C's verdict on all 12 disputed items (with native-4K addenda), and caught 3 major new errors in the 118-item merged list (notably c-window-redroom-far-nw-pair is a glass reflection of the North exterior wall, not real windows; gf-window-north-scrollwork is a plain 4x4 window with a 2x2 four-circle evergreen Christmas wreath, not scrollwork; and gf-fence-runner-rope-barrier carries 4 hanging placards, not 2) plus 5 minor description corrections."
+  },
+  "items": [
+    {
+      "id": "d-board-wsw-dark-panel-behind-casks",
+      "kind": "board",
+      "description": "Large dark charcoal-grey rectangular board/panel (chalkboard or dark metal/wood sheet) mounted flat on the WSW exterior wall behind the two horizontal casks and octagon post c4.",
+      "relative_position": "Mounted flat on gf-wall-west-exterior immediately north (right) of the round hanging barrel lid of gf-prop-sw-horizontal-casks-and-lid, directly behind the two horizontal casks and post c4, and immediately south (left) of gf-window-west-kapperij-double.",
+      "size": "approx 0.95 m wide x 1.15 m tall (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2053",
+          "frame": 1135,
+          "pts": 39725,
+          "time_s": 66.208333,
+          "where": "upper-left behind horizontal casks and post c4, between SW hanging round barrel lid and kapperij double window"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 1149,
+          "pts": 40215,
+          "time_s": 67.025,
+          "where": "left side directly behind sign-gf-c4-notice on post c4"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 1153,
+          "pts": 40355,
+          "time_s": 67.258333,
+          "where": "left side behind post c4 and above horizontal casks"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "frame": 1135,
+          "pts": 39725,
+          "time_s": 66.208333,
+          "pixels": [
+            [560, 410],
+            [885, 430],
+            [980, 825],
+            [615, 920]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "d-cabinet-kap-back-shelf-and-items",
+      "kind": "cabinet",
+      "description": "Light-wood horizontal workbench/shelf tucked into the recess behind the right (east) side of the kapperij chopping tub directly above prop-gf-kap-white-bucket, holding a small white ceramic/plastic dish and dark tools.",
+      "relative_position": "Behind the east side of gf-machine-kapperij-tub-frame against wall-gf-north-kapperij, directly above prop-gf-kap-white-bucket and immediately east (right) of prop-gf-kap-red-drum.",
+      "size": "approx 0.6-0.8 m visible width at ~0.85 m height (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2053",
+          "frame": 1292,
+          "pts": 45220,
+          "time_s": 75.366667,
+          "where": "center-right visible through kapperij frame directly above prop-gf-kap-white-bucket and right of prop-gf-kap-red-drum"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 1515,
+          "pts": 53025,
+          "time_s": 88.375,
+          "where": "upper-left visible behind rightmost chopping chisel above white bucket"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "frame": 1292,
+          "pts": 45220,
+          "time_s": 75.366667,
+          "pixels": [
+            [2295, 790],
+            [2375, 815],
+            [2325, 765]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "d-prop-kap-west-ledge-jars",
+      "kind": "prop",
+      "description": "Three small glass jars/bottles resting on upper horizontal timber ledges of the WSW kapperij wall: one clear glass jar/cup on the plank ledge immediately above prop-gf-kap-lid, and two small dark cylindrical glass jars on the top window-frame lintel above the north half of gf-window-west-kapperij-double.",
+      "relative_position": "On gf-wall-west-exterior inside the kapperij corner: one clear jar directly above prop-gf-kap-lid and two dark jars sitting on the top header ledge of the north half of gf-window-west-kapperij-double.",
+      "size": "approx 0.08-0.12 m tall each (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2053",
+          "frame": 1634,
+          "pts": 57190,
+          "time_s": 95.316667,
+          "where": "upper-center-left: clear jar on plank ledge directly above prop-gf-kap-lid, two dark jars on window header immediately left of vertical stud"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 1292,
+          "pts": 45220,
+          "time_s": 75.366667,
+          "where": "upper-left: clear glass jar visible on ledge directly above prop-gf-kap-lid"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "frame": 1634,
+          "pts": 57190,
+          "time_s": 95.316667,
+          "pixels": [
+            [1675, 625],
+            [1215, 575],
+            [1345, 585]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "d-prop-ne-tv-monitor",
+      "kind": "prop",
+      "description": "Wood-framed wall-mounted flat-screen TV monitor playing windmill video, draped along its top and sides with frosted evergreen Christmas garland and silver baubles (previously collapsed into wall-gf-ne-tv-panel aliases rather than kept as a standalone prop).",
+      "relative_position": "Mounted at upper-mid height on wall-gf-ne-tv-panel straddling batten '3', between sign-gf-ne-kat-plaque (left/north) and board-gf-ne-map-prints (right/south), above gf-prop-bench-ne-tv-wall.",
+      "size": "approx 0.70 m wide x 0.45 m tall including wood frame (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2053",
+          "frame": 3,
+          "pts": 105,
+          "time_s": 0.175,
+          "where": "upper-right on wall-gf-ne-tv-panel above batten '3', framed in wood with frosted garland and silver baubles"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 761,
+          "pts": 26635,
+          "time_s": 44.391667,
+          "where": "upper-left on wall-gf-ne-tv-panel directly left of small framed notice and tall map"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 766,
+          "pts": 26810,
+          "time_s": 44.683333,
+          "where": "far upper-left on wall-gf-ne-tv-panel"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "frame": 3,
+          "pts": 105,
+          "time_s": 0.175,
+          "pixels": [
+            [2890, 230],
+            [3485, 275],
+            [3410, 735],
+            [2840, 770]
+          ],
+          "image_size": [3840, 2160]
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 766,
+          "pts": 26810,
+          "time_s": 44.683333,
+          "pixels": [
+            [0, 315],
+            [510, 265],
+            [665, 680],
+            [0, 760]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    }
+  ],
+  "dispute_verdicts": [
+    {
+      "merged_id": "wall-gf-ne-tv-panel",
+      "verdict": "PASS_C_RIGHT_WITH_ADDENDUM",
+      "merged_item_status": "KEEP_WALL_FIX_LABELS_AND_SPLIT_TV",
+      "reasoning": "Native 4K IMG_2053 f0003 and f0766 confirm Pass C 100%: the vertical timber battens on the NE numbered plank wall are labeled '2', '3', '4' (not '1, 2, 3'), and the white plank discs down bay 2 read '2A, 2B, 2C, 2D, 2E, 2F' (with 3 blank white discs above 2A, plus blank discs in bays 3 and 4), NOT '24, 25, 26...'. Pass D addendum: native 4K f0689 also shows batten '5' immediately south of gf-door-east-green-diamond beside gf-door-east-entree-frosted. The garlanded TV monitor was improperly collapsed into wall-gf-ne-tv-panel aliases and is split out as d-prop-ne-tv-monitor.",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 3, "pts": 105, "time_s": 0.175, "where": "batten '2', discs '2A'-'2F', batten '3', garlanded TV monitor"},
+        {"clip": "IMG_2053", "frame": 766, "pts": 26810, "time_s": 44.683333, "where": "battens '3' and '4', blank discs, green PRIVE door"},
+        {"clip": "IMG_2053", "frame": 689, "pts": 24115, "time_s": 40.191667, "where": "far left shows batten '5' immediately left of ENTREE frosted door"}
+      ]
+    },
+    {
+      "merged_id": "door-gf-se-giftshop-passage",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "WRONG_REMOVE",
+      "reasoning": "Native 4K IMG_2053 f0658, f0695, f0721, and f0973 prove beyond doubt that NO open SE gift-shop passage exists. The horizontal-plank East partition wall (carrying the green photo board and 3 barrels) meets the South partition wall in a solid 90-degree interior corner (f0973). Directly beneath gf-sign-south-illuminated-exit on the South wall is a CLOSED vertical-plank door carrying a white 'PRIVÉ' sign and a small pale diamond-shaped wooden patch/plaque right of it (c-door-south-se-prive; f0658, f0721). Remove door-gf-se-giftshop-passage and update the SE boundary to a closed corner + closed PRIVÉ door.",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 658, "pts": 23030, "time_s": 38.383333, "where": "closed vertical-plank PRIVE door with diamond wooden plaque beneath green EXIT light"},
+        {"clip": "IMG_2053", "frame": 695, "pts": 24325, "time_s": 40.541667, "where": "closed SE corner and closed PRIVE door"},
+        {"clip": "IMG_2053", "frame": 721, "pts": 25235, "time_s": 42.058333, "where": "closed SE corner behind UP stair"},
+        {"clip": "IMG_2053", "frame": 973, "pts": 34055, "time_s": 56.758333, "where": "close-up floor/wall junction showing solid 90-degree SE corner between East barrel wall and South PRIVE door"}
+      ]
+    },
+    {
+      "merged_id": "gf-prop-barrels-south-se-trio",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "WRONG_POSITION_MOVE_TO_EAST_WALL",
+      "reasoning": "Native 4K IMG_2056.jpeg (upright) and IMG_2053 f0658, f0801, and f0973 prove all 3 barrels/kegs stand in a row along the EAST partition wall behind gf-stair-up, from immediately south of gf-prop-giant-spare-cogwheel right up to the solid 90-degree SE corner beneath gf-board-east-green-photo-board — NOT on the South wall east of the dyewood log.",
+      "evidence": [
+        {"clip": "IMG_2056.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "bottom-right (upright) shows large iron-hooped barrel immediately south of giant cogwheel on East wall"},
+        {"clip": "IMG_2053", "frame": 658, "pts": 23030, "time_s": 38.383333, "where": "reddish keg with wooden handle visible through UP stair rungs against East wall"},
+        {"clip": "IMG_2053", "frame": 801, "pts": 28035, "time_s": 46.725, "where": "small open grey keg and reddish keg visible behind bottom of UP stair against East wall"},
+        {"clip": "IMG_2053", "frame": 973, "pts": 34055, "time_s": 56.758333, "where": "close-up of all 3 barrels lined along East horizontal-plank wall up to 90-degree SE corner"}
+      ]
+    },
+    {
+      "merged_id": "gf-prop-please-touch-stump",
+      "verdict": "PASS_C_RIGHT_WITH_ADDENDUM",
+      "merged_item_status": "FIX_DESCRIPTIONS_ALL_4_SUBCLAIMS",
+      "reasoning": "All 4 bundled sub-claims in Pass C's dispute are confirmed at native 4K: (1) gf-prop-please-touch-stump: east face of dark wooden box clearly reads 'Puim Steen' (pumice stone, not chalk; f1868), north face reads 'Please Touch' (f1057), top right half bears a white printed info card (f1868), and base is a rough barked tree trunk with 4 nailed angled wooden cleat legs (f1714); (2) gf-prop-barrels-redroom-sw-pair: smaller barrel sits BEHIND (east of) the taller barrel along the Red Room South wall (f1551, f1673), not in front of it; (3) gf-window-west-sw-garland: square-framed 2x2 four-circle evergreen Christmas wreath with red baubles at bottom center (f1744), not a red bow; (4) gf-lamp-festoon-south-and-east: festoon string lights continue across the SW ceiling beam (IMG_2036 f0153) AND (Pass D addendum) also run along the NE header beam directly above the TV monitor (IMG_2053 f1551).",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 1868, "pts": 65380, "time_s": 108.966667, "where": "east face reads 'Puim Steen', pumice stones inside, white info card on top right half"},
+        {"clip": "IMG_2053", "frame": 1714, "pts": 59990, "time_s": 99.983333, "where": "rough tree-stump pedestal with 4 nailed cleat legs"},
+        {"clip": "IMG_2053", "frame": 1057, "pts": 36995, "time_s": 61.658333, "where": "north face reads 'Please Touch'"},
+        {"clip": "IMG_2053", "frame": 1551, "pts": 54285, "time_s": 90.475, "where": "smaller barrel tucked behind/east of taller barrel; also top-right shows NE festoon lights above TV"},
+        {"clip": "IMG_2053", "frame": 1744, "pts": 61040, "time_s": 101.733333, "where": "square 2x2 four-circle evergreen wreath with red baubles on SW 4x4 window"},
+        {"clip": "IMG_2036", "frame": 153, "pts": 3060, "time_s": 5.1, "where": "top-left shows warm yellow festoon bulbs continuing across SW ceiling beam"}
+      ]
+    },
+    {
+      "merged_id": "gf-prop-kapperij-white-shovel",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "WRONG_MERGE_DEDUPLICATE",
+      "reasoning": "Native 4K IMG_2053 f1515, f1551, and f1634 confirm exactly TWO distinct shovels in the kapperij: (a) ONE chalk-coated white metal scoop shovel leaning against the east side of gf-machine-stamperpotten (currently duplicated as both gf-prop-kapperij-white-shovel and prop-kap-right-shovel), and (b) ONE all-wooden scoop shovel leaning against the North wall directly east of the NW corner barrel (c-prop-kap-nw-wooden-shovel). Merge gf-prop-kapperij-white-shovel and prop-kap-right-shovel into a single item, keeping c-prop-kap-nw-wooden-shovel separate.",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 1515, "pts": 53025, "time_s": 88.375, "where": "single white metal scoop shovel leaning east of stamperpotten"},
+        {"clip": "IMG_2053", "frame": 1634, "pts": 57190, "time_s": 95.316667, "where": "distinct all-wooden scoop shovel leaning beside NW corner barrel"}
+      ]
+    },
+    {
+      "merged_id": "machine-kapperij",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "DUPLICATE_REMOVE_OR_MERGE",
+      "reasoning": "Native 4K IMG_2053 f1292 and f1515 confirm machine-kapperij is a duplicate umbrella entry combining gf-machine-kapperij-tub-frame and gf-machine-stamperpotten; likewise lamp-kapperij-red-lantern (f1189) duplicates fixture (1) inside gf-lamp-hanging-lanterns. Deduplicate both pairs.",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 1292, "pts": 45220, "time_s": 75.366667, "where": "chopping tub frame and stamperpotten side by side"},
+        {"clip": "IMG_2053", "frame": 1189, "pts": 41615, "time_s": 69.358333, "where": "single red-framed hanging glass lantern above kapperij"}
+      ]
+    },
+    {
+      "merged_id": "board-red-room-ene-info",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "DUPLICATE_REMOVE",
+      "reasoning": "Native 4K IMG_2053 f0047 and f0103 confirm board-red-room-ene-info is an exact duplicate of gf-board-redroom-east-poster-and-photo: one black-framed vertical white text poster mounted above one unframed color landscape photo of red/yellow ochre cliffs between gf-window-redroom-east-4x2 and gf-door-redroom-diamond. Deduplicate.",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 47, "pts": 1645, "time_s": 2.741667, "where": "left side on Red Room East wall"},
+        {"clip": "IMG_2053", "frame": 103, "pts": 3605, "time_s": 6.008333, "where": "center-right on Red Room East wall between 4x2 window and diamond door"}
+      ]
+    },
+    {
+      "merged_id": "prop-red-room-ene-hanging-scoop",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "WRONG_ID_AND_DUPLICATE_RELABEL_WATERING_CAN",
+      "reasoning": "1:1 native 4K crop of IMG_2053 f0103 (and IMG_2036 f0153) proves this single hanging galvanized metal object — also duplicated as item (3) 'metal dome shade' inside gf-lamp-hanging-lanterns — is a hanging galvanized metal WATERING CAN (solid flat unlit metal bottom, angled spout pointing up-left, handle pointing up-right), NOT a lamp shade and NOT a funnel/scoop. Relabel as a hanging watering can and remove item (3) from gf-lamp-hanging-lanterns.",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 103, "pts": 3605, "time_s": 6.008333, "where": "top-center 1:1 crop clearly shows cylindrical galvanized watering can with flat bottom, spout up-left, and handle up-right"},
+        {"clip": "IMG_2036", "frame": 153, "pts": 3060, "time_s": 5.1, "where": "right-center background hanging in front of Red Room East wall beside lit vertical box lantern"}
+      ]
+    },
+    {
+      "merged_id": "sign-c6-let-op",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "DUPLICATE_AND_WRONG_FACE_REMOVE",
+      "reasoning": "Native 4K IMG_2053 f0899 and f0950 prove the 'LET OP' two-person pictogram sign is the exact same 'LET OP! ZAKKENROLLERS' pickpocket sign already in gf-sign-upstair-pickpocket-and-qr, mounted on the EAST face of post c6 beside the UP stair. Native 4K IMG_2036 f0153 proves there is NOTHING mounted beneath gf-board-runner-plaque on the south/SW face of post c6. Remove sign-c6-let-op.",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 899, "pts": 31465, "time_s": 52.441667, "where": "east face of post c6 showing pickpocket two-person pictogram"},
+        {"clip": "IMG_2053", "frame": 950, "pts": 33250, "time_s": 55.416667, "where": "sharp close-up of pickpocket sign + red-striped notice strip on east face of post c6"},
+        {"clip": "IMG_2036", "frame": 153, "pts": 3060, "time_s": 5.1, "where": "south/SW face of post c6 showing bare timber below gf-board-runner-plaque"}
+      ]
+    },
+    {
+      "merged_id": "fence-ne-picket",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "WRONG_POSITION_MOVE_UNDER_NORTH_GARLAND_WINDOW",
+      "reasoning": "Native 4K IMG_2036 f0153 proves fence-ne-picket stands directly beneath gf-window-north-scrollwork (immediately east of gf-stair-down and west of gf-cabinet-north-dark-shutter), carrying a small white 'Exit' sign on its upper-right slats — NOT beneath gf-window-north-wide.",
+      "evidence": [
+        {"clip": "IMG_2036", "frame": 153, "pts": 3060, "time_s": 5.1, "where": "right-center background directly beneath gf-window-north-scrollwork, right of down stair and left of dark shutter, with white 'Exit' sign"}
+      ]
+    },
+    {
+      "merged_id": "gf-prop-chalk-boulder-south",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "WRONG_ID_AND_DUPLICATE_REMOVE",
+      "reasoning": "Native 4K IMG_2053 f1048 and f1057 prove there is only ONE object standing against the South wall directly beneath the white horizontal placard immediately east of gf-cabinet-south-3bay-lit, and it is a rough-barked upright cut dyewood log (prop-gf-south-dyewood-log) with sawn wood grain on top and vertical bark fissures — NOT a chalk boulder. Remove gf-prop-chalk-boulder-south.",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 1048, "pts": 36680, "time_s": 61.133333, "where": "top-down close-up showing cut wood grain and rough bark immediately east of 3-bay cabinet"},
+        {"clip": "IMG_2053", "frame": 1057, "pts": 36995, "time_s": 61.658333, "where": "side view beneath white horizontal placard immediately east of 3-bay cabinet"}
+      ]
+    },
+    {
+      "merged_id": "gf-board-west-post-sheet-and-print",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "WRONG_DUPLICATE_AND_NONEXISTENT_REMOVE",
+      "reasoning": "Native 4K IMG_2053 f1149 confirms the framed white notice on the east face of post c4 duplicates sign-gf-c4-notice. Razor-sharp 4K IMG_2053 f1634 (S=88.4) proves the claimed 'framed B&W print mounted high on the WSW wall beside the kapperij hanging lid' DOES NOT EXIST: above prop-gf-kap-lid are only bare horizontal planks and vertical timber studs (plus one small clear glass jar on the plank ledge, now recorded in d-prop-kap-west-ledge-jars). Remove gf-board-west-post-sheet-and-print.",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 1149, "pts": 40215, "time_s": 67.025, "where": "single framed white notice on post c4 (sign-gf-c4-notice)"},
+        {"clip": "IMG_2053", "frame": 1634, "pts": 57190, "time_s": 95.316667, "where": "1:1 razor-sharp crop above prop-gf-kap-lid proving bare wall planks with no B&W print"}
+      ]
+    }
+  ],
+  "wrong_or_duplicate_items": [
+    {
+      "merged_id": "c-window-redroom-far-nw-pair",
+      "verdict": "WRONG (does not exist — glass reflection of North exterior wall)",
+      "reason": "Native 4K IMG_2053 f0194 and f0203 prove that the two blue-lit 'far NW windows inside the Red Room' added by Pass C are 100% a GLASS REFLECTION of the North exterior wall mirrored in the viewing pane of gf-window-redroom-east-4x2. Directly superimposed over the opaque ochre millstone and interior timber post are the left-right-flipped reflections of gf-window-north-wide, c-window-north-transom (4-pane clerestory), c-sign-north-illuminated-exit (glowing green EXIT box), gf-cabinet-ne-teal-box (with red heart/dot), gf-cabinet-north-dark-shutter, gf-window-north-scrollwork (2x2 evergreen wreath), and gf-stair-down. Pass B's own evidence on gf-window-north-scrollwork had already noted t=10.5-11.5s as 'reflected in Red Room glass'. Remove c-window-redroom-far-nw-pair.",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 194, "pts": 6790, "time_s": 11.316667, "where": "reflected North wide window + 4-pane transom + glowing green EXIT light box + 4-circle garland window floating transparently over ochre stone and timber post"},
+        {"clip": "IMG_2053", "frame": 203, "pts": 7105, "time_s": 11.841667, "where": "reflected teal box, dark shutter, wide window, garland window, and down stair superimposed over ochre stone"}
+      ]
+    },
+    {
+      "merged_id": "gf-window-north-scrollwork",
+      "verdict": "WRONG DESCRIPTION (plain 4x4 window with 2x2 evergreen Christmas wreath, not scrollwork muntins)",
+      "reason": "Native 4K IMG_2053 f0022, f0029 and IMG_2036 f0153 prove this window does NOT have decorative scrollwork or circle-and-X muntins. It is a plain 4x4 multi-pane exterior window with the exact same square-framed 2x2 four-circle evergreen Christmas garland wreath and red baubles/bell at bottom center hung in front of it as gf-window-west-sw-garland.",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 29, "pts": 1015, "time_s": 1.691667, "where": "right half close-up clearly showing green pine-needle 2x2 circle wreath and red baubles hung over plain 4x4 window"},
+        {"clip": "IMG_2036", "frame": 153, "pts": 3060, "time_s": 5.1, "where": "right-center background showing full square 2x2 four-circle evergreen wreath over plain 4x4 window above fence-ne-picket"}
+      ]
+    },
+    {
+      "merged_id": "gf-fence-runner-rope-barrier",
+      "verdict": "PARTIAL MISDESCRIPTION (carries 4 hanging placards, not 2)",
+      "reason": "Description states 'carrying two black skull-and-crossbones DANGER placards', but native 4K frames prove there are FOUR hanging placards around the rope barrier: (1) South rope (IMG_2036 f0153), (2) West rope (IMG_2053 f1149), (3) East rope directly in front of gf-prop-handcart-and-tub (IMG_2053 f0791, f0800), and (4) NE rope behind the handcart (IMG_2036 f0153, white back visible).",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 791, "pts": 27685, "time_s": 46.141667, "where": "third black skull-and-crossbones 'DANGER' placard hanging on East rope directly in front of handcart"},
+        {"clip": "IMG_2036", "frame": 153, "pts": 3060, "time_s": 5.1, "where": "south 'DANGER' placard at lower-left and fourth placard (white back) hanging on NE rope behind handcart"},
+        {"clip": "IMG_2053", "frame": 1149, "pts": 40215, "time_s": 67.025, "where": "west 'DANGER' placard at lower-right"}
+      ]
+    },
+    {
+      "merged_id": "gf-door-east-green-diamond",
+      "verdict": "MINOR DESCRIPTION OMISSIONS (also applies to gf-door-east-brown-diamond, c-door-south-se-prive, gf-cabinet-ne-teal-box, gf-machine-cap-model)",
+      "reason": "Native 4K crops refine five existing items: (1) gf-door-east-green-diamond also carries a white rectangular 'PRIVE' plaque directly below its diamond window plus two long horizontal strap hinges (f0766); (2) gf-door-east-brown-diamond's small white placard below its diamond window also reads 'PRIVE' (f0695); (3) c-door-south-se-prive also has a small pale diamond-shaped wooden patch/plaque immediately right of its 'PRIVÉ' sign (f0658); (4) gf-cabinet-ne-teal-box carries TWO red symbols on its front face (a red heart above a red circle; f0000); (5) gf-machine-cap-model stands on a square/octagonal green base plate resting on two thick wooden floor skids rather than a triangular base, and its green cap beard is lettered 'DE KAT' (f1515, f1551).",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 766, "pts": 26810, "time_s": 44.683333, "where": "green diamond door shows 'PRIVE' plaque and two horizontal strap hinges"},
+        {"clip": "IMG_2053", "frame": 695, "pts": 24325, "time_s": 40.541667, "where": "brown diamond door shows 'PRIVE' plaque"},
+        {"clip": "IMG_2053", "frame": 658, "pts": 23030, "time_s": 38.383333, "where": "South PRIVE door shows pale diamond wooden plaque right of 'PRIVÉ'"},
+        {"clip": "IMG_2053", "frame": 0, "pts": 0, "time_s": 0.0, "where": "far left shows teal box with red heart above red circle"},
+        {"clip": "IMG_2053", "frame": 1515, "pts": 53025, "time_s": 88.375, "where": "cap model square/octagonal green base on two wooden floor skids"}
+      ]
+    }
+  ]
+}

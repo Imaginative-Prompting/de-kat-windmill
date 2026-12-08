@@ -1,0 +1,111 @@
+{
+  "project": "De Kat (Zaanse Schans) \u2014 WP-15 True-Scale Props (Phone-Friendly LOD0 + LOD1)",
+  "blender_library": "blender/props/windmill_props.blend",
+  "license": "Original procedural geometry + WP-08 CC0 PBR materials (CC0 1.0 Universal)",
+  "props": [
+    {
+      "id": "pigment_barrel",
+      "name": "Pigment barrel (stained oak)",
+      "dims_m": "0.54 x 0.54 x 0.78 m",
+      "reference": "IMG_2052 / IMG_2053 barrels & kapperij",
+      "lod0_node": "pigment_barrel_LOD0",
+      "lod1_node": "pigment_barrel_LOD1",
+      "lod0_tris": 716,
+      "lod1_tris": 236,
+      "glb": "app/public/env/props/pigment_barrel.glb",
+      "glb_url": "/env/props/pigment_barrel.glb",
+      "glb_kb": 446.2
+    },
+    {
+      "id": "pigment_sack",
+      "name": "Chalk / pigment sack",
+      "dims_m": "0.46 x 0.32 x 0.70 m",
+      "reference": "IMG_2053 / IMG_2054 cloth sacks",
+      "lod0_node": "pigment_sack_LOD0",
+      "lod1_node": "pigment_sack_LOD1",
+      "lod0_tris": 492,
+      "lod1_tris": 124,
+      "glb": "app/public/env/props/pigment_sack.glb",
+      "glb_url": "/env/props/pigment_sack.glb",
+      "glb_kb": 401.2
+    },
+    {
+      "id": "wheelbarrow",
+      "name": "Wooden wheelbarrow (kruiwagen)",
+      "dims_m": "1.55 x 0.64 x 0.68 m",
+      "reference": "Commons 'Molen De Kat, kruiwagen.jpg'",
+      "lod0_node": "wheelbarrow_LOD0",
+      "lod1_node": "wheelbarrow_LOD1",
+      "lod0_tris": 724,
+      "lod1_tris": 400,
+      "glb": "app/public/env/props/wheelbarrow.glb",
+      "glb_url": "/env/props/wheelbarrow.glb",
+      "glb_kb": 614.6
+    },
+    {
+      "id": "shovel",
+      "name": "Wooden chalk scoop shovel (schop)",
+      "dims_m": "0.28 x 0.14 x 1.32 m",
+      "reference": "IMG_2053 leaning wooden scoop shovel",
+      "lod0_node": "shovel_LOD0",
+      "lod1_node": "shovel_LOD1",
+      "lod0_tris": 188,
+      "lod1_tris": 132,
+      "glb": "app/public/env/props/shovel.glb",
+      "glb_url": "/env/props/shovel.glb",
+      "glb_kb": 425.1
+    },
+    {
+      "id": "rope_barrier",
+      "name": "Visitor rope barrier + DANGER sign",
+      "dims_m": "2.16 x 0.26 x 0.92 m",
+      "reference": "IMG_2036 open-runner rope barrier",
+      "lod0_node": "rope_barrier_LOD0",
+      "lod1_node": "rope_barrier_LOD1",
+      "lod0_tris": 564,
+      "lod1_tris": 266,
+      "glb": "app/public/env/props/rope_barrier.glb",
+      "glb_url": "/env/props/rope_barrier.glb",
+      "glb_kb": 828.4
+    },
+    {
+      "id": "lantern",
+      "name": "Hanging interior mill lantern",
+      "dims_m": "0.23 x 0.23 x 0.90 m",
+      "reference": "IMG_2036 / IMG_2037 warm amber lanterns",
+      "lod0_node": "lantern_LOD0",
+      "lod1_node": "lantern_LOD1",
+      "lod0_tris": 148,
+      "lod1_tris": 140,
+      "glb": "app/public/env/props/lantern.glb",
+      "glb_url": "/env/props/lantern.glb",
+      "glb_kb": 187.2
+    },
+    {
+      "id": "stage_rope_hook",
+      "name": "Stage iron rope hook (kruihaak)",
+      "dims_m": "0.42 x 0.22 x 0.09 m",
+      "reference": "Commons 'Molen De Kat, kruireep.jpg'",
+      "lod0_node": "stage_rope_hook_LOD0",
+      "lod1_node": "stage_rope_hook_LOD1",
+      "lod0_tris": 436,
+      "lod1_tris": 212,
+      "glb": "app/public/env/props/stage_rope_hook.glb",
+      "glb_url": "/env/props/stage_rope_hook.glb",
+      "glb_kb": 195.8
+    },
+    {
+      "id": "chalk_lumps",
+      "name": "Drying-shed chalk tray & lumps",
+      "dims_m": "1.10 x 0.56 x 0.24 m",
+      "reference": "IMG_2065 white chalk racks in drying shed",
+      "lod0_node": "chalk_lumps_LOD0",
+      "lod1_node": "chalk_lumps_LOD1",
+      "lod0_tris": 1228,
+      "lod1_tris": 180,
+      "glb": "app/public/env/props/chalk_lumps.glb",
+      "glb_url": "/env/props/chalk_lumps.glb",
+      "glb_kb": 237.9
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "about": "The thatch's rolled eave on part:thatch (docs/eave-roll-spec.md): the same section on every flat. For each of its seven points the world height z (m) and the grain V it carries (TEXCOORD_2.v, 1 repeat = 1.6 m, 1.0 at P1). build_mill.py draws it, blender/check_glb.py checks the exported rings, app/src/render/reed-courses.ts recognises the rolled export by P1 and P5.",
+  "stations": {
+    "P1": { "z": 8.365, "v": 1.0 },
+    "P2": { "z": 8.285, "v": 1.0573 },
+    "P3": { "z": 8.245, "v": 1.0858 },
+    "P4": { "z": 8.222, "v": 1.1151 },
+    "P5": { "z": 8.212, "v": 1.1746 },
+    "P6": { "z": 8.2, "v": 1.2809 },
+    "P7": { "z": 8.195, "v": 1.3558 }
+  }
+}

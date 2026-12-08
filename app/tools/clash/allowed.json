@@ -1,0 +1,4 @@
+{
+  "about": "Contacts the clash gate accepts: an explicit, minimal list, each with its reason, each a touch (at most maxDepthM, default 0.0005 m), never a pass-through. Part ids are regular expressions (whole id). Empty until a real contact is shown to be one.",
+  "allowed": []
+}

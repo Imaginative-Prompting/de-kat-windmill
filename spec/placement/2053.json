@@ -1,0 +1,400 @@
+{
+  "camera": "2053",
+  "controls": [
+    {
+      "on": "part:kapperij-frame",
+      "his": [
+        2390,
+        400
+      ],
+      "model_xyz": [
+        -3.6635,
+        -0.9981,
+        2.3753
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:kapperij-frame",
+      "his": [
+        2745,
+        975
+      ],
+      "model_xyz": [
+        -3.6347,
+        -0.6964,
+        2.0048
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:tub",
+      "his": [
+        2735,
+        1765
+      ],
+      "model_xyz": [
+        -3.520699863026043,
+        -0.6561001289493629,
+        1.339999337418135
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:tub",
+      "his": [
+        3180,
+        1555
+      ],
+      "model_xyz": [
+        -3.3243998941760498,
+        -0.17490011624207735,
+        1.3407993374181348
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:floor-0",
+      "his": [
+        1870,
+        1875
+      ],
+      "model_xyz": [
+        -5.0959,
+        -0.37170000000000014,
+        0.5
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:floor-0",
+      "his": [
+        1600,
+        2120
+      ],
+      "model_xyz": [
+        -4.8243,
+        -1.0848999999999998,
+        0.5
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:kapperij-frame",
+      "his": [
+        3750,
+        600
+      ],
+      "model_xyz": [
+        -3.033,
+        -0.636,
+        2.1448
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:kapperij-barrel-1",
+      "on": "floor",
+      "contacts": [
+        [
+          2000,
+          1795
+        ],
+        [
+          2120,
+          1825
+        ],
+        [
+          2235,
+          1765
+        ]
+      ]
+    },
+    {
+      "id": "obj:kapperij-bucket-1",
+      "on": "floor",
+      "contacts": [
+        [
+          3585,
+          1585
+        ],
+        [
+          3615,
+          1595
+        ],
+        [
+          3645,
+          1598
+        ]
+      ]
+    },
+    {
+      "id": "obj:kapperij-rope-1",
+      "read_on": "6fc20559b682c280",
+      "features": [
+        {
+          "his": [
+            3020,
+            440
+          ],
+          "model_xyz": [
+            -3.3551,
+            -1.0324,
+            2.2634
+          ],
+          "note": "left diagonal rope lower point"
+        },
+        {
+          "his": [
+            3120,
+            220
+          ],
+          "model_xyz": [
+            -3.3055,
+            -1.0123,
+            2.3734
+          ],
+          "note": "left diagonal rope upper point"
+        },
+        {
+          "his": [
+            3575,
+            440
+          ],
+          "model_xyz": [
+            -3.1159,
+            -0.9316,
+            2.227
+          ],
+          "note": "right diagonal rope lower point"
+        },
+        {
+          "his": [
+            3685,
+            170
+          ],
+          "model_xyz": [
+            -3.0896,
+            -0.9215,
+            2.3548
+          ],
+          "note": "right diagonal rope upper point"
+        }
+      ]
+    },
+    {
+      "id": "obj:kapperij-lid-1",
+      "on": "part:shed",
+      "contacts": [
+        [
+          1815,
+          825
+        ],
+        [
+          1915,
+          985
+        ],
+        [
+          1835,
+          1148
+        ],
+        [
+          1760,
+          985
+        ]
+      ]
+    },
+    {
+      "id": "obj:kapperij-shovel-1",
+      "features": [
+        {
+          "his": [
+            1998,
+            1060
+          ],
+          "model_xyz": [
+            -4.895296453962344,
+            0.6052478138605918,
+            1.722402777152226
+          ],
+          "note": "handle top end"
+        },
+        {
+          "his": [
+            2265,
+            1590
+          ],
+          "model_xyz": [
+            -4.762900854008371,
+            0.428744513288541,
+            0.8286027771522259
+          ],
+          "note": "blade shoulder/heel"
+        },
+        {
+          "his": [
+            2305,
+            1785
+          ],
+          "model_xyz": [
+            -4.753203232257653,
+            0.3333442715048852,
+            0.5064027771522259
+          ],
+          "note": "blade tip at floor"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:kapperij-tool-1",
+      "on": "floor-0",
+      "contacts": [
+        [
+          1905,
+          1865
+        ],
+        [
+          1935,
+          1870
+        ],
+        [
+          1965,
+          1840
+        ]
+      ]
+    },
+    {
+      "id": "obj:window-shed-wsw-2",
+      "features": [
+        {
+          "his": [
+            788,
+            662
+          ],
+          "model_xyz": [
+            -4.7292,
+            -1.8031,
+            2.2385
+          ],
+          "note": "right sash top-right corner"
+        },
+        {
+          "his": [
+            818,
+            945
+          ],
+          "model_xyz": [
+            -4.7292,
+            -1.8031,
+            2.0118
+          ],
+          "note": "right sash 1st glazing bar"
+        },
+        {
+          "his": [
+            850,
+            1222
+          ],
+          "model_xyz": [
+            -4.7295,
+            -1.8076,
+            1.785
+          ],
+          "note": "right sash middle glazing bar"
+        },
+        {
+          "his": [
+            908,
+            1742
+          ],
+          "model_xyz": [
+            -4.7255,
+            -1.8015,
+            1.3315
+          ],
+          "note": "right sash bottom-right corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:window-shed-wsw-1",
+      "features": [
+        {
+          "his": [
+            1072,
+            695
+          ],
+          "model_xyz": [
+            -4.8398,
+            -1.4717,
+            2.2725
+          ],
+          "note": "sash top-left corner"
+        },
+        {
+          "his": [
+            1564,
+            718
+          ],
+          "model_xyz": [
+            -5.2569,
+            -0.5168,
+            2.2685
+          ],
+          "note": "sash top-right corner"
+        },
+        {
+          "his": [
+            1594,
+            1358
+          ],
+          "model_xyz": [
+            -5.2569,
+            -0.5168,
+            1.3515
+          ],
+          "note": "sash bottom-right corner"
+        },
+        {
+          "his": [
+            1192,
+            1552
+          ],
+          "model_xyz": [
+            -4.8398,
+            -1.4717,
+            1.3025
+          ],
+          "note": "sash bottom-left corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:kapperij-drum-1",
+      "reason": "floor foot occluded behind chopping tub rim in 2053"
+    },
+    {
+      "id": "obj:prop-gf-sw-and-kap-details",
+      "reason": "multi-zone composite (9x10 m); only 0.11% background details visible behind kapperij frame and shed posts in 2053"
+    },
+    {
+      "id": "obj:kapperij-pole-1",
+      "reason": "floor-0 foot occluded behind kapperij-barrel-1 and kapperij-shovel-1, while upper shaft leans against a corner where model part:shed recesses 70 cm behind the pole in 2053"
+    },
+    {
+      "id": "obj:ext-yard-millstones-1",
+      "reason": "exterior yard millstones outside the WSW shed windows are completely obscured by overexposed blown-out white window glare in interior frame 2053"
+    },
+    {
+      "id": "runner-barrier",
+      "reason": "release 11 listed every piece in view unseen (#2: occluded behind chopping tub and red drum in 2053; #3: occluded behind chopping tub in 2053); 6fc20559's outline pass draws the prop whole (its meshes merged, vertices unchanged)"
+    }
+  ]
+}

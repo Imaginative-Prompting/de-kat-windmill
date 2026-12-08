@@ -1,0 +1,206 @@
+{
+  "floor": "ground-floor",
+  "pass": "f",
+  "auditor": "audit-f",
+  "date": "2026-12-01",
+  "compared_against": "spec/inventory/ground-floor.json (115 active items, 3 removed, commit b04f47d)",
+  "result": "NIL_ADDITIONS_AUDIT_COMPLETE",
+  "proof_sheets": [
+    "review/audit-f/pass-e-verification-proof.jpg",
+    "review/audit-f/nil-search-4k-coverage-proof.jpg"
+  ],
+  "search_method": {
+    "clips_audited": [
+      {
+        "clip": "IMG_2053.mov",
+        "total_frames": 1877,
+        "frames_inspected": 1877,
+        "native_4k_frames_inspected": 95,
+        "how": "All 1,877 1080p proxy frames in local/track/2053/frames/ (ordinals and PTS from local/track/2053/frames.json) rendered into 63 labeled 5x6 contact sheets (512x288 per tile with exact presentation ordinal, PTS time_s, and Laplacian sharpness) and visually inspected end-to-end. Then 95 sharp native 4K (3840x2160) frames extracted by exact presentation ordinal via ffmpeg select=eq(n,k) and examined across 6 full-zone native-4K sheets plus 5 targeted 1:1 / brightened native-resolution crop sheets covering every wall, corner, ceiling, floor, display case, door, window, stair, fence, and machine."
+      },
+      {
+        "clip": "IMG_2036.mov",
+        "total_frames": 300,
+        "frames_inspected": 300,
+        "native_4k_frames_inspected": 4,
+        "how": "All 300 frames decoded at 1080p with exact ffprobe presentation ordinals and PTS, rendered into 10 labeled 5x6 contact sheets and visually inspected in full, plus 4 native 4K frames (f0057, f0103, f0153, f0265) examined at 1:1 native crops (plaque, rope barrier and 4th NE placard, open chalk runners, North wall, DOWN stair, ceiling festoons and lobby lantern)."
+      },
+      {
+        "clip": "IMG_2054.mov",
+        "total_frames": 199,
+        "frames_inspected": 199,
+        "native_4k_frames_inspected": 2,
+        "how": "All 199 frames decoded at 1080p with exact ffprobe presentation ordinals and PTS, rendered into 7 labeled 5x6 contact sheets and visually inspected in full, plus 2 native 4K frames (f0003, f0169) examined at 1:1 resolution."
+      },
+      {
+        "clip": "IMG_2056.jpeg",
+        "total_frames": 1,
+        "frames_inspected": 1,
+        "native_4k_frames_inspected": 1,
+        "how": "Native 5712x4284 still EXIF-transposed upright (4284x5712) and visually inspected in full plus brightened 1:1 native crops of the East wall, plinth/shelf, floor chock, green photo board, barrel edge, and mounting hardware behind the cogwheel spokes."
+      }
+    ],
+    "zones_checked_at_native_4k": [
+      {
+        "zone": "North exterior wall, NE lobby, DOWN stair, and NE TV wall",
+        "frames_4k": [
+          "IMG_2053 f0000, f0003, f0005, f0008, f0014, f0016, f0022, f0029, f0031, f0047, f0080, f0747, f0748, f0749, f0750, f0751, f0752, f0753, f0754, f0759, f0761, f0766, f1536, f1542, f1548, f1551, f1555, f1563, f1567",
+          "IMG_2036 f0153, f0265"
+        ]
+      },
+      {
+        "zone": "Red Room enclosure (East, South, West walls), Red Room interior, open chalk runners, and floor-1 ceiling overhead",
+        "frames_4k": [
+          "IMG_2053 f0103, f0111, f0124, f0151, f0178, f0194, f0203, f0219, f0236, f0259, f0283, f0290, f0435, f0458, f0482, f0528, f0584, f0598",
+          "IMG_2036 f0057, f0103, f0153, f0265"
+        ]
+      },
+      {
+        "zone": "East partition wall (green PRIVE door, EXIT column, ENTREE door, green alcove, brown PRIVE door, plinth/doll, cogwheel, UP stair, SE corner, handcart)",
+        "frames_4k": [
+          "IMG_2053 f0658, f0676, f0677, f0681, f0686, f0689, f0693, f0695, f0703, f0721, f0766, f0791, f0801, f0820, f0899, f0915, f0933, f0950, f0973",
+          "IMG_2056.jpeg (4284x5712 native)"
+        ]
+      },
+      {
+        "zone": "South partition wall (SE PRIVÉ door, EXIT box, blue painting, dyewood log, 3-bay lit cabinet & barrels, windmill model case, white 20-cog wheel, hinged photo rack, Delft tiles, pumice stump, red apothecary cabinet, SW ceiling spotlights)",
+        "frames_4k": [
+          "IMG_2053 f1057, f1070, f1093, f1704, f1714, f1727, f1744, f1746, f1748, f1766, f1789, f1824, f1831, f1849, f1868",
+          "IMG_2054 f0003, f0169"
+        ]
+      },
+      {
+        "zone": "West exterior wall, SW corner, kapperij corner & overhead hoist, stamperpotten, and cap model",
+        "frames_4k": [
+          "IMG_2053 f1135, f1139, f1149, f1153, f1168, f1175, f1189, f1292, f1305, f1334, f1371, f1389, f1515, f1551, f1634, f1673"
+        ]
+      }
+    ],
+    "summary": "All 2,376 ground-floor video frames plus IMG_2056.jpeg inspected with fresh eyes; 102 native full-resolution frames and 40+ 1:1 native crops examined across all 5 zones. Confirmed all Pass E findings (both additions, the ENTREE bin removal, and the Red Room East wreath correction). Found ZERO new physical omissions missing from spec/inventory/ground-floor.json (115 active items, commit b04f47d), ending the ground floor's omission hunt. Recorded 1 minor residual stale description from Pass E's merge (gf-window-redroom-east-4x2 still says 'Dark looped Christmas garland') and 1 minor sub-detail on gf-prop-handcart-and-tub (a second smaller round bucket tucked behind the main tub inside the handcart)."
+  },
+  "items": [],
+  "pass_e_verification": {
+    "additions_checked": [
+      {
+        "id": "e-prop-ne-corner-mortised-sail-stock",
+        "verdict": "CONFIRMED",
+        "evidence": [
+          {"clip": "IMG_2053", "frame": 0, "pts": 0, "time_s": 0.0, "where": "center-left between Souvenirs/Exit door and batten '2'"},
+          {"clip": "IMG_2053", "frame": 3, "pts": 105, "time_s": 0.175, "where": "sharp 1:1 4K close-up of weathered mortised timber with 5 square mortise slots and diagonal front rail"},
+          {"clip": "IMG_2053", "frame": 753, "pts": 26355, "time_s": 43.925, "where": "left-side oblique view clear of passing visitor showing wooden box/brace base at north end of wall-gf-ne-tv-panel"}
+        ],
+        "notes": "100% real, physical weathered mortised windmill timber / sail-stock section and slanted wooden support frame/rail standing in the NE corner between gf-door-souvenir-exit and batten '2'."
+      },
+      {
+        "id": "e-lamp-sw-ceiling-spotlights",
+        "verdict": "CONFIRMED",
+        "evidence": [
+          {"clip": "IMG_2053", "frame": 1744, "pts": 61040, "time_s": 101.733333, "where": "top-center directly above 'VERFMOLEN DE KAT ANNO 1782' crest and white speaker/power box"},
+          {"clip": "IMG_2053", "frame": 1746, "pts": 61110, "time_s": 101.85, "where": "top-center showing both cylindrical directional spotlights screwed into the SW timber ceiling planks"}
+        ],
+        "notes": "100% real pair of cylindrical brushed-metal directional spotlights screwed directly into the SW ceiling planks above gf-cabinet-sw-red-apothecary and gf-board-south-hinged-photo-rack, with black cable running down to c-prop-sw-red-cabinet-top-box."
+      }
+    ],
+    "removals_checked": [
+      {
+        "id": "prop-gf-east-entree-bin",
+        "verdict": "CONFIRMED_REMOVED",
+        "evidence": [
+          {"clip": "IMG_2053", "frame": 681, "pts": 23835, "time_s": 39.725, "where": "bare plank floor directly inside frosted ENTREE door; black-bag-lined barrel at bottom foreground is gf-prop-trash-barrel-east-column"},
+          {"clip": "IMG_2053", "frame": 686, "pts": 24010, "time_s": 40.016667, "where": "bare floor in front of frosted ENTREE door"},
+          {"clip": "IMG_2053", "frame": 695, "pts": 24325, "time_s": 40.541667, "where": "clear 1:1 4K view of bare wooden floor directly inside ENTREE door and green alcove, with EXIT column barrel in bottom foreground"},
+          {"clip": "IMG_2053", "frame": 766, "pts": 26810, "time_s": 44.683333, "where": "bottom-right confirms the single black-bag-lined wooden barrel at the foot of the East EXIT timber column"}
+        ],
+        "notes": "Confirmed duplicate/non-existent. No waste bin sits inside the frosted ENTREE door; the barrel in the foreground of f0681-f0695 is gf-prop-trash-barrel-east-column."
+      }
+    ],
+    "corrections_checked": [
+      {
+        "id": "gf-prop-redroom-ene-hanging-garland",
+        "verdict": "CONFIRMED",
+        "evidence": [
+          {"clip": "IMG_2053", "frame": 103, "pts": 3605, "time_s": 6.008333, "where": "center shows square-framed 2x2 four-circle evergreen wreath covering left/south 2x2 panes of gf-window-redroom-east-4x2"},
+          {"clip": "IMG_2053", "frame": 236, "pts": 8260, "time_s": 13.766667, "where": "1:1 4K close-up confirms pine-needle wreath with long red-and-white patterned ribbon dangling down center"}
+        ],
+        "notes": "Confirmed square-framed 2x2 four-circle evergreen Christmas wreath with red-and-white patterned ribbon (matching the North and SW window wreaths). Note: gf-window-redroom-east-4x2 description still retains the stale pre-Pass-E text 'Dark looped Christmas garland hangs in front of it.' (recorded below)."
+      }
+    ]
+  },
+  "wrong_or_duplicate_items": [],
+  "minor_text_notes": [
+    {
+      "merged_id": "gf-window-redroom-east-4x2",
+      "kind": "STALE_DESCRIPTION_AFTER_PASS_E_MERGE",
+      "note": "Commit b04f47d updated gf-prop-redroom-ene-hanging-garland and gf-wall-redroom-east to describe the square-framed 2x2 four-circle evergreen Christmas wreath with red-and-white patterned ribbon, but gf-window-redroom-east-4x2.description still reads 'Plain grid viewing window in the ENE wall of the Red Room. Dark looped Christmas garland hangs in front of it.' (Similarly, prop-red-room-ene-hanging-scoop.relative_position still mentions legacy alias 'window-red-room-ene-3x2'.)",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 103, "pts": 3605, "time_s": 6.008333, "where": "4x2 viewing window with square-framed 2x2 four-circle evergreen wreath over south 2x2 panes"},
+        {"clip": "IMG_2053", "frame": 236, "pts": 8260, "time_s": 13.766667, "where": "close-up of wreath and red-and-white patterned ribbon"}
+      ]
+    },
+    {
+      "merged_id": "gf-prop-handcart-and-tub",
+      "kind": "MINOR_DETAIL_REFINEMENT",
+      "note": "Brightened 1:1 4K frames show that inside the dark-red rectangular wooden handcart box, behind the main large round shallow collection tub, sits a second smaller round chalk-dusted bucket (not a separate room prop, just a second vessel inside the inventoried handcart).",
+      "evidence": [
+        {"clip": "IMG_2053", "frame": 791, "pts": 27685, "time_s": 46.141667, "where": "bottom-right inside dark-red handcart box"},
+        {"clip": "IMG_2053", "frame": 801, "pts": 28035, "time_s": 46.725, "where": "bottom-right inside handcart beside open chalk bed rim"}
+      ]
+    }
+  ],
+  "ruled_out_candidates": [
+    {
+      "candidate": "Apparent framed picture high on WSW kapperij wall above prop-gf-kap-lid",
+      "frames": ["IMG_2053 f1292", "IMG_2053 f1515", "IMG_2053 f1634"],
+      "verdict": "RULED_OUT_AT_4K",
+      "reason": "1:1 4K crops prove it is an empty vertical timber wall-stud bay showing chalk-dusted horizontal siding ledges (where d-prop-kap-west-ledge-jars sits), not a framed picture."
+    },
+    {
+      "candidate": "Apparent recessed shelves/bottles inside gf-window-redroom-west-small",
+      "frames": ["IMG_2053 f1168", "IMG_2053 f1551", "IMG_2053 f1673"],
+      "verdict": "RULED_OUT_AT_4K",
+      "reason": "1:1 4K crops prove the opening looks directly through at the ochre edge-runner stone and timber sweep frame inside the Red Room."
+    },
+    {
+      "candidate": "Apparent angled overhead hood/air curtain above gf-door-east-entree-frosted",
+      "frames": ["IMG_2053 f0676", "IMG_2053 f0677", "IMG_2053 f0689", "IMG_2053 f0695"],
+      "verdict": "RULED_OUT_AT_4K",
+      "reason": "Brightened multi-angle 1:1 4K crops (f0676, f0677) show it is the dark upper transom/door frame of gf-door-east-entree-frosted crossed diagonally in foreground parallax by the heavy timber knee brace of the East EXIT column."
+    },
+    {
+      "candidate": "Apparent green-and-white container at foot of e-prop-ne-corner-mortised-sail-stock",
+      "frames": ["IMG_2053 f0747", "IMG_2053 f0750", "IMG_2053 f0751", "IMG_2053 f0753"],
+      "verdict": "RULED_OUT_AT_4K",
+      "reason": "Visitor's personal cup/item set on the north end of gf-prop-bench-ne-tv-wall beside a standing visitor; absent in f0000-f0005."
+    },
+    {
+      "candidate": "Apparent slatted basket/bag in front of SW bench",
+      "frames": ["IMG_2053 f1135", "IMG_2053 f1139", "IMG_2053 f1714", "IMG_2053 f1727"],
+      "verdict": "RULED_OUT_AT_4K",
+      "reason": "Visitor's personal tote bag at her feet in f1135-f1145; floor in front of gf-prop-bench-sw-window is completely bare in f1714-f1727 once she leaves."
+    },
+    {
+      "candidate": "Apparent square light switch on NE face of SE structural timber post",
+      "frames": ["IMG_2053 f0658", "IMG_2053 f0721"],
+      "verdict": "RULED_OUT_AT_4K",
+      "reason": "2x native 4K crop proves it is a structural wrought-iron tie-rod washer plate and square nut bolted through the heavy timber column, with no wiring or conduit."
+    },
+    {
+      "candidate": "Apparent glowing yellow window/light-box immediately south of board-gf-ne-silhouette-frieze",
+      "frames": ["IMG_2053 f1536", "IMG_2053 f1542", "IMG_2053 f1551", "IMG_2053 f1563"],
+      "verdict": "RULED_OUT_AT_4K",
+      "reason": "1:1 4K sequence shows board-gf-ne-silhouette-frieze ends cleanly at a straight vertical edge, and the warm yellow glow right of it is the open upper gap looking into the lit East/drive-floor space beyond the frieze header."
+    },
+    {
+      "candidate": "Dark diagonal pipe/rod visible through spokes behind gf-prop-giant-spare-cogwheel",
+      "frames": ["IMG_2056.jpeg"],
+      "verdict": "RULED_OUT_AT_4K",
+      "reason": "Concealed structural mounting brace/support behind the cogwheel spokes paired with the top wall hub-pin mount; does not project outside the cogwheel silhouette."
+    },
+    {
+      "candidate": "Dark horizontal slats/shelves below gf-cabinet-ne-teal-box on North wall",
+      "frames": ["IMG_2053 f0000", "IMG_2053 f0005", "IMG_2053 f0014"],
+      "verdict": "RULED_OUT_AT_4K",
+      "reason": "Brightened 1:1 4K crops (f0005, f0014) prove these are deep shadows on the horizontal wainscoting next to c-cabinet-north-under-wide-window; the floor directly below gf-cabinet-ne-teal-box is bare."
+    }
+  ]
+}

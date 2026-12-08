@@ -1,0 +1,498 @@
+{
+  "what": "The sky colour target (release 12): the sky's colour against the white paint in the same frame (a phone white-balances each shot, so no frame's absolute sky is a target). Read by app/tools/sky-check.mjs (the gates) and app/tools/sky-stops.mjs (the dome's horizon).",
+  "decided": "the review, 5 Dec 2026: \"the sky gate's targets are DECIDED (the material library's audit, sky-vs-white-paint-audit.jpg): (A) lit WHITE PAINT B/R 1.00 \u00b10.03 in our render at the views (2051-f195 handrail, 2042-f93, the white stile at 2052-t25) ... (B) the visible sky B/R \u00f7 white-paint B/R = 1.14 \u00b10.04, measured as in his CLEANLY EXPOSED frames (2065, 2041-brake, 2051-cap, 2042-f93; exclude highlight-lifted shots). the bake balances the HDR for (A); your dome stops come from the balanced file, with the horizon blend tuned for (B); haze/fog follow the horizon.\"",
+  "gates": {
+    "paint": {
+      "views": [
+        "2051-f195",
+        "2042-f93",
+        "2052-t25"
+      ],
+      "BR": 1.0,
+      "tol": 0.03,
+      "how": "each view's lit white paint (ext-mill-paint/rail-white at or above its median luma), median sRGB"
+    },
+    "sky_over_paint": {
+      "views": [
+        "2065",
+        "st-2041-brake",
+        "st-2051-cap",
+        "2042-f93"
+      ],
+      "BR": 1.14,
+      "tol": 0.04,
+      "GR": 1.054,
+      "how": "median over the views of (sky B/R)/(lit paint B/R); GR is the clean frames' median, reported, not gated"
+    }
+  },
+  "his_clean_frames": {
+    "frames": [
+      "2065",
+      "st-2041-brake",
+      "st-2051-cap",
+      "2042-f93"
+    ],
+    "sky_over_paint": {
+      "BR": 1.1433,
+      "GR": 1.054
+    },
+    "paint": {
+      "BR": 0.9739,
+      "GR": 0.9937
+    }
+  },
+  "measured_by": "the material library, 5 Dec 2026 (mean sRGB in full-resolution pixel boxes; paint crops inside lit, zero-bleed cores, std 2.8-9.7, no clipping; sheet lanes/model/review/materials/r12-mat-review/sky-vs-white-paint-audit.jpg). Ratios and medians recomputed from those means by the app.",
+  "per_frame": {
+    "2042-f93": {
+      "file": "i2042_w2_f0093.png (3840x2160, video)",
+      "sky_box": "[3072:3648,86:480]",
+      "sky": [
+        201.6,
+        206.9,
+        212.5
+      ],
+      "paint_box": "[3220:3275,1315:1330]",
+      "paint_what": "rail, vertical face",
+      "paint": [
+        163.6,
+        161.7,
+        154.6
+      ],
+      "sky_ratios": {
+        "BR": 1.0541,
+        "GR": 1.0263
+      },
+      "paint_ratios": {
+        "BR": 0.945,
+        "GR": 0.9884
+      },
+      "sky_over_paint": {
+        "BR": 1.1154,
+        "GR": 1.0383
+      },
+      "primary": true,
+      "clean_exposure": true
+    },
+    "2046-t0.2": {
+      "file": "IMG_2046 at t=0.2 s (3840x2160, video)",
+      "sky_box": "[760:955,40:290]",
+      "sky": [
+        225.9,
+        229.1,
+        231.5
+      ],
+      "paint_box": "[222:240,825:910]",
+      "paint_what": "tailbeam cleat, vertical",
+      "paint": [
+        189.4,
+        197.8,
+        197.3
+      ],
+      "sky_ratios": {
+        "BR": 1.0248,
+        "GR": 1.0142
+      },
+      "paint_ratios": {
+        "BR": 1.0417,
+        "GR": 1.0444
+      },
+      "sky_over_paint": {
+        "BR": 0.9838,
+        "GR": 0.9711
+      },
+      "primary": true,
+      "clean_exposure": false
+    },
+    "2051-f195": {
+      "file": "i2051_w2_f0195.png (3840x2160, video)",
+      "sky_box": "[1996:2764,86:520]",
+      "sky": [
+        216.5,
+        218.7,
+        221.4
+      ],
+      "paint_box": "[3325:3375,1290:1304]",
+      "paint_what": "rail, vertical face",
+      "paint": [
+        167.2,
+        165.6,
+        164.1
+      ],
+      "sky_ratios": {
+        "BR": 1.0226,
+        "GR": 1.0102
+      },
+      "paint_ratios": {
+        "BR": 0.9815,
+        "GR": 0.9904
+      },
+      "sky_over_paint": {
+        "BR": 1.042,
+        "GR": 1.0199
+      },
+      "primary": true,
+      "clean_exposure": false
+    },
+    "2052-t17": {
+      "file": "IMG_2052 at t=17.0 s (3840x2160, video)",
+      "sky_box": "[1600:3200,120:650]",
+      "sky": [
+        208.5,
+        216.8,
+        226.0
+      ],
+      "paint_box": "[490:620,1840:1865]",
+      "paint_what": "rail, lit face",
+      "paint": [
+        220.3,
+        225.1,
+        228.2
+      ],
+      "sky_ratios": {
+        "BR": 1.0839,
+        "GR": 1.0398
+      },
+      "paint_ratios": {
+        "BR": 1.0359,
+        "GR": 1.0218
+      },
+      "sky_over_paint": {
+        "BR": 1.0464,
+        "GR": 1.0176
+      },
+      "primary": true,
+      "clean_exposure": false
+    },
+    "2058": {
+      "file": "IMG_2058.jpeg (4032x3024, still)",
+      "sky_box": "[2700:3850,120:720]",
+      "sky": [
+        204.1,
+        212.2,
+        221.1
+      ],
+      "paint_box": "[2136:2139,2525:2645]",
+      "paint_what": "door stile (the stage rail [2775:2805,1891:1895] gives 1.000/1.001)",
+      "paint": [
+        156.4,
+        170.1,
+        168.0
+      ],
+      "sky_ratios": {
+        "BR": 1.0833,
+        "GR": 1.0397
+      },
+      "paint_ratios": {
+        "BR": 1.0742,
+        "GR": 1.0876
+      },
+      "sky_over_paint": {
+        "BR": 1.0085,
+        "GR": 0.9559
+      },
+      "primary": true,
+      "clean_exposure": false
+    },
+    "2065": {
+      "file": "IMG_2065.jpeg (4032x3024, still)",
+      "sky_box": "[2419:3830,121:665]",
+      "sky": [
+        193.2,
+        209.6,
+        230.1
+      ],
+      "paint_box": "[1841:1853,2170:2310]",
+      "paint_what": "DE KAT white post, vertical",
+      "paint": [
+        205.5,
+        210.9,
+        211.6
+      ],
+      "sky_ratios": {
+        "BR": 1.191,
+        "GR": 1.0849
+      },
+      "paint_ratios": {
+        "BR": 1.0297,
+        "GR": 1.0263
+      },
+      "sky_over_paint": {
+        "BR": 1.1567,
+        "GR": 1.0571
+      },
+      "primary": true,
+      "clean_exposure": true
+    },
+    "st-2041-brake": {
+      "file": "st-2041-brake.png (3840x2160, video)",
+      "sky": [
+        183.7,
+        192.9,
+        205.8
+      ],
+      "paint": [
+        112.5,
+        112.4,
+        108.6
+      ],
+      "paint_what": "wheel peg, vertical",
+      "sky_ratios": {
+        "BR": 1.1203,
+        "GR": 1.0501
+      },
+      "paint_ratios": {
+        "BR": 0.9653,
+        "GR": 0.9991
+      },
+      "sky_over_paint": {
+        "BR": 1.1605,
+        "GR": 1.051
+      },
+      "primary": false,
+      "clean_exposure": true
+    },
+    "st-2051-cap": {
+      "file": "st-2051-cap.png (3840x2160, video)",
+      "sky": [
+        193.6,
+        201.8,
+        214.9
+      ],
+      "paint": [
+        159.7,
+        156.5,
+        156.9
+      ],
+      "paint_what": "cap ring-A white fascia",
+      "sky_ratios": {
+        "BR": 1.11,
+        "GR": 1.0424
+      },
+      "paint_ratios": {
+        "BR": 0.9825,
+        "GR": 0.98
+      },
+      "sky_over_paint": {
+        "BR": 1.1298,
+        "GR": 1.0637
+      },
+      "primary": false,
+      "clean_exposure": true
+    }
+  },
+  "supporting": {
+    "what": "SUPPORTING data, not a gate (the review, 5 Dec 2026: \"ONE sky target only ... the material library's new 6-camera numbers ... are SUPPORTING data ... they're not a second gate. 1.102 sits inside 1.14 \u00b10.04, so nothing conflicts\"). the material library's second measurement, 5 Dec 2026, on the six solved cameras of the first sky check (per-channel MEDIANS of display sRGB in full-resolution pixel boxes; sheet lanes/model/review/materials/r12-mat-review/sky-target-6frames.jpg). Note the luma ratio moves with the paint face cropped (2051-f195: 1.317 inner face, 0.940 top face; the six-frame median 1.106 or 0.991), so the horizon's brightness comes from the HDR, not from it.",
+    "six_cameras": {
+      "frames": [
+        "2042-f93",
+        "st-2046-thatch",
+        "2051-f195",
+        "st-2052-door-f2",
+        "2058",
+        "2065"
+      ],
+      "sky_over_paint_median": {
+        "BR": 1.031,
+        "GR": 1.007,
+        "luma": 1.106
+      }
+    },
+    "unclipped_four": {
+      "frames": [
+        "2042-f93",
+        "2051-f195",
+        "2058",
+        "2065"
+      ],
+      "BR": 1.102,
+      "GR": 1.03,
+      "luma": 1.148
+    },
+    "per_frame": {
+      "2042-f93": {
+        "source": "local/projection/exterior/frames/i2042_w2_f0093.png",
+        "sky_crop_px": [
+          3072,
+          86,
+          3648,
+          480
+        ],
+        "paint_crop_px": [
+          2582,
+          248,
+          2612,
+          290
+        ],
+        "sky": [
+          201,
+          205,
+          212
+        ],
+        "paint": [
+          208,
+          203,
+          189
+        ],
+        "ratios": {
+          "BR": 1.161,
+          "GR": 1.045,
+          "luma": 1.008
+        },
+        "note": "NOT white rail paint (the material library, 5 Dec: \"the weathered cream-white end-grain of an upper winding-wheel peg\"); the gate's 2042-f93 uses the handrail's vertical face [3220,1315,3275,1330], sky/paint B/R 1.116"
+      },
+      "st-2046-thatch": {
+        "source": "local/bake/coverage_refs/st-2046-thatch.png",
+        "sky_crop_px": [
+          1080,
+          40,
+          1290,
+          360
+        ],
+        "paint_crop_px": [
+          194,
+          1020,
+          239,
+          1065
+        ],
+        "sky": [
+          239,
+          236,
+          240
+        ],
+        "paint": [
+          190,
+          199,
+          197
+        ],
+        "ratios": {
+          "BR": 0.969,
+          "GR": 0.943,
+          "luma": 1.203
+        },
+        "note": "sky lifted by auto-exposure (dark thatch fills 80% of the frame)"
+      },
+      "2051-f195": {
+        "source": "local/projection/exterior/frames/i2051_w2_f0195.png",
+        "sky_crop_px": [
+          1996,
+          86,
+          2764,
+          520
+        ],
+        "paint_crop_px": [
+          3325,
+          1290,
+          3375,
+          1304
+        ],
+        "sky": [
+          217,
+          219,
+          222
+        ],
+        "paint": [
+          167,
+          166,
+          164
+        ],
+        "ratios": {
+          "BR": 1.042,
+          "GR": 1.015,
+          "luma": 1.317
+        },
+        "note": "inner vertical rail face; the unshaded top face [3325,1240,3375,1252] = [233,232,231] gives BR 1.027, GR 1.009, luma 0.940"
+      },
+      "st-2052-door-f2": {
+        "source": "local/bake/coverage_refs/st-2052-door-f2.png",
+        "sky_crop_px": [
+          3000,
+          40,
+          3760,
+          420
+        ],
+        "paint_crop_px": [
+          1230,
+          1090,
+          1258,
+          1130
+        ],
+        "sky": [
+          229,
+          227,
+          228
+        ],
+        "paint": [
+          246,
+          244,
+          240
+        ],
+        "ratios": {
+          "BR": 1.021,
+          "GR": 0.999,
+          "luma": 0.932
+        },
+        "note": "white door stile near the highlight ceiling (max 255)"
+      },
+      "2058": {
+        "source": "data/capture-2026-11-30/IMG_2058.jpeg",
+        "sky_crop_px": [
+          2700,
+          120,
+          3850,
+          720
+        ],
+        "paint_crop_px": [
+          2136,
+          2525,
+          2139,
+          2645
+        ],
+        "sky": [
+          210,
+          219,
+          228
+        ],
+        "paint": [
+          158,
+          172,
+          170
+        ],
+        "ratios": {
+          "BR": 1.009,
+          "GR": 0.958,
+          "luma": 1.289
+        }
+      },
+      "2065": {
+        "source": "data/capture-2026-11-30/IMG_2065.jpeg",
+        "sky_crop_px": [
+          2419,
+          121,
+          3830,
+          665
+        ],
+        "paint_crop_px": [
+          1841,
+          2170,
+          1853,
+          2310
+        ],
+        "sky": [
+          192,
+          208,
+          230
+        ],
+        "paint": [
+          207,
+          213,
+          213
+        ],
+        "ratios": {
+          "BR": 1.164,
+          "GR": 1.053,
+          "luma": 0.974
+        }
+      }
+    }
+  }
+}

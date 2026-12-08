@@ -1,0 +1,105 @@
+{
+  "wp": "WP-21b",
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "solved_camera_ref": "blender/out/match_cameras.json (key 2065)",
+  "part_to_material_mapping": {
+    "stage_deck": {
+      "blender_material": "mat_ext_stage_deck_chevron",
+      "material_id": "ext-stage-deck",
+      "variant_id": "chevron-wet",
+      "uv_scale_m": [2.0, 2.0],
+      "notes": "Long straight wet warm reddish-brown stage planks running horizontally along U (tangential per octagon segment) and stacked across V (radial outward, 10 planks per 2 m = 20 cm); octagon wedges mitre cleanly at the 8 corner diagonals via per-segment metric face_uvs (IMG_2042)"
+    },
+    "stage_rail_top_cap_and_wheel_grips": {
+      "blender_material": "mat_ext_rail_white",
+      "material_id": "ext-mill-paint",
+      "variant_id": "rail-white",
+      "uv_scale_m": [1.0, 1.0],
+      "notes": "Weathered off-white paint for top stage rail cap, winding wheel spoke handles, window frames"
+    },
+    "stage_rail_slats_and_octagon_skirt": {
+      "blender_material": "mat_ext_skirt_green",
+      "material_id": "ext-mill-paint",
+      "variant_id": "skirt-green",
+      "uv_scale_m": [1.2, 1.2],
+      "notes": "Vivid Zaans light green horizontal clapboard octagon skirt above stage + lower stage railing slats, white-referenced to IMG_2042 white stage rail"
+    },
+    "tail_beam_struts_wheel_spokes_and_gable_trim": {
+      "blender_material": "mat_ext_zaans_green",
+      "material_id": "ext-mill-paint",
+      "variant_id": "zaans-green",
+      "uv_scale_m": [1.0, 1.0],
+      "notes": "Emerald Zaans green for tail beam, struts, winding wheel spokes/hub, stage posts & shed gable trim (IMG_2040/2045)"
+    },
+    "winding_wheel_rim_and_hub_ring": {
+      "blender_material": "mat_ext_wheel_red",
+      "material_id": "ext-mill-paint",
+      "variant_id": "wheel-red",
+      "uv_scale_m": [1.0, 1.0],
+      "notes": "Crimson-red winding wheel rim, hub ring & shutter accents (IMG_2045)"
+    },
+    "body_upper_and_cap_thatch": {
+      "blender_material": "mat_ext_thatch_mossy",
+      "material_id": "ext-reed-thatch",
+      "variant_id": "mossy",
+      "uv_scale_m": [1.6, 1.6],
+      "notes": "Close-up mossy cut-butt reed thatch above the netting band and on the cap (IMG_2046)"
+    },
+    "body_lower_netted_thatch_band": {
+      "blender_material": "mat_ext_thatch_netted",
+      "material_id": "ext-reed-thatch",
+      "variant_id": "netted",
+      "uv_scale_m": [1.6, 1.6],
+      "notes": "Lower thatch band above stage skirt wrapped in dark-green protective square-mesh netting (IMG_2046)"
+    },
+    "shed_walls": {
+      "blender_material": "mat_ext_tarred_boarding",
+      "material_id": "ext-shed-cladding",
+      "variant_id": "tarred-boarding",
+      "uv_scale_m": [2.0, 2.0],
+      "notes": "Matte-satin black-tarred horizontal clapboard siding on main shed & drying shed gables (IMG_2065)"
+    },
+    "shed_and_drying_shed_roof": {
+      "blender_material": "mat_ext_red_pantiles",
+      "material_id": "ext-shed-cladding",
+      "variant_id": "red-pantiles",
+      "uv_scale_m": [2.0, 2.0],
+      "notes": "Weathered Dutch terracotta S-pantiles with dark mossy valleys (IMG_2058/2065)"
+    },
+    "shed_doors": {
+      "blender_material": "mat_ext_shed_door",
+      "material_id": "ext-shed-cladding",
+      "variant_id": "shed-door",
+      "uv_scale_m": [1.0, 1.0],
+      "notes": "Zaans-green vertical wooden shed doors (IMG_2065)"
+    },
+    "drying_shed_racks": {
+      "blender_material": "mat_ext_drying_racks",
+      "material_id": "ext-shed-cladding",
+      "variant_id": "drying-racks",
+      "uv_scale_m": [1.0, 1.0],
+      "notes": "1:1 UV planar elevation of white slatted drying racks stacked with chalk cakes (IMG_2065)"
+    },
+    "dekat_crane_fascia_sign": {
+      "blender_material": "mat_ext_dekat_sign",
+      "material_id": "ext-dekat-sign",
+      "variant_id": "default",
+      "uv_scale_m": [1.8, 0.35],
+      "notes": "1:1 UV planar sign board for the rectified 'DE KAT' crane/fascia sign on water-side elevation (IMG_2065)"
+    },
+    "sails_cloth_brown": {
+      "blender_material": "mat_ext_sailcloth_brown",
+      "material_id": "ext-sailcloth-brown",
+      "variant_id": "default",
+      "uv_scale_m": [0.8, 0.8],
+      "notes": "Weathered russet-brown woven cotton sailcloth sampled from lowest-motion-blur sail frames (IMG_2038/2065); double-sided"
+    },
+    "cap_soffit_bays": {
+      "blender_material": "mat_ext_cap_blue",
+      "material_id": "ext-mill-paint",
+      "variant_id": "cap-blue",
+      "uv_scale_m": [1.0, 1.0],
+      "notes": "On part:cap, paint-blue covers the recessed boarding between the white ribs. Run U along the wood."
+    }
+  }
+}

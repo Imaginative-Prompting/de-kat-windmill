@@ -1,0 +1,1302 @@
+{
+  "floor": "stage",
+  "pass": "b",
+  "auditor": "audit-b",
+  "date": "2026-12-01",
+  "clips_audited": [
+    {
+      "file": "IMG_2038.mov",
+      "duration_s": 5.03,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (10 frames inspected)"
+    },
+    {
+      "file": "IMG_2039.mov",
+      "duration_s": 16.93,
+      "resolution": [
+        2160,
+        3840
+      ],
+      "sampling": "2 fps (34 portrait frames inspected)"
+    },
+    {
+      "file": "IMG_2040.mov",
+      "duration_s": 8.63,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (17 frames inspected) + 2 native 4K gridded frames"
+    },
+    {
+      "file": "IMG_2041.mov",
+      "duration_s": 5.33,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (11 frames inspected)"
+    },
+    {
+      "file": "IMG_2042.mov",
+      "duration_s": 3.3,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (7 frames inspected) + 1 native 4K gridded frame"
+    },
+    {
+      "file": "IMG_2043.mov",
+      "duration_s": 5.1,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (10 frames inspected)"
+    },
+    {
+      "file": "IMG_2044.mov",
+      "duration_s": 4.6,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (9 frames inspected)"
+    },
+    {
+      "file": "IMG_2045.mov",
+      "duration_s": 6.63,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (13 frames inspected)"
+    },
+    {
+      "file": "IMG_2046.mov",
+      "duration_s": 5.93,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (12 frames inspected)"
+    },
+    {
+      "file": "IMG_2051.mov",
+      "duration_s": 11.33,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (23 frames inspected)"
+    },
+    {
+      "file": "IMG_2052.mov",
+      "duration_s": 91.89,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (stage walkthrough t=0-29s, 58 frames inspected) + 1 native 4K gridded frame"
+    }
+  ],
+  "boundary": [
+    {
+      "side": "outer octagonal stage railing (all 8 sides, c0-c7)",
+      "description": "Octagonal timber gallery railing (white top rail, two light-green mid rails, dark-green diagonal-braced posts) ringing the entire outer edge of the 7.10 m stage deck.",
+      "beyond": "open drop to Zaan river (W/NW), drying shed & south shed roof (S/SW), and dyke/yard (E/NE)",
+      "wall": "st-fence-outer-railing"
+    },
+    {
+      "side": "inner octagonal weeg wall and thatched mill body",
+      "description": "Light-green horizontal clapboard octagonal lower wall (weeg) with black base trim, topped by the tapered thatched body with green lower protective netting.",
+      "beyond": "interior upper mill floors (only entered via NW stage door flat-2 down to drive floor; upper octagon floors 3-4 and cap interior were not toured)",
+      "wall": "st-wall-weeg-and-thatch"
+    },
+    {
+      "side": "west/southwest visitor barrier gate (under sweeping sails)",
+      "description": "Green painted wooden wire-mesh barrier gate spanning from the red weeg wall bracket (flat-2/3 corner) out to the outer railing.",
+      "beyond": "sail-sweep zone of the stage deck (south/west sector; visitors stay north/east of the two gates)",
+      "wall": "st-fence-stage-gate-west"
+    },
+    {
+      "side": "southeast visitor barrier gate",
+      "description": "Second green painted wooden wire-mesh barrier gate closing off the south/southeast sector of the stage deck just past the SE closed stage door.",
+      "beyond": "sail-sweep zone above the south shed roof",
+      "wall": "st-fence-stage-gate-se"
+    }
+  ],
+  "items": [
+    {
+      "id": "st-wall-weeg-and-thatch",
+      "kind": "wall",
+      "description": "Octagonal light-green horizontal clapboard weeg wall (with dark base trim) topped by the tapered reed-thatched octagonal body wrapped around its lower ~1.5 m skirt in dark-green protective netting.",
+      "evidence": [
+        {
+          "clip": "IMG_2038.mov",
+          "times_s": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            4.5
+          ],
+          "frame_region": "right half"
+        },
+        {
+          "clip": "IMG_2039.mov",
+          "times_s": [
+            0.0,
+            2.0,
+            5.0,
+            8.0,
+            12.0,
+            16.0
+          ],
+          "frame_region": "right edge"
+        },
+        {
+          "clip": "IMG_2040.mov",
+          "times_s": [
+            0.0,
+            1.5,
+            3.0,
+            3.5,
+            4.0,
+            7.0,
+            7.5,
+            8.0
+          ],
+          "frame_region": "center/left (t=0-4s); right (t=7-8s)"
+        },
+        {
+          "clip": "IMG_2041.mov",
+          "times_s": [
+            0.0,
+            1.5,
+            3.0,
+            5.0
+          ],
+          "frame_region": "left half"
+        },
+        {
+          "clip": "IMG_2042.mov",
+          "times_s": [
+            1.0,
+            2.0,
+            3.0
+          ],
+          "frame_region": "left side"
+        },
+        {
+          "clip": "IMG_2046.mov",
+          "times_s": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            5.0,
+            5.5
+          ],
+          "frame_region": "full frame center"
+        },
+        {
+          "clip": "IMG_2051.mov",
+          "times_s": [
+            0.0,
+            3.0,
+            5.0,
+            7.0,
+            9.0,
+            11.0
+          ],
+          "frame_region": "left half"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            8.0,
+            8.5,
+            9.5,
+            11.0,
+            13.0,
+            20.5,
+            21.0,
+            22.0,
+            23.0,
+            24.0,
+            25.0,
+            26.0
+          ],
+          "frame_region": "left/center"
+        }
+      ],
+      "relative_position": "Central octagonal core rising directly from the inner edge of the 7.10 m stage deck.",
+      "size": "weeg ~8.5 m across, ~1.2 m high; thatch rises from ~8.3 m to ~16.0 m (measured/record)",
+      "model": {
+        "status": "present",
+        "node": "part:weeg",
+        "note": "part:weeg and part:thatch are present, but the dark-green protective netting wrapped around the lower ~1.5 m of the thatch skirt is missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 22.005,
+          "nominal_time_s": 22.0,
+          "frame": 489,
+          "pixels": [
+            [
+              1915,
+              1465
+            ],
+            [
+              2835,
+              930
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "weeg_flat2_flat3_corner_deck",
+            "weeg_flat3_flat4_corner_deck"
+          ]
+        },
+        {
+          "clip": "IMG_2040",
+          "time_s": 7.5,
+          "nominal_time_s": 7.5,
+          "frame": 225,
+          "pixels": [
+            [
+              2810,
+              900
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "weeg_flat7_flat6_corner_deck"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-fence-outer-railing",
+      "kind": "fence",
+      "description": "Eight-sided outer stage gallery railing with white top rail, two light-green intermediate rails, and dark-green vertical/diagonal-braced posts around the dark timber plank stage deck.",
+      "evidence": [
+        {
+          "clip": "IMG_2038.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            4.0,
+            4.5
+          ],
+          "frame_region": "lower center/left"
+        },
+        {
+          "clip": "IMG_2039.mov",
+          "times_s": [
+            0.0,
+            2.0,
+            5.0,
+            13.0,
+            16.0
+          ],
+          "frame_region": "lower third"
+        },
+        {
+          "clip": "IMG_2040.mov",
+          "times_s": [
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0
+          ],
+          "frame_region": "right (t=3.5-4.5s), full foreground (t=5-6.5s), left (t=7-8s)"
+        },
+        {
+          "clip": "IMG_2041.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "frame_region": "lower-right"
+        },
+        {
+          "clip": "IMG_2042.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0
+          ],
+          "frame_region": "right edge"
+        },
+        {
+          "clip": "IMG_2043.mov",
+          "times_s": [
+            0.0,
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            4.5
+          ],
+          "frame_region": "bottom-left corner"
+        },
+        {
+          "clip": "IMG_2045.mov",
+          "times_s": [
+            0.0,
+            3.5,
+            4.5,
+            5.0,
+            5.5,
+            6.0
+          ],
+          "frame_region": "left/bottom"
+        },
+        {
+          "clip": "IMG_2051.mov",
+          "times_s": [
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0
+          ],
+          "frame_region": "right and far edge"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            14.5,
+            15.0,
+            15.5,
+            16.0,
+            16.5,
+            17.0,
+            17.5,
+            18.0,
+            18.5,
+            19.0,
+            19.5,
+            20.0,
+            20.5,
+            21.0,
+            21.5,
+            22.0
+          ],
+          "frame_region": "perimeter railing around N, NW, W, SW"
+        }
+      ],
+      "relative_position": "Runs around all 8 outer edges of the stage deck (part:stage).",
+      "size": "outer octagon ~16.8 m across, rail height ~0.95 m above deck (measured/record)",
+      "model": {
+        "status": "present",
+        "node": "obj:railing-stage-c0-c1",
+        "note": "All 8 railing segments present (obj:railing-stage-c0-c1 through c7-c0) on part:stage."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2040",
+          "time_s": 7.5,
+          "nominal_time_s": 7.5,
+          "frame": 225,
+          "pixels": [
+            [
+              1340,
+              880
+            ],
+            [
+              2180,
+              680
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "railing_east_corner_deck",
+            "railing_se_post_deck"
+          ]
+        },
+        {
+          "clip": "IMG_2042",
+          "time_s": 2.0,
+          "nominal_time_s": 2.0,
+          "frame": 60,
+          "pixels": [
+            [
+              2440,
+              1020
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "railing_north_corner_deck"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-fence-stage-gate-west",
+      "kind": "fence",
+      "description": "Green-painted wooden 3-rail wire-mesh barrier gate closing off the W/SW stage deck, anchored to a bright-red wall bracket at the flat-2/flat-3 weeg corner.",
+      "evidence": [
+        {
+          "clip": "IMG_2038.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            4.0,
+            4.5
+          ],
+          "frame_region": "lower-right"
+        },
+        {
+          "clip": "IMG_2039.mov",
+          "times_s": [
+            0.0,
+            2.0,
+            5.0,
+            13.0,
+            16.0
+          ],
+          "frame_region": "lower-right foreground"
+        },
+        {
+          "clip": "IMG_2051.mov",
+          "times_s": [
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0
+          ],
+          "frame_region": "lower-left foreground"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            5.5,
+            6.0,
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            15.0,
+            15.5,
+            16.0,
+            16.5,
+            17.0,
+            17.5,
+            18.0,
+            18.5,
+            19.0,
+            19.5,
+            20.0,
+            20.5,
+            21.0,
+            21.5,
+            22.0,
+            22.5,
+            23.0,
+            23.5,
+            24.0,
+            24.5,
+            25.0
+          ],
+          "frame_region": "foreground center/right"
+        }
+      ],
+      "relative_position": "Spans radially across the stage deck from the red bracket at the flat-2/flat-3 corner immediately south of the NW stage door out to the west outer railing.",
+      "size": "approx 3.6 m long x 0.90 m tall (measured)",
+      "model": {
+        "status": "present",
+        "node": "part:stage-gate",
+        "note": "Present with obj:stage-gate-bracket."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 22.005,
+          "nominal_time_s": 22.0,
+          "frame": 489,
+          "pixels": [
+            [
+              1985,
+              1465
+            ],
+            [
+              2505,
+              1975
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "gate_inner_post_foot",
+            "gate_mid_post_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-fence-stage-gate-se",
+      "kind": "fence",
+      "description": "Second green-painted wooden 3-rail wire-mesh barrier gate closing off the S/SE stage deck.",
+      "evidence": [
+        {
+          "clip": "IMG_2040.mov",
+          "times_s": [
+            7.0,
+            7.5,
+            8.0
+          ],
+          "frame_region": "upper center background spanning deck"
+        }
+      ],
+      "relative_position": "Spans radially across the SE stage deck immediately south of the closed light-blue stage door and flat-7 wall brackets.",
+      "size": "approx 3.6 m long x 0.90 m tall (estimated)",
+      "model": {
+        "status": "present",
+        "node": "part:stage-gate-se",
+        "note": "Present at x=[3.19,5.85], y=[-5.44,-2.96]."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2040",
+          "time_s": 7.5,
+          "nominal_time_s": 7.5,
+          "frame": 225,
+          "pixels": [
+            [
+              2145,
+              680
+            ],
+            [
+              2370,
+              700
+            ],
+            [
+              2835,
+              725
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "se_gate_outer_end_deck",
+            "se_gate_mid_post_deck",
+            "se_gate_inner_end_deck"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-door-nw-flat2",
+      "kind": "door",
+      "description": "Outward-swinging wooden stage entry door on NW flat-2 (light blue-grey painted inside face, dark-green outside face), white frame, dark-green panel and red trim edge beside the thatch overhang.",
+      "evidence": [
+        {
+          "clip": "IMG_2038.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5
+          ],
+          "frame_region": "far right edge (open light-blue door leaf)"
+        },
+        {
+          "clip": "IMG_2046.mov",
+          "times_s": [
+            4.5,
+            5.0,
+            5.5
+          ],
+          "frame_region": "right side showing dark-green exterior face of open door leaf"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            21.0,
+            21.5,
+            22.0,
+            22.5,
+            23.0,
+            23.5,
+            24.0,
+            24.5,
+            25.0,
+            25.5,
+            26.0,
+            26.5,
+            27.0,
+            27.5,
+            28.0
+          ],
+          "frame_region": "center-left full close-up entering door"
+        }
+      ],
+      "relative_position": "Set in weeg flat-2 immediately north (left) of the red stage-gate bracket and west barrier gate.",
+      "size": "approx 0.85 m wide x 1.85 m tall (measured)",
+      "model": {
+        "status": "present",
+        "node": "obj:door-flat-2",
+        "note": "Present at x=[-4.39,-3.61], y=[1.85,2.43]; verify exterior face is dark green (matching IMG_2046 t=5.5s) while interior face is light blue-grey."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 22.005,
+          "nominal_time_s": 22.0,
+          "frame": 489,
+          "pixels": [
+            [
+              825,
+              1345
+            ],
+            [
+              1205,
+              1345
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "door_flat2_left_jamb_foot",
+            "door_flat2_right_jamb_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-door-se-closed",
+      "kind": "door",
+      "description": "Closed light-blue-grey painted wooden stage door visible on the east/southeast weeg flat just north of the SE stage barrier gate.",
+      "evidence": [
+        {
+          "clip": "IMG_2040.mov",
+          "times_s": [
+            7.0,
+            7.5,
+            8.0
+          ],
+          "frame_region": "center-right on weeg flat just past the corner with the two dark-green wall brackets"
+        }
+      ],
+      "relative_position": "On the weeg flat immediately south (clockwise) of flat-7 (the flat with the two vertical dark-green wall brackets), directly next to the inner end of stage-gate-se.",
+      "size": "approx 0.85 m wide x 1.85 m tall (estimated)",
+      "model": {
+        "status": "misplaced",
+        "node": "obj:door-flat-4",
+        "note": "Model places obj:door-flat-4 on SW flat-4 (x=-1.4, y=-3.7) instead of on SE flat-6 immediately beside stage-gate-se (visible in IMG_2040 t=7.5s, absent in st-2040-deck-e/app.png)."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2040",
+          "time_s": 7.5,
+          "nominal_time_s": 7.5,
+          "frame": 225,
+          "pixels": [
+            [
+              2835,
+              760
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "se_door_bottom_near_corner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-window-weeg-flat0-and-flat3",
+      "kind": "window",
+      "description": "Two dark-green-framed 3x3 (9-pane) small rectangular windows set in the light-green clapboard weeg wall: one on flat-0 (N/NE behind winding wheel) and one on flat-3 (W/SW beyond west stage gate).",
+      "evidence": [
+        {
+          "clip": "IMG_2040.mov",
+          "times_s": [
+            3.0,
+            3.5,
+            4.0
+          ],
+          "frame_region": "lower-left weeg flat-0"
+        },
+        {
+          "clip": "IMG_2041.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "frame_region": "far lower-left weeg flat-0"
+        },
+        {
+          "clip": "IMG_2042.mov",
+          "times_s": [
+            1.5,
+            2.0,
+            2.5,
+            3.0
+          ],
+          "frame_region": "left side weeg flat-0"
+        },
+        {
+          "clip": "IMG_2051.mov",
+          "times_s": [
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            7.0
+          ],
+          "frame_region": "lower-left weeg flat-3"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            8.0,
+            20.5,
+            21.0,
+            21.5,
+            22.0,
+            22.5,
+            23.0,
+            23.5,
+            24.0,
+            24.5
+          ],
+          "frame_region": "center-right beyond stage gate (weeg flat-3)"
+        }
+      ],
+      "relative_position": "Flat-0 window is behind the winding wheel/tail on the N/NE flat; flat-3 window is on the W/SW flat immediately south of the west stage gate.",
+      "size": "each approx 0.85 m wide x 0.75 m tall (measured)",
+      "model": {
+        "status": "present",
+        "node": "obj:window-flat-0",
+        "note": "Both present as obj:window-flat-0 and obj:window-flat-3."
+      }
+    },
+    {
+      "id": "st-window-thatch-upper",
+      "kind": "window",
+      "description": "Four recessed small multi-pane windows set into the tapered thatched octagon body with bright-green sashes and red painted outer trim edges (visible on flats 0, 3, 4, and 7).",
+      "evidence": [
+        {
+          "clip": "IMG_2040.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5
+          ],
+          "frame_region": "mid-upper thatch"
+        },
+        {
+          "clip": "IMG_2041.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0
+          ],
+          "frame_region": "mid-upper thatch"
+        },
+        {
+          "clip": "IMG_2051.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0
+          ],
+          "frame_region": "mid-upper thatch"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5,
+            12.0,
+            12.5,
+            13.0,
+            13.5,
+            14.0
+          ],
+          "frame_region": "left/center thatch"
+        }
+      ],
+      "relative_position": "Recessed into the thatch body at two tiers (z\u224811 m and z\u224813 m) around the octagon.",
+      "size": "each approx 0.70 m wide x 0.80 m tall (measured)",
+      "model": {
+        "status": "present",
+        "node": "obj:window-thatch-flat-0",
+        "note": "All 4 present as obj:window-thatch-flat-0, -3, -4, -7."
+      }
+    },
+    {
+      "id": "st-machine-tail-and-winding-wheel",
+      "kind": "machine",
+      "description": "Green-painted timber tail pole (staartbalk) with 4 diagonal struts (2 long, 2 short), 12-spoke green winding wheel (kruiwiel) with red iron outer rim, 12 white-tipped handles, red-white-blue pinwheel hub nut, coiled tail rope on white cross-cleat, and taut winding rope (kruireep) anchored to an iron deck chain/cleat.",
+      "evidence": [
+        {
+          "clip": "IMG_2040.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            6.5,
+            7.0,
+            7.5,
+            8.0
+          ],
+          "frame_region": "right side (t=0-4.5s); winding rope and deck hook center (t=6.5-8s)"
+        },
+        {
+          "clip": "IMG_2041.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0
+          ],
+          "frame_region": "center full tail and wheel"
+        },
+        {
+          "clip": "IMG_2042.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0
+          ],
+          "frame_region": "center tail foot, winding wheel, and taut rope"
+        },
+        {
+          "clip": "IMG_2045.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0
+          ],
+          "frame_region": "full close-up of winding wheel"
+        },
+        {
+          "clip": "IMG_2046.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0
+          ],
+          "frame_region": "left side tail struts and rope cleat"
+        }
+      ],
+      "relative_position": "Extends down from the rear of the cap onto the N/NE stage deck (rotated with cap yaw).",
+      "size": "winding wheel ~2.9 m diam with 12 spokes (measured)",
+      "model": {
+        "status": "present",
+        "node": "part:winding-wheel",
+        "note": "part:tail and part:winding-wheel are present, but the taut winding rope (kruireep), iron deck chain/hook, and coiled rope on the white tail-foot cleat are missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2040",
+          "time_s": 7.5,
+          "nominal_time_s": 7.5,
+          "frame": 225,
+          "pixels": [
+            [
+              1945,
+              1235
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "winding_chain_deck_cleat"
+          ]
+        },
+        {
+          "clip": "IMG_2042",
+          "time_s": 2.0,
+          "nominal_time_s": 2.0,
+          "frame": 60,
+          "pixels": [
+            [
+              1740,
+              1300
+            ],
+            [
+              2130,
+              1380
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "tail_foot_shadow_on_deck",
+            "winding_wheel_bottom_over_deck"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-machine-cap-sails-and-brake-lever",
+      "kind": "machine",
+      "description": "Thatched rotating cap with painted red-white-blue-green lozenge fascia trim, projecting horizontal green brake lever (vangstok) with vertical brake rope (vangtouw) dropping down to the tail cleat, and 4 counter-clockwise sails with dark-brown canvas cloth, black windboards bearing white numbers '1'-'4' with matching dot counts.",
+      "evidence": [
+        {
+          "clip": "IMG_2038.mov",
+          "times_s": [
+            0.0,
+            1.0,
+            1.5,
+            3.0,
+            4.5
+          ],
+          "frame_region": "upper-left sweeping sails"
+        },
+        {
+          "clip": "IMG_2039.mov",
+          "times_s": [
+            0.0,
+            2.0,
+            3.5,
+            5.5,
+            7.5,
+            9.5,
+            11.5,
+            14.0,
+            16.5
+          ],
+          "frame_region": "full upper frame showing all 4 numbered sails and cap trim"
+        },
+        {
+          "clip": "IMG_2040.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0
+          ],
+          "frame_region": "upper frame cap and brake lever/rope"
+        },
+        {
+          "clip": "IMG_2041.mov",
+          "times_s": [
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0
+          ],
+          "frame_region": "upper-right brake lever and vertical brake rope"
+        },
+        {
+          "clip": "IMG_2051.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            3.0,
+            3.5,
+            5.5,
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0
+          ],
+          "frame_region": "upper frame close-up of cap trim, brake lever, and sails"
+        },
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            8.5,
+            9.0,
+            9.5,
+            10.0,
+            10.5,
+            11.0,
+            11.5,
+            12.0,
+            12.5,
+            13.0,
+            13.5,
+            14.0,
+            18.0,
+            19.5
+          ],
+          "frame_region": "upper frame sails 1-4 and cap trim"
+        }
+      ],
+      "relative_position": "At the top of the thatched octagonal body (z\u224816-19.4 m), with 21.76 m sail span sweeping past the W/SW stage deck.",
+      "size": "sail span 21.76 m (record); brake lever extends ~2.5 m from cap",
+      "model": {
+        "status": "present",
+        "node": "part:cap",
+        "note": "part:cap, part:sails (sail-1..4), and part:brake-lever are present; verify vertical brake rope dropping to the tail cleat."
+      }
+    },
+    {
+      "id": "st-prop-weeg-brackets-and-red-recess",
+      "kind": "prop",
+      "description": "Two vertical dark-green notched wooden brackets bolted to the light-green weeg wall on flat-7, plus a rectangular red-painted recess/socket on the flat-0/flat-1 weeg wall just beneath the thatch overhang.",
+      "evidence": [
+        {
+          "clip": "IMG_2040.mov",
+          "times_s": [
+            3.5,
+            4.0,
+            7.5,
+            8.0
+          ],
+          "frame_region": "red recess lower-left (t=3.5-4s); two green vertical brackets right (t=7.5-8s)"
+        },
+        {
+          "clip": "IMG_2045.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            3.5,
+            4.0,
+            4.5
+          ],
+          "frame_region": "red recess behind winding wheel right"
+        },
+        {
+          "clip": "IMG_2046.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0
+          ],
+          "frame_region": "red recess left on green weeg wall"
+        }
+      ],
+      "relative_position": "Two dark-green brackets stand on flat-7 facing east; red recess sits just under the thatch on the N/NE weeg flat immediately left of window-flat-0.",
+      "size": "green brackets ~0.80 m tall; red recess ~0.25 m wide x 0.15 m tall (estimated)",
+      "model": {
+        "status": "present",
+        "node": "obj:weeg-bracket-flat-7-1",
+        "note": "obj:weeg-bracket-flat-7-1 and -2 are present; the rectangular red-painted recess on the N/NE weeg wall is missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2040",
+          "time_s": 7.5,
+          "nominal_time_s": 7.5,
+          "frame": 225,
+          "pixels": [
+            [
+              3320,
+              1235
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "labels": [
+            "weeg_bracket_7_1_base"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-prop-west-deck-rope-coil",
+      "kind": "prop",
+      "description": "Loose coil of dark rope lying on the wet wooden stage deck planks against the W/SW outer railing beyond the west stage gate.",
+      "evidence": [
+        {
+          "clip": "IMG_2039.mov",
+          "times_s": [
+            0.0,
+            0.5,
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0,
+            6.5,
+            12.5,
+            13.0,
+            13.5,
+            14.0,
+            14.5,
+            15.0,
+            15.5,
+            16.0,
+            16.5
+          ],
+          "frame_region": "lower-left on stage deck next to outer railing"
+        }
+      ],
+      "relative_position": "Lying flat on the W/SW stage deck planks inside the sail-sweep zone, right beside the outer railing corner.",
+      "size": "approx 0.60 m diameter coil (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing."
+      }
+    }
+  ],
+  "methodology": {
+    "watched_at_fps": 2.0,
+    "sheet_command": "ffmpeg -i <clip>.mov -vf 'fps=2:start_time=0,scale=1280:720:force_original_aspect_ratio=decrease' -q:v 3 f_%04d.jpg; tiled 2x3 (6 frames/sheet at 1280x720 each)",
+    "sheet_timing_note": "ffmpeg fps=2 defaults to round=near sampling near (k+0.5)/2 s, so nominal tile t=k*0.5 s can sit ~0.2-0.25 s earlier than the actual VFR frame PTS (e.g. IMG_2053 nominal t=0.5s -> frame 12 / ~0.7s).",
+    "plan_points_method": "Selected clearest unblurred frames showing floor contacts and wall/door/cabinet corners; extracted native 4K (3840x2160) frames via `ffmpeg -ss <t> -i <clip>.mov -frames:v 1`, overlaid a 100px/200px native-pixel coordinate grid, and read pixel coordinates directly; verified 4K sign/door crops at 1:1 native pixels.",
+    "what_was_hard": [
+      "Handheld whip pans and dim interior light in IMG_2053 and IMG_2052 caused motion blur in many 2-fps tiles, requiring frame-by-frame inspection across adjacent tiles and native 4K single-frame extraction for sharp corners.",
+      "Variable frame rate (~17 fps in IMG_2053, ~22 fps in IMG_2052) makes nominal timestamps drift from exact presentation ordinals; indexing every frame by zero-based presentation ordinal (from ffprobe / tracker frames.json) is essential.",
+      "Glass reflections in the Red Room East viewing window (IMG_2053 t=10.5-11.5s) show the exterior scrollwork window and EXIT sign behind the camera and must be distinguished from real Red Room interior features.",
+      "Visitors standing in front of wall bases, doors, and stair feet occluded several floor contacts in single frames, requiring cross-referencing multiple angles along the walkthrough."
+    ]
+  }
+}

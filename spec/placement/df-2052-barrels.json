@@ -1,0 +1,768 @@
+{
+  "camera": "df-2052-barrels",
+  "controls": [
+    {
+      "on": "part:weeg",
+      "his": [
+        1260,
+        580
+      ],
+      "model_xyz": [
+        2.7622,
+        3.0233,
+        7.3805
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:base",
+      "his": [
+        1290,
+        1960
+      ],
+      "model_xyz": [
+        2.6741,
+        3.1046,
+        5.4103
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:weeg",
+      "his": [
+        3180,
+        620
+      ],
+      "model_xyz": [
+        4.0938,
+        0.1605,
+        7.2659
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:floor-1",
+      "his": [
+        3220,
+        1780
+      ],
+      "model_xyz": [
+        3.76,
+        0.3272,
+        5.29
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:floor-1",
+      "his": [
+        3420,
+        1780
+      ],
+      "model_xyz": [
+        3.7723,
+        0.046,
+        5.29
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:sign-drive-panorama",
+      "features": [
+        {
+          "his": [
+            2120,
+            560
+          ],
+          "model_xyz": [
+            3.298118629884581,
+            2.0159325451455787,
+            7.199999523162842
+          ],
+          "note": "top-left corner"
+        },
+        {
+          "his": [
+            2820,
+            550
+          ],
+          "model_xyz": [
+            3.69781864342901,
+            1.143032551347559,
+            7.199999523162842
+          ],
+          "note": "top-right corner"
+        },
+        {
+          "his": [
+            2820,
+            915
+          ],
+          "model_xyz": [
+            3.69781864342901,
+            1.143032551347559,
+            6.699999523162842
+          ],
+          "note": "bottom-right corner"
+        },
+        {
+          "his": [
+            2138,
+            960
+          ],
+          "model_xyz": [
+            3.298118629884581,
+            2.0159325451455787,
+            6.699999523162842
+          ],
+          "note": "bottom-left corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:drive-barrel-1",
+      "on": "floor-1",
+      "contacts": [
+        [
+          1610,
+          2140
+        ],
+        [
+          1720,
+          2150
+        ],
+        [
+          1830,
+          2135
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-barrel-2",
+      "on": "floor-1",
+      "contacts": [
+        [
+          1880,
+          2080
+        ],
+        [
+          1980,
+          2100
+        ],
+        [
+          2080,
+          2080
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-barrel-3",
+      "on": "floor-1",
+      "contacts": [
+        [
+          2210,
+          2010
+        ],
+        [
+          2300,
+          2030
+        ],
+        [
+          2380,
+          2005
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-barrel-4",
+      "on": "floor-1",
+      "contacts": [
+        [
+          2490,
+          1985
+        ],
+        [
+          2590,
+          2005
+        ],
+        [
+          2690,
+          1985
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-barrel-5",
+      "on": "floor-1",
+      "contacts": [
+        [
+          2745,
+          1900
+        ],
+        [
+          2815,
+          1915
+        ],
+        [
+          2875,
+          1898
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-barrel-6",
+      "features": [
+        {
+          "his": [
+            2895,
+            1515
+          ],
+          "model_xyz": [
+            3.4248000000834504,
+            0.8633999820762157,
+            5.827199762448397
+          ],
+          "note": "top rim left edge"
+        },
+        {
+          "his": [
+            3035,
+            1555
+          ],
+          "model_xyz": [
+            3.2889000150785774,
+            0.759999962367923,
+            5.834999762448398
+          ],
+          "note": "top rim front center"
+        },
+        {
+          "his": [
+            3165,
+            1540
+          ],
+          "model_xyz": [
+            3.3501000361500637,
+            0.6146999712431828,
+            5.844999762448397
+          ],
+          "note": "top rim right edge"
+        },
+        {
+          "his": [
+            3045,
+            1895
+          ],
+          "model_xyz": [
+            3.288600014875549,
+            0.7613999623244169,
+            5.309199762448397
+          ],
+          "note": "bottom rim front center"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:drive-extinguisher-2",
+      "on": "part:base",
+      "contacts": [
+        [
+          1440,
+          1280
+        ],
+        [
+          1495,
+          1390
+        ],
+        [
+          1545,
+          1500
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-cabinet-1",
+      "features": [
+        {
+          "his": [
+            1560,
+            490
+          ],
+          "model_xyz": [
+            2.734619506359909,
+            2.5831135631663598,
+            7.53
+          ],
+          "note": "top-left cabinet corner"
+        },
+        {
+          "his": [
+            1920,
+            480
+          ],
+          "model_xyz": [
+            2.9489195033011284,
+            2.0657135618994547,
+            7.53
+          ],
+          "note": "top-right cabinet corner"
+        },
+        {
+          "his": [
+            1955,
+            1015
+          ],
+          "model_xyz": [
+            2.9489195033011284,
+            2.0657135618994547,
+            6.75
+          ],
+          "note": "bottom-right cabinet corner"
+        },
+        {
+          "his": [
+            1598,
+            1050
+          ],
+          "model_xyz": [
+            2.734619506359909,
+            2.5831135631663598,
+            6.75
+          ],
+          "note": "bottom-left cabinet corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:drive-clog-1",
+      "on": "part:base",
+      "contacts": [
+        [
+          2880,
+          810
+        ],
+        [
+          2960,
+          825
+        ],
+        [
+          3040,
+          815
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-dustpan-1",
+      "on": "part:base",
+      "contacts": [
+        [
+          3110,
+          1050
+        ],
+        [
+          3150,
+          1085
+        ],
+        [
+          3190,
+          1110
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-broom-1",
+      "on": "part:base",
+      "contacts": [
+        [
+          3410,
+          1040
+        ],
+        [
+          3440,
+          1085
+        ],
+        [
+          3470,
+          1130
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-barrel-7",
+      "features": [
+        {
+          "his": [
+            1940,
+            1270
+          ],
+          "model_xyz": [
+            2.8211999121999187,
+            2.103100030618953,
+            6.373899285611239
+          ],
+          "note": "top rim left edge"
+        },
+        {
+          "his": [
+            2065,
+            1235
+          ],
+          "model_xyz": [
+            2.8175999191907315,
+            1.9520000304523952,
+            6.399999285611239
+          ],
+          "note": "top rim front center"
+        },
+        {
+          "his": [
+            2195,
+            1275
+          ],
+          "model_xyz": [
+            2.8394999241273284,
+            1.8453000314656238,
+            6.358999285611239
+          ],
+          "note": "top rim right edge"
+        },
+        {
+          "his": [
+            2065,
+            1650
+          ],
+          "model_xyz": [
+            2.749399917904533,
+            1.9798000272970449,
+            5.905899285611239
+          ],
+          "note": "bottom rim front center"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:drive-barrel-8",
+      "features": [
+        {
+          "his": [
+            2235,
+            1245
+          ],
+          "model_xyz": [
+            2.9847999524572337,
+            1.7871000330978628,
+            6.373699125554011
+          ],
+          "note": "top rim left edge"
+        },
+        {
+          "his": [
+            2370,
+            1210
+          ],
+          "model_xyz": [
+            2.9829000192645583,
+            1.629200032293989,
+            6.399999125554011
+          ],
+          "note": "top rim front center"
+        },
+        {
+          "his": [
+            2495,
+            1245
+          ],
+          "model_xyz": [
+            2.997400071390348,
+            1.506000038428935,
+            6.357599125554011
+          ],
+          "note": "top rim right edge"
+        },
+        {
+          "his": [
+            2380,
+            1615
+          ],
+          "model_xyz": [
+            2.8936000032714264,
+            1.6669999945112493,
+            5.884699125554011
+          ],
+          "note": "bottom rim front center"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:drive-barrel-9",
+      "features": [
+        {
+          "his": [
+            2505,
+            1215
+          ],
+          "model_xyz": [
+            3.1277000150391205,
+            1.4549999987295414,
+            6.377099125554011
+          ],
+          "note": "top rim left edge"
+        },
+        {
+          "his": [
+            2630,
+            1185
+          ],
+          "model_xyz": [
+            3.0889000138256857,
+            1.3036999990407199,
+            6.399999125554011
+          ],
+          "note": "top rim front center"
+        },
+        {
+          "his": [
+            2735,
+            1215
+          ],
+          "model_xyz": [
+            3.1199000128127516,
+            1.1773999987920978,
+            6.362299125554012
+          ],
+          "note": "top rim right edge"
+        },
+        {
+          "his": [
+            2630,
+            1555
+          ],
+          "model_xyz": [
+            3.0334000141705477,
+            1.3466999994858333,
+            5.887099125554012
+          ],
+          "note": "bottom rim front center"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:sign-drive-krommenie",
+      "features": [
+        {
+          "his": [
+            215,
+            650
+          ],
+          "model_xyz": [
+            1.545397220256785,
+            3.5243746698981098,
+            7.119999523162842
+          ],
+          "note": "top-left corner"
+        },
+        {
+          "his": [
+            1070,
+            710
+          ],
+          "model_xyz": [
+            2.2951972721898737,
+            3.2454748095160406,
+            7.119999523162842
+          ],
+          "note": "top-right corner"
+        },
+        {
+          "his": [
+            1075,
+            1125
+          ],
+          "model_xyz": [
+            2.2951972721898737,
+            3.2454748095160406,
+            6.539999523162842
+          ],
+          "note": "bottom-right corner"
+        },
+        {
+          "his": [
+            290,
+            1210
+          ],
+          "model_xyz": [
+            1.545397220256785,
+            3.5243746698981098,
+            6.539999523162842
+          ],
+          "note": "bottom-left corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:drive-extinguisher-photo-1",
+      "features": [
+        {
+          "his": [
+            1222,
+            835
+          ],
+          "model_xyz": [
+            2.521399805325791,
+            2.872200258260718,
+            7.125
+          ],
+          "note": "top-left frame corner"
+        },
+        {
+          "his": [
+            1528,
+            832
+          ],
+          "model_xyz": [
+            2.669099888953364,
+            2.515600292898398,
+            7.125
+          ],
+          "note": "top-right frame corner"
+        },
+        {
+          "his": [
+            1535,
+            1055
+          ],
+          "model_xyz": [
+            2.669099888953364,
+            2.515600292898398,
+            6.837
+          ],
+          "note": "bottom-right frame corner"
+        },
+        {
+          "his": [
+            1238,
+            1055
+          ],
+          "model_xyz": [
+            2.521399805325791,
+            2.872200258260718,
+            6.837
+          ],
+          "note": "bottom-left frame corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:stair-1-2-east",
+      "on": "floor-1",
+      "contacts": [
+        [
+          3455,
+          1950
+        ],
+        [
+          3525,
+          1995
+        ],
+        [
+          3645,
+          2070
+        ]
+      ]
+    },
+    {
+      "id": "obj:guardrail-stair-0-1-down",
+      "features": [
+        {
+          "his": [
+            1280,
+            1565
+          ],
+          "model_xyz": [
+            1.8285998236811576,
+            2.5764009708330695,
+            6.137699046325683
+          ],
+          "note": "NE stairwell corner post top"
+        },
+        {
+          "his": [
+            750,
+            1775
+          ],
+          "model_xyz": [
+            1.62619938828947,
+            2.9477007334956054,
+            6.115199046325683
+          ],
+          "note": "top rail midpoint"
+        },
+        {
+          "his": [
+            400,
+            1900
+          ],
+          "model_xyz": [
+            1.4908991089727488,
+            3.1859005748406766,
+            6.105299046325683
+          ],
+          "note": "top rail near left edge"
+        },
+        {
+          "his": [
+            1015,
+            2115
+          ],
+          "model_xyz": [
+            1.319200167023083,
+            2.283600373503358,
+            6.135999046325684
+          ],
+          "note": "return rail near bottom edge"
+        },
+        {
+          "his": [
+            1270,
+            2080
+          ],
+          "model_xyz": [
+            1.8276998229775896,
+            2.577000969777716,
+            5.804399046325684
+          ],
+          "note": "NE stairwell corner post lower shaft"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:drive-coverage-props-1",
+      "reason": "multi-zone drive-floor composite (8.7x7.6 m); only isolated corner/wall snippets in frame while rest of composite lies outside frame in df-2052-barrels"
+    },
+    {
+      "id": "obj:drive-north-trash-barrel-1",
+      "reason": "floor-1 base lies out-of-frame below bottom edge (y>2160) and occluded behind foreground stairwell rail in df-2052-barrels"
+    },
+    {
+      "id": "obj:lantern-drive-1",
+      "reason": "real lantern-drive-1 hangs higher and farther inward/left near the ceiling, out-of-frame above top edge (y<0) in df-2052-barrels (only its warm orange glow on the upper wall at x=1600..2400 is visible; measured in 2037)"
+    },
+    {
+      "id": "window-flat-0",
+      "reason": "Top-left corner (x=0..386, y=0..336) covered by foreground ceiling timber shadow in HIS; measured on stage/exterior cameras."
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "about": "WP-24b feathered camera-projection top-layer blends (drive-projected), harmonized over WP-21 tileables.",
+  "source_glb": "blender/out/mill.glb",
+  "source_glb_sha256": "04680130bb3d1b4818682c4d7aa01252df7027a5051968d67b4fc5404b585aad",
+  "clip": "IMG_2037.mov",
+  "uv_layer": "UVMap_Footage",
+  "phone_tier_total_kb": 265.3,
+  "blends": {
+    "stone-wheel-n": {
+      "object": "part:stone-wheel-n",
+      "uv_layer": "UVMap_Footage",
+      "albedo_png": "assets/materials/drive-projected/stone-wheel-n_albedo_1k.png",
+      "normal_png": "assets/materials/drive-projected/stone-wheel-n_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/drive-projected/stone-wheel-n_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/drive-projected/stone-wheel-n_normal_1k.ktx2",
+      "ktx2_phone": {
+        "albedo": "app/public/textures-phone/drive-projected/stone-wheel-n_albedo.ktx2",
+        "normal": "app/public/textures-phone/drive-projected/stone-wheel-n_normal.ktx2",
+        "albedo_res": 512,
+        "normal_res": 512
+      },
+      "covered_texels": 27468,
+      "feather_px": 10.0,
+      "projected_median_srgb": "#523a26",
+      "base_tileable_png": "assets/materials/drive-oak-gears/warm-rim_basecolor_1k.png",
+      "base_harmonize_gain_linear": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "stone-wheel-s": {
+      "object": "part:stone-wheel-s",
+      "uv_layer": "UVMap_Footage",
+      "albedo_png": "assets/materials/drive-projected/stone-wheel-s_albedo_1k.png",
+      "normal_png": "assets/materials/drive-projected/stone-wheel-s_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/drive-projected/stone-wheel-s_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/drive-projected/stone-wheel-s_normal_1k.ktx2",
+      "ktx2_phone": {
+        "albedo": "app/public/textures-phone/drive-projected/stone-wheel-s_albedo.ktx2",
+        "normal": "app/public/textures-phone/drive-projected/stone-wheel-s_normal.ktx2",
+        "albedo_res": 512,
+        "normal_res": 512
+      },
+      "covered_texels": 101022,
+      "feather_px": 10.0,
+      "projected_median_srgb": "#534139",
+      "base_tileable_png": "assets/materials/drive-oak-gears/warm-rim_basecolor_1k.png",
+      "base_harmonize_gain_linear": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "lantern": {
+      "object": "part:lantern",
+      "uv_layer": "UVMap_Footage",
+      "albedo_png": "assets/materials/drive-projected/lantern_albedo_1k.png",
+      "normal_png": "assets/materials/drive-projected/lantern_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/drive-projected/lantern_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/drive-projected/lantern_normal_1k.ktx2",
+      "ktx2_phone": {
+        "albedo": "app/public/textures-phone/drive-projected/lantern_albedo.ktx2",
+        "normal": "app/public/textures-phone/drive-projected/lantern_normal.ktx2",
+        "albedo_res": 512,
+        "normal_res": 512
+      },
+      "covered_texels": 87154,
+      "feather_px": 8.0,
+      "projected_median_srgb": "#715642",
+      "base_tileable_png": "assets/materials/drive-oak-gears/warm-rim_basecolor_1k.png",
+      "base_harmonize_gain_linear": [
+        0.65,
+        0.6,
+        0.697
+      ]
+    },
+    "lower-wallower": {
+      "object": "part:lower-wallower",
+      "uv_layer": "UVMap_Footage",
+      "albedo_png": "assets/materials/drive-projected/lower-wallower_albedo_1k.png",
+      "normal_png": "assets/materials/drive-projected/lower-wallower_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/drive-projected/lower-wallower_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/drive-projected/lower-wallower_normal_1k.ktx2",
+      "ktx2_phone": {
+        "albedo": "app/public/textures-phone/drive-projected/lower-wallower_albedo.ktx2",
+        "normal": "app/public/textures-phone/drive-projected/lower-wallower_normal.ktx2",
+        "albedo_res": 512,
+        "normal_res": 512
+      },
+      "covered_texels": 25206,
+      "feather_px": 10.0,
+      "projected_median_srgb": "#867567",
+      "base_tileable_png": "assets/materials/drive-oak-gears/pale-dusted_basecolor_1k.png",
+      "base_harmonize_gain_linear": [
+        1.162,
+        0.982,
+        0.806
+      ]
+    },
+    "cam-wheel": {
+      "object": "part:cam-wheel",
+      "uv_layer": "UVMap_Footage",
+      "albedo_png": "assets/materials/drive-projected/cam-wheel_albedo_1k.png",
+      "normal_png": "assets/materials/drive-projected/cam-wheel_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/drive-projected/cam-wheel_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/drive-projected/cam-wheel_normal_1k.ktx2",
+      "ktx2_phone": {
+        "albedo": "app/public/textures-phone/drive-projected/cam-wheel_albedo.ktx2",
+        "normal": "app/public/textures-phone/drive-projected/cam-wheel_normal.ktx2",
+        "albedo_res": 512,
+        "normal_res": 512
+      },
+      "covered_texels": 61293,
+      "feather_px": 10.0,
+      "projected_median_srgb": "#90867b",
+      "base_tileable_png": "assets/materials/drive-oak-gears/pale-dusted_basecolor_1k.png",
+      "base_harmonize_gain_linear": [
+        1.36,
+        1.316,
+        1.177
+      ]
+    },
+    "upright-shaft": {
+      "object": "part:upright-shaft",
+      "uv_layer": "UVMap_Footage",
+      "albedo_png": "assets/materials/drive-projected/upright-shaft_albedo_1k.png",
+      "normal_png": "assets/materials/drive-projected/upright-shaft_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/drive-projected/upright-shaft_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/drive-projected/upright-shaft_normal_1k.ktx2",
+      "ktx2_phone": {
+        "albedo": "app/public/textures-phone/drive-projected/upright-shaft_albedo.ktx2",
+        "normal": "app/public/textures-phone/drive-projected/upright-shaft_normal.ktx2",
+        "albedo_res": 512,
+        "normal_res": 512
+      },
+      "covered_texels": 24429,
+      "feather_px": 8.0,
+      "projected_median_srgb": "#4f3c2e",
+      "base_tileable_png": "assets/materials/drive-upright-shaft/basecolor_1k.png",
+      "base_harmonize_gain_linear": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "floor-1": {
+      "object": "part:floor-1",
+      "uv_layer": "UVMap_Footage",
+      "albedo_png": "assets/materials/drive-projected/floor-1_albedo_1k.png",
+      "normal_png": "assets/materials/drive-projected/floor-1_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/drive-projected/floor-1_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/drive-projected/floor-1_normal_1k.ktx2",
+      "ktx2_phone": {
+        "albedo": "app/public/textures-phone/drive-projected/floor-1_albedo.ktx2",
+        "normal": "app/public/textures-phone/drive-projected/floor-1_normal.ktx2",
+        "albedo_res": 512,
+        "normal_res": 512
+      },
+      "covered_texels": 47845,
+      "feather_px": 11.3,
+      "projected_median_srgb": "#665e58",
+      "base_tileable_png": "assets/materials/drive-floor-boards/basecolor_1k.png",
+      "base_harmonize_gain_linear": [
+        0.805,
+        0.746,
+        0.75
+      ]
+    }
+  }
+}

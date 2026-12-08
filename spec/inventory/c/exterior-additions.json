@@ -1,0 +1,804 @@
+{
+  "floor": "exterior",
+  "pass": "c",
+  "auditor": "audit-c",
+  "date": "2026-12-01",
+  "compared_against": "spec/inventory/exterior.json (25 items, b0d172c)",
+  "search_method": {
+    "stills_audited": [
+      {
+        "still": "IMG_2058.jpeg",
+        "resolution": "4032x3024",
+        "how": "Inspected full image + 3 native-resolution crops (east entry/yard, north gable/quay, roof/stage/cap) + 1 gridded native frame."
+      },
+      {
+        "still": "IMG_2062.jpeg",
+        "resolution": "3024x4032 (portrait/rotated)",
+        "how": "Inspected full image + 3 native-resolution crops (upright north/NW facade, millstones, flagpole/cap)."
+      },
+      {
+        "still": "IMG_2065.jpeg",
+        "resolution": "4032x3024",
+        "how": "Inspected full image + 4 native-resolution crops (drying shed/SW wall, south gable/crane/doors, SE corner/lamps/gate, cap beard/thatch) + 1 gridded native frame."
+      },
+      {
+        "still": "IMG_2068.jpeg",
+        "resolution": "4032x3024",
+        "how": "Inspected full image + 3 native-resolution crops (WSW wall/DE KAT sign, cap beard/lower thatch, south gable/crane/ridge) + 1 gridded native frame."
+      }
+    ],
+    "clips_audited": [
+      {
+        "clip": "IMG_2066.mov",
+        "total_frames": 151,
+        "frames_inspected": 151,
+        "how": "All 151 frames decoded on CPU (nice -n 10), rendered into 5 sequential 6x6 contact sheets (every frame 0..150 inspected), plus native 4K frame f0078 cropped."
+      },
+      {
+        "clip": "IMG_2043.mov",
+        "total_frames": 153,
+        "frames_inspected": 153,
+        "how": "All 153 frames decoded on CPU (nice -n 10), rendered into 5 sequential 6x6 contact sheets (every frame 0..152 inspected; view from De Kat north stage rail across Zaan to De Zoeker)."
+      },
+      {
+        "clip": "IMG_2044.mov",
+        "total_frames": 138,
+        "frames_inspected": 138,
+        "how": "All 138 frames decoded on CPU (nice -n 10), rendered into 4 sequential 6x6 contact sheets (every frame 0..137 inspected; telephoto of neighboring De Zoeker)."
+      },
+      {
+        "clip": "IMG_2052.mov (NW quay overhead f0070..f0105)",
+        "total_frames": 36,
+        "frames_inspected": 36,
+        "how": "Cross-checked stage overhead view of NW grass peninsula millstones & stage support struts, plus native 4K gridded frame f0085."
+      }
+    ],
+    "summary": {
+      "total_stills_inspected": 4,
+      "total_video_frames_inspected": 478,
+      "additions_found": 11,
+      "merged_items_flagged_wrong_or_duplicate": 9
+    }
+  },
+  "items": [
+    {
+      "id": "c-ext-prop-west-roof-stovepipe-flue",
+      "kind": "prop",
+      "description": "Black cylindrical metal stovepipe / chimney flue topped with a rain cap projecting vertically through the terracotta clay-tile west/SW roof slope of the main shed, directly above the WSW vertical vent slits and immediately behind the chalk drying shed.",
+      "relative_position": "Penetrates the lower-middle west terracotta roof slope of part:shed directly above the WSW vertical vent slits and just east of part:drying-shed.",
+      "size": "approx 0.14 m diameter x 0.65 m tall above roof tiles (estimated)",
+      "evidence": [
+        {
+          "still": "IMG_2065.jpeg",
+          "where": "lower-center-left protruding vertically from red terracotta west roof slope behind drying shed"
+        },
+        {
+          "still": "IMG_2068.jpeg",
+          "where": "center-right protruding vertically from red terracotta west roof slope directly behind drying shed ridge"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 78,
+          "pts": 1560,
+          "time_s": 2.6,
+          "where": "lower-left-center on west terracotta roof slope above WSW vertical vent slits",
+          "end_frame": 150,
+          "end_pts": 3000,
+          "end_time_s": 5.0
+        }
+      ],
+      "plan_points": [
+        {
+          "still": "IMG_2065.jpeg",
+          "pixels": [
+            [
+              1490,
+              2005
+            ],
+            [
+              1490,
+              1955
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ]
+        },
+        {
+          "still": "IMG_2068.jpeg",
+          "pixels": [
+            [
+              2925,
+              1895
+            ],
+            [
+              2925,
+              1850
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "No roof stovepipe or chimney flue exists on part:shed in mill.glb."
+      }
+    },
+    {
+      "id": "c-ext-window-south-se-transom-vent",
+      "kind": "window",
+      "description": "Small horizontal rectangular green-framed glazed transom/vent window set high in the black horizontal-clapboard south gable wall directly above-left of the SE pedestrian door (door-ext-shed-south-east), tucked beneath the sloping green gable verge board.",
+      "relative_position": "Set high in wall-ext-shed-south immediately upper-left of door-ext-shed-south-east beneath the sloping east-side gable verge.",
+      "size": "approx 0.48 m wide x 0.24 m tall (estimated)",
+      "evidence": [
+        {
+          "still": "IMG_2065.jpeg",
+          "where": "right side of south gable immediately upper-left of green SE pedestrian door"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 78,
+          "pts": 1560,
+          "time_s": 2.6,
+          "where": "lower-right of south gable wall immediately upper-left of SE green door",
+          "end_frame": 150,
+          "end_pts": 3000,
+          "end_time_s": 5.0
+        }
+      ],
+      "plan_points": [
+        {
+          "still": "IMG_2065.jpeg",
+          "pixels": [
+            [
+              2645,
+              2170
+            ],
+            [
+              2685,
+              2170
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Not present in mill.glb (only obj:window-shed-south-attic and obj:window-shed-south-shutter exist on the south gable)."
+      }
+    },
+    {
+      "id": "c-ext-prop-south-gable-exhaust-cowl-and-light",
+      "kind": "prop",
+      "description": "Downward-curving black metal exhaust vent pipe/cowl mounted on the black south gable clapboard immediately lower-right of the white-trimmed attic window, paired with a small lit downward-shining exterior wall light/sconce mounted directly beneath the attic window sill illuminating the south double loading doors.",
+      "relative_position": "On wall-ext-shed-south: exhaust cowl sits ~0.6 m lower-right of window-ext-shed-south-attic; exterior wall light sits centered directly under the attic window sill above door-ext-shed-south-loading.",
+      "size": "exhaust cowl ~0.18 m x 0.25 m; wall light fixture ~0.22 m wide (estimated)",
+      "evidence": [
+        {
+          "still": "IMG_2065.jpeg",
+          "where": "center of south gable showing black curved exhaust cowl right of attic window sill and wall light centered under sill"
+        },
+        {
+          "still": "IMG_2068.jpeg",
+          "where": "far right south gable showing illuminated white glow of wall light directly below attic window and curved cowl to its right"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 78,
+          "pts": 1560,
+          "time_s": 2.6,
+          "where": "center of south gable showing curved vent cowl lower-right of attic window",
+          "end_frame": 150,
+          "end_pts": 3000,
+          "end_time_s": 5.0
+        }
+      ],
+      "plan_points": [
+        {
+          "still": "IMG_2065.jpeg",
+          "pixels": [
+            [
+              2240,
+              2020
+            ],
+            [
+              2135,
+              2040
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ]
+        },
+        {
+          "still": "IMG_2068.jpeg",
+          "pixels": [
+            [
+              3710,
+              1975
+            ],
+            [
+              3640,
+              2005
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Neither the south gable exhaust cowl nor the exterior loading-door wall light exists on part:shed in mill.glb."
+      }
+    },
+    {
+      "id": "c-ext-lamp-east-and-se-wall-lanterns",
+      "kind": "lamp",
+      "description": "Two traditional black heritage hexagonal exterior lanterns on the east/SE shed elevation: (1) a hanging black wall-bracket coach lantern mounted high on the east clapboard wall immediately left of the east visitor entrance door, and (2) a lit warm-glowing black hexagonal heritage lantern at the far SE corner of the shed overlooking the Kalverringdijk entrance approach (plus a matching black heritage lamppost further east along the dyke path).",
+      "relative_position": "Lantern 1 hangs beneath the green eave on wall-ext-shed-east immediately left of door-ext-shed-east-entry; Lantern 2 stands/hangs at the far SE corner of the shed right of door-ext-shed-south-east.",
+      "size": "each lantern housing approx 0.25 m wide x 0.45 m tall (estimated)",
+      "evidence": [
+        {
+          "still": "IMG_2058.jpeg",
+          "where": "lower-left showing hanging black wall lantern just left of east entrance doorway and lit SE corner lantern at far left corner of shed"
+        },
+        {
+          "still": "IMG_2065.jpeg",
+          "where": "right of south gable SE corner showing lit warm-glowing black heritage lantern beside the wrought-iron gate and flagpole"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 78,
+          "pts": 1560,
+          "time_s": 2.6,
+          "where": "far right edge past SE green door showing lit heritage corner lantern",
+          "end_frame": 150,
+          "end_pts": 3000,
+          "end_time_s": 5.0
+        }
+      ],
+      "plan_points": [
+        {
+          "still": "IMG_2058.jpeg",
+          "pixels": [
+            [
+              915,
+              2580
+            ],
+            [
+              100,
+              2595
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ]
+        },
+        {
+          "still": "IMG_2065.jpeg",
+          "pixels": [
+            [
+              2930,
+              2235
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "No exterior shed wall lanterns exist in mill.glb."
+      }
+    },
+    {
+      "id": "c-ext-prop-east-gutter-and-downspouts",
+      "kind": "prop",
+      "description": "Continuous Zaans-green painted wooden eaves rainwater gutter (dakgoot) running the full length of the east shed roofline with two vertical square green-painted boxed downspouts (regenpijpen) descending the black horizontal-clapboard east wall (one immediately right of the east entrance shutter and one at the southern bay of the east facade), matched by a green eaves gutter with short green rafter-tail brackets along the west shed eaves.",
+      "relative_position": "Runs horizontally along the east eaves of part:shed with two vertical downspouts flanking the east entry/shutter bays.",
+      "size": "gutter span ~16 m; each vertical downspout ~0.12 m square x ~2.4 m tall (estimated)",
+      "evidence": [
+        {
+          "still": "IMG_2058.jpeg",
+          "where": "lower-left along full east shed eave showing green horizontal gutter and two prominent square green vertical downspouts"
+        },
+        {
+          "still": "IMG_2065.jpeg",
+          "where": "lower-left-center along west shed eave above vertical vent slits showing matching green eaves gutter and short rafter brackets"
+        }
+      ],
+      "plan_points": [
+        {
+          "still": "IMG_2058.jpeg",
+          "pixels": [
+            [
+              115,
+              2530
+            ],
+            [
+              430,
+              2530
+            ],
+            [
+              430,
+              2760
+            ],
+            [
+              1155,
+              2525
+            ],
+            [
+              1155,
+              2760
+            ],
+            [
+              1600,
+              2525
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "No rainwater gutters or vertical downspouts exist on part:shed in mill.glb."
+      }
+    },
+    {
+      "id": "c-ext-sign-east-entry-boards-and-kiosk",
+      "kind": "sign",
+      "description": "Additional freestanding visitor signage and yard props along the east shed entrance walkway omitted from exterior.json: (1) a rectangular dark-grey/white information board standing immediately right of the east entrance door beneath the green/red shutter, (2) a large angled dark-green wooden notice/map kiosk standing inside the east iron fence directly behind the tall white-topped signpost, and (3) a wooden handcart/wheelbarrow and wooden barrel parked against the east clapboard wall behind the railing. (The white arched \"OPEN\" cat-silhouette A-frame sign left of the door is already in mill.glb as obj:aframe-open.)",
+      "relative_position": "Along the east walkway outside wall-ext-shed-east: grey notice board sits immediately right of door-ext-shed-east-entry; angled green map kiosk sits beside the east flagpole/signpost; handcart and barrel sit against the southern east wall bay.",
+      "size": "right notice board ~0.55 m x 0.90 m; green map kiosk ~0.95 m x 1.45 m; barrel ~0.55 m diam x 0.80 m tall (estimated)",
+      "evidence": [
+        {
+          "still": "IMG_2058.jpeg",
+          "where": "lower-left along east wall showing grey/white notice board right of door, dark-green angled kiosk behind white signpost, and handcart + barrel behind black iron fence"
+        }
+      ],
+      "plan_points": [
+        {
+          "still": "IMG_2058.jpeg",
+          "pixels": [
+            [
+              1035,
+              2690
+            ],
+            [
+              245,
+              2640
+            ],
+            [
+              480,
+              2770
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Only obj:aframe-open exists in mill.glb; the right-of-door notice board, angled green map kiosk, and exterior east-wall handcart/barrel are absent."
+      }
+    },
+    {
+      "id": "c-ext-fence-north-door-picket-enclosure",
+      "kind": "fence",
+      "description": "Low black-painted vertical-picket wooden safety fence extending directly across the threshold in front of the north gable Exit door (door-ext-shed-north) between the north clapboard wall and the dark wooden outhouse/utility shed, preventing visitors from walking straight out to the north water bank.",
+      "relative_position": "Stands immediately outside door-ext-shed-north on the north grass quay, connecting toward the dark wooden outhouse (prop-ext-north-box-and-bench).",
+      "size": "approx 1.8 m long x 0.95 m high (estimated)",
+      "evidence": [
+        {
+          "still": "IMG_2058.jpeg",
+          "where": "lower-center directly in front of the lower half of the white-trimmed north gable door left of the dark wooden outhouse"
+        }
+      ],
+      "plan_points": [
+        {
+          "still": "IMG_2058.jpeg",
+          "pixels": [
+            [
+              1990,
+              2775
+            ],
+            [
+              2165,
+              2775
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "No north-door picket fence exists in mill.glb."
+      }
+    },
+    {
+      "id": "c-ext-prop-nw-quay-third-millstone-and-marker",
+      "kind": "prop",
+      "description": "Third retired circular stone millstone resting directly beneath the NW corner vertical green stage support post as a thick round stone plinth/base (bringing the NW quay point total to THREE retired millstones: this post-base drum, the intact hubbed stone with bolted black metal plaque on the grass, and the broken ~3/4-circle stone flush in the west edge of the grass), plus a small blue-and-white numbered mooring marker plaque (\"01\") mounted on the NW waterfront timber bulkhead and a vertical white wooden post standing beside the north bench.",
+      "relative_position": "Third millstone sits directly under the NW corner vertical green stage post next to the NW shed corner; blue/white \"01\" marker sits on the NW grass bulkhead edge; white post stands at the west end of the north wooden bench.",
+      "size": "third millstone ~1.40 m diam x 0.28 m thick; bulkhead marker ~0.16 m x 0.12 m; white post ~1.1 m tall (estimated)",
+      "evidence": [
+        {
+          "still": "IMG_2058.jpeg",
+          "where": "lower-right showing 3rd circular millstone directly beneath NW corner green stage post, intact hubbed stone to its right, blue/white \"01\" marker on bulkhead edge, and white post beside bench"
+        },
+        {
+          "still": "IMG_2062.jpeg",
+          "where": "lower-right/north-west bulkhead showing blue/white \"01\" plaque and stone drum beside NW shed corner"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 85,
+          "pts": 2295,
+          "time_s": 3.825,
+          "where": "overhead 4K view of NW grass point confirming both the intact hubbed millstone with black plaque and the broken 3/4-circle stone flush in the west grass edge",
+          "end_frame": 100,
+          "end_pts": 2700,
+          "end_time_s": 4.5
+        }
+      ],
+      "plan_points": [
+        {
+          "still": "IMG_2058.jpeg",
+          "pixels": [
+            [
+              2890,
+              2815
+            ],
+            [
+              3245,
+              2855
+            ],
+            [
+              2690,
+              2770
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ]
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 3.825,
+          "frame": 85,
+          "pts": 2295,
+          "pixels": [
+            [
+              2100,
+              1840
+            ],
+            [
+              1100,
+              1830
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "None of the three NW quay millstones, the \"01\" bulkhead marker, or the white post exist in mill.glb."
+      }
+    },
+    {
+      "id": "c-ext-prop-south-quay-mooring-bollards",
+      "kind": "prop",
+      "description": "Two stout weathered vertical cylindrical wooden mooring bollards (meerpalen) projecting upward from the outer waterside edge of the south timber loading dock \u2014 one immediately left (west) of the DE KAT hoist crane and one at the far SE corner of the dock immediately right of door-ext-shed-south-east.",
+      "relative_position": "Mounted along the south outer edge of prop-ext-south-quay: west bollard ~1.0 m west of ext-machine-south-hoist-crane; east bollard at the far east corner beside door-ext-shed-south-east.",
+      "size": "each bollard approx 0.22 m diameter x 0.55 m high above dock deck (estimated)",
+      "evidence": [
+        {
+          "still": "IMG_2065.jpeg",
+          "where": "south timber dock showing west mooring bollard immediately left of crane wheel and east bollard at far right edge beside SE green door"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 78,
+          "pts": 1560,
+          "time_s": 2.6,
+          "where": "south timber dock showing west mooring bollard left of crane wheel",
+          "end_frame": 150,
+          "end_pts": 3000,
+          "end_time_s": 5.0
+        }
+      ],
+      "plan_points": [
+        {
+          "still": "IMG_2065.jpeg",
+          "pixels": [
+            [
+              1665,
+              2365
+            ],
+            [
+              2845,
+              2365
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "No mooring bollards exist on part:dock in mill.glb."
+      }
+    },
+    {
+      "id": "c-ext-prop-wsw-window-green-shutter",
+      "kind": "prop",
+      "description": "Single outward-opening plain pale-green painted wooden shutter (without red center panel) hinged to the right jamb of the white-trimmed multi-pane window on the WSW black horizontal-clapboard shed wall directly beneath the white \"DE KAT\" stage signboard.",
+      "relative_position": "Mounted on wall-ext-shed-west directly below sign-ext-stage-dekat, hinged to the right side of the white-trimmed WSW window.",
+      "size": "approx 0.45 m wide x 0.90 m tall (estimated)",
+      "evidence": [
+        {
+          "still": "IMG_2068.jpeg",
+          "where": "center on WSW black wall beneath white DE KAT signboard showing open pale-green shutter right of white-trimmed window"
+        }
+      ],
+      "plan_points": [
+        {
+          "still": "IMG_2068.jpeg",
+          "pixels": [
+            [
+              2395,
+              2115
+            ],
+            [
+              2395,
+              2180
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "No shutter exists on the WSW shed windows (obj:window-shed-wsw-1..3) in mill.glb."
+      }
+    },
+    {
+      "id": "c-ext-prop-south-roof-ridge-lightning-wire",
+      "kind": "prop",
+      "description": "Horizontal bare metallic lightning-protection conductor wire supported on small vertical standoffs running along the crest of the terracotta clay-tile main shed roof ridge and connecting into the tall green south gable finial mast.",
+      "relative_position": "Runs along the top ridge line of the south-extending gable roof of part:shed up to ext-prop-south-gable-finial-cross.",
+      "size": "ridge span ~8 m, standoffs ~0.12 m tall (estimated)",
+      "evidence": [
+        {
+          "still": "IMG_2068.jpeg",
+          "where": "right-center silhouetted against grey sky directly along the terracotta roof ridge leading into the south gable mast"
+        },
+        {
+          "still": "IMG_2065.jpeg",
+          "where": "center along terracotta roof ridge approaching the green gable mast"
+        }
+      ],
+      "plan_points": [
+        {
+          "still": "IMG_2068.jpeg",
+          "pixels": [
+            [
+              3200,
+              1590
+            ],
+            [
+              3655,
+              1575
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "No roof-ridge lightning conductor wire exists on part:shed in mill.glb."
+      }
+    }
+  ],
+  "wrong_or_duplicate_items": [
+    {
+      "merged_id": "window-ext-shed-east-shutters",
+      "verdict": "WRONG EAST FACADE LAYOUT (ONLY ONE SHUTTERED WINDOW, NOT BOTH SIDES)",
+      "reason": "Claims east shuttered windows sit \"on both sides of door-ext-shed-east-entry\" (and door-ext-shed-east-entry says doorway is \"flanked by open green-and-red painted wooden shutters\"). Native IMG_2058.jpeg proves there is only ONE white-trimmed east window (left of the door, with a single left-hinged green/red shutter) and one right-hinged green/red shutter on the right side of the doorway (no shuttered window right of the door), plus FOUR narrow horizontal 4-pane/louver high vent windows spaced along the upper east wall.",
+      "evidence": [
+        {
+          "still": "IMG_2058.jpeg",
+          "where": "lower-left east wall clearly shows 1 shuttered window left of door, 1 shutter right of door, and 4 small horizontal high vent windows"
+        }
+      ]
+    },
+    {
+      "merged_id": "window-ext-shed-north-pair",
+      "verdict": "WRONG WINDOW COUNT (4 NORTH WINDOWS, NOT 3)",
+      "reason": "Pass A item 6 counts \"Three dark-framed 3x3 exterior windows\" on the north gable wall because one window is occluded behind the dark wooden outhouse in IMG_2058.jpeg. Native IMG_2062.jpeg clearly shows THREE windows to the right of the north door, which plus the 1 window left of the door in IMG_2058.jpeg proves there are FOUR (4) north gable windows total (matching Pass B item 23). Current mill.glb only includes obj:window-shed-north-1 and -2.",
+      "evidence": [
+        {
+          "still": "IMG_2062.jpeg",
+          "where": "north wall looking from NE clearly shows 3 windows to the right of the white-trimmed north door"
+        },
+        {
+          "still": "IMG_2058.jpeg",
+          "where": "north wall shows the 4th window to the left of the white-trimmed north door"
+        }
+      ]
+    },
+    {
+      "merged_id": "ext-window-shed-exterior-windows",
+      "verdict": "TWO FACTUAL ERRORS (SOUTH DOOR SHUTTER MISREAD AS WINDOW + 5 WSW SLITS, NOT 4)",
+      "reason": "(1) Lists a \"red-and-green shuttered window right of loading door\" on the south gable, whereas native IMG_2065.jpeg proves that red-and-green shutter is hinged to the right leaf of the double south loading door (covering its 4x4 glazed upper half) and has no separate window behind it; (2) counts \"4 narrow vertical slit/vent windows beside drying shed\" on the WSW facade, whereas native IMG_2065.jpeg and IMG_2066 f0078 clearly show FIVE (5) narrow vertical green-shuttered vent slits (4 left of the diagonal green corner strut + 1 immediately right of it).",
+      "evidence": [
+        {
+          "still": "IMG_2065.jpeg",
+          "where": "south gable shows red/green shutter hinged directly to loading door jamb, and WSW wall clearly shows 5 vertical green vent slits"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 78,
+          "pts": 1560,
+          "time_s": 2.6,
+          "where": "confirms 5 vertical green vent slits on WSW wall and single south loading-door shutter"
+        }
+      ]
+    },
+    {
+      "merged_id": "prop-ext-yard-millstones",
+      "verdict": "WRONG COUNT (3 MILLSTONES, NOT 2) + DUPLICATE OF ext-prop-nw-quay-millstones-bench-box",
+      "reason": "Both item 8 and item 24 count only 2 millstones on the NW quay point (and duplicate each other along with item 7). Native IMG_2058.jpeg, IMG_2062.jpeg, and 4K IMG_2052 f0085 prove there are THREE retired millstones: (1) a broken ~3/4-circle stone flush in the west grass edge, (2) an intact circular stone with rusted central iron hub and bolted black metal plaque on the grass, and (3) a thick circular stone drum resting directly beneath the NW corner green stage support post. Also the sloped-roof dark wooden box (prop-ext-north-box-and-bench) is a traditional Dutch outhouse (sekreet) roofed with terracotta clay tiles and featuring a diamond-shaped cutout in its side wall.",
+      "evidence": [
+        {
+          "still": "IMG_2058.jpeg",
+          "where": "lower-right shows post-base millstone + intact hubbed millstone side-by-side, plus terracotta-tiled outhouse roof and diamond cutout"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 85,
+          "pts": 2295,
+          "time_s": 3.825,
+          "where": "overhead 4K view shows intact hubbed stone with black plaque and broken 3/4-circle stone flush in west grass"
+        }
+      ]
+    },
+    {
+      "merged_id": "ext-prop-south-gable-finial-cross",
+      "verdict": "MISIDENTIFICATION (3-BLADE MINIATURE WIND-TURBINE WEATHERVANE, NOT WOODEN CROSSBAR)",
+      "reason": "Describes a \"green-painted wooden gable finial mast with horizontal crossbar\". Native IMG_2065.jpeg and IMG_2068.jpeg prove the green mast is topped by a 3-blade metal miniature wind-turbine/anemometer rotor with a horizontal tail fin.",
+      "evidence": [
+        {
+          "still": "IMG_2065.jpeg",
+          "where": "south gable apex clearly shows 3-blade metal propeller rotor and horizontal tail vane on top of green mast"
+        },
+        {
+          "still": "IMG_2068.jpeg",
+          "where": "south gable apex confirms 3-blade rotor and tail vane"
+        }
+      ]
+    },
+    {
+      "merged_id": "sign-ext-cap-beard",
+      "verdict": "DUPLICATE OF ext-machine-cap-beard-and-sails + EXACT BEARD & SAIL DETAILS",
+      "reason": "Item 19 duplicates item 22 and leaves the date uncertain (\"1781 / 1960 (or 1782 / 1960)\"). Native IMG_2068.jpeg confirms the exact beard inscription: \"A\u00ba\" flanking a Dutch tricolor motif above \"1781 \u00b7 1960\" in white above white spiral scrollwork on dark green, beneath a bright-green clapboard cap gable with white curved bargeboards and a gilded 8-point rosette star on the windshaft poll. Also all 4 sails feature crisp white painted leading-edge strips along the outer edge of the black windboards.",
+      "evidence": [
+        {
+          "still": "IMG_2068.jpeg",
+          "where": "high-res front cap beard clearly reads A\u00ba / 1781 1960 with white scrollwork, gilded windshaft star, and white outer leading-edge trim on all 4 black windboards"
+        }
+      ]
+    },
+    {
+      "merged_id": "ext-wall-drying-shed",
+      "verdict": "INCOMPLETE STRUCTURAL DETAILS (BRICK PIERS, PROPPED WEATHER FLAPS, BOARDWALK)",
+      "reason": "Sits on brick/masonry pier footings on a timber-revetted grassy spit (not open water pilings), features hinged black wooden weather flaps propped open with diagonal stays along its lower front and west sides, and links to the south timber dock via a short wooden boardwalk bridge.",
+      "evidence": [
+        {
+          "still": "IMG_2065.jpeg",
+          "where": "lower-left clearly shows brick pier footings, timber-revetted grassy spit, propped black weather flaps with diagonal stays, and connecting boardwalk"
+        },
+        {
+          "still": "IMG_2068.jpeg",
+          "where": "confirms west propped weather flap and brick piers"
+        }
+      ]
+    },
+    {
+      "merged_id": "ext-fence-east-yard-and-signpost",
+      "verdict": "WRONG RAILING COLOR/STYLE (BLACK WROUGHT-IRON WITH SCROLLED FINIALS)",
+      "reason": "Describes \"dark-green iron/wooden railings\". Native IMG_2058.jpeg and IMG_2065.jpeg prove the east entrance walkway fence and double gate are black wrought iron with decorative scrolled spiral finial tops.",
+      "evidence": [
+        {
+          "still": "IMG_2058.jpeg",
+          "where": "lower-left shows black wrought-iron fence with scrolled finials"
+        },
+        {
+          "still": "IMG_2065.jpeg",
+          "where": "right of SE corner shows black wrought-iron fence and scrolled double entrance gate"
+        }
+      ]
+    },
+    {
+      "merged_id": "ext-wall-shed-main",
+      "verdict": "BUNDLED COMPOSITE DUPLICATE OVERLAPS (ACROSS exterior.json)",
+      "reason": "Reconciliation left Pass B's composite exterior items alongside the individual Pass A facade items they already bundle: (1) ext-wall-shed-main overlaps wall-ext-shed-north, wall-ext-shed-south, wall-ext-shed-west; (2) ext-door-shed-exterior-doors overlaps door-ext-shed-east-entry, door-ext-shed-north, door-ext-shed-south-east; (3) ext-window-shed-exterior-windows overlaps window-ext-shed-east-shutters, window-ext-shed-north-pair, window-ext-shed-south-attic; (4) ext-wall-stage-and-struts overlaps sign-ext-stage-dekat; (5) ext-machine-cap-beard-and-sails overlaps sign-ext-cap-beard; (6) ext-prop-nw-quay-millstones-bench-box overlaps prop-ext-north-box-and-bench and prop-ext-yard-millstones.",
+      "evidence": [
+        {
+          "still": "IMG_2058.jpeg",
+          "where": "shows east/north shed walls and NW quay items counted both individually and in Pass B composites"
+        },
+        {
+          "still": "IMG_2065.jpeg",
+          "where": "shows south/west shed walls, doors, and windows counted both individually and in Pass B composites"
+        }
+      ]
+    }
+  ],
+  "open_dispute_frames": [
+    {
+      "dispute": "second_stage_door_flat (st-door-se-closed / door-flat-4; noted only; not decided here per brief)",
+      "frames_bearing_on_dispute": [
+        {
+          "still": "IMG_2068.jpeg",
+          "where": "WSW elevation directly facing the cap front/beard shows a closed dark-green stage door with white frame and curved red-trimmed thatch dormer cheeks centered on the WSW weeg flat (Flat 4), flanked on both adjacent flats (Flat 3 left, Flat 5 right) by dark-green weeg windows, with the open light-blue-grey NW door at the far left edge and a vertical dark-green edge at the far right edge"
+        },
+        {
+          "still": "IMG_2065.jpeg",
+          "where": "SW view shows the same dark-green white-framed stage door on the WSW/SW weeg flat above the stage railing directly beneath the mid-height thatch window"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 78,
+          "pts": 1560,
+          "time_s": 2.6,
+          "where": "4K south/SW view shows the same white-framed dark-green stage door on the WSW/SW weeg flat above the stage railing"
+        }
+      ]
+    }
+  ]
+}

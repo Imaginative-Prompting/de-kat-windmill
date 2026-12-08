@@ -1,0 +1,304 @@
+{
+  "camera": "2052-t25",
+  "controls": [
+    {
+      "on": "part:weeg",
+      "his": [
+        1535,
+        1345
+      ],
+      "model_xyz": [
+        -3.8729,
+        0.877,
+        7.267
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:weeg",
+      "his": [
+        2540,
+        1465
+      ],
+      "model_xyz": [
+        -4.2499,
+        -0.1678,
+        7.2885
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        2775,
+        545
+      ],
+      "model_xyz": [
+        -4.3408,
+        0.0922,
+        8.2922
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:weeg",
+      "his": [
+        3620,
+        880
+      ],
+      "model_xyz": [
+        -2.9012,
+        -3.1081,
+        7.104
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "stage-gate",
+      "on": "stage",
+      "contacts": [
+        [
+          2680,
+          1590
+        ],
+        [
+          2920,
+          1850
+        ],
+        [
+          3180,
+          2120
+        ]
+      ]
+    },
+    {
+      "id": "obj:door-flat-2",
+      "features": [
+        {
+          "his": [
+            470,
+            65
+          ],
+          "model_xyz": [
+            -3.6569889147185384,
+            1.7023515414491783,
+            8.622506270408632
+          ],
+          "note": "top hinge pin on open door leaf"
+        },
+        {
+          "his": [
+            670,
+            765
+          ],
+          "model_xyz": [
+            -3.6569889147185384,
+            1.7023515414491783,
+            8.002506270408631
+          ],
+          "note": "middle batten hinge-stile corner"
+        },
+        {
+          "his": [
+            860,
+            1210
+          ],
+          "model_xyz": [
+            -3.6569889147185384,
+            1.7023515414491783,
+            7.382506270408631
+          ],
+          "note": "lower hinge pin on open door leaf"
+        },
+        {
+          "his": [
+            895,
+            1300
+          ],
+          "model_xyz": [
+            -3.6337324645792437,
+            1.6874067253941558,
+            7.13500627040863
+          ],
+          "note": "bottom hinge-side corner of open door leaf"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:stage-gate-bracket",
+      "on": "part:weeg",
+      "contacts": [
+        [
+          2675,
+          655
+        ],
+        [
+          2865,
+          635
+        ],
+        [
+          2860,
+          770
+        ],
+        [
+          2680,
+          875
+        ]
+      ]
+    },
+    {
+      "id": "obj:window-flat-3",
+      "features": [
+        {
+          "his": [
+            3270,
+            645
+          ],
+          "model_xyz": [
+            -3.7268,
+            -1.3483,
+            7.8747
+          ],
+          "note": "left jamb outer edge below thatch eave"
+        },
+        {
+          "his": [
+            3455,
+            610
+          ],
+          "model_xyz": [
+            -3.4305,
+            -2.0362,
+            7.8993
+          ],
+          "note": "right jamb outer edge below thatch eave"
+        },
+        {
+          "his": [
+            3395,
+            835
+          ],
+          "model_xyz": [
+            -3.4096,
+            -2.0988,
+            7.475
+          ],
+          "note": "bottom-right outer sill corner"
+        },
+        {
+          "his": [
+            3225,
+            815
+          ],
+          "model_xyz": [
+            -3.7431,
+            -1.2836,
+            7.475
+          ],
+          "note": "bottom-left outer sill corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:sign-stage-door-danger",
+      "features": [
+        {
+          "his": [
+            852,
+            307
+          ],
+          "model_xyz": [
+            -2.4979271663878024,
+            1.5478141794045297,
+            8.39
+          ],
+          "note": "top rim of circular DANGER sign"
+        },
+        {
+          "his": [
+            976,
+            424
+          ],
+          "model_xyz": [
+            -2.5467270685618044,
+            1.4165141430457844,
+            8.25
+          ],
+          "note": "right rim of circular DANGER sign"
+        },
+        {
+          "his": [
+            897,
+            492
+          ],
+          "model_xyz": [
+            -2.4979271663878024,
+            1.5478141794045297,
+            8.11
+          ],
+          "note": "bottom rim of circular DANGER sign"
+        },
+        {
+          "his": [
+            782,
+            392
+          ],
+          "model_xyz": [
+            -2.4491272641392947,
+            1.6790142157632753,
+            8.25
+          ],
+          "note": "left rim of circular DANGER sign"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:sign-drive-notice",
+      "reason": "interior drive-floor wall notice occluded behind pale-mint stage skirt from outdoor stage deck view (measured in 2037)"
+    },
+    {
+      "id": "red-room",
+      "reason": "ground-floor red-room sliver visible through floor-1 gap in model; completely occluded behind drive-floor planking and stair in the frame of 2052-t25"
+    },
+    {
+      "id": "obj:guardrail-stage-door",
+      "reason": "interior floor-2 stairwell guardrail seen only through the doorway above the threshold; its floor-2 base is completely occluded behind the outdoor stage deck and door sill",
+      "modelShows": "Upper timber rails of the interior stairwell guardrail are genuinely visible through the open stage doorway (2.3%) while its base sits occluded below the doorway threshold."
+    },
+    {
+      "id": "runner-lamps #3",
+      "reason": "(2502b57a's runner-lamps #4) Interior ground/runner-floor lamp (0.14% sliver peeking through exterior stage-deck plank cracks in model; solid dark stage deck in the frame)."
+    },
+    {
+      "id": "obj:stair-1-2-stage-door",
+      "reason": "interior drive-to-stage stair seen only through the open doorway; its floor-1 base lies occluded below the stage doorway threshold (measured on drive-floor cameras)"
+    },
+    {
+      "id": "obj:drive-fence-3",
+      "reason": "interior drive-floor fence far below in the dark stairwell, occluded behind the stage doorway threshold and stair treads in the source frame"
+    },
+    {
+      "id": "obj:wall-gf-east-partition",
+      "reason": "ground-floor partition far below on floor-0, completely occluded in the dark stairwell in the source frame"
+    },
+    {
+      "id": "obj:spindle-wrap-n-1",
+      "reason": "interior drive-floor spindle wrap occluded behind stairwell timbers and dark interior shadow in the source frame"
+    },
+    {
+      "id": "obj:guardrail-stair-0-1-down",
+      "reason": "interior floor-1 stairwell guardrail far below in dark shadow, occluded behind foreground stage stair and doorway threshold"
+    },
+    {
+      "id": "obj:stair-1-2-flat-4",
+      "reason": "interior drive-to-floor-2 stair seen only through window-flat-3's glass in the model (0.15%: 6fc20559 lowered it 8.3 cm; 0.09% on 2502b57a); in the frame those pixels are the thatch eave and the window's upper frame (window-flat-3 is a listed offset here), and the glass is dark"
+    }
+  ]
+}

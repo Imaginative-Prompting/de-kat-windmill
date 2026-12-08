@@ -1,0 +1,13 @@
+{
+ "^part:(lower-wallower|cam-wheel|camshaft|spoorbalk|stone-wheel-[ns]|lantern)$": "height (and size) read on the pitched, 7 % short drive cameras",
+ "^part:upright-shaft$": "only its foot height was read on the drive cameras (f1972)",
+ "^part:floor-1$": "MEASURED 5.22 +- 0.03 (review, 7 Dec): joined drive walk 5.225, the stage walk alone 5.19 on its own patch (review/recon/drop/floor1-true.png); the model has 5.29 (5 Dec stack). Openings from 2053, IMG_2037 and f689",
+ "^part:base$": "radius from one 3D BAG wall line, centre good to 0.3 m; its visible inner face stands about where the braces are, about 20 cm short of the boards (the wall rows); this part-wide median understates that",
+ "^part:weeg$": "radius from one 3D BAG wall line, centre good to 0.3 m",
+ "^obj:(drive-fence-[123]|drive-corner-stair-fence)$": "line and height from the drive cameras",
+ "^obj:guardrail-stair-0-1-down$": "hatch frame from 2053/2037 and drive views",
+ "^obj:(drive-(?!fence|corner)|sign-drive-|lantern-drive-)": "photo-picked on the pitched, 7 % short drive cameras",
+ "^obj:stair-1-2-(east|flat-4)$": "plan position from walk 1 cameras",
+ "^obj:stair-0-1-up$": "placed from 2053 and one walk 1 stair frame (f689)",
+ "^obj:stair-1-2-stage-door$": "against the release stair cameras (3 deg off level) and the drive cameras"
+}

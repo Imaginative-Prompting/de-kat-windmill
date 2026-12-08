@@ -1,0 +1,412 @@
+{
+ "what": "The lowest steady 10 m wind that starts the sails from rest at full cloth under the tour's virtual miller (tools/start-wind.ts).",
+ "when": "2026-12-05T20:55:32.102Z",
+ "startsAboveMs": 3.06,
+ "criterion": "from rest, the rpm reaches 0.5 within 300 s simulated (keepsTurning: above 0.1 rpm through the last 60 s)",
+ "steadyAboveMs": 3.25,
+ "wind": {
+  "kind": "manual, steady: turbulence 0, meander 0, no gusts",
+  "fromDeg": 180
+ },
+ "startMonotoneOnGrid": true,
+ "grid": [
+  {
+   "speed10": 0.5,
+   "started": false,
+   "keepsTurning": false,
+   "endRpm": 0,
+   "maxRpm": 0,
+   "firstTurnS": null,
+   "action": "loose",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 0.75,
+   "started": false,
+   "keepsTurning": false,
+   "endRpm": 0,
+   "maxRpm": 0,
+   "firstTurnS": null,
+   "action": "loose",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 1,
+   "started": false,
+   "keepsTurning": false,
+   "endRpm": 0,
+   "maxRpm": 0,
+   "firstTurnS": null,
+   "action": "loose",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 1.25,
+   "started": false,
+   "keepsTurning": false,
+   "endRpm": 0,
+   "maxRpm": 0,
+   "firstTurnS": null,
+   "action": "loose",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 1.5,
+   "started": false,
+   "keepsTurning": false,
+   "endRpm": 0,
+   "maxRpm": 0,
+   "firstTurnS": null,
+   "action": "loose",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 1.75,
+   "started": false,
+   "keepsTurning": false,
+   "endRpm": 0,
+   "maxRpm": 0,
+   "firstTurnS": null,
+   "action": "loose",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 2,
+   "started": false,
+   "keepsTurning": false,
+   "endRpm": 0,
+   "maxRpm": 0,
+   "firstTurnS": null,
+   "action": "loose",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 2.25,
+   "started": false,
+   "keepsTurning": false,
+   "endRpm": 0,
+   "maxRpm": 0,
+   "firstTurnS": null,
+   "action": "loose",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 2.5,
+   "started": false,
+   "keepsTurning": false,
+   "endRpm": 0,
+   "maxRpm": 0,
+   "firstTurnS": null,
+   "action": "loose",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 2.75,
+   "started": false,
+   "keepsTurning": false,
+   "endRpm": 0,
+   "maxRpm": 0,
+   "firstTurnS": null,
+   "action": "loose",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 3,
+   "started": false,
+   "keepsTurning": false,
+   "endRpm": 0,
+   "maxRpm": 0,
+   "firstTurnS": null,
+   "action": "loose",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 3.25,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 4.715,
+   "maxRpm": 6.49,
+   "firstTurnS": 3,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 3.5,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 6.444,
+   "maxRpm": 6.526,
+   "firstTurnS": 2,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 3.75,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 2.708,
+   "maxRpm": 6.431,
+   "firstTurnS": 2,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 4,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 6.257,
+   "maxRpm": 6.53,
+   "firstTurnS": 2,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 4.25,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 7.203,
+   "maxRpm": 7.204,
+   "firstTurnS": 2,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 4.5,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 7.957,
+   "maxRpm": 7.97,
+   "firstTurnS": 1,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 4.75,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 8.658,
+   "maxRpm": 8.668,
+   "firstTurnS": 1,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 5,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 9.327,
+   "maxRpm": 9.328,
+   "firstTurnS": 1,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 5.25,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 9.952,
+   "maxRpm": 9.963,
+   "firstTurnS": 1,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 5.5,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 10.579,
+   "maxRpm": 10.581,
+   "firstTurnS": 1,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 5.75,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 11.188,
+   "maxRpm": 11.189,
+   "firstTurnS": 1,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 6,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 11.767,
+   "maxRpm": 11.788,
+   "firstTurnS": 1,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 6.25,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 12.374,
+   "maxRpm": 12.38,
+   "firstTurnS": 1,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 6.5,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 12.95,
+   "maxRpm": 12.966,
+   "firstTurnS": 1,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 6.75,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 13.534,
+   "maxRpm": 13.547,
+   "firstTurnS": 1,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 7,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 12.748,
+   "maxRpm": 12.749,
+   "firstTurnS": 3,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "duikertje"
+  },
+  {
+   "speed10": 7.25,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 13.285,
+   "maxRpm": 13.307,
+   "firstTurnS": 3,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "duikertje"
+  },
+  {
+   "speed10": 7.5,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 13.852,
+   "maxRpm": 13.86,
+   "firstTurnS": 3,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "duikertje"
+  },
+  {
+   "speed10": 7.75,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 14.382,
+   "maxRpm": 14.407,
+   "firstTurnS": 3,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "duikertje"
+  },
+  {
+   "speed10": 8,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 12.973,
+   "maxRpm": 12.99,
+   "firstTurnS": 3,
+   "action": "all-in",
+   "brakeRope": 1,
+   "cloth": "duikertje"
+  }
+ ],
+ "bisect": [
+  {
+   "speed10": 3.125,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 4.409,
+   "maxRpm": 6.48,
+   "firstTurnS": 3,
+   "action": "chalk",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 3.0625,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 10.926,
+   "maxRpm": 10.927,
+   "firstTurnS": 3,
+   "action": "loose",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 3.0313,
+   "started": false,
+   "keepsTurning": false,
+   "endRpm": 0,
+   "maxRpm": 0,
+   "firstTurnS": null,
+   "action": "loose",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 3.0469,
+   "started": false,
+   "keepsTurning": false,
+   "endRpm": 0,
+   "maxRpm": 0,
+   "firstTurnS": null,
+   "action": "loose",
+   "brakeRope": 1,
+   "cloth": "vol"
+  },
+  {
+   "speed10": 3.0547,
+   "started": true,
+   "keepsTurning": true,
+   "endRpm": 10.89,
+   "maxRpm": 10.895,
+   "firstTurnS": 3,
+   "action": "loose",
+   "brakeRope": 1,
+   "cloth": "vol"
+  }
+ ]
+}

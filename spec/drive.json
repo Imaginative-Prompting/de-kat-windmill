@@ -1,0 +1,134 @@
+{
+  "about": "De Kat's drive train as recorded. Owned by the review; workers read it, never edit it (ask the review).",
+  "source": "Database Nederlandse Molens, De Kat (Ten Bruggencate 06908), tab gears_and_tools_info, read 30 Nov 2026: Bovenwiel 65 kammen; Bovenbonkelaar 32 kammen; Steenschijfloop op koningsspil 15 (ijzeren) staven; Beide steenwielen 80 kammen; Onderbonkelaar op koningsspil voor kapperij 21 kammen; Kamwiel wentelas 47 kammen; Overbrengingsverhoudingen Kapperij 1 : 0,91, Kantstenen 1 : 0,38.",
+  "input_shaft": "windshaft",
+  "rotation_sense": "Every rotating node's local axis is set in the model so that a POSITIVE angle is the real turning direction when the sails turn the real way (counter-clockwise seen from in front of the mill, measured in IMG_2066). The engine then uses the positive ratios below and never flips signs.",
+  "shafts": {
+    "windshaft": {
+      "nl": "bovenas",
+      "carries": [
+        "sails",
+        "brake-wheel"
+      ],
+      "ratio_to_sails": 1.0
+    },
+    "upright-shaft": {
+      "nl": "koningsspil",
+      "carries": [
+        "wallower",
+        "lantern",
+        "lower-wallower"
+      ],
+      "ratio_to_sails": 2.03125,
+      "derivation": "65/32"
+    },
+    "spindle-n": {
+      "nl": "steenspil (noorderkoppel)",
+      "carries": [
+        "stone-wheel-n",
+        "runner-frame-n"
+      ],
+      "ratio_to_sails": 0.380859375,
+      "derivation": "65/32 * 15/80"
+    },
+    "spindle-s": {
+      "nl": "steenspil (zuiderkoppel)",
+      "carries": [
+        "stone-wheel-s",
+        "runner-frame-s"
+      ],
+      "ratio_to_sails": 0.380859375,
+      "derivation": "65/32 * 15/80"
+    },
+    "camshaft": {
+      "nl": "wentelas",
+      "carries": [
+        "cam-wheel",
+        "cams"
+      ],
+      "ratio_to_sails": 0.907579787,
+      "derivation": "65/32 * 21/47"
+    }
+  },
+  "wheels": {
+    "brake-wheel": {
+      "nl": "bovenwiel",
+      "en": "brake wheel",
+      "teeth": 65,
+      "tooth_kind": "wooden cogs (kammen)",
+      "shaft": "windshaft"
+    },
+    "wallower": {
+      "nl": "bovenbonkelaar",
+      "en": "wallower",
+      "teeth": 32,
+      "tooth_kind": "wooden cogs (kammen)",
+      "shaft": "upright-shaft"
+    },
+    "lantern": {
+      "nl": "steenschijfloop",
+      "en": "stone lantern pinion",
+      "teeth": 15,
+      "tooth_kind": "iron staves (staven)",
+      "shaft": "upright-shaft"
+    },
+    "stone-wheel-n": {
+      "nl": "steenwiel",
+      "en": "stone wheel (north pair)",
+      "teeth": 80,
+      "tooth_kind": "wooden cogs (kammen)",
+      "shaft": "spindle-n"
+    },
+    "stone-wheel-s": {
+      "nl": "steenwiel",
+      "en": "stone wheel (south pair)",
+      "teeth": 80,
+      "tooth_kind": "wooden cogs (kammen)",
+      "shaft": "spindle-s"
+    },
+    "lower-wallower": {
+      "nl": "onderbonkelaar",
+      "en": "lower wallower (for the chopping tub)",
+      "teeth": 21,
+      "tooth_kind": "wooden cogs (kammen)",
+      "shaft": "upright-shaft"
+    },
+    "cam-wheel": {
+      "nl": "kamwiel",
+      "en": "cam wheel",
+      "teeth": 47,
+      "tooth_kind": "wooden cogs (kammen)",
+      "shaft": "camshaft"
+    }
+  },
+  "meshes": [
+    [
+      "brake-wheel",
+      "wallower"
+    ],
+    [
+      "lantern",
+      "stone-wheel-n"
+    ],
+    [
+      "lantern",
+      "stone-wheel-s"
+    ],
+    [
+      "lower-wallower",
+      "cam-wheel"
+    ]
+  ],
+  "derived_motion": {
+    "runners": "Each runner (kantsteen) is carried round by its spindle and spins about its own horizontal axle by rolling: runner_spin = spindle_rate * track_radius / runner_radius, where track_radius (axis of the spindle to the runner's mid-width) and runner_radius come from the model's glTF extras on each runner node.",
+    "chisels": "Each chisel (stampermes) is lifted by cams on the camshaft and drops: its height is a function of camshaft angle, cams_per_rev and lift_m (glTF extras on each chisel), with a free fall after the cam lets go.",
+    "cap": "The cap (with windshaft, sails and brake wheel) turns about the octagon's vertical axis, which is also the upright shaft's axis. The wallower sits on the upright shaft and is driven by the brake wheel, so turning the cap DRAGS the wallower round: upright_shaft_angle = 2.03125 * windshaft_angle + cap_yaw (both CCW-positive seen from above; windshaft_angle measured relative to the cap). With the brake on, winding the cap turns the upright shaft and everything below it by the same angle (spindles 15/80 of it, camshaft 21/47 of it). Pointed out by the model build, 30 Nov.",
+    "brake-lever": "The brake lever (vangbalk) pivots at its hinge; the rope (vangtouw) lifts it to release the brake.",
+    "shaft_angles": "Every shaft below the cap follows the upright shaft: spindle = upright * 15/80, camshaft = upright * 21/47. Derive them from the upright shaft's angle, not from the windshaft's alone."
+  },
+  "known_unknowns": [
+    "Which pair (north or south) is the open chalk pair by the entrance, and which is in the Red Room: to confirm from photos or the miller.",
+    "The number of chisels and cams per revolution in the kapperij: to count from the Commons photos (kapperij stampermessen) and IMG_2053.",
+    "Whether both stone wheels are driven by the one lantern at once, and how each is put in and out of work (wervelbalk): from the Commons wervelbalk photos."
+  ]
+}

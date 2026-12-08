@@ -1,0 +1,64 @@
+{
+ "part": "drive-fence",
+ "world": "v4, raw (blender/mill/v4.py converts): metres, X east, Y north, Z up; drive floor z 5.270",
+ "source": "IMG_2052.mov and local/recon/2052-door-drive/v4/points.ply; cameras local/track/2052/world-candidate-r13-v4/cameras.json; 7 Dec 2026 (the fix work)",
+ "pit_side": "the right of a -> b: (uy, -ux). Offsets are measured from a run's picket line toward the pit.",
+ "picket": {"w": 0.060, "t": 0.024, "z0": 5.330},
+ "rail": {"off": [0.012, 0.040], "z": [[6.180, 6.285], [5.810, 5.905], [5.345, 5.435]]},
+ "post": {"w": 0.045, "note": "per post: centre, top, w = width, depth (square where absent) and yaw = angle from +x of the w side, from two-view fits of the top face (rms 2 to 5 px). Flat posts are real: P2 7.4x3.7, P5 5.8x3.0, P7 6.2x3.6. Where the views are too soft to turn a post (P0 P1 S1 G1 G2 C9) it stands square to its run."},
+ "strut": {"w": 0.070, "t": 0.045, "z_at_face": 5.620, "deg": 51.5},
+ "heights": "each run carries its picket top and the shift of its three rails: the pickets and rails differ by 1 to 3 cm between runs",
+ "runs": [
+  {"name": "A0", "a": [-4.073, -0.346], "b": [-2.717, 0.369], "phase": 0.057, "pitch": 0.099, "top": 6.285, "rail_dz": -0.010, "pickets": [0.000, 1.500], "to_wall": "a"},
+  {"name": "A", "a": [-2.699, 0.334], "b": [-1.954, 0.708], "phase": 0.010, "pitch": 0.099, "top": 6.284, "rail_dz": -0.010},
+  {"name": "B", "a": [-1.950, 0.700], "b": [-1.651, 0.867], "phase": 0.080, "pitch": 0.096, "top": 6.280, "rail_dz": -0.012},
+  {"name": "C", "a": [-1.660, 0.847], "b": [-1.495, 1.318], "phase": 0.057, "pitch": 0.100, "top": 6.285, "rail_dz": -0.010},
+  {"name": "D", "a": [-1.496, 1.319], "b": [-1.287, 1.954], "phase": 0.060, "pitch": 0.099, "top": 6.296, "rail_dz": -0.010, "butt_b": "E", "note": "rails continue C's boards (f1668, no step)"},
+  {"name": "E", "a": [-1.342, 1.983], "b": [-0.517, 2.405], "phase": 0.034, "pitch": 0.0975, "top": 6.300, "rail_dz": 0.000, "rail_s": [-0.019, 0.946], "note": "its rails run through both corners (ends back-projected on f1156 and f1180: -0.025 and 0.958, taken back 6 and 12 mm so each end bears on its post or last picket); D and F butt into them"},
+  {"name": "F", "a": [-0.492, 2.399], "b": [0.043, 1.251], "phase": 0.012, "pitch": 0.101, "top": 6.303, "rail_dz": -0.006, "butt_a": "E"},
+  {"name": "G", "a": [0.033, 1.274], "b": [1.362, 0.764], "phase": 0.090, "pitch": 0.099, "top": 6.293, "rail_dz": 0.000},
+  {"name": "I", "a": [1.373, 0.557], "b": [1.086, -0.841], "phase": 0.0815, "pitch": 0.097, "top": 6.312, "rail_dz": 0.012, "pickets": [-0.215, 1.442]},
+  {"name": "K", "a": [1.065, -0.805], "b": [1.433, -1.975], "phase": 0.012, "pitch": 0.099, "top": 6.305, "rail_dz": 0.008, "note": "end-on in every view: I's comb carried on"},
+  {"name": "L9", "a": [1.433, -1.975], "b": [0.970, -2.154], "phase": 0.072, "pitch": 0.099, "top": 6.305, "rail_dz": 0.000, "note": "hidden: K's comb carried on"},
+  {"name": "S", "a": [0.969, -2.154], "b": [-0.681, -2.040], "phase": 0.040, "pitch": 0.0995, "top": 6.282, "rail_dz": 0.000, "rail_z": [[6.171, 6.262], [5.785, 5.878], [5.333, 5.425]], "to_post": "G1", "note": "heights back-projected from f1972's rail edges, 3 mm spread"}
+ ],
+ "posts": [
+  {"name": "P0", "xy": [-3.856, -0.313], "top": 6.419, "runs": ["A0"], "part": 3},
+  {"name": "P1", "xy": [-2.652, 0.325], "top": 6.373, "w": 0.073, "depth": 0.048, "runs": ["A0", "A"], "part": 3, "strut": true, "note": "depth seen on f1483; its width is end-on there and taken from the other two strutted posts"},
+  {"name": "P2", "xy": [-1.721, 0.770], "top": 6.358, "yaw": 27, "w": 0.074, "depth": 0.037, "runs": ["B"], "part": 3, "strut": true},
+  {"name": "P3", "xy": [-1.309, 1.942], "top": 6.377, "yaw": 29, "w": 0.051, "depth": 0.040, "runs": ["D", "E"], "part": 3},
+  {"name": "P4", "xy": [-0.525, 2.343], "top": 6.389, "yaw": 26, "w": 0.045, "runs": ["E", "F"], "part": 3},
+  {"name": "P5", "xy": [-0.007, 1.261], "top": 6.377, "yaw": 116, "w": 0.058, "depth": 0.030, "runs": ["G", "F"], "part": 2},
+  {"name": "P6", "xy": [1.336, 0.720], "top": 6.400, "yaw": 22, "w": 0.049, "runs": ["I", "G"], "part": 2},
+  {"name": "P7", "xy": [1.038, -0.830], "top": 6.383, "yaw": 105, "w": 0.062, "depth": 0.036, "runs": ["I", "K"], "part": 1},
+  {"name": "P8", "xy": [1.370, -1.856], "top": 6.394, "yaw": 22, "w": 0.045, "runs": ["K"], "part": 1},
+  {"name": "C9", "xy": [0.792, -2.130], "top": 6.411, "runs": ["S"], "part": 1, "depth": 0.032, "note": "thin: a full square post here would stand in the south spindle clamps' sweep"},
+  {"name": "S1", "xy": [0.070, -2.020], "top": 6.387, "w": 0.073, "depth": 0.045, "runs": ["S"], "part": 1, "strut": true, "note": "width seen on f1972 and f1860 (7.3 and 7.5 cm); depth not seen"},
+  {"name": "G1", "xy": [-0.715, -1.962], "top": 6.390, "runs": ["GATE"], "part": 1},
+  {"name": "G2", "xy": [-1.455, -1.905], "top": 6.390, "runs": ["GATE"], "part": 1}
+ ],
+ "gate": {
+  "note": "hung between G1 and G2; s runs from G1 toward G2, offsets from the G1-G2 post line toward the pit",
+  "picket_line": -0.018,
+  "rail_off": [-0.006, 0.022],
+  "rails": [[6.235, 6.314], [5.844, 5.926], [5.345, 5.435]],
+  "picket_z": [5.330, 6.300],
+  "stile": [0.035, 0.053],
+  "pickets": [0.118, 0.214, 0.311, 0.407, 0.503, 0.599],
+  "end": [0.664, 0.707],
+  "braces": [
+   {"p": [[0.149, 6.190], [0.685, 5.952]], "w": 0.040, "between_rails": [0, 1]},
+   {"p": [[0.100, 5.815], [0.385, 5.688]], "w": 0.040, "between_rails": [1, 2]}
+  ],
+  "latch": {"ends": [[-0.015, 6.170], [0.160, 6.194]], "w": 0.013, "off": [0.036, 0.051], "pale": true, "note": "off read 3.6 to 5.1 cm; only its thickness is used: it lies on G1's pit face (it crosses the post on the frames)"},
+  "keeper": {"s": [0.140, 0.180], "z": [6.236, 6.284], "off": [0.022, 0.042]}
+ },
+ "handrail": {
+  "note": "J: sloping rail from P7 down to the track beam, beside the south spindle",
+  "p": [[1.000, -0.787, 5.843], [0.660, -0.910, 5.531]],
+  "side": 0.050,
+  "up": 0.058,
+  "from_post": "P7",
+  "rests_on": "spoorbalk"
+ }
+}

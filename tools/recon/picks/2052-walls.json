@@ -1,0 +1,32 @@
+{
+ "note": "The octagon's wall faces in IMG_2052 (model coordinates: true metres, map north, the upright at x = y = 0; truemetres.py), one patch per row, for walls.py (7 Dec). flat = which of the eight faces (0 = outward bearing 21.55 deg to start the fit from, then every 45 deg clockwise); face = which side of the boards the cameras saw (inner from inside the mill, outer from the stage); s = lateral range along the face (metres, positive clockwise seen from above), z = height range. The patches were chosen on review/recon/walls/flats-unrolled.png, where braces, posts and clutter show. posts = posts.py's floor-1 fit (v4; walls.py puts them through truemetres.model_from_v4). lean_prior = the body's lean from the outside stills (taper.py, corner edge, cm per metre).",
+ "points": "local/recon/2052-door-drive/v4-true/points.ply",
+ "views": "local/recon/2052-door-drive/v4-true/point-views.npz",
+ "posts": "local/recon/2052-door-drive/posts/posts.json",
+ "post_use": ["c0", "c1", "c2"],
+ "flat0_az": 21.55,
+ "z_ref": 6.2,
+ "upright_xy": [0.0, 0.0],
+ "lean_prior": [3.47, 0.43],
+ "lean_edges": [[267.95, 3.56, 0.66], [222.95, 4.10, 0.71], [267.95, 3.02, 0.64]],
+ "thickness_prior": [0.035, 0.02],
+ "sigma_sys_m": 0.025,
+ "cells": [
+  {"id": "NNE low", "flat": 0, "face": "inner", "s": [-0.65, 1.15], "z": [5.3, 6.0]},
+  {"id": "NNE mid", "flat": 0, "face": "inner", "s": [-0.65, 1.15], "z": [6.0, 6.6]},
+  {"id": "NNE high", "flat": 0, "face": "inner", "s": [-0.65, 1.15], "z": [6.6, 7.3]},
+  {"id": "ENE left", "flat": 1, "face": "inner", "s": [-1.63, -0.63], "z": [6.0, 7.0]},
+  {"id": "ENE mid", "flat": 1, "face": "inner", "s": [-0.03, 1.17], "z": [5.6, 7.0]},
+  {"id": "SSE south-east half", "flat": 3, "face": "inner", "s": [-1.55, -0.35], "z": [5.3, 6.4]},
+  {"id": "SSE south half", "flat": 3, "face": "inner", "s": [0.35, 1.55], "z": [5.9, 7.0], "doubt": "stereo from a short camera move; the plane sweep on the fittings there read 4.06 to 4.21"},
+  {"id": "WNW inside", "flat": 6, "face": "inner", "s": [-1.72, -0.82], "z": [5.6, 6.5]},
+  {"id": "NNW inside", "flat": 7, "face": "inner", "s": [-0.65, 1.45], "z": [5.4, 6.6], "doubt": "a 0.38 m camera move, no second view"},
+  {"id": "WSW painted low", "flat": 5, "face": "outer", "s": [-1.67, 1.73], "z": [7.2, 7.75]},
+  {"id": "WSW painted high", "flat": 5, "face": "outer", "s": [-1.67, 1.73], "z": [7.75, 8.2]},
+  {"id": "WNW painted low", "flat": 6, "face": "outer", "s": [-1.72, 1.68], "z": [7.2, 7.75]},
+  {"id": "WNW painted high", "flat": 6, "face": "outer", "s": [-1.72, 1.68], "z": [7.75, 8.2]}
+ ],
+ "other_readings": [
+  {"id": "fix pass NE sweep (f1367 + f1149; 4.20 as sent, from v4's origin)", "flat": 0, "face": "inner", "az": 28.75, "z": [7.45, 8.0], "d": 4.18}
+ ]
+}

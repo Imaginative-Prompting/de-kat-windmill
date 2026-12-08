@@ -1,0 +1,174 @@
+{
+  "project": "De Kat (Zaanse Schans) \u2014 WP-15 The Zaan (Water, Bank Reeds, Polder Grass)",
+  "water_level_z_m": -0.36,
+  "water": {
+    "description": "The Zaan river: opaque murky peat-olive shallow river water (#22251c deep absorption) reflecting the overcast grey Dutch sky (#878b93-#97a0af) across wind-driven capillary ripples.",
+    "footage_samples": {
+      "open_sky_reflection_IMG_2065": "#97a0af",
+      "open_sky_reflection_IMG_2058": "#878b93",
+      "mill_shadow_water_IMG_2065": "#262619"
+    },
+    "source": {
+      "provider": "Original spectral wind-ripple normal synthesis (De Kat WP-15)",
+      "license": "CC0 1.0 Universal"
+    },
+    "blender": {
+      "material_name": "mat_zaan_water",
+      "base_color_linear": [
+        0.022,
+        0.026,
+        0.018
+      ],
+      "base_color_srgb_hex": "#25291f",
+      "roughness": 0.11,
+      "ior": 1.333,
+      "specular_ior_level": 0.55,
+      "normal_tile_m": [
+        3.2,
+        3.2
+      ],
+      "normal_strength": 0.65,
+      "detail_tile_m": [
+        1.1,
+        1.1
+      ],
+      "detail_strength": 0.42
+    },
+    "threejs": {
+      "material_type": "MeshPhysicalMaterial",
+      "color": "#24281e",
+      "roughness": 0.12,
+      "metalness": 0.0,
+      "ior": 1.333,
+      "reflectivity": 0.58,
+      "envMapIntensity": 1.15,
+      "clearcoat": 0.35,
+      "clearcoatRoughness": 0.07,
+      "normalMap_url": "/env/water/zaan_ripples_normal_1k.ktx2",
+      "normalRepeat_per_m": 0.3125,
+      "normalScale": [
+        0.58,
+        0.58
+      ],
+      "detailNormalMap_url": "/env/water/zaan_ripples_detail_normal_1k.ktx2",
+      "detailRepeat_per_m": 0.91,
+      "wind_animation": {
+        "base_scroll_m_per_s": [
+          0.18,
+          0.06
+        ],
+        "detail_scroll_m_per_s": [
+          -0.11,
+          0.22
+        ],
+        "beaufort_scale_note": "Scale normalScale linearly from 0.12 (Bft 1) to 0.42 (Bft 6) and scroll speed with wind_m_s / 6.0"
+      }
+    },
+    "files": {
+      "png_1k": {
+        "normal": "assets/env/water/zaan_ripples_normal_1k.png",
+        "detail_normal": "assets/env/water/zaan_ripples_detail_normal_1k.png"
+      },
+      "ktx2_1k": {
+        "normal": "app/public/env/water/zaan_ripples_normal_1k.ktx2",
+        "detail_normal": "app/public/env/water/zaan_ripples_detail_normal_1k.ktx2"
+      }
+    }
+  },
+  "grass": {
+    "source": {
+      "provider": "Poly Haven",
+      "asset_id": "withered_grass",
+      "url": "https://polyhaven.com/a/withered_grass",
+      "license": "CC0 1.0 Universal",
+      "authors": [
+        "Charlotte Baglioni"
+      ]
+    },
+    "scale_m": [
+      2.0,
+      2.0
+    ],
+    "sampled_footage_hex": {
+      "bank_grass_IMG_2058": "#3f4629",
+      "polder_IMG_2045": "#7b7b5c",
+      "calibrated_albedo": "#4f5736"
+    },
+    "roughness_range": [
+      0.8,
+      0.97
+    ],
+    "blender_material": "mat_polder_grass",
+    "files": {
+      "png_2k": {
+        "basecolor": "assets/env/foliage/polder_grass_basecolor_2k.png",
+        "normal": "assets/env/foliage/polder_grass_normal_2k.png",
+        "roughness": "assets/env/foliage/polder_grass_roughness_2k.png",
+        "ao": "assets/env/foliage/polder_grass_ao_2k.png"
+      },
+      "ktx2_1k": {
+        "basecolor": "app/public/env/foliage/polder_grass_basecolor_1k.ktx2",
+        "normal": "app/public/env/foliage/polder_grass_normal_1k.ktx2",
+        "orm": "app/public/env/foliage/polder_grass_orm_1k.ktx2"
+      }
+    }
+  },
+  "reeds": {
+    "source": {
+      "provider": "Original procedural botanical synthesis (De Kat WP-15)",
+      "license": "CC0 1.0 Universal",
+      "colour_sampled_from": [
+        "IMG_2058.jpeg (#3a3221 mass)",
+        "IMG_2065.jpeg (#4d4129 mass, golden-tan winter culms & plumes)"
+      ]
+    },
+    "card_physical_m": [
+      1.35,
+      1.45
+    ],
+    "alpha_mode": "MASK",
+    "alpha_cutoff": 0.42,
+    "double_sided": true,
+    "blender_material": "mat_zaan_reeds",
+    "files": {
+      "png_1k": {
+        "basecolor": "assets/env/foliage/reed_card_basecolor_1k.png",
+        "normal": "assets/env/foliage/reed_card_normal_1k.png",
+        "roughness": "assets/env/foliage/reed_card_roughness_1k.png"
+      },
+      "ktx2_1k": {
+        "basecolor": "app/public/env/foliage/reed_card_basecolor_1k.ktx2",
+        "normal": "app/public/env/foliage/reed_card_normal_1k.ktx2",
+        "roughness": "app/public/env/foliage/reed_card_roughness_1k.ktx2"
+      }
+    },
+    "glb": "app/public/env/foliage/reed_clusters.glb",
+    "blend": "blender/props/zaan_env.blend",
+    "clusters": [
+      {
+        "name": "reed_cluster_tall",
+        "height_m": 1.55,
+        "width_m": 1.35,
+        "lod0_tris": 36,
+        "lod1_tris": 8,
+        "use": "Main Zaan water-edge reed beds (foreground IMG_2058 / IMG_2065)"
+      },
+      {
+        "name": "reed_cluster_medium",
+        "height_m": 1.2,
+        "width_m": 1.25,
+        "lod0_tris": 24,
+        "lod1_tris": 8,
+        "use": "Mid-bank & jetty edge reed clumps"
+      },
+      {
+        "name": "reed_cluster_edge",
+        "height_m": 0.9,
+        "width_m": 1.1,
+        "lod0_tris": 18,
+        "lod1_tris": 4,
+        "use": "Sparse bank transition clumps into grass"
+      }
+    ]
+  }
+}

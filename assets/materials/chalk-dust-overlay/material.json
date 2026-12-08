@@ -1,0 +1,137 @@
+{
+  "index": 14,
+  "batch": 4,
+  "id": "chalk-dust-overlay",
+  "name": "Chalk-dust overlay",
+  "where_used": "Ground floor boards, runner base curb, timbers, and open-pair granite runners around the champagne-chalk grinding station",
+  "contract_parts": [
+    "floor-0",
+    "bed-n",
+    "runner-n-1",
+    "runner-n-2"
+  ],
+  "scale_m": [
+    2.0,
+    2.0
+  ],
+  "scale_notes": "Patchy powdery chalk-dust overlay (RGBA alpha mask): 2.0 m x 2.0 m tile for seamless decal/blend layering over wood & stone",
+  "sources": [
+    {
+      "role": "primary",
+      "provider": "ambientCG",
+      "asset_id": "SurfaceImperfections015",
+      "url": "https://ambientcg.com/view?id=SurfaceImperfections015",
+      "license": "CC0 1.0 Universal",
+      "authors": [
+        "Lennart Demes (ambientCG)"
+      ],
+      "source_dimensions_mm": null
+    },
+    {
+      "role": "Fine powdery chalk micro-grain normal & roughness texture",
+      "provider": "ambientCG",
+      "asset_id": "Plaster002",
+      "url": "https://ambientcg.com/view?id=Plaster002",
+      "license": "CC0 1.0 Universal",
+      "authors": [
+        "Lennart Demes (ambientCG)"
+      ],
+      "source_dimensions_mm": null
+    }
+  ],
+  "colour_references": [
+    {
+      "sample_key": "chalk_dust",
+      "source_file": "IMG_2036.mov @ 1.0s",
+      "crop_norm": [
+        0.2,
+        0.86,
+        0.42,
+        0.96
+      ],
+      "sampled_srgb_hex": "#c4b19e",
+      "sampled_linear_rgb": [
+        0.552,
+        0.4397,
+        0.3419
+      ],
+      "note": "Champagne chalk dust covering the ground floor around the open runners"
+    }
+  ],
+  "footage_ref_image": "local/material-refs/ref_2036_runners.png",
+  "footage_ref_box": [
+    0.08,
+    0.75,
+    0.6,
+    1.0
+  ],
+  "pbr": {
+    "target_srgb_hex": "#dfd8cc",
+    "target_note": "Sampled from IMG_2036 chalk-dusted floor (#c4b19e under warm tungsten interior light), D65-corrected to matte off-white champagne chalk (#dfd8cc) with alpha mask",
+    "roughness_range": [
+      0.9,
+      0.98
+    ],
+    "metallic": 0.0,
+    "normal_strength": 0.55,
+    "alpha_mode": "BLEND",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Champagne chalk-dust overlay (RGBA)",
+      "blender_name": "mat_chalk_dust_overlay",
+      "target_srgb_hex": "#dfd8cc",
+      "achieved_median_srgb_hex": "#dfd8cc",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/chalk-dust-overlay/basecolor_2k.png",
+          "normal": "assets/materials/chalk-dust-overlay/normal_2k.png",
+          "roughness": "assets/materials/chalk-dust-overlay/roughness_2k.png",
+          "ao": "assets/materials/chalk-dust-overlay/ao_2k.png",
+          "orm": "assets/materials/chalk-dust-overlay/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/chalk-dust-overlay/basecolor_1k.png",
+          "normal": "assets/materials/chalk-dust-overlay/normal_1k.png",
+          "roughness": "assets/materials/chalk-dust-overlay/roughness_1k.png",
+          "ao": "assets/materials/chalk-dust-overlay/ao_1k.png",
+          "orm": "assets/materials/chalk-dust-overlay/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/chalk-dust-overlay/basecolor_2k.ktx2",
+          "normal": "app/public/textures/chalk-dust-overlay/normal_2k.ktx2",
+          "roughness": "app/public/textures/chalk-dust-overlay/roughness_2k.ktx2",
+          "ao": "app/public/textures/chalk-dust-overlay/ao_2k.ktx2",
+          "orm": "app/public/textures/chalk-dust-overlay/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/chalk-dust-overlay/basecolor_1k.ktx2",
+          "normal": "app/public/textures/chalk-dust-overlay/normal_1k.ktx2",
+          "roughness": "app/public/textures/chalk-dust-overlay/roughness_1k.ktx2",
+          "ao": "app/public/textures/chalk-dust-overlay/ao_1k.ktx2",
+          "orm": "app/public/textures/chalk-dust-overlay/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/chalk-dust-overlay/basecolor.ktx2",
+          "normal": "app/public/textures-phone/chalk-dust-overlay/normal.ktx2",
+          "orm": "app/public/textures-phone/chalk-dust-overlay/orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/chalk-dust-overlay/basecolor.ktx2",
+          "orm": "app/public/textures-preview/chalk-dust-overlay/orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "ktx2_encoding": {
+    "tool": "basisu 2.50.0",
+    "desktop_2k": "UASTC LDR 4x4 + Zstandard supercompression, mipmaps, sRGB (basecolor) / linear (normal, roughness, ao, orm, metallic)",
+    "phone_1k": "ETC1S q=160 (opaque basecolor) / UASTC+Zstd (RGBA basecolor & linear PBR/normal maps), mipmaps"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "adapter": "delivery.mjs",
+  "dist": "../../../local/release/current",
+  "model": "models/mill-grey.glb",
+  "tracksFile": "models/mill-grey.tracks.json",
+  "gateFile": "models/mill-grey.gate.json",
+  "budget": "../../../tools/perf/budget.json",
+  "root": "../../.."
+}

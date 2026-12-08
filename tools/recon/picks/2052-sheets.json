@@ -1,0 +1,24 @@
+{
+ "note": "IMG_2052 drive-floor printed sheets as rulers (7 Dec). Corners on the undistorted workspace frames of local/recon/2052-door-drive/B/ws/images: top-left, top-right, bottom-right, bottom-left. The paper under the KROMMENIE sign curls at its bottom right, so the right side's lower half and the bottom's right half are left out of the rectangle fit; ruler.py also triangulates the corners one by one (no shape assumed).",
+ "rects": {
+  "sheet under the KROMMENIE sign": {
+   "frame": 1369,
+   "corners": [[158.3, 674.3], [312.7, 649.3], [338.3, 791.7], [184.0, 842.7]],
+   "bright": true,
+   "spans": {"top": [0.0, 1.0], "right": [0.0, 0.5], "bottom": [0.5, 1.0], "left": [0.0, 1.0]}
+  },
+  "sheet under the KROMMENIE sign, held at A4": {
+   "frame": 1369,
+   "corners": [[158.3, 674.3], [312.7, 649.3], [338.3, 791.7], [184.0, 842.7]],
+   "bright": true,
+   "spans": {"top": [0.0, 1.0], "right": [0.0, 0.5], "bottom": [0.5, 1.0], "left": [0.0, 1.0]},
+   "aspect": 1.41421
+  },
+  "yellow CAUTION sign on the EXIT board": {
+   "frame": 1421,
+   "corners": [[965.0, 302.0], [1120.0, 272.0], [1115.5, 461.0], [980.0, 494.5]],
+   "bright": false,
+   "channel": "b"
+  }
+ }
+}

@@ -1,0 +1,537 @@
+{
+  "camera": "2058",
+  "controls": [
+    {
+      "on": "part:stage",
+      "his": [
+        1212,
+        2006
+      ],
+      "model_xyz": [
+        8.3947,
+        0.3529,
+        6.988
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:stage",
+      "his": [
+        3042,
+        2006
+      ],
+      "model_xyz": [
+        -6.1855,
+        5.6865,
+        6.988
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        1832,
+        1110
+      ],
+      "model_xyz": [
+        1.9779,
+        -1.8379,
+        16.046
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        2372,
+        1054
+      ],
+      "model_xyz": [
+        -1.9779,
+        1.8379,
+        16.046
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:window-thatch-flat-7",
+      "features": [
+        {
+          "his": [
+            1890,
+            1244
+          ],
+          "model_xyz": [
+            2.6177,
+            0.9877,
+            13.9868
+          ],
+          "note": "top-left outer frame corner"
+        },
+        {
+          "his": [
+            1928,
+            1236
+          ],
+          "model_xyz": [
+            2.3134,
+            1.5193,
+            13.9783
+          ],
+          "note": "top-right outer frame corner"
+        },
+        {
+          "his": [
+            1912,
+            1344
+          ],
+          "model_xyz": [
+            2.4585,
+            1.5927,
+            12.9229
+          ],
+          "note": "bottom-right outer frame corner"
+        },
+        {
+          "his": [
+            1880,
+            1362
+          ],
+          "model_xyz": [
+            2.7628,
+            1.0611,
+            12.9315
+          ],
+          "note": "bottom-left outer frame corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:door-shed-north",
+      "features": [
+        {
+          "his": [
+            2047,
+            2488
+          ],
+          "model_xyz": [
+            3.5527441094242,
+            6.220520409632947,
+            3.0255015715335807
+          ],
+          "note": "doorway outer top-left white jamb corner"
+        },
+        {
+          "his": [
+            2134,
+            2486
+          ],
+          "model_xyz": [
+            2.5229668594252788,
+            5.806509352552754,
+            3.0255015715335807
+          ],
+          "note": "doorway outer top-right white jamb corner"
+        },
+        {
+          "his": [
+            1974,
+            2524
+          ],
+          "model_xyz": [
+            4.1195822878720465,
+            6.426841177986321,
+            2.770501571533581
+          ],
+          "note": "attached open Zaans shutter top-left corner"
+        },
+        {
+          "his": [
+            1978,
+            2644
+          ],
+          "model_xyz": [
+            4.1195822878720465,
+            6.426841177986321,
+            1.7505015715335805
+          ],
+          "note": "attached open Zaans shutter bottom-left corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:window-shed-north-1",
+      "features": [
+        {
+          "his": [
+            1858,
+            2514
+          ],
+          "model_xyz": [
+            5.1775199165198895,
+            6.832609839841318,
+            2.68
+          ],
+          "note": "top-left outer frame corner"
+        },
+        {
+          "his": [
+            1938,
+            2514
+          ],
+          "model_xyz": [
+            4.332219907356157,
+            6.522209864796548,
+            2.68
+          ],
+          "note": "top-right outer frame corner"
+        },
+        {
+          "his": [
+            1942,
+            2616
+          ],
+          "model_xyz": [
+            4.332219907356157,
+            6.522209864796548,
+            1.8
+          ],
+          "note": "bottom-right outer sill corner"
+        },
+        {
+          "his": [
+            1863,
+            2616
+          ],
+          "model_xyz": [
+            5.1775199165198895,
+            6.832609839841318,
+            1.8
+          ],
+          "note": "bottom-left outer sill corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:window-shed-north-2",
+      "features": [
+        {
+          "his": [
+            2690,
+            2509
+          ],
+          "model_xyz": [
+            -4.186656566182179,
+            3.0638031704159028,
+            2.7700013160705566
+          ],
+          "note": "top-left outer frame corner"
+        },
+        {
+          "his": [
+            2749,
+            2509
+          ],
+          "model_xyz": [
+            -4.976256654103468,
+            2.776003411634398,
+            2.7700013160705566
+          ],
+          "note": "top-right outer frame corner"
+        },
+        {
+          "his": [
+            2762,
+            2611
+          ],
+          "model_xyz": [
+            -4.976256654103468,
+            2.776003411634398,
+            1.9100013160705567
+          ],
+          "note": "bottom-right outer sill corner"
+        },
+        {
+          "his": [
+            2699,
+            2611
+          ],
+          "model_xyz": [
+            -4.186656566182179,
+            3.0638031704159028,
+            1.9100013160705567
+          ],
+          "note": "bottom-left outer sill corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:door-shed-east-entry",
+      "features": [
+        {
+          "his": [
+            944,
+            2552
+          ],
+          "model_xyz": [
+            10.80853667502236,
+            0.7150451612230128,
+            2.372000000221053
+          ],
+          "note": "doorway outer top-left jamb corner"
+        },
+        {
+          "his": [
+            1024,
+            2552
+          ],
+          "model_xyz": [
+            10.217319172497053,
+            1.9670009091261642,
+            2.372000000221053
+          ],
+          "note": "doorway outer top-right jamb corner"
+        },
+        {
+          "his": [
+            1095,
+            2555
+          ],
+          "model_xyz": [
+            9.89861900904527,
+            2.693169247609609,
+            2.3000000002210528
+          ],
+          "note": "attached open Zaans shutter top-right corner"
+        },
+        {
+          "his": [
+            1094,
+            2656
+          ],
+          "model_xyz": [
+            9.89861900904527,
+            2.693169247609609,
+            1.540000000221053
+          ],
+          "note": "attached open Zaans shutter bottom-right corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:ext-yard-millstones-1",
+      "on": "ground",
+      "contacts": [
+        [
+          3022,
+          2838
+        ],
+        [
+          3105,
+          2843
+        ],
+        [
+          3182,
+          2838
+        ]
+      ]
+    },
+    {
+      "id": "obj:ext-north-outhouse-and-bench-1",
+      "on": "ground",
+      "contacts": [
+        [
+          2260,
+          2890
+        ],
+        [
+          2330,
+          2890
+        ],
+        [
+          2395,
+          2885
+        ]
+      ]
+    },
+    {
+      "id": "obj:railing-stage-c7-c0",
+      "features": [
+        {
+          "his": [
+            1189,
+            1905
+          ],
+          "model_xyz": [
+            8.4252,
+            0.3473,
+            7.849
+          ],
+          "note": "left corner white handrail outer miter"
+        },
+        {
+          "his": [
+            1749,
+            1844
+          ],
+          "model_xyz": [
+            5.6826,
+            6.1118,
+            7.849
+          ],
+          "note": "right corner white handrail outer miter"
+        },
+        {
+          "his": [
+            1596,
+            1956
+          ],
+          "model_xyz": [
+            6.3461,
+            4.4328,
+            7.1391
+          ],
+          "note": "rightmost post foot at deck rim"
+        },
+        {
+          "his": [
+            1224,
+            1986
+          ],
+          "model_xyz": [
+            8.1437,
+            0.2807,
+            7.1047
+          ],
+          "note": "left corner post foot at deck rim"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:railing-stage-c0-c1",
+      "features": [
+        {
+          "his": [
+            1749,
+            1844
+          ],
+          "model_xyz": [
+            5.7119,
+            6.2031,
+            7.849
+          ],
+          "note": "left corner white handrail outer miter"
+        },
+        {
+          "his": [
+            2588,
+            1852
+          ],
+          "model_xyz": [
+            -0.3035,
+            8.3399,
+            7.849
+          ],
+          "note": "right corner white handrail outer miter"
+        },
+        {
+          "his": [
+            2355,
+            1936
+          ],
+          "model_xyz": [
+            1.353,
+            7.6218,
+            7.1391
+          ],
+          "note": "rightmost post foot at deck rim"
+        },
+        {
+          "his": [
+            1756,
+            1938
+          ],
+          "model_xyz": [
+            5.56,
+            5.957,
+            7.1047
+          ],
+          "note": "left corner post foot at deck rim"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:railing-stage-c1-c2",
+      "features": [
+        {
+          "his": [
+            2588,
+            1852
+          ],
+          "model_xyz": [
+            -0.3473,
+            8.4252,
+            7.849
+          ],
+          "note": "left corner white handrail outer miter"
+        },
+        {
+          "his": [
+            3046,
+            1924
+          ],
+          "model_xyz": [
+            -6.1118,
+            5.6826,
+            7.849
+          ],
+          "note": "right corner white handrail outer miter"
+        },
+        {
+          "his": [
+            2918,
+            1982
+          ],
+          "model_xyz": [
+            -4.4328,
+            6.3461,
+            7.1391
+          ],
+          "note": "rightmost post foot at deck rim"
+        },
+        {
+          "his": [
+            2576,
+            1936
+          ],
+          "model_xyz": [
+            -0.2807,
+            8.1437,
+            7.1047
+          ],
+          "note": "left corner post foot at deck rim"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:ext-east-flagpole-1",
+      "reason": "Flagpole ground base on the east yard is occluded behind foreground reeds and the dark iron perimeter fence in 2058."
+    },
+    {
+      "id": "obj:ext-east-gutter-and-downspouts-1",
+      "reason": "long shadowed east eave gutter and downspouts buried in foreground reeds along x=70..1542"
+    }
+  ]
+}

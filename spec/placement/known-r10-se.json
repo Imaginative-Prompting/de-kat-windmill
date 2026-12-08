@@ -1,0 +1,396 @@
+{
+  "pack": "dd97c9bc",
+  "note": "Stage and exterior placement baseline re-keyed on final Release-10 pack dd97c9bc (lanes/r10-int d97c83a; after north-yard s_lo decoupling, window-thatch-flat-0 & weeg-bracket-flat-7-1 reverts, door-flat-2 & features read_on carry, and ext-2068 shutter contact fix).",
+  "known": [
+    {
+      "camera": "2042-f93",
+      "object": "obj:railing-stage-c0-c1",
+      "kind": "offset",
+      "value": 41.6,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "42 cm off at its worst feature (features 24-42 cm; tolerance 10 cm): move that part 42 cm toward 49° (NE) and down (model stage railing posts stand nearly vertical at z=8.0 m vs the outward-canted Dutch railing; logged for Release 11)."
+    },
+    {
+      "camera": "2051-f195",
+      "object": "obj:window-flat-3",
+      "kind": "offset",
+      "value": 13.1,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "13 cm off (tolerance 10 cm): move it 13 cm toward 314° (NW)"
+    },
+    {
+      "camera": "2051-f195",
+      "object": "obj:stage-gate-bracket",
+      "kind": "offset",
+      "value": 12.2,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "12 cm off (tolerance 10 cm): move it 12 cm toward 358° (N)"
+    },
+    {
+      "camera": "2051-f195",
+      "object": "obj:railing-stage-c3-c4",
+      "kind": "offset",
+      "value": 37.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "37 cm off at its worst feature (features 5-37 cm; tolerance 10 cm): move that part 37 cm toward 88° (E) (model stage railing posts stand nearly vertical at z=8.0 m vs the outward-canted Dutch railing; logged for Release 11)."
+    },
+    {
+      "camera": "2051-f195",
+      "object": "obj:railing-stage-c5-c6",
+      "kind": "offset",
+      "value": 51.9,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "52 cm off (tolerance 10 cm): move it 52 cm toward 295° (NW) (model stage railing posts stand nearly vertical at z=8.0 m vs the outward-canted Dutch railing; logged for Release 11)."
+    },
+    {
+      "camera": "2051-f195",
+      "object": "stage-gate",
+      "kind": "offset",
+      "value": 12.6,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "13 cm off (tolerance 10 cm): move it 13 cm toward 118° (SE)"
+    },
+    {
+      "camera": "2052-t25",
+      "object": "stage-gate",
+      "kind": "offset",
+      "value": 13.9,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "14 cm off (tolerance 10 cm): move it 14 cm toward 168° (S)"
+    },
+    {
+      "camera": "2052-t25",
+      "object": "obj:door-flat-2",
+      "kind": "offset",
+      "value": 16.8,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "17 cm off at its worst feature (features 3-17 cm; tolerance 10 cm): move that part 17 cm toward 69° (E) and up"
+    },
+    {
+      "camera": "2052-t29",
+      "object": "(controls)",
+      "kind": "re-solve",
+      "value": 175.1,
+      "class": "re-solve",
+      "owner": "model",
+      "release": "r11",
+      "note": "2052-t29 certified stage-track SIFT PnP pose (z=8.37 m) exposes the ~1.75 m stage-vs-floor-2 elevation step against floor-1 drive shaft controls; tracked for Release 11 elevation fix."
+    },
+    {
+      "camera": "2058",
+      "object": "obj:window-thatch-flat-7",
+      "kind": "offset",
+      "value": 17.9,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "18 cm off (tolerance 10 cm): move it 18 cm toward 157° (SE)"
+    },
+    {
+      "camera": "2058",
+      "object": "obj:door-shed-east-entry",
+      "kind": "offset",
+      "value": 26.3,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "26 cm off (tolerance 10 cm): move it 26 cm toward 111° (E)"
+    },
+    {
+      "camera": "2058",
+      "object": "obj:ext-yard-millstones-1 piece 2",
+      "kind": "offset",
+      "value": 23.2,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r11",
+      "note": "piece 2 of 2: 23 cm off (tolerance 10 cm): move it 23 cm toward 59° (NE)"
+    },
+    {
+      "camera": "2058",
+      "object": "obj:ext-north-outhouse-and-bench-1 piece 2",
+      "kind": "offset",
+      "value": 10.7,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r11",
+      "note": "piece 2 of 3: 11 cm off (tolerance 10 cm): move it 11 cm toward 246° (SW)"
+    },
+    {
+      "camera": "2065",
+      "object": "crane #1",
+      "kind": "offset",
+      "value": 104,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "104 cm off (tolerance 10 cm): move it 104 cm toward 66° (NE)"
+    },
+    {
+      "camera": "2065",
+      "object": "crane #2",
+      "kind": "offset",
+      "value": 29.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "29 cm off (tolerance 10 cm): move it 29 cm toward 66° (NE)"
+    },
+    {
+      "camera": "2065",
+      "object": "crane #3",
+      "kind": "offset",
+      "value": 183.1,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "183 cm off (tolerance 10 cm): move it 183 cm toward 66° (NE)"
+    },
+    {
+      "camera": "2065",
+      "object": "obj:ext-west-roof-stovepipe-1",
+      "kind": "offset",
+      "value": 69.5,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r11",
+      "note": "70 cm off (tolerance 10 cm): move it 70 cm toward 165° (S)"
+    },
+    {
+      "camera": "2065",
+      "object": "obj:ext-south-exhaust-cowl-and-light-1 piece 2",
+      "kind": "offset",
+      "value": 12.2,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r11",
+      "note": "piece 2 of 2: 12 cm off (tolerance 10 cm): move it 12 cm toward 66° (NE)"
+    },
+    {
+      "camera": "2065",
+      "object": "obj:door-shed-south-loading",
+      "kind": "offset",
+      "value": 20.2,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "20 cm off (tolerance 10 cm): move it 20 cm toward 66° (NE)"
+    },
+    {
+      "camera": "2065",
+      "object": "obj:ext-drying-shed-racks-1",
+      "kind": "offset",
+      "value": 38.5,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r11",
+      "note": "38 cm off (tolerance 10 cm): move it 38 cm toward 65° (NE)"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:window-shed-south-attic",
+      "kind": "offset",
+      "value": 17.3,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "17 cm off (tolerance 10 cm): move it 17 cm toward 246° (SW)"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:ext-west-roof-stovepipe-1",
+      "kind": "offset",
+      "value": 44.7,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r11",
+      "note": "45 cm off (tolerance 10 cm): move it 45 cm toward 351° (N)"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:ext-south-exhaust-cowl-and-light-1 piece 1",
+      "kind": "offset",
+      "value": 12.6,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r11",
+      "note": "piece 1 of 2: 13 cm off (tolerance 10 cm): move it 13 cm toward 66° (NE)"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:ext-south-exhaust-cowl-and-light-1 piece 2",
+      "kind": "offset",
+      "value": 38.7,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r11",
+      "note": "piece 2 of 2: 39 cm off (tolerance 10 cm): move it 39 cm toward 246° (SW)"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:ext-wsw-window-shutter-1",
+      "kind": "offset",
+      "value": 17.8,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r11",
+      "note": "18 cm off (tolerance 10 cm): move it 18 cm toward 336° (NW)"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:ext-drying-shed-racks-1",
+      "kind": "offset",
+      "value": 10.8,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r11",
+      "note": "11 cm off (tolerance 10 cm): move it 11 cm toward 65° (NE)"
+    },
+    {
+      "camera": "st-2040-deck-e",
+      "object": "obj:railing-stage-c7-c0",
+      "kind": "offset",
+      "value": 22.8,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "23 cm off at its worst feature (features 2-23 cm; tolerance 12 cm): move that part 23 cm toward 313° (NW) and down (model stage railing posts stand nearly vertical at z=8.0 m vs the outward-canted Dutch railing; logged for Release 11)."
+    },
+    {
+      "camera": "st-2040-deck-e",
+      "object": "obj:weeg-bracket-flat-7-2",
+      "kind": "offset",
+      "value": 14.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "14 cm off at its worst feature (features 3-14 cm; tolerance 12 cm): move that part 14 cm toward 67° (NE) and down"
+    },
+    {
+      "camera": "st-2040-deck-e",
+      "object": "obj:stage-winding-rope-1",
+      "kind": "offset",
+      "value": 28.8,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r11",
+      "note": "29 cm off (tolerance 12 cm): move it 29 cm toward 173° (S)"
+    },
+    {
+      "camera": "st-2040-tail",
+      "object": "obj:window-flat-0",
+      "kind": "offset",
+      "value": 17.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "17 cm off (tolerance 10 cm): move it 17 cm toward 128° (SE)"
+    },
+    {
+      "camera": "st-2040-tail",
+      "object": "obj:window-thatch-flat-0",
+      "kind": "offset",
+      "value": 44.2,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "44 cm off (tolerance 10 cm): move it 44 cm toward 292° (W)"
+    },
+    {
+      "camera": "st-2041-brake",
+      "object": "obj:window-thatch-flat-0",
+      "kind": "offset",
+      "value": 25.8,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "26 cm off (tolerance 12 cm): move it 26 cm toward 303° (NW)"
+    },
+    {
+      "camera": "st-2041-brake",
+      "object": "obj:window-thatch-flat-7",
+      "kind": "offset",
+      "value": 73,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "73 cm off (tolerance 12 cm): move it 73 cm toward 159° (S)"
+    },
+    {
+      "camera": "st-2045-wheel",
+      "object": "obj:railing-stage-c7-c0",
+      "kind": "offset",
+      "value": 16.5,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "17 cm off at its worst feature (features 8-17 cm; tolerance 10 cm): move that part 17 cm toward 222° (SW) and down (model stage railing posts stand nearly vertical at z=8.0 m vs the outward-canted Dutch railing; logged for Release 11)."
+    },
+    {
+      "camera": "st-2046-thatch",
+      "object": "obj:railing-stage-c7-c0",
+      "kind": "offset",
+      "value": 37.9,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "38 cm off at its worst feature (features 3-38 cm; tolerance 10 cm): move that part 38 cm toward 22° (N) (model stage railing posts stand nearly vertical at z=8.0 m vs the outward-canted Dutch railing; logged for Release 11)."
+    },
+    {
+      "camera": "st-2046-thatch",
+      "object": "obj:window-flat-0",
+      "kind": "offset",
+      "value": 43.1,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "43 cm off (tolerance 10 cm): move it 43 cm toward 292° (W)"
+    },
+    {
+      "camera": "st-2052-door-f2",
+      "object": "obj:door-flat-2",
+      "kind": "offset",
+      "value": 16.3,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "16 cm off at its worst feature (features 4-16 cm; tolerance 10 cm): move that part 16 cm toward 56° (NE) and up"
+    },
+    {
+      "camera": "st-2052-door-f2",
+      "object": "stage-gate",
+      "kind": "offset",
+      "value": 18.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "18 cm off (tolerance 10 cm): move it 18 cm toward 173° (S)"
+    },
+    {
+      "camera": "st-2052-door-f2",
+      "object": "obj:railing-stage-c4-c5",
+      "kind": "offset",
+      "value": 45.7,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "46 cm off (tolerance 10 cm): move it 46 cm toward 20° (N) (model stage railing posts stand nearly vertical at z=8.0 m vs the outward-canted Dutch railing; logged for Release 11)."
+    }
+  ]
+}

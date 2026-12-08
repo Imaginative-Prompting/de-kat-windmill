@@ -1,0 +1,713 @@
+{
+  "index": 42,
+  "wp": "WP-21e",
+  "id": "mill-signage",
+  "name": "De Kat interior signage, notices & heritage boards (rectified from footage)",
+  "where_used": "Drive floor EXIT board, green emergency EXIT luminaire, Krommenie heritage board, framed Zaanse panorama, 4-language stairs notice, stage-door round DANGER disc, and ground-floor Verfwaren board",
+  "contract_parts": [
+    "base",
+    "floor-1",
+    "stair-1-2",
+    "stage"
+  ],
+  "scale_m": [
+    1.0,
+    1.0
+  ],
+  "scale_notes": "1:1 non-tiled signage UV [0..1] per sign quad; see per-variant physical_size_m and signage_mapping.json for exact board dimensions",
+  "footage_provenance": {
+    "drive-exit-board": {
+      "clip": "IMG_2052.mov",
+      "time_s": 63.5,
+      "secondary": "IMG_2037.mov (1.5s)"
+    },
+    "drive-exit-light": {
+      "clip": "IMG_2037.mov",
+      "time_s": 10.0,
+      "secondary": "IMG_2052.mov"
+    },
+    "stage-door-danger": {
+      "clip": "IMG_2052.mov",
+      "time_s": 29.0
+    },
+    "drive-krommenie-board": {
+      "clip": "IMG_2052.mov",
+      "time_s": 61.5,
+      "secondary": "IMG_2037.mov (1.5s)"
+    },
+    "drive-wall-panorama": {
+      "clip": "IMG_2052.mov",
+      "time_s": 61.5,
+      "quad_px": [
+        [
+          2114,
+          535
+        ],
+        [
+          2850,
+          527
+        ],
+        [
+          2847,
+          962
+        ],
+        [
+          2126,
+          987
+        ]
+      ]
+    },
+    "drive-wall-notice": {
+      "clip": "IMG_2052.mov",
+      "time_s": 61.5,
+      "secondary": "IMG_2037.mov (1.5s)"
+    },
+    "ground-verfwaren-board": {
+      "clip": "IMG_2053.mov",
+      "time_s": 26.0,
+      "secondary": "Wikimedia Commons File:De Kat Zaandam ladder.jpg (APK, CC BY-SA 4.0)"
+    },
+    "gf-south-cabinets": {
+      "clip": "IMG_2053.mov",
+      "frames": [
+        695,
+        1054,
+        1079,
+        1093,
+        1744,
+        1789,
+        1868
+      ]
+    },
+    "gf-east-ne-boards": {
+      "clip": "IMG_2053.mov",
+      "frames": [
+        3,
+        111,
+        695,
+        766
+      ]
+    }
+  },
+  "sources": [
+    {
+      "role": "primary footage (EXIT board, Krommenie board, Zaanse panorama, white notice, stage-door DANGER)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2052.mov (t=29.0s, 61.5s, 63.5s)",
+      "license": "Project-owned capture"
+    },
+    {
+      "role": "primary footage (drive-floor glowing green EXIT light & wall context)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2037.mov (t=1.5s, 10.0s)",
+      "license": "Project-owned capture"
+    },
+    {
+      "role": "primary footage (historic painted Verfwaren trade board)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2053.mov (t=26.0s)",
+      "license": "Project-owned capture"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.16,
+      0.9
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.0,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "drive-exit-board",
+      "label": "Drive floor rope-bordered EXIT + CAUTION stairs board (1:1 UV, 0.72 x 1.15 m)",
+      "blender_name": "mat_sign_drive_exit_board",
+      "physical_size_m": [
+        0.72,
+        1.15
+      ],
+      "footage_clip": "IMG_2052.mov (t=63.5s) & IMG_2037.mov (t=1.5s)",
+      "achieved_median_srgb_hex": "#d0cebd",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-signage/drive-exit-board_basecolor_2k.png",
+          "normal": "assets/materials/mill-signage/drive-exit-board_normal_2k.png",
+          "roughness": "assets/materials/mill-signage/drive-exit-board_roughness_2k.png",
+          "ao": "assets/materials/mill-signage/drive-exit-board_ao_2k.png",
+          "orm": "assets/materials/mill-signage/drive-exit-board_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-signage/drive-exit-board_basecolor_1k.png",
+          "normal": "assets/materials/mill-signage/drive-exit-board_normal_1k.png",
+          "roughness": "assets/materials/mill-signage/drive-exit-board_roughness_1k.png",
+          "ao": "assets/materials/mill-signage/drive-exit-board_ao_1k.png",
+          "orm": "assets/materials/mill-signage/drive-exit-board_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-signage/drive-exit-board_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-signage/drive-exit-board_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-signage/drive-exit-board_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-signage/drive-exit-board_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-signage/drive-exit-board_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-signage/drive-exit-board_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-signage/drive-exit-board_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-signage/drive-exit-board_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-signage/drive-exit-board_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-signage/drive-exit-board_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 0,
+          "basecolor": "app/public/textures-phone/mill-signage/drive-exit-board_basecolor.ktx2",
+          "orm": "app/public/textures-phone/mill-signage/drive-exit-board_orm.ktx2",
+          "orm_resolution": 256
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-signage/drive-exit-board_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-signage/drive-exit-board_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "drive-exit-light",
+      "label": "Drive floor glowing green ISO emergency EXIT luminaire (1:1 UV, 0.36 x 0.18 m)",
+      "blender_name": "mat_sign_drive_exit_light",
+      "physical_size_m": [
+        0.36,
+        0.18
+      ],
+      "emissive_strength": 1.8,
+      "footage_clip": "IMG_2037.mov (t=10.0s) & IMG_2052.mov",
+      "achieved_median_srgb_hex": "#24b248",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-signage/drive-exit-light_basecolor_2k.png",
+          "normal": "assets/materials/mill-signage/drive-exit-light_normal_2k.png",
+          "roughness": "assets/materials/mill-signage/drive-exit-light_roughness_2k.png",
+          "ao": "assets/materials/mill-signage/drive-exit-light_ao_2k.png",
+          "orm": "assets/materials/mill-signage/drive-exit-light_orm_2k.png",
+          "emissive": "assets/materials/mill-signage/drive-exit-light_emissive_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-signage/drive-exit-light_basecolor_1k.png",
+          "normal": "assets/materials/mill-signage/drive-exit-light_normal_1k.png",
+          "roughness": "assets/materials/mill-signage/drive-exit-light_roughness_1k.png",
+          "ao": "assets/materials/mill-signage/drive-exit-light_ao_1k.png",
+          "orm": "assets/materials/mill-signage/drive-exit-light_orm_1k.png",
+          "emissive": "assets/materials/mill-signage/drive-exit-light_emissive_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-signage/drive-exit-light_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-signage/drive-exit-light_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-signage/drive-exit-light_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-signage/drive-exit-light_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-signage/drive-exit-light_orm_2k.ktx2",
+          "emissive": "app/public/textures/mill-signage/drive-exit-light_emissive_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-signage/drive-exit-light_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-signage/drive-exit-light_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-signage/drive-exit-light_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-signage/drive-exit-light_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-signage/drive-exit-light_orm_1k.ktx2",
+          "emissive": "app/public/textures/mill-signage/drive-exit-light_emissive_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 0,
+          "basecolor": "app/public/textures-phone/mill-signage/drive-exit-light_basecolor.ktx2",
+          "orm": "app/public/textures-phone/mill-signage/drive-exit-light_orm.ktx2",
+          "emissive": "app/public/textures-phone/mill-signage/drive-exit-light_emissive.ktx2",
+          "orm_resolution": 256
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-signage/drive-exit-light_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-signage/drive-exit-light_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "stage-door-danger",
+      "label": "Stage door round red DANGER walk-backwards disc (1:1 UV MASK, 0.32 x 0.32 m)",
+      "blender_name": "mat_sign_stage_door_danger",
+      "physical_size_m": [
+        0.32,
+        0.32
+      ],
+      "alpha_mode": "MASK",
+      "footage_clip": "IMG_2052.mov (t=29.0s)",
+      "achieved_median_srgb_hex": "#e2dfd8",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-signage/stage-door-danger_basecolor_2k.png",
+          "normal": "assets/materials/mill-signage/stage-door-danger_normal_2k.png",
+          "roughness": "assets/materials/mill-signage/stage-door-danger_roughness_2k.png",
+          "ao": "assets/materials/mill-signage/stage-door-danger_ao_2k.png",
+          "orm": "assets/materials/mill-signage/stage-door-danger_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-signage/stage-door-danger_basecolor_1k.png",
+          "normal": "assets/materials/mill-signage/stage-door-danger_normal_1k.png",
+          "roughness": "assets/materials/mill-signage/stage-door-danger_roughness_1k.png",
+          "ao": "assets/materials/mill-signage/stage-door-danger_ao_1k.png",
+          "orm": "assets/materials/mill-signage/stage-door-danger_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-signage/stage-door-danger_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-signage/stage-door-danger_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-signage/stage-door-danger_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-signage/stage-door-danger_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-signage/stage-door-danger_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-signage/stage-door-danger_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-signage/stage-door-danger_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-signage/stage-door-danger_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-signage/stage-door-danger_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-signage/stage-door-danger_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 0,
+          "basecolor": "app/public/textures-phone/mill-signage/stage-door-danger_basecolor.ktx2",
+          "orm": "app/public/textures-phone/mill-signage/stage-door-danger_orm.ktx2",
+          "orm_resolution": 256
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-signage/stage-door-danger_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-signage/stage-door-danger_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "drive-krommenie-board",
+      "label": "Drive floor blue KROMMENIE linoleum-factory heritage board (1:1 UV, 0.95 x 0.68 m)",
+      "blender_name": "mat_sign_drive_krommenie_board",
+      "physical_size_m": [
+        0.95,
+        0.68
+      ],
+      "footage_clip": "IMG_2052.mov (t=61.5s) & IMG_2037.mov (t=1.5s)",
+      "achieved_median_srgb_hex": "#2e4c64",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-signage/drive-krommenie-board_basecolor_2k.png",
+          "normal": "assets/materials/mill-signage/drive-krommenie-board_normal_2k.png",
+          "roughness": "assets/materials/mill-signage/drive-krommenie-board_roughness_2k.png",
+          "ao": "assets/materials/mill-signage/drive-krommenie-board_ao_2k.png",
+          "orm": "assets/materials/mill-signage/drive-krommenie-board_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-signage/drive-krommenie-board_basecolor_1k.png",
+          "normal": "assets/materials/mill-signage/drive-krommenie-board_normal_1k.png",
+          "roughness": "assets/materials/mill-signage/drive-krommenie-board_roughness_1k.png",
+          "ao": "assets/materials/mill-signage/drive-krommenie-board_ao_1k.png",
+          "orm": "assets/materials/mill-signage/drive-krommenie-board_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-signage/drive-krommenie-board_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-signage/drive-krommenie-board_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-signage/drive-krommenie-board_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-signage/drive-krommenie-board_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-signage/drive-krommenie-board_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-signage/drive-krommenie-board_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-signage/drive-krommenie-board_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-signage/drive-krommenie-board_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-signage/drive-krommenie-board_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-signage/drive-krommenie-board_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 0,
+          "basecolor": "app/public/textures-phone/mill-signage/drive-krommenie-board_basecolor.ktx2",
+          "orm": "app/public/textures-phone/mill-signage/drive-krommenie-board_orm.ktx2",
+          "orm_resolution": 256
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-signage/drive-krommenie-board_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-signage/drive-krommenie-board_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "drive-wall-panorama",
+      "label": "Drive floor framed historic Zaanse panorama print (1:1 UV, 1.10 x 0.62 m)",
+      "blender_name": "mat_sign_drive_wall_panorama",
+      "physical_size_m": [
+        1.1,
+        0.62
+      ],
+      "footage_clip": "IMG_2052.mov (t=61.5s) & IMG_2037.mov (t=10.0s)",
+      "achieved_median_srgb_hex": "#c1b17b",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-signage/drive-wall-panorama_basecolor_2k.png",
+          "normal": "assets/materials/mill-signage/drive-wall-panorama_normal_2k.png",
+          "roughness": "assets/materials/mill-signage/drive-wall-panorama_roughness_2k.png",
+          "ao": "assets/materials/mill-signage/drive-wall-panorama_ao_2k.png",
+          "orm": "assets/materials/mill-signage/drive-wall-panorama_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-signage/drive-wall-panorama_basecolor_1k.png",
+          "normal": "assets/materials/mill-signage/drive-wall-panorama_normal_1k.png",
+          "roughness": "assets/materials/mill-signage/drive-wall-panorama_roughness_1k.png",
+          "ao": "assets/materials/mill-signage/drive-wall-panorama_ao_1k.png",
+          "orm": "assets/materials/mill-signage/drive-wall-panorama_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-signage/drive-wall-panorama_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-signage/drive-wall-panorama_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-signage/drive-wall-panorama_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-signage/drive-wall-panorama_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-signage/drive-wall-panorama_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-signage/drive-wall-panorama_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-signage/drive-wall-panorama_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-signage/drive-wall-panorama_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-signage/drive-wall-panorama_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-signage/drive-wall-panorama_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 0,
+          "basecolor": "app/public/textures-phone/mill-signage/drive-wall-panorama_basecolor.ktx2",
+          "orm": "app/public/textures-phone/mill-signage/drive-wall-panorama_orm.ktx2",
+          "orm_resolution": 256
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-signage/drive-wall-panorama_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-signage/drive-wall-panorama_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "drive-wall-notice",
+      "label": "Drive floor 4-language laminated stairs safety notice (1:1 UV, 0.30 x 0.42 m)",
+      "blender_name": "mat_sign_drive_wall_notice",
+      "physical_size_m": [
+        0.3,
+        0.42
+      ],
+      "footage_clip": "IMG_2052.mov (t=61.5s) & IMG_2037.mov (t=1.5s)",
+      "achieved_median_srgb_hex": "#e2e0d8",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-signage/drive-wall-notice_basecolor_2k.png",
+          "normal": "assets/materials/mill-signage/drive-wall-notice_normal_2k.png",
+          "roughness": "assets/materials/mill-signage/drive-wall-notice_roughness_2k.png",
+          "ao": "assets/materials/mill-signage/drive-wall-notice_ao_2k.png",
+          "orm": "assets/materials/mill-signage/drive-wall-notice_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-signage/drive-wall-notice_basecolor_1k.png",
+          "normal": "assets/materials/mill-signage/drive-wall-notice_normal_1k.png",
+          "roughness": "assets/materials/mill-signage/drive-wall-notice_roughness_1k.png",
+          "ao": "assets/materials/mill-signage/drive-wall-notice_ao_1k.png",
+          "orm": "assets/materials/mill-signage/drive-wall-notice_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-signage/drive-wall-notice_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-signage/drive-wall-notice_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-signage/drive-wall-notice_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-signage/drive-wall-notice_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-signage/drive-wall-notice_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-signage/drive-wall-notice_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-signage/drive-wall-notice_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-signage/drive-wall-notice_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-signage/drive-wall-notice_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-signage/drive-wall-notice_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 0,
+          "basecolor": "app/public/textures-phone/mill-signage/drive-wall-notice_basecolor.ktx2",
+          "orm": "app/public/textures-phone/mill-signage/drive-wall-notice_orm.ktx2",
+          "orm_resolution": 256
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-signage/drive-wall-notice_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-signage/drive-wall-notice_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "ground-verfwaren-board",
+      "label": "Ground floor historic painted 'ALLE Verfwaren' board (1:1 UV, 1.20 x 0.55 m)",
+      "blender_name": "mat_sign_ground_verfwaren_board",
+      "physical_size_m": [
+        1.2,
+        0.55
+      ],
+      "footage_clip": "IMG_2053.mov (t=26.0s)",
+      "achieved_median_srgb_hex": "#303435",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-signage/ground-verfwaren-board_basecolor_2k.png",
+          "normal": "assets/materials/mill-signage/ground-verfwaren-board_normal_2k.png",
+          "roughness": "assets/materials/mill-signage/ground-verfwaren-board_roughness_2k.png",
+          "ao": "assets/materials/mill-signage/ground-verfwaren-board_ao_2k.png",
+          "orm": "assets/materials/mill-signage/ground-verfwaren-board_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-signage/ground-verfwaren-board_basecolor_1k.png",
+          "normal": "assets/materials/mill-signage/ground-verfwaren-board_normal_1k.png",
+          "roughness": "assets/materials/mill-signage/ground-verfwaren-board_roughness_1k.png",
+          "ao": "assets/materials/mill-signage/ground-verfwaren-board_ao_1k.png",
+          "orm": "assets/materials/mill-signage/ground-verfwaren-board_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-signage/ground-verfwaren-board_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-signage/ground-verfwaren-board_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-signage/ground-verfwaren-board_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-signage/ground-verfwaren-board_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-signage/ground-verfwaren-board_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-signage/ground-verfwaren-board_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-signage/ground-verfwaren-board_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-signage/ground-verfwaren-board_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-signage/ground-verfwaren-board_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-signage/ground-verfwaren-board_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 0,
+          "basecolor": "app/public/textures-phone/mill-signage/ground-verfwaren-board_basecolor.ktx2",
+          "orm": "app/public/textures-phone/mill-signage/ground-verfwaren-board_orm.ktx2",
+          "orm_resolution": 256
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-signage/ground-verfwaren-board_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-signage/ground-verfwaren-board_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "gf-south-cabinets",
+      "label": "Ground-floor south display atlas: red apothecary header/shelves, Delft tiles, 3-bay lit cabinet, flip-rack page, blue board & east teal board",
+      "blender_name": "mat_sign_gf_south_cabinets",
+      "physical_size_m": [
+        1.0,
+        1.0
+      ],
+      "footage_clip": "IMG_2053.mov (f1054, f1079, f1093, f1744, f1789, f1868, f695)",
+      "achieved_median_srgb_hex": "#b28863",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-signage/gf-south-cabinets_basecolor_2k.png",
+          "normal": "assets/materials/mill-signage/gf-south-cabinets_normal_2k.png",
+          "roughness": "assets/materials/mill-signage/gf-south-cabinets_roughness_2k.png",
+          "ao": "assets/materials/mill-signage/gf-south-cabinets_ao_2k.png",
+          "orm": "assets/materials/mill-signage/gf-south-cabinets_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-signage/gf-south-cabinets_basecolor_1k.png",
+          "normal": "assets/materials/mill-signage/gf-south-cabinets_normal_1k.png",
+          "roughness": "assets/materials/mill-signage/gf-south-cabinets_roughness_1k.png",
+          "ao": "assets/materials/mill-signage/gf-south-cabinets_ao_1k.png",
+          "orm": "assets/materials/mill-signage/gf-south-cabinets_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-signage/gf-south-cabinets_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-signage/gf-south-cabinets_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-signage/gf-south-cabinets_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-signage/gf-south-cabinets_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-signage/gf-south-cabinets_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-signage/gf-south-cabinets_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-signage/gf-south-cabinets_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-signage/gf-south-cabinets_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-signage/gf-south-cabinets_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-signage/gf-south-cabinets_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "basecolor": "app/public/textures-phone/mill-signage/gf-south-cabinets_basecolor.ktx2",
+          "normal": "app/public/textures-phone/mill-signage/gf-south-cabinets_normal.ktx2",
+          "orm": "app/public/textures-phone/mill-signage/gf-south-cabinets_orm.ktx2",
+          "resolution": 512,
+          "normal_resolution": 256,
+          "orm_resolution": 256
+        },
+        "ktx2_preview": {
+          "basecolor": "app/public/textures-preview/mill-signage/gf-south-cabinets_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-signage/gf-south-cabinets_orm.ktx2",
+          "resolution": 128
+        }
+      }
+    },
+    {
+      "id": "gf-east-ne-boards",
+      "label": "Ground-floor NE/East/Red-Room boards & signs atlas: De Kat cat plaque, Souvenirs/Exit signs, <- EXIT arrow, TV screen, NE maps, Red Room poster & quarry photo",
+      "blender_name": "mat_sign_gf_east_ne_boards",
+      "physical_size_m": [
+        1.0,
+        1.0
+      ],
+      "footage_clip": "IMG_2053.mov (f3, f111, f695, f766)",
+      "achieved_median_srgb_hex": "#9f9c89",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-signage/gf-east-ne-boards_basecolor_2k.png",
+          "normal": "assets/materials/mill-signage/gf-east-ne-boards_normal_2k.png",
+          "roughness": "assets/materials/mill-signage/gf-east-ne-boards_roughness_2k.png",
+          "ao": "assets/materials/mill-signage/gf-east-ne-boards_ao_2k.png",
+          "orm": "assets/materials/mill-signage/gf-east-ne-boards_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-signage/gf-east-ne-boards_basecolor_1k.png",
+          "normal": "assets/materials/mill-signage/gf-east-ne-boards_normal_1k.png",
+          "roughness": "assets/materials/mill-signage/gf-east-ne-boards_roughness_1k.png",
+          "ao": "assets/materials/mill-signage/gf-east-ne-boards_ao_1k.png",
+          "orm": "assets/materials/mill-signage/gf-east-ne-boards_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-signage/gf-east-ne-boards_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-signage/gf-east-ne-boards_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-signage/gf-east-ne-boards_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-signage/gf-east-ne-boards_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-signage/gf-east-ne-boards_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-signage/gf-east-ne-boards_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-signage/gf-east-ne-boards_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-signage/gf-east-ne-boards_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-signage/gf-east-ne-boards_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-signage/gf-east-ne-boards_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "basecolor": "app/public/textures-phone/mill-signage/gf-east-ne-boards_basecolor.ktx2",
+          "normal": "app/public/textures-phone/mill-signage/gf-east-ne-boards_normal.ktx2",
+          "orm": "app/public/textures-phone/mill-signage/gf-east-ne-boards_orm.ktx2",
+          "resolution": 512,
+          "normal_resolution": 256,
+          "orm_resolution": 256
+        },
+        "ktx2_preview": {
+          "basecolor": "app/public/textures-preview/mill-signage/gf-east-ne-boards_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-signage/gf-east-ne-boards_orm.ktx2",
+          "resolution": 128
+        }
+      }
+    },
+    {
+      "id": "signs-atlas",
+      "label": "Unified opaque mill signage atlas (8 signs)",
+      "blender_name": "mat_sign_r10_atlas",
+      "alpha_mode": "OPAQUE",
+      "achieved_median_srgb_hex": "#68a164",
+      "median_hex": "#68a164",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-signage/signs-atlas_basecolor_2k.png",
+          "normal": "assets/materials/mill-signage/signs-atlas_normal_2k.png",
+          "roughness": "assets/materials/mill-signage/signs-atlas_roughness_2k.png",
+          "ao": "assets/materials/mill-signage/signs-atlas_ao_2k.png",
+          "orm": "assets/materials/mill-signage/signs-atlas_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-signage/signs-atlas_basecolor_1k.png",
+          "normal": "assets/materials/mill-signage/signs-atlas_normal_1k.png",
+          "roughness": "assets/materials/mill-signage/signs-atlas_roughness_1k.png",
+          "ao": "assets/materials/mill-signage/signs-atlas_ao_1k.png",
+          "orm": "assets/materials/mill-signage/signs-atlas_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-signage/signs-atlas_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-signage/signs-atlas_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-signage/signs-atlas_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-signage/signs-atlas_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-signage/signs-atlas_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-signage/signs-atlas_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-signage/signs-atlas_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-signage/signs-atlas_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-signage/signs-atlas_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-signage/signs-atlas_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "orm_resolution": 512,
+          "basecolor": "app/public/textures-phone/mill-signage/signs-atlas_basecolor.ktx2",
+          "normal": "app/public/textures-phone/mill-signage/signs-atlas_normal.ktx2",
+          "orm": "app/public/textures-phone/mill-signage/signs-atlas_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-signage/signs-atlas_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-signage/signs-atlas_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "gf-displays-atlas",
+      "label": "Ground-floor south cabinets + NE boards combined atlas",
+      "blender_name": "mat_sign_gf_displays_atlas",
+      "alpha_mode": "OPAQUE",
+      "achieved_median_srgb_hex": "#a69376",
+      "median_hex": "#a69376",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-signage/gf-displays-atlas_basecolor_2k.png",
+          "normal": "assets/materials/mill-signage/gf-displays-atlas_normal_2k.png",
+          "roughness": "assets/materials/mill-signage/gf-displays-atlas_roughness_2k.png",
+          "ao": "assets/materials/mill-signage/gf-displays-atlas_ao_2k.png",
+          "orm": "assets/materials/mill-signage/gf-displays-atlas_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-signage/gf-displays-atlas_basecolor_1k.png",
+          "normal": "assets/materials/mill-signage/gf-displays-atlas_normal_1k.png",
+          "roughness": "assets/materials/mill-signage/gf-displays-atlas_roughness_1k.png",
+          "ao": "assets/materials/mill-signage/gf-displays-atlas_ao_1k.png",
+          "orm": "assets/materials/mill-signage/gf-displays-atlas_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-signage/gf-displays-atlas_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-signage/gf-displays-atlas_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-signage/gf-displays-atlas_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-signage/gf-displays-atlas_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-signage/gf-displays-atlas_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-signage/gf-displays-atlas_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-signage/gf-displays-atlas_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-signage/gf-displays-atlas_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-signage/gf-displays-atlas_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-signage/gf-displays-atlas_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "orm_resolution": 512,
+          "basecolor": "app/public/textures-phone/mill-signage/gf-displays-atlas_basecolor.ktx2",
+          "normal": "app/public/textures-phone/mill-signage/gf-displays-atlas_normal.ktx2",
+          "orm": "app/public/textures-phone/mill-signage/gf-displays-atlas_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-signage/gf-displays-atlas_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-signage/gf-displays-atlas_orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

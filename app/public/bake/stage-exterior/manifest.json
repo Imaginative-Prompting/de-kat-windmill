@@ -1,0 +1,1065 @@
+{
+  "schema": "windmill-bake-v1",
+  "area": "stage-exterior",
+  "label": "Stage and exterior: thatch, weeg, stage deck, sheds, quay, and overcast sky",
+  "anchor": "anchor:stage-floor",
+  "source_glb": "app/public/models/mill.glb",
+  "preset": "overcast_30nov",
+  "cycles_device": "METAL GPU",
+  "bake_settings": {
+    "samples_diffuse": 96,
+    "samples_ao": 48,
+    "ao_distance_m": 3.5,
+    "ao_blend": 0.34,
+    "margin_px_2k": 10,
+    "exposure_scale": 1.32
+  },
+  "glb": {
+    "url": "bake/stage-exterior/mill-stage-exterior.glb",
+    "bytes": 20753004,
+    "lightmap_uv_attribute": "TEXCOORD_1",
+    "lightmap_uv_channel": 1
+  },
+  "lightmap": {
+    "uv_channel": 1,
+    "color_space": "srgb",
+    "hdr_scale": 2.25,
+    "threejs_lightMapIntensity": 7.068583,
+    "clipped_fraction": 0.00087,
+    "phone_1k": {
+      "url": "bake/stage-exterior/lightmap_1k.ktx2",
+      "resolution": [
+        1024,
+        1024
+      ],
+      "encoding": "KTX2 UASTC+Zstd rdo_l=2.0 mipmaps sRGB",
+      "bytes": 664109
+    },
+    "desktop_2k": {
+      "url": "bake/stage-exterior/lightmap_2k.ktx2",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "encoding": "KTX2 UASTC LDR 4x4 + Zstd mipmaps sRGB",
+      "bytes": 1915430
+    }
+  },
+  "probes": {
+    "url": "bake/stage-exterior/probes.json",
+    "bytes": 15954,
+    "coord_space": "gltf_y_up",
+    "sh_convention": "threejs_sh3_l2_radiance",
+    "bounds_min": [
+      -11.5,
+      6.8,
+      -11.5
+    ],
+    "bounds_max": [
+      11.5,
+      27.5,
+      11.5
+    ],
+    "resolution": [
+      4,
+      4,
+      4
+    ],
+    "probe_count": 64
+  },
+  "exposure": {
+    "toneMapping": "Neutral",
+    "toneMappingExposure": 0.92,
+    "calibration_scale": 1.32,
+    "calibration_rgb": [
+      1.05,
+      1.02,
+      0.96
+    ],
+    "calibration": "footage-matched",
+    "note": "Baked irradiance scaled to match the footage exposure under Neutral tone mapping."
+  },
+  "static_objects": [
+    "part:stage",
+    "part:thatch",
+    "part:weeg",
+    "part:curb",
+    "part:base",
+    "part:shed",
+    "part:drying-shed",
+    "part:quay",
+    "part:dock",
+    "part:crane",
+    "part:mill-signage"
+  ],
+  "static_meshes": [
+    "part:stage",
+    "obj:sign-stage-dekat",
+    "obj:railing-stage-c7-c0",
+    "obj:railing-stage-c6-c7",
+    "obj:railing-stage-c5-c6",
+    "obj:railing-stage-c4-c5",
+    "obj:railing-stage-c3-c4",
+    "obj:railing-stage-c2-c3",
+    "obj:railing-stage-c1-c2",
+    "obj:railing-stage-c0-c1",
+    "part:thatch",
+    "obj:window-thatch-flat-7",
+    "obj:window-thatch-flat-6",
+    "obj:window-thatch-flat-4",
+    "obj:window-thatch-flat-3",
+    "obj:window-thatch-flat-2",
+    "obj:window-thatch-flat-0",
+    "obj:hatch-thatch-flat-6",
+    "part:weeg",
+    "obj:window-flat-5",
+    "obj:window-flat-3",
+    "obj:window-flat-0",
+    "obj:weeg-bracket-flat-7-2",
+    "obj:weeg-bracket-flat-7-1",
+    "obj:stage-winding-rope-1",
+    "obj:stage-weeg-red-eye-plate-4",
+    "obj:stage-weeg-red-eye-plate-3",
+    "obj:stage-weeg-red-eye-plate-2",
+    "obj:stage-weeg-red-eye-plate-0",
+    "obj:stage-sw-inner-hemp-coil-1",
+    "obj:stage-sw-deck-long-pole-1",
+    "obj:stage-sw-black-cord-coil-1",
+    "obj:stage-se-gate-red-bracket-1",
+    "obj:stage-gate-bracket",
+    "obj:stage-deck-lightning-cable-1",
+    "obj:stage-deck-krui-ogen-ring-1",
+    "obj:ext-yard-millstones-1",
+    "obj:ext-wsw-window-shutter-1",
+    "obj:ext-west-roof-stovepipe-1",
+    "obj:ext-west-downspouts-1",
+    "obj:ext-south-ridge-lightning-wire-1",
+    "obj:ext-south-quay-bollards-1",
+    "obj:ext-south-gable-finial-1",
+    "obj:ext-south-exhaust-cowl-and-light-1",
+    "obj:ext-nw-third-millstone-1",
+    "obj:ext-north-tiles-and-stoop-1",
+    "obj:ext-north-outhouse-and-bench-1",
+    "obj:ext-north-door-picket-fence-1",
+    "obj:ext-east-yard-fence-1",
+    "obj:ext-east-yard-benches-and-table-1",
+    "obj:ext-east-wall-lanterns-1",
+    "obj:ext-east-gutter-and-downspouts-1",
+    "obj:ext-east-flagpole-1",
+    "obj:ext-east-entry-boards-and-kiosk-1",
+    "obj:ext-drying-shed-racks-1",
+    "obj:ext-drying-shed-millstone-4",
+    "obj:door-flat-6",
+    "obj:door-flat-4",
+    "obj:door-flat-2",
+    "part:curb",
+    "part:base",
+    "obj:lantern-drive-2",
+    "obj:lantern-drive-1",
+    "part:shed",
+    "obj:window-shed-wsw-3",
+    "obj:window-shed-wsw-2",
+    "obj:window-shed-wsw-1",
+    "obj:window-shed-south-shutter",
+    "obj:window-shed-south-se-vent",
+    "obj:window-shed-south-se-small",
+    "obj:window-shed-south-attic",
+    "obj:window-shed-north-3",
+    "obj:window-shed-north-2",
+    "obj:window-shed-north-1",
+    "obj:window-shed-east-1",
+    "obj:window-gf-north-transom",
+    "obj:window-gf-north-scrollwork",
+    "obj:wall-gf-south-partition",
+    "obj:wall-gf-east-partition",
+    "obj:wall-gf-east-alcove",
+    "obj:sign-dekat",
+    "obj:fence-gf-ne-picket",
+    "obj:door-shed-south-loading",
+    "obj:door-shed-south-east",
+    "obj:door-shed-north",
+    "obj:door-shed-east-entry",
+    "obj:door-gf-south-prive",
+    "obj:door-gf-south-brown-diamond",
+    "obj:door-gf-ne-souvenir-exit",
+    "obj:door-gf-east-green-diamond",
+    "obj:door-gf-east-entree-frosted",
+    "obj:display-case-gf-south-windmill-model",
+    "obj:cabinet-gf-sw-red-apothecary",
+    "obj:cabinet-gf-south-plinth-shelf",
+    "obj:cabinet-gf-south-3bay-lit",
+    "obj:bench-gf-ne-tv-wall",
+    "obj:aframe-open",
+    "part:drying-shed",
+    "part:quay",
+    "part:dock",
+    "part:crane",
+    "obj:sign-stage-door-danger",
+    "obj:sign-ground-verfwaren",
+    "obj:sign-gf-south-exit-light",
+    "obj:sign-drive-panorama",
+    "obj:sign-drive-notice",
+    "obj:sign-drive-krommenie",
+    "obj:sign-drive-exit-light-n",
+    "obj:sign-drive-exit-light",
+    "obj:sign-drive-exit-board",
+    "obj:runner-wall-notice-left",
+    "obj:drive-fire-alarm-cee"
+  ],
+  "moving_objects": [
+    "part:cap",
+    "part:cap-frame",
+    "part:tail",
+    "part:winding-wheel",
+    "part:windshaft",
+    "cloth:bare",
+    "cloth:duikertje",
+    "cloth:halve",
+    "cloth:hoge-lijn",
+    "cloth:lange-halve",
+    "cloth:stormeindje",
+    "cloth:vol",
+    "sail-1:cast_iron",
+    "sail-1:ext_rail_white",
+    "sail-1:ext_zaans_green",
+    "sail-1:rope_indoor",
+    "sail-1:sail_lattice_wood",
+    "sail-1:wrought_iron",
+    "cloth:bare.001",
+    "cloth:duikertje.001",
+    "cloth:halve.001",
+    "cloth:hoge-lijn.001",
+    "cloth:lange-halve.001",
+    "cloth:stormeindje.001",
+    "cloth:vol.001",
+    "sail-2:cast_iron",
+    "sail-2:ext_rail_white",
+    "sail-2:ext_zaans_green",
+    "sail-2:rope_indoor",
+    "sail-2:sail_lattice_wood",
+    "sail-2:wrought_iron",
+    "cloth:bare.002",
+    "cloth:duikertje.002",
+    "cloth:halve.002",
+    "cloth:hoge-lijn.002",
+    "cloth:lange-halve.002",
+    "cloth:stormeindje.002",
+    "cloth:vol.002",
+    "sail-3:cast_iron",
+    "sail-3:ext_rail_white",
+    "sail-3:ext_zaans_green",
+    "sail-3:rope_indoor",
+    "sail-3:sail_lattice_wood",
+    "sail-3:wrought_iron",
+    "cloth:bare.003",
+    "cloth:duikertje.003",
+    "cloth:halve.003",
+    "cloth:hoge-lijn.003",
+    "cloth:lange-halve.003",
+    "cloth:stormeindje.003",
+    "cloth:vol.003",
+    "sail-4:cast_iron",
+    "sail-4:ext_rail_white",
+    "sail-4:ext_zaans_green",
+    "sail-4:rope_indoor",
+    "sail-4:sail_lattice_wood",
+    "sail-4:wrought_iron",
+    "part:brake-wheel",
+    "part:brake-blocks",
+    "part:brake-lever",
+    "part:stage-gate",
+    "part:stage-gate-se"
+  ],
+  "uv_atlas": {
+    "utilization": 0.0492,
+    "objects": {
+      "part:stage": {
+        "uv_weight": 1.45,
+        "world_area_m2": 510.12,
+        "uv_area_frac": 0.006,
+        "texels_per_m_2k": 7.0,
+        "texels_per_m_1k": 3.5
+      },
+      "obj:sign-stage-dekat": {
+        "uv_weight": 1.45,
+        "world_area_m2": 1.1,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 7.0,
+        "texels_per_m_1k": 3.5
+      },
+      "obj:railing-stage-c7-c0": {
+        "uv_weight": 1.45,
+        "world_area_m2": 5.55,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 7.0,
+        "texels_per_m_1k": 3.5
+      },
+      "obj:railing-stage-c6-c7": {
+        "uv_weight": 1.45,
+        "world_area_m2": 5.55,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 7.0,
+        "texels_per_m_1k": 3.5
+      },
+      "obj:railing-stage-c5-c6": {
+        "uv_weight": 1.45,
+        "world_area_m2": 5.55,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 7.0,
+        "texels_per_m_1k": 3.5
+      },
+      "obj:railing-stage-c4-c5": {
+        "uv_weight": 1.45,
+        "world_area_m2": 5.55,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 7.0,
+        "texels_per_m_1k": 3.5
+      },
+      "obj:railing-stage-c3-c4": {
+        "uv_weight": 1.45,
+        "world_area_m2": 5.55,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 7.0,
+        "texels_per_m_1k": 3.5
+      },
+      "obj:railing-stage-c2-c3": {
+        "uv_weight": 1.45,
+        "world_area_m2": 5.55,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 7.0,
+        "texels_per_m_1k": 3.5
+      },
+      "obj:railing-stage-c1-c2": {
+        "uv_weight": 1.45,
+        "world_area_m2": 5.55,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 7.0,
+        "texels_per_m_1k": 3.5
+      },
+      "obj:railing-stage-c0-c1": {
+        "uv_weight": 1.45,
+        "world_area_m2": 5.55,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 7.0,
+        "texels_per_m_1k": 3.5
+      },
+      "part:thatch": {
+        "uv_weight": 1.35,
+        "world_area_m2": 462.54,
+        "uv_area_frac": 0.0047,
+        "texels_per_m_2k": 6.6,
+        "texels_per_m_1k": 3.3
+      },
+      "obj:window-thatch-flat-7": {
+        "uv_weight": 1.35,
+        "world_area_m2": 1.89,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 6.6,
+        "texels_per_m_1k": 3.3
+      },
+      "obj:window-thatch-flat-6": {
+        "uv_weight": 1.35,
+        "world_area_m2": 1.58,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 6.6,
+        "texels_per_m_1k": 3.3
+      },
+      "obj:window-thatch-flat-4": {
+        "uv_weight": 1.35,
+        "world_area_m2": 1.58,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 6.6,
+        "texels_per_m_1k": 3.3
+      },
+      "obj:window-thatch-flat-3": {
+        "uv_weight": 1.35,
+        "world_area_m2": 1.53,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 6.6,
+        "texels_per_m_1k": 3.3
+      },
+      "obj:window-thatch-flat-2": {
+        "uv_weight": 1.35,
+        "world_area_m2": 1.58,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 6.6,
+        "texels_per_m_1k": 3.3
+      },
+      "obj:window-thatch-flat-0": {
+        "uv_weight": 1.35,
+        "world_area_m2": 1.58,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 6.6,
+        "texels_per_m_1k": 3.3
+      },
+      "obj:hatch-thatch-flat-6": {
+        "uv_weight": 1.35,
+        "world_area_m2": 1.97,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 6.6,
+        "texels_per_m_1k": 3.3
+      },
+      "part:weeg": {
+        "uv_weight": 1.65,
+        "world_area_m2": 131.74,
+        "uv_area_frac": 0.002,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:window-flat-5": {
+        "uv_weight": 1.65,
+        "world_area_m2": 1.68,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:window-flat-3": {
+        "uv_weight": 1.65,
+        "world_area_m2": 1.68,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:window-flat-0": {
+        "uv_weight": 1.65,
+        "world_area_m2": 1.68,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:weeg-bracket-flat-7-2": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.29,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:weeg-bracket-flat-7-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.29,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:stage-winding-rope-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.2,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:stage-weeg-red-eye-plate-4": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.12,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:stage-weeg-red-eye-plate-3": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.12,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:stage-weeg-red-eye-plate-2": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.17,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:stage-weeg-red-eye-plate-0": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.12,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:stage-sw-inner-hemp-coil-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.18,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:stage-sw-deck-long-pole-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.29,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:stage-sw-black-cord-coil-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.43,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:stage-se-gate-red-bracket-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.13,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:stage-gate-bracket": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.19,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:stage-deck-lightning-cable-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 1.78,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:stage-deck-krui-ogen-ring-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.75,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-yard-millstones-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 8.11,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-wsw-window-shutter-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 1.03,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-west-roof-stovepipe-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.55,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-west-downspouts-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 3.01,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-south-ridge-lightning-wire-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.32,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-south-quay-bollards-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.97,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-south-gable-finial-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.37,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-south-exhaust-cowl-and-light-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.37,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-nw-third-millstone-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 4.23,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-north-tiles-and-stoop-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 4.15,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-north-outhouse-and-bench-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 10.73,
+        "uv_area_frac": 0.0002,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-north-door-picket-fence-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 3.09,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-east-yard-fence-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 11.44,
+        "uv_area_frac": 0.0002,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-east-yard-benches-and-table-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 57.65,
+        "uv_area_frac": 0.0009,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-east-wall-lanterns-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 0.9,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-east-gutter-and-downspouts-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 24.08,
+        "uv_area_frac": 0.0004,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-east-flagpole-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 4.07,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-east-entry-boards-and-kiosk-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 8.81,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-drying-shed-racks-1": {
+        "uv_weight": 1.65,
+        "world_area_m2": 13.28,
+        "uv_area_frac": 0.0002,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:ext-drying-shed-millstone-4": {
+        "uv_weight": 1.65,
+        "world_area_m2": 3.77,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:door-flat-6": {
+        "uv_weight": 1.65,
+        "world_area_m2": 7.75,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:door-flat-4": {
+        "uv_weight": 1.65,
+        "world_area_m2": 10.15,
+        "uv_area_frac": 0.0002,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "obj:door-flat-2": {
+        "uv_weight": 1.65,
+        "world_area_m2": 5.85,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 8.0,
+        "texels_per_m_1k": 4.0
+      },
+      "part:curb": {
+        "uv_weight": 1.45,
+        "world_area_m2": 17.73,
+        "uv_area_frac": 0.0002,
+        "texels_per_m_2k": 7.0,
+        "texels_per_m_1k": 3.5
+      },
+      "part:base": {
+        "uv_weight": 1.0,
+        "world_area_m2": 449.83,
+        "uv_area_frac": 0.0025,
+        "texels_per_m_2k": 4.9,
+        "texels_per_m_1k": 2.4
+      },
+      "obj:lantern-drive-2": {
+        "uv_weight": 1.0,
+        "world_area_m2": 0.48,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.9,
+        "texels_per_m_1k": 2.4
+      },
+      "obj:lantern-drive-1": {
+        "uv_weight": 1.0,
+        "world_area_m2": 0.48,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 4.9,
+        "texels_per_m_1k": 2.4
+      },
+      "part:shed": {
+        "uv_weight": 1.1,
+        "world_area_m2": 3284.29,
+        "uv_area_frac": 0.0224,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:window-shed-wsw-3": {
+        "uv_weight": 1.1,
+        "world_area_m2": 3.38,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:window-shed-wsw-2": {
+        "uv_weight": 1.1,
+        "world_area_m2": 2.63,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:window-shed-wsw-1": {
+        "uv_weight": 1.1,
+        "world_area_m2": 2.74,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:window-shed-south-shutter": {
+        "uv_weight": 1.1,
+        "world_area_m2": 2.13,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:window-shed-south-se-vent": {
+        "uv_weight": 1.1,
+        "world_area_m2": 0.35,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:window-shed-south-se-small": {
+        "uv_weight": 1.1,
+        "world_area_m2": 0.61,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:window-shed-south-attic": {
+        "uv_weight": 1.1,
+        "world_area_m2": 2.41,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:window-shed-north-3": {
+        "uv_weight": 1.1,
+        "world_area_m2": 1.9,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:window-shed-north-2": {
+        "uv_weight": 1.1,
+        "world_area_m2": 1.82,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:window-shed-north-1": {
+        "uv_weight": 1.1,
+        "world_area_m2": 1.98,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:window-shed-east-1": {
+        "uv_weight": 1.1,
+        "world_area_m2": 1.71,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:window-gf-north-transom": {
+        "uv_weight": 1.1,
+        "world_area_m2": 0.59,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:window-gf-north-scrollwork": {
+        "uv_weight": 1.1,
+        "world_area_m2": 2.28,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:wall-gf-south-partition": {
+        "uv_weight": 1.1,
+        "world_area_m2": 61.32,
+        "uv_area_frac": 0.0004,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:wall-gf-east-partition": {
+        "uv_weight": 1.1,
+        "world_area_m2": 44.4,
+        "uv_area_frac": 0.0003,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:wall-gf-east-alcove": {
+        "uv_weight": 1.1,
+        "world_area_m2": 21.79,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:sign-dekat": {
+        "uv_weight": 1.1,
+        "world_area_m2": 1.38,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:fence-gf-ne-picket": {
+        "uv_weight": 1.1,
+        "world_area_m2": 2.37,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:door-shed-south-loading": {
+        "uv_weight": 1.1,
+        "world_area_m2": 9.41,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:door-shed-south-east": {
+        "uv_weight": 1.1,
+        "world_area_m2": 5.68,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:door-shed-north": {
+        "uv_weight": 1.1,
+        "world_area_m2": 8.93,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:door-shed-east-entry": {
+        "uv_weight": 1.1,
+        "world_area_m2": 10.6,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:door-gf-south-prive": {
+        "uv_weight": 1.1,
+        "world_area_m2": 2.7,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:door-gf-south-brown-diamond": {
+        "uv_weight": 1.1,
+        "world_area_m2": 3.92,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:door-gf-ne-souvenir-exit": {
+        "uv_weight": 1.1,
+        "world_area_m2": 5.24,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:door-gf-east-green-diamond": {
+        "uv_weight": 1.1,
+        "world_area_m2": 3.92,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:door-gf-east-entree-frosted": {
+        "uv_weight": 1.1,
+        "world_area_m2": 6.43,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:display-case-gf-south-windmill-model": {
+        "uv_weight": 1.1,
+        "world_area_m2": 2.63,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:cabinet-gf-sw-red-apothecary": {
+        "uv_weight": 1.1,
+        "world_area_m2": 17.67,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:cabinet-gf-south-plinth-shelf": {
+        "uv_weight": 1.1,
+        "world_area_m2": 2.66,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:cabinet-gf-south-3bay-lit": {
+        "uv_weight": 1.1,
+        "world_area_m2": 17.73,
+        "uv_area_frac": 0.0001,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:bench-gf-ne-tv-wall": {
+        "uv_weight": 1.1,
+        "world_area_m2": 2.64,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "obj:aframe-open": {
+        "uv_weight": 1.1,
+        "world_area_m2": 1.48,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.3,
+        "texels_per_m_1k": 2.7
+      },
+      "part:drying-shed": {
+        "uv_weight": 1.35,
+        "world_area_m2": 245.68,
+        "uv_area_frac": 0.0025,
+        "texels_per_m_2k": 6.6,
+        "texels_per_m_1k": 3.3
+      },
+      "part:quay": {
+        "uv_weight": 0.65,
+        "world_area_m2": 1116.89,
+        "uv_area_frac": 0.0027,
+        "texels_per_m_2k": 3.2,
+        "texels_per_m_1k": 1.6
+      },
+      "part:dock": {
+        "uv_weight": 1.15,
+        "world_area_m2": 64.81,
+        "uv_area_frac": 0.0005,
+        "texels_per_m_2k": 5.6,
+        "texels_per_m_1k": 2.8
+      },
+      "part:crane": {
+        "uv_weight": 1.5,
+        "world_area_m2": 12.25,
+        "uv_area_frac": 0.0002,
+        "texels_per_m_2k": 7.3,
+        "texels_per_m_1k": 3.6
+      },
+      "obj:sign-stage-door-danger": {
+        "uv_weight": 1.2,
+        "world_area_m2": 0.08,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.8,
+        "texels_per_m_1k": 2.9
+      },
+      "obj:sign-ground-verfwaren": {
+        "uv_weight": 1.2,
+        "world_area_m2": 1.18,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.8,
+        "texels_per_m_1k": 2.9
+      },
+      "obj:sign-gf-south-exit-light": {
+        "uv_weight": 1.2,
+        "world_area_m2": 0.15,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.8,
+        "texels_per_m_1k": 2.9
+      },
+      "obj:sign-drive-panorama": {
+        "uv_weight": 1.2,
+        "world_area_m2": 1.01,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.8,
+        "texels_per_m_1k": 2.9
+      },
+      "obj:sign-drive-notice": {
+        "uv_weight": 1.2,
+        "world_area_m2": 0.27,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.8,
+        "texels_per_m_1k": 2.9
+      },
+      "obj:sign-drive-krommenie": {
+        "uv_weight": 1.2,
+        "world_area_m2": 0.97,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.8,
+        "texels_per_m_1k": 2.9
+      },
+      "obj:sign-drive-exit-light-n": {
+        "uv_weight": 1.2,
+        "world_area_m2": 0.13,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.8,
+        "texels_per_m_1k": 2.9
+      },
+      "obj:sign-drive-exit-light": {
+        "uv_weight": 1.2,
+        "world_area_m2": 0.17,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.8,
+        "texels_per_m_1k": 2.9
+      },
+      "obj:sign-drive-exit-board": {
+        "uv_weight": 1.2,
+        "world_area_m2": 1.77,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.8,
+        "texels_per_m_1k": 2.9
+      },
+      "obj:runner-wall-notice-left": {
+        "uv_weight": 1.2,
+        "world_area_m2": 0.23,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.8,
+        "texels_per_m_1k": 2.9
+      },
+      "obj:drive-fire-alarm-cee": {
+        "uv_weight": 1.2,
+        "world_area_m2": 0.22,
+        "uv_area_frac": 0.0,
+        "texels_per_m_2k": 5.8,
+        "texels_per_m_1k": 2.9
+      }
+    }
+  },
+  "lights": [],
+  "review": {},
+  "elapsed_s": 221.4
+}

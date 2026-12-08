@@ -1,0 +1,330 @@
+{
+  "index": 11,
+  "batch": 3,
+  "id": "mill-paint-greens",
+  "name": "The mill's paint greens (and Zaans trims)",
+  "where_used": "Stage railings, winding wheel, tail beam & struts, octagon base skirt, shed doors, shutters, beard board, crane",
+  "contract_parts": [
+    "stage",
+    "tail",
+    "winding-wheel"
+  ],
+  "scale_m": [
+    1.0,
+    1.0
+  ],
+  "scale_notes": "Alkyd-painted exterior mill timber: 1.0 m x 1.0 m tile (subtle brushed woodgrain under traditional Dutch semi-gloss paint)",
+  "sources": [
+    {
+      "role": "primary",
+      "provider": "Poly Haven",
+      "asset_id": "fine_grained_wood",
+      "url": "https://polyhaven.com/a/fine_grained_wood",
+      "license": "CC0 1.0 Universal",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "source_dimensions_mm": [
+        600.0000238418579,
+        600.0000238418579
+      ]
+    }
+  ],
+  "colour_references": [
+    {
+      "sample_key": "mill_green_dark",
+      "source_file": "IMG_2045.mov @ 1.0s",
+      "crop_norm": [
+        0.405,
+        0.675,
+        0.455,
+        0.76
+      ],
+      "sampled_srgb_hex": "#18897c",
+      "sampled_linear_rgb": [
+        0.0091,
+        0.2502,
+        0.2016
+      ],
+      "note": "Zaans dark emerald green (winding wheel hub, spokes, tail beam, trim)"
+    },
+    {
+      "sample_key": "mill_green_light",
+      "source_file": "IMG_2046.mov @ 0.5s",
+      "crop_norm": [
+        0.5,
+        0.64,
+        0.78,
+        0.78
+      ],
+      "sampled_srgb_hex": "#95d7a2",
+      "sampled_linear_rgb": [
+        0.3005,
+        0.6795,
+        0.3613
+      ],
+      "note": "Zaans light mint green (octagon base skirt, stage rail inner bars, shutters)"
+    },
+    {
+      "sample_key": "mill_red_accent",
+      "source_file": "IMG_2045.mov @ 1.0s",
+      "crop_norm": [
+        0.875,
+        0.495,
+        0.905,
+        0.545
+      ],
+      "sampled_srgb_hex": "#c15b65",
+      "sampled_linear_rgb": [
+        0.5333,
+        0.1046,
+        0.1301
+      ],
+      "note": "Zaans vermilion red accent (winding wheel rim, shutter interiors)"
+    },
+    {
+      "sample_key": "mill_white_trim",
+      "source_file": "IMG_2045.mov @ 1.0s",
+      "crop_norm": [
+        0.905,
+        0.405,
+        0.945,
+        0.435
+      ],
+      "sampled_srgb_hex": "#d3dbe2",
+      "sampled_linear_rgb": [
+        0.6514,
+        0.7084,
+        0.7605
+      ],
+      "note": "Crisp white top handrail, winding wheel handles & trim"
+    }
+  ],
+  "footage_ref_image": "local/material-refs/ref_2045_winding_wheel.png",
+  "footage_ref_box": [
+    0.25,
+    0.14,
+    0.96,
+    0.96
+  ],
+  "pbr": {
+    "target_srgb_hex": "#167f6e",
+    "target_note": "Directly sampled from the 30 Nov overcast footage: dark emerald Zaans green IMG_2045 (#18897c), light mint skirt IMG_2046 (#95d7a2), red rim IMG_2045 (#c15b65 -> saturated #b53842), white handrail IMG_2045 (#d3dbe2 -> #e3e5e2)",
+    "roughness_range": [
+      0.34,
+      0.5
+    ],
+    "metallic": 0.0,
+    "normal_strength": 0.45,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "dark-green",
+      "label": "Zaans dark green (tail, wheel, posts, doors)",
+      "blender_name": "mat_mill_green_dark",
+      "target_srgb_hex": "#167f6e",
+      "achieved_median_srgb_hex": "#181e19",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-paint-greens/dark-green_basecolor_2k.png",
+          "normal": "assets/materials/mill-paint-greens/dark-green_normal_2k.png",
+          "roughness": "assets/materials/mill-paint-greens/dark-green_roughness_2k.png",
+          "ao": "assets/materials/mill-paint-greens/dark-green_ao_2k.png",
+          "orm": "assets/materials/mill-paint-greens/dark-green_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-paint-greens/dark-green_basecolor_1k.png",
+          "normal": "assets/materials/mill-paint-greens/dark-green_normal_1k.png",
+          "roughness": "assets/materials/mill-paint-greens/dark-green_roughness_1k.png",
+          "ao": "assets/materials/mill-paint-greens/dark-green_ao_1k.png",
+          "orm": "assets/materials/mill-paint-greens/dark-green_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-paint-greens/dark-green_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-paint-greens/dark-green_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-paint-greens/dark-green_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-paint-greens/dark-green_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-paint-greens/dark-green_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-paint-greens/dark-green_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-paint-greens/dark-green_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-paint-greens/dark-green_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-paint-greens/dark-green_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-paint-greens/dark-green_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/mill-paint-greens/dark-green_basecolor.ktx2",
+          "normal": "app/public/textures-phone/mill-paint-greens/dark-green_normal.ktx2",
+          "orm": "app/public/textures-phone/mill-paint-greens/dark-green_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-paint-greens/dark-green_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-paint-greens/dark-green_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "light-green",
+      "label": "Zaans light mint green (skirt, rail bars, shutters)",
+      "blender_name": "mat_mill_green_light",
+      "target_srgb_hex": "#8fd49c",
+      "achieved_median_srgb_hex": "#8fd49c",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-paint-greens/light-green_basecolor_2k.png",
+          "normal": "assets/materials/mill-paint-greens/light-green_normal_2k.png",
+          "roughness": "assets/materials/mill-paint-greens/light-green_roughness_2k.png",
+          "ao": "assets/materials/mill-paint-greens/light-green_ao_2k.png",
+          "orm": "assets/materials/mill-paint-greens/light-green_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-paint-greens/light-green_basecolor_1k.png",
+          "normal": "assets/materials/mill-paint-greens/light-green_normal_1k.png",
+          "roughness": "assets/materials/mill-paint-greens/light-green_roughness_1k.png",
+          "ao": "assets/materials/mill-paint-greens/light-green_ao_1k.png",
+          "orm": "assets/materials/mill-paint-greens/light-green_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-paint-greens/light-green_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-paint-greens/light-green_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-paint-greens/light-green_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-paint-greens/light-green_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-paint-greens/light-green_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-paint-greens/light-green_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-paint-greens/light-green_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-paint-greens/light-green_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-paint-greens/light-green_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-paint-greens/light-green_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/mill-paint-greens/light-green_basecolor.ktx2",
+          "normal": "app/public/textures-phone/mill-paint-greens/light-green_normal.ktx2",
+          "orm": "app/public/textures-phone/mill-paint-greens/light-green_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-paint-greens/light-green_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-paint-greens/light-green_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "red-accent",
+      "label": "Zaans vermilion red accent (wheel rim, shutters)",
+      "blender_name": "mat_mill_red_accent",
+      "target_srgb_hex": "#b83a44",
+      "achieved_median_srgb_hex": "#b83a44",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-paint-greens/red-accent_basecolor_2k.png",
+          "normal": "assets/materials/mill-paint-greens/red-accent_normal_2k.png",
+          "roughness": "assets/materials/mill-paint-greens/red-accent_roughness_2k.png",
+          "ao": "assets/materials/mill-paint-greens/red-accent_ao_2k.png",
+          "orm": "assets/materials/mill-paint-greens/red-accent_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-paint-greens/red-accent_basecolor_1k.png",
+          "normal": "assets/materials/mill-paint-greens/red-accent_normal_1k.png",
+          "roughness": "assets/materials/mill-paint-greens/red-accent_roughness_1k.png",
+          "ao": "assets/materials/mill-paint-greens/red-accent_ao_1k.png",
+          "orm": "assets/materials/mill-paint-greens/red-accent_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-paint-greens/red-accent_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-paint-greens/red-accent_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-paint-greens/red-accent_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-paint-greens/red-accent_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-paint-greens/red-accent_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-paint-greens/red-accent_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-paint-greens/red-accent_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-paint-greens/red-accent_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-paint-greens/red-accent_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-paint-greens/red-accent_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/mill-paint-greens/red-accent_basecolor.ktx2",
+          "normal": "app/public/textures-phone/mill-paint-greens/red-accent_normal.ktx2",
+          "orm": "app/public/textures-phone/mill-paint-greens/red-accent_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-paint-greens/red-accent_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-paint-greens/red-accent_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "white-trim",
+      "label": "Zaans white trim (top handrail, handles, mullions)",
+      "blender_name": "mat_mill_white_trim",
+      "target_srgb_hex": "#dfe3e4",
+      "achieved_median_srgb_hex": "#dfe3e4",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-paint-greens/white-trim_basecolor_2k.png",
+          "normal": "assets/materials/mill-paint-greens/white-trim_normal_2k.png",
+          "roughness": "assets/materials/mill-paint-greens/white-trim_roughness_2k.png",
+          "ao": "assets/materials/mill-paint-greens/white-trim_ao_2k.png",
+          "orm": "assets/materials/mill-paint-greens/white-trim_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-paint-greens/white-trim_basecolor_1k.png",
+          "normal": "assets/materials/mill-paint-greens/white-trim_normal_1k.png",
+          "roughness": "assets/materials/mill-paint-greens/white-trim_roughness_1k.png",
+          "ao": "assets/materials/mill-paint-greens/white-trim_ao_1k.png",
+          "orm": "assets/materials/mill-paint-greens/white-trim_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-paint-greens/white-trim_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-paint-greens/white-trim_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-paint-greens/white-trim_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-paint-greens/white-trim_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-paint-greens/white-trim_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-paint-greens/white-trim_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-paint-greens/white-trim_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-paint-greens/white-trim_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-paint-greens/white-trim_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-paint-greens/white-trim_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/mill-paint-greens/white-trim_basecolor.ktx2",
+          "normal": "app/public/textures-phone/mill-paint-greens/white-trim_normal.ktx2",
+          "orm": "app/public/textures-phone/mill-paint-greens/white-trim_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-paint-greens/white-trim_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-paint-greens/white-trim_orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "ktx2_encoding": {
+    "tool": "basisu 2.50.0",
+    "desktop_2k": "UASTC LDR 4x4 + Zstandard supercompression, mipmaps, sRGB (basecolor) / linear (normal, roughness, ao, orm, metallic)",
+    "phone_1k": "ETC1S q=160 (opaque basecolor) / UASTC+Zstd (RGBA basecolor & linear PBR/normal maps), mipmaps"
+  },
+  "footage_provenance": {
+    "previous": null,
+    "red_room_gap_hero_rework": "Hero-shot rework vs IMG_2053 f000598: near-black dark heritage green Red Room viewing window frame (dark-green / mat_mill_green_dark) replacing bright saturated teal."
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "about": "WP-21f Upper Floors & Cap Interior material slot mapping for the model build (build_mill.py).",
+  "parts": {
+    "part:thatch": {
+      "interior_slot": {
+        "material": "cap-interior-thatch",
+        "variant": "default",
+        "blender_name": "mat_cap_interior_thatch",
+        "status": "photo-derived"
+      }
+    },
+    "part:cap": {
+      "interior_lining_slot": {
+        "material": "cap-interior-thatch",
+        "variant": "default",
+        "blender_name": "mat_cap_interior_thatch",
+        "status": "photo-derived"
+      }
+    },
+    "part:brake-wheel": {
+      "rim_spokes_slot": {
+        "material": "cap-brake-wheel",
+        "variant": "rim-polished",
+        "blender_name": "mat_cap_brake_wheel_rim",
+        "status": "photo-derived"
+      },
+      "cogs_slot": {
+        "material": "drive-gear-cogs",
+        "variant": "default",
+        "blender_name": "mat_drive_gear_cogs",
+        "status": "footage-consistent"
+      },
+      "iron_slot": {
+        "material": "drive-iron-bands",
+        "variant": "default",
+        "blender_name": "mat_drive_iron_bands",
+        "status": "footage-consistent"
+      }
+    },
+    "part:wallower": {
+      "wheel_oak_slot": {
+        "material": "cap-brake-wheel",
+        "variant": "wallower-oak",
+        "blender_name": "mat_cap_wallower_oak",
+        "status": "photo-derived"
+      },
+      "iron_slot": {
+        "material": "drive-iron-bands",
+        "variant": "default",
+        "blender_name": "mat_drive_iron_bands",
+        "status": "footage-consistent"
+      },
+      "cogs_slot": {
+        "material": "drive-gear-cogs",
+        "variant": "default",
+        "blender_name": "mat_drive_gear_cogs",
+        "status": "footage-consistent"
+      }
+    },
+    "part:brake-blocks": {
+      "all_slots": {
+        "material": "cap-brake-blocks",
+        "variant": "charred-elm",
+        "blender_name": "mat_cap_brake_blocks",
+        "status": "photo-derived"
+      }
+    },
+    "part:brake-lever": {
+      "all_slots": {
+        "material": "cap-brake-blocks",
+        "variant": "lever-oak",
+        "blender_name": "mat_cap_brake_lever",
+        "status": "photo-derived"
+      }
+    },
+    "part:cap-frame": {
+      "all_slots": {
+        "material": "cap-structural-timber",
+        "variant": "frame-oak",
+        "blender_name": "mat_cap_frame_oak",
+        "status": "photo-derived"
+      }
+    },
+    "part:curb": {
+      "all_slots": {
+        "material": "cap-structural-timber",
+        "variant": "curb-greased",
+        "blender_name": "mat_cap_curb_greased",
+        "status": "photo-derived"
+      }
+    },
+    "part:floor-2": {
+      "boards_slot": {
+        "material": "cap-structural-timber",
+        "variant": "upper-floor-pine",
+        "blender_name": "mat_upper_floor_pine",
+        "status": "photo-derived"
+      },
+      "joists_slot": {
+        "material": "cap-structural-timber",
+        "variant": "frame-oak",
+        "blender_name": "mat_cap_frame_oak",
+        "status": "photo-derived"
+      }
+    },
+    "part:floor-3": {
+      "boards_slot": {
+        "material": "cap-structural-timber",
+        "variant": "upper-floor-pine",
+        "blender_name": "mat_upper_floor_pine",
+        "status": "photo-derived"
+      },
+      "joists_slot": {
+        "material": "cap-structural-timber",
+        "variant": "frame-oak",
+        "blender_name": "mat_cap_frame_oak",
+        "status": "photo-derived"
+      }
+    },
+    "part:ladder-2-3": {
+      "all_slots": {
+        "material": "cap-structural-timber",
+        "variant": "frame-oak",
+        "blender_name": "mat_cap_frame_oak",
+        "status": "photo-derived"
+      }
+    },
+    "part:ladder-3-cap": {
+      "all_slots": {
+        "material": "cap-structural-timber",
+        "variant": "frame-oak",
+        "blender_name": "mat_cap_frame_oak",
+        "status": "photo-derived"
+      }
+    },
+    "part:windshaft": {
+      "all_slots": {
+        "material": "cap-windshaft-iron",
+        "variant": "default",
+        "blender_name": "mat_cap_windshaft_iron",
+        "status": "estimated"
+      }
+    }
+  }
+}

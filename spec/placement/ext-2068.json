@@ -1,0 +1,318 @@
+{
+  "camera": "ext-2068",
+  "controls": [
+    {
+      "on": "part:stage",
+      "his": [
+        2020,
+        1690
+      ],
+      "model_xyz": [
+        -8.3947,
+        -0.3529,
+        6.988
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:stage",
+      "his": [
+        2340,
+        1690
+      ],
+      "model_xyz": [
+        -5.6865,
+        -6.1855,
+        6.988
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:stage",
+      "his": [
+        2868,
+        1702
+      ],
+      "model_xyz": [
+        0.3529,
+        -8.3947,
+        6.988
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        2308,
+        1604
+      ],
+      "model_xyz": [
+        -4.4498,
+        -0.1632,
+        8.225
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        2998,
+        1618
+      ],
+      "model_xyz": [
+        3.2619,
+        -3.0311,
+        8.225
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:door-shed-south-loading",
+      "features": [
+        {
+          "his": [
+            3566,
+            2066
+          ],
+          "model_xyz": [
+            6.919898822440327,
+            -15.751477635212666,
+            2.545004369020462
+          ],
+          "note": "top-left outer white jamb corner"
+        },
+        {
+          "his": [
+            3688,
+            2066
+          ],
+          "model_xyz": [
+            8.741898857502585,
+            -15.001277720367872,
+            2.545004369020462
+          ],
+          "note": "top-right outer white jamb corner"
+        },
+        {
+          "his": [
+            3688,
+            2262
+          ],
+          "model_xyz": [
+            8.741898857502585,
+            -15.001277720367872,
+            0.35400436902046195
+          ],
+          "note": "bottom-right outer white jamb base (clear of visitors)"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:window-shed-south-attic",
+      "features": [
+        {
+          "his": [
+            3618,
+            1875
+          ],
+          "model_xyz": [
+            7.787999274465477,
+            -15.378257637459164,
+            5.080004768371582
+          ],
+          "note": "top-left outer white frame corner"
+        },
+        {
+          "his": [
+            3682,
+            1876
+          ],
+          "model_xyz": [
+            8.678899347451697,
+            -15.019557818734445,
+            5.080004768371582
+          ],
+          "note": "top-right outer white frame corner"
+        },
+        {
+          "his": [
+            3682,
+            1954
+          ],
+          "model_xyz": [
+            8.678899347451697,
+            -15.019557818734445,
+            4.060004768371582
+          ],
+          "note": "bottom-right outer white sill corner"
+        },
+        {
+          "his": [
+            3618,
+            1954
+          ],
+          "model_xyz": [
+            7.787999274465477,
+            -15.378257637459164,
+            4.060004768371582
+          ],
+          "note": "bottom-left outer white sill corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:ext-west-roof-stovepipe-1",
+      "on": "part:shed",
+      "contacts": [
+        [
+          2898,
+          1941
+        ],
+        [
+          2906,
+          1943
+        ],
+        [
+          2914,
+          1941
+        ]
+      ]
+    },
+    {
+      "id": "obj:ext-south-exhaust-cowl-and-light-1",
+      "on": "part:shed",
+      "contacts": [
+        [
+          3653,
+          1982
+        ],
+        [
+          3670,
+          1982
+        ],
+        [
+          3662,
+          1992
+        ],
+        [
+          3735,
+          1936
+        ],
+        [
+          3749,
+          1945
+        ],
+        [
+          3742,
+          1958
+        ]
+      ]
+    },
+    {
+      "id": "obj:ext-wsw-window-shutter-1",
+      "features": [
+        {
+          "his": [
+            2375,
+            2064
+          ],
+          "model_xyz": [
+            -4.4436,
+            -2.6943,
+            2.285
+          ],
+          "note": "top-left hinge corner of green open shutter"
+        },
+        {
+          "his": [
+            2403,
+            2065
+          ],
+          "model_xyz": [
+            -4.2594,
+            -3.1159,
+            2.285
+          ],
+          "note": "top-right outer corner of green open shutter"
+        },
+        {
+          "his": [
+            2403,
+            2116
+          ],
+          "model_xyz": [
+            -4.2594,
+            -3.1159,
+            1.596
+          ],
+          "note": "lower-right outer shutter edge clear of visitor head (69% down)"
+        },
+        {
+          "his": [
+            2375,
+            2116
+          ],
+          "model_xyz": [
+            -4.4436,
+            -2.6943,
+            1.596
+          ],
+          "note": "lower-left hinge shutter edge clear of visitor head (69% down)"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:ext-drying-shed-racks-1",
+      "features": [
+        {
+          "his": [
+            2996,
+            2116
+          ],
+          "model_xyz": [
+            -2.2399,
+            -22.547,
+            2.0455
+          ],
+          "note": "west bay top-left chalk rack outer corner"
+        },
+        {
+          "his": [
+            3198,
+            2118
+          ],
+          "model_xyz": [
+            0.4794999999999999,
+            -21.3698,
+            2.0455
+          ],
+          "note": "east bay top-right chalk rack outer corner"
+        },
+        {
+          "his": [
+            3198,
+            2246
+          ],
+          "model_xyz": [
+            0.4794999999999999,
+            -21.3698,
+            0.5405
+          ],
+          "note": "east bay bottom-right chalk rack outer corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "crane",
+      "reason": "hoist wheel and lower mast/brace base occluded behind standing visitors on pier (measured unobstructed head-on in 2065)"
+    }
+  ]
+}

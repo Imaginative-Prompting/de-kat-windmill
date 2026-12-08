@@ -1,0 +1,299 @@
+{
+  "index": 24,
+  "wp": "WP-21",
+  "id": "chopping-tub",
+  "name": "Chopping tub (kapperij) staves, red-stained interior & iron ratchet (IMG_2053)",
+  "where_used": "Ground floor kapperij dyewood chopping tub (tub staves + hoops, Brazilwood red-stained interior, iron ratchet gear & chisels)",
+  "contract_parts": [
+    "chopping-tub"
+  ],
+  "scale_m": [
+    0.9,
+    0.9
+  ],
+  "scale_notes": "Tileable 0.9 x 0.9 m exterior oak staves with iron hoops/pigment streaks, vivid terracotta red-stained tub interior, and dusty forged iron ratchet/chisels",
+  "footage_provenance": {
+    "basecolor_staves": {
+      "clip": "IMG_2053.mov",
+      "time_s": 76.0,
+      "quad_px": [
+        [
+          1620,
+          1603
+        ],
+        [
+          2273,
+          1551
+        ],
+        [
+          2323,
+          1933
+        ],
+        [
+          1670,
+          1976
+        ]
+      ],
+      "method": "rectify_pixels + illumination evening + seamless cross-feather + vertical oak fine grain"
+    },
+    "basecolor_interior_red": {
+      "clips": [
+        {
+          "clip": "IMG_2053.mov",
+          "time_s": 88.67,
+          "quad_px": [
+            [
+              1478,
+              1220
+            ],
+            [
+              1939,
+              1156
+            ],
+            [
+              1958,
+              1328
+            ],
+            [
+              1517,
+              1382
+            ]
+          ]
+        },
+        {
+          "clip": "IMG_2053.mov",
+          "time_s": 95.0,
+          "quad_px": [
+            [
+              2899,
+              1609
+            ],
+            [
+              3283,
+              1609
+            ],
+            [
+              3322,
+              1750
+            ],
+            [
+              2938,
+              1750
+            ]
+          ]
+        }
+      ],
+      "method": "Sampled Brazilwood terracotta-red interior & rim stain graded onto vertical oak grain"
+    },
+    "basecolor_iron_ratchet": {
+      "clip": "IMG_2053.mov",
+      "time_s": 76.0,
+      "quad_px": [
+        [
+          1728,
+          1976
+        ],
+        [
+          2246,
+          1933
+        ],
+        [
+          2266,
+          2074
+        ],
+        [
+          1747,
+          2106
+        ]
+      ],
+      "method": "Sampled dusty ratchet iron tone + CC0 Metal041B forged surface relief"
+    },
+    "colour_pass": "Recalibrated away from window glare against IMG_2053 @ 76.0s & 88.67s white-ref (dark oiled brown oak #523d2b, near-black iron hoops #231e1b, deep terracotta interior #883116)."
+  },
+  "sources": [
+    {
+      "role": "primary footage (chopping tub staves, red interior, iron ratchet)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2053.mov (76.00 s, 88.67 s, 95.00 s)",
+      "license": "Project-owned capture"
+    },
+    {
+      "role": "fine wood & forged metal detail",
+      "provider": "Poly Haven / ambientCG",
+      "asset_id": "dark_wood + Metal041B",
+      "url": "https://polyhaven.com/a/dark_wood",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.52,
+      0.98
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.15,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "staves",
+      "label": "Chopping tub exterior weathered oak staves & iron hoops",
+      "blender_name": "mat_chopping_tub_staves",
+      "achieved_median_srgb_hex": "#4f3927",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/chopping-tub/staves_basecolor_2k.png",
+          "normal": "assets/materials/chopping-tub/staves_normal_2k.png",
+          "roughness": "assets/materials/chopping-tub/staves_roughness_2k.png",
+          "ao": "assets/materials/chopping-tub/staves_ao_2k.png",
+          "orm": "assets/materials/chopping-tub/staves_orm_2k.png",
+          "metallic": "assets/materials/chopping-tub/staves_metallic_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/chopping-tub/staves_basecolor_1k.png",
+          "normal": "assets/materials/chopping-tub/staves_normal_1k.png",
+          "roughness": "assets/materials/chopping-tub/staves_roughness_1k.png",
+          "ao": "assets/materials/chopping-tub/staves_ao_1k.png",
+          "orm": "assets/materials/chopping-tub/staves_orm_1k.png",
+          "metallic": "assets/materials/chopping-tub/staves_metallic_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/chopping-tub/staves_basecolor_2k.ktx2",
+          "normal": "app/public/textures/chopping-tub/staves_normal_2k.ktx2",
+          "roughness": "app/public/textures/chopping-tub/staves_roughness_2k.ktx2",
+          "ao": "app/public/textures/chopping-tub/staves_ao_2k.ktx2",
+          "orm": "app/public/textures/chopping-tub/staves_orm_2k.ktx2",
+          "metallic": "app/public/textures/chopping-tub/staves_metallic_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/chopping-tub/staves_basecolor_1k.ktx2",
+          "normal": "app/public/textures/chopping-tub/staves_normal_1k.ktx2",
+          "roughness": "app/public/textures/chopping-tub/staves_roughness_1k.ktx2",
+          "ao": "app/public/textures/chopping-tub/staves_ao_1k.ktx2",
+          "orm": "app/public/textures/chopping-tub/staves_orm_1k.ktx2",
+          "metallic": "app/public/textures/chopping-tub/staves_metallic_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/chopping-tub/staves_basecolor.ktx2",
+          "normal": "app/public/textures-phone/chopping-tub/staves_normal.ktx2",
+          "orm": "app/public/textures-phone/chopping-tub/staves_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/chopping-tub/staves_basecolor.ktx2",
+          "orm": "app/public/textures-preview/chopping-tub/staves_orm.ktx2"
+        }
+      },
+      "frame_swatch_hex": "#523d2b",
+      "frame_swatch_note": "IMG_2053 76.0s/88.67s oiled tub oak (hoops #231e1b)"
+    },
+    {
+      "id": "interior-red",
+      "label": "Chopping tub vivid terracotta Brazilwood-stained interior",
+      "blender_name": "mat_chopping_tub_interior",
+      "achieved_median_srgb_hex": "#873019",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/chopping-tub/interior-red_basecolor_2k.png",
+          "normal": "assets/materials/chopping-tub/interior-red_normal_2k.png",
+          "roughness": "assets/materials/chopping-tub/interior-red_roughness_2k.png",
+          "ao": "assets/materials/chopping-tub/interior-red_ao_2k.png",
+          "orm": "assets/materials/chopping-tub/interior-red_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/chopping-tub/interior-red_basecolor_1k.png",
+          "normal": "assets/materials/chopping-tub/interior-red_normal_1k.png",
+          "roughness": "assets/materials/chopping-tub/interior-red_roughness_1k.png",
+          "ao": "assets/materials/chopping-tub/interior-red_ao_1k.png",
+          "orm": "assets/materials/chopping-tub/interior-red_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/chopping-tub/interior-red_basecolor_2k.ktx2",
+          "normal": "app/public/textures/chopping-tub/interior-red_normal_2k.ktx2",
+          "roughness": "app/public/textures/chopping-tub/interior-red_roughness_2k.ktx2",
+          "ao": "app/public/textures/chopping-tub/interior-red_ao_2k.ktx2",
+          "orm": "app/public/textures/chopping-tub/interior-red_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/chopping-tub/interior-red_basecolor_1k.ktx2",
+          "normal": "app/public/textures/chopping-tub/interior-red_normal_1k.ktx2",
+          "roughness": "app/public/textures/chopping-tub/interior-red_roughness_1k.ktx2",
+          "ao": "app/public/textures/chopping-tub/interior-red_ao_1k.ktx2",
+          "orm": "app/public/textures/chopping-tub/interior-red_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/chopping-tub/interior-red_basecolor.ktx2",
+          "normal": "app/public/textures-phone/chopping-tub/interior-red_normal.ktx2",
+          "orm": "app/public/textures-phone/chopping-tub/interior-red_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/chopping-tub/interior-red_basecolor.ktx2",
+          "orm": "app/public/textures-preview/chopping-tub/interior-red_orm.ktx2"
+        }
+      },
+      "frame_swatch_hex": "#883116",
+      "frame_swatch_note": "IMG_2053 88.67s Brazilwood red-terracotta interior"
+    },
+    {
+      "id": "iron-ratchet",
+      "label": "Chopping tub forged iron ratchet gear & chisel heads",
+      "blender_name": "mat_chopping_tub_iron",
+      "achieved_median_srgb_hex": "#2e2824",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/chopping-tub/iron-ratchet_basecolor_2k.png",
+          "normal": "assets/materials/chopping-tub/iron-ratchet_normal_2k.png",
+          "roughness": "assets/materials/chopping-tub/iron-ratchet_roughness_2k.png",
+          "ao": "assets/materials/chopping-tub/iron-ratchet_ao_2k.png",
+          "orm": "assets/materials/chopping-tub/iron-ratchet_orm_2k.png",
+          "metallic": "assets/materials/chopping-tub/iron-ratchet_metallic_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/chopping-tub/iron-ratchet_basecolor_1k.png",
+          "normal": "assets/materials/chopping-tub/iron-ratchet_normal_1k.png",
+          "roughness": "assets/materials/chopping-tub/iron-ratchet_roughness_1k.png",
+          "ao": "assets/materials/chopping-tub/iron-ratchet_ao_1k.png",
+          "orm": "assets/materials/chopping-tub/iron-ratchet_orm_1k.png",
+          "metallic": "assets/materials/chopping-tub/iron-ratchet_metallic_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/chopping-tub/iron-ratchet_basecolor_2k.ktx2",
+          "normal": "app/public/textures/chopping-tub/iron-ratchet_normal_2k.ktx2",
+          "roughness": "app/public/textures/chopping-tub/iron-ratchet_roughness_2k.ktx2",
+          "ao": "app/public/textures/chopping-tub/iron-ratchet_ao_2k.ktx2",
+          "orm": "app/public/textures/chopping-tub/iron-ratchet_orm_2k.ktx2",
+          "metallic": "app/public/textures/chopping-tub/iron-ratchet_metallic_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/chopping-tub/iron-ratchet_basecolor_1k.ktx2",
+          "normal": "app/public/textures/chopping-tub/iron-ratchet_normal_1k.ktx2",
+          "roughness": "app/public/textures/chopping-tub/iron-ratchet_roughness_1k.ktx2",
+          "ao": "app/public/textures/chopping-tub/iron-ratchet_ao_1k.ktx2",
+          "orm": "app/public/textures/chopping-tub/iron-ratchet_orm_1k.ktx2",
+          "metallic": "app/public/textures/chopping-tub/iron-ratchet_metallic_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/chopping-tub/iron-ratchet_basecolor.ktx2",
+          "normal": "app/public/textures-phone/chopping-tub/iron-ratchet_normal.ktx2",
+          "orm": "app/public/textures-phone/chopping-tub/iron-ratchet_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/chopping-tub/iron-ratchet_basecolor.ktx2",
+          "orm": "app/public/textures-preview/chopping-tub/iron-ratchet_orm.ktx2"
+        }
+      },
+      "frame_swatch_hex": "#2e2824",
+      "frame_swatch_note": "IMG_2053 76.0s near-black forged iron ratchet"
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

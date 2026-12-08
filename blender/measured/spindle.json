@@ -1,0 +1,22 @@
+{
+ "part": "stone spindles (their positions are the stone-gear plan's and are not changed here)",
+ "world": "v4, raw (blender/mill/v4.py converts): heights are v4 z over a drive floor at 5.270; r and t are from the spindle's axis, r out of a face, t along it",
+ "source": "IMG_2052.mov and local/recon/2052-door-drive/v4/points.ply; cameras local/track/2052/world-candidate-r13-v4/cameras.json; 7 Dec 2026 (the fix work)",
+ "section_read": {
+  "note": "face pairs above the hood (north) and the south hood's top hem; x 1.026 = 0.369, 0.378, 0.363: dimensions.json spindles.section 0.37 (true metres)",
+  "v4": [0.360, 0.368, 0.354]
+ },
+ "chamfer": {
+  "note": "north only, below its clamp, about 8 cm back along each face, 45 degree stops, running down through the floor opening (dense cloud); [height, set-back]",
+  "n": [[5.11, 0.0], [5.17, 0.083], [5.57, 0.083], [5.63, 0.0]],
+  "s": []
+ },
+ "brace": {
+  "note": "the four knee braces' feet on each spindle, sawn level just over the cloth hood (f1972 unprojected; north from stereo and its hood's top hem). half_w: half width at the foot and at the top seat. The top seat on the wheel arms is the model's, unchanged.",
+  "toe_z": {"n": 6.770, "s": 6.732},
+  "r_toe": 0.212,
+  "half_w": [0.046, 0.068],
+  "bolt_r": 0.0055,
+  "bolts_t_dz": [[-0.030, 0.020], [0.010, 0.036], [0.034, 0.030], [0.028, 0.059]]
+ }
+}

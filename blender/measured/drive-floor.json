@@ -1,0 +1,1220 @@
+{
+ "about": "Drive-floor (floor 1) things measured on IMG_2052 (the drive-floor work). Positions are RAW v4 (the camera world of local/track/2052/world-candidate-r13-v4: X east, Y north, Z up; drive floor 5.270), converted by mill/v4.py at build time; sizes are model metres; az_v4 is a compass bearing read in v4. Heights stand on the model's floors.z['floor-1']. The pixel picks and the fit that gives these numbers: tools/drive/picks/, tools/drive/measure_barrels.py.",
+ "keg": {
+  "about": "The mill's keg (the nine under the panorama board and the three below). Radius and height are entry's reading (f1356, f1368); hoops, band, lid and bar were read on the same kegs in those frames. zf is a fraction of the height.",
+  "belly_r": 0.2155,
+  "height": 0.52,
+  "profile": [
+   [
+    0.0,
+    0.88
+   ],
+   [
+    0.16,
+    0.96
+   ],
+   [
+    0.5,
+    1.0
+   ],
+   [
+    0.84,
+    0.96
+   ],
+   [
+    1.0,
+    0.88
+   ]
+  ],
+  "hoop_zf": [
+   0.03,
+   0.277,
+   0.746,
+   0.972
+  ],
+  "hoop_width": 0.03,
+  "band_zf": [
+   0.775,
+   0.945
+  ],
+  "lid_recess": 0.014,
+  "bar_section": [
+   0.045,
+   0.03
+  ]
+ },
+ "barrels": {
+  "drive-barrel-10": {
+   "centre": [
+    3.2638,
+    -2.2918
+   ],
+   "top_z": 5.8031,
+   "belly_r": 0.165,
+   "band": "dark",
+   "bar_az_v4": 151.1,
+   "against_post": 6,
+   "note": "Behind the pit fence in the south-east corner. Sideways place good to 2 cm; along the line of sight only to about 10 cm, so the build moves it straight into the room until it clears that corner post. Lid 0.35 m across, a little smaller than the nine. Director 7 Dec 21:1x: to clear entry's roped ladder (its foot) the reading moved 5.5 cm north and 2 cm east, and the belly radius 0.195 -> 0.165 (only the 0.35 m lid was seen; its size is the least sure reading). Our SE corner post stands too far into the room and boxes it in (it had pushed it 14 cm in off the place, 13.5 mm into the ladder). Named list: fix the SE wall/post, then restore the reading and size."
+  },
+  "drive-north-trash-barrel-1": {
+   "centre": [
+    1.8306,
+    3.132
+   ],
+   "liner": true,
+   "note": "A keg with a dark plastic sack folded over its rim, behind the down-stair rail (f1421, f1408, f1414; checked on f1118, f1383). No handle bar. Good to 3 cm."
+  },
+  "drive-south-green-barrel-1": {
+   "centre": [
+    0.3848,
+    -3.8011
+   ],
+   "band": "green",
+   "bar_az_v4": 160.9,
+   "note": "In the south corner behind the pit fence: 0.95 m east and 0.6 m south of where it stood. Seen from the stair (f749, f801, f807) and between the pickets (f1860, f1972, f2036). Good to 4 cm."
+  },
+  "drive-nw-barrel-1": {
+   "note": "Under the stage-door stair, seen only through the pit fence from one standpoint (IMG_2052 f1916..f1928): the bearing is its ray; the depth is from the spacing of the two grey hoops, which gives a 0.50 m keg standing against the wall (+-0.3 m along the ray). Its lid is not seen.",
+   "centre": [
+    -3.3612,
+    1.7036
+   ],
+   "band": "dark"
+  }
+ },
+ "hose_pipe": {
+  "note": "IMG_2052 f1323 (stereo points), IMG_2037 f249/f300. foot = just above the hose reel, valve = the shut-off, upper = a point of the length seen above the brace; r and valve_r read off the picture.",
+  "wall": "SSE",
+  "r": 0.022,
+  "gap": 0.004,
+  "valve_r": 0.032,
+  "points": {
+   "foot": [
+    2.5989,
+    -3.221,
+    5.9084
+   ],
+   "valve": [
+    2.5989,
+    -3.221,
+    6.0595
+   ],
+   "upper": [
+    2.5989,
+    -3.221,
+    6.4981
+   ]
+  }
+ },
+ "sw_ropes": {
+  "note": "IMG_2052 f807, f1492..f1532, f1924 with recon stereo and splat points. rail: its front face; low = lower edge at its square south-east end, high = upper edge 0.9 m north-west of it (it runs on to the wall); depth assumed. coils: their middles; half = half width and half height.",
+  "rail": {
+   "low": [
+    -2.4884,
+    -2.7898,
+    6.8489
+   ],
+   "high": [
+    -2.968,
+    -2.0611,
+    7.1316
+   ],
+   "depth": 0.13
+  },
+  "peg_up": 0.165,
+  "coils": [
+   {
+    "at": [
+     -2.4915,
+     -2.6752,
+     6.5371
+    ],
+    "half": [
+     0.088,
+     0.285
+    ]
+   },
+   {
+    "at": [
+     -2.6256,
+     -2.4892,
+     6.5614
+    ],
+    "half": [
+     0.095,
+     0.255
+    ]
+   }
+  ]
+ },
+ "wall": {
+  "drive-cabinet-1": {
+   "wall": "ENE",
+   "frame": 1367,
+   "inset": 0.09,
+   "points": {
+    "tl": [
+     2.943,
+     2.9321,
+     7.4639
+    ],
+    "tr": [
+     3.1731,
+     2.4841,
+     7.4669
+    ],
+    "br": [
+     3.1874,
+     2.5149,
+     6.6388
+    ],
+    "bl": [
+     2.963,
+     2.9512,
+     6.6442
+    ]
+   }
+  },
+  "drive-clog-1": {
+   "wall": "ENE",
+   "frame": 1367,
+   "inset": 0.06,
+   "points": {
+    "peg": [
+     3.9761,
+     1.0126,
+     7.086
+    ],
+    "a_top": [
+     3.9368,
+     1.0905,
+     7.0647
+    ],
+    "a_left": [
+     3.9178,
+     1.1392,
+     6.8987
+    ],
+    "a_right": [
+     4.0089,
+     0.9641,
+     6.8689
+    ],
+    "a_bottom": [
+     3.9859,
+     1.0164,
+     6.7637
+    ],
+    "a_hole_top": [
+     3.9434,
+     1.0789,
+     7.0467
+    ],
+    "a_hole_bottom": [
+     3.9796,
+     1.0152,
+     6.9542
+    ],
+    "b_heel": [
+     3.9671,
+     1.0333,
+     7.0419
+    ],
+    "b_instep": [
+     4.0489,
+     0.8768,
+     7.002
+    ],
+    "b_toe": [
+     4.1062,
+     0.7744,
+     6.8758
+    ],
+    "b_sole": [
+     4.0566,
+     0.8735,
+     6.8378
+    ],
+    "b_heel_low": [
+     3.9993,
+     0.9794,
+     6.9185
+    ],
+    "tag_tl": [
+     4.0199,
+     0.9433,
+     6.8596
+    ],
+    "tag_br": [
+     4.064,
+     0.8648,
+     6.7595
+    ]
+   }
+  },
+  "drive-dustpan-1": {
+   "wall": "ENE",
+   "frame": 1367,
+   "inset": 0.025,
+   "points": {
+    "handle_top": [
+     4.2193,
+     0.6379,
+     6.7499
+    ],
+    "collar": [
+     4.2367,
+     0.6178,
+     6.555
+    ],
+    "tl": [
+     4.1845,
+     0.72,
+     6.5472
+    ],
+    "tr": [
+     4.2824,
+     0.5291,
+     6.5501
+    ],
+    "br": [
+     4.2523,
+     0.6012,
+     6.3605
+    ],
+    "bl": [
+     4.1852,
+     0.7287,
+     6.4037
+    ]
+   }
+  },
+  "drive-broom-1": {
+   "wall": "E-post",
+   "frame": 1367,
+   "inset": 0.03,
+   "points": {
+    "gun_hook": [
+     3.9859,
+     0.452,
+     7.0385
+    ],
+    "gun_rod_bottom": [
+     3.9906,
+     0.4591,
+     6.8891
+    ],
+    "gun_tube_top": [
+     3.9952,
+     0.4504,
+     6.7771
+    ],
+    "gun_tube_bottom": [
+     4.0136,
+     0.4263,
+     6.3128
+    ],
+    "gun_nozzle_start": [
+     4.0147,
+     0.4271,
+     6.279
+    ],
+    "gun_nozzle_end": [
+     4.0125,
+     0.4778,
+     6.2224
+    ],
+    "gun_tag_top": [
+     4.0172,
+     0.4233,
+     6.2174
+    ],
+    "gun_tag_bottom": [
+     4.0198,
+     0.414,
+     6.1652
+    ],
+    "brush_loop": [
+     4.0069,
+     0.3174,
+     6.7555
+    ],
+    "brush_neck": [
+     4.0122,
+     0.3196,
+     6.6022
+    ],
+    "brush_left": [
+     4.0142,
+     0.373,
+     6.4208
+    ],
+    "brush_right": [
+     4.0223,
+     0.2827,
+     6.4009
+    ],
+    "brush_bottom": [
+     4.023,
+     0.3199,
+     6.2943
+    ],
+    "brush_bristle_bottom": [
+     4.023,
+     0.3408,
+     6.2438
+    ],
+    "lash_left": [
+     3.9846,
+     0.5449,
+     6.8585
+    ],
+    "lash_right": [
+     3.9936,
+     0.4591,
+     6.8025
+    ]
+   }
+  },
+  "drive-wall-label-1": {
+   "wall": "ENE",
+   "frame": 1383,
+   "inset": 0.11,
+   "points": {
+    "tl": [
+     3.493,
+     1.8718,
+     6.72
+    ],
+    "tr": [
+     3.5887,
+     1.6858,
+     6.7202
+    ],
+    "br": [
+     3.5944,
+     1.6826,
+     6.6071
+    ],
+    "bl": [
+     3.502,
+     1.8627,
+     6.6012
+    ]
+   }
+  },
+  "drive-wall-a4-1": {
+   "wall": "NNE",
+   "frame": 1383,
+   "inset": 0.07,
+   "points": {
+    "tl": [
+     1.8205,
+     3.6096,
+     6.522
+    ],
+    "tr": [
+     2.0211,
+     3.5305,
+     6.523
+    ],
+    "br": [
+     1.9952,
+     3.4811,
+     6.2539
+    ],
+    "bl": [
+     1.8053,
+     3.5871,
+     6.2363
+    ]
+   }
+  },
+  "drive-exit-arrow-1": {
+   "wall": "NNE",
+   "frame": 1118,
+   "inset": 0.055,
+   "points": {
+    "tail_l": [
+     1.4841,
+     3.6925,
+     7.146
+    ],
+    "notch": [
+     1.5428,
+     3.6754,
+     7.0939
+    ],
+    "tail_r": [
+     1.5892,
+     3.658,
+     7.1661
+    ],
+    "neck": [
+     1.5633,
+     3.6805,
+     6.7507
+    ],
+    "head_l": [
+     1.5298,
+     3.6917,
+     6.7372
+    ],
+    "head_r": [
+     1.6347,
+     3.659,
+     6.7093
+    ],
+    "tip": [
+     1.5778,
+     3.6815,
+     6.5832
+    ]
+   }
+  },
+  "sign-drive-notice": {
+   "wall": "ESE",
+   "frame": 1301,
+   "inset": 0.012,
+   "points": {
+    "tl": [
+     3.5495,
+     -2.1903,
+     7.1419
+    ],
+    "tr": [
+     3.4882,
+     -2.3812,
+     7.1425
+    ],
+    "br": [
+     3.5062,
+     -2.3562,
+     6.8486
+    ],
+    "bl": [
+     3.5675,
+     -2.1647,
+     6.8525
+    ]
+   }
+  },
+  "drive-nw-hanging-shelf-1": {
+   "wall": "NNW",
+   "points": {
+    "left": [
+     -2.1586,
+     3.2348,
+     6.6638
+    ],
+    "right": [
+     -1.2917,
+     3.6803,
+     6.6638
+    ]
+   },
+   "off": 0.066,
+   "depth": 0.14,
+   "thick": 0.025,
+   "nail_up": 0.45,
+   "jar": [
+    0.05,
+    0.17
+   ],
+   "note": "Plank 1.0 m, its place overlaid on walk 1 f1442/f1448. Struts, nail and jar from IMG_2037 f93 (its poses are not tied there: shape only), so the nail height and jar size are estimates."
+  }
+ },
+ "cabinet": {
+  "about": "The pigment-jar case (f1367): teal case, a brown glazed door (side and top bars 3.5 cm, bottom 4.5 cm), six shelves and the floor of the case, one jar per jar in the order. Fractions of the front face's width (from the left) and height (from the bottom).",
+  "depth": 0.09,
+  "bar": [
+   0.035,
+   0.035,
+   0.045
+  ],
+  "jar_r": 0.0215,
+  "jar_h": 0.084,
+  "rows": [
+   {
+    "shelf_zf": 0.855,
+    "jars": [
+     [
+      0.102,
+      "cream"
+     ],
+     [
+      0.19,
+      "white"
+     ],
+     [
+      0.29,
+      "cream"
+     ],
+     [
+      0.372,
+      "white"
+     ],
+     [
+      0.473,
+      "grey"
+     ],
+     [
+      0.573,
+      "grey"
+     ],
+     [
+      0.674,
+      "grey"
+     ],
+     [
+      0.756,
+      "grey"
+     ],
+     [
+      0.844,
+      "white"
+     ]
+    ]
+   },
+   {
+    "shelf_zf": 0.712,
+    "jars": [
+     [
+      0.1,
+      "cream"
+     ],
+     [
+      0.189,
+      "ochre"
+     ],
+     [
+      0.275,
+      "tan"
+     ],
+     [
+      0.364,
+      "ochre"
+     ],
+     [
+      0.462,
+      "ochre"
+     ],
+     [
+      0.55,
+      "tan"
+     ],
+     [
+      0.633,
+      "ochre"
+     ],
+     [
+      0.728,
+      "ochre"
+     ],
+     [
+      0.823,
+      "ochre"
+     ],
+     [
+      0.893,
+      "ochre"
+     ]
+    ]
+   },
+   {
+    "shelf_zf": 0.576,
+    "jars": [
+     [
+      0.106,
+      "ochre"
+     ],
+     [
+      0.195,
+      "brown"
+     ],
+     [
+      0.291,
+      "tan"
+     ],
+     [
+      0.38,
+      "brown"
+     ],
+     [
+      0.476,
+      "tan"
+     ],
+     [
+      0.572,
+      "tan"
+     ],
+     [
+      0.655,
+      "red"
+     ],
+     [
+      0.745,
+      "redbrown"
+     ],
+     [
+      0.841,
+      "redbrown"
+     ]
+    ]
+   },
+   {
+    "shelf_zf": 0.439,
+    "jars": [
+     [
+      0.111,
+      "redpink"
+     ],
+     [
+      0.182,
+      "darkbrown"
+     ],
+     [
+      0.272,
+      "redbrown"
+     ],
+     [
+      0.369,
+      "red"
+     ],
+     [
+      0.472,
+      "red"
+     ],
+     [
+      0.569,
+      "red"
+     ],
+     [
+      0.659,
+      "redpink"
+     ],
+     [
+      0.755,
+      "tan"
+     ],
+     [
+      0.852,
+      "brown"
+     ]
+    ]
+   },
+   {
+    "shelf_zf": 0.306,
+    "jars": [
+     [
+      0.11,
+      "cream"
+     ],
+     [
+      0.208,
+      "cream"
+     ],
+     [
+      0.299,
+      "cream"
+     ],
+     [
+      0.396,
+      "cream"
+     ],
+     [
+      0.487,
+      "palegreen"
+     ],
+     [
+      0.571,
+      "green"
+     ],
+     [
+      0.662,
+      "tan"
+     ],
+     [
+      0.747,
+      "tan"
+     ],
+     [
+      0.838,
+      "cream"
+     ],
+     [
+      0.922,
+      "blue"
+     ]
+    ]
+   },
+   {
+    "shelf_zf": 0.164,
+    "jars": [
+     [
+      0.115,
+      "grey"
+     ],
+     [
+      0.2,
+      "grey"
+     ],
+     [
+      0.286,
+      "white"
+     ],
+     [
+      0.371,
+      "paleblue"
+     ],
+     [
+      0.463,
+      "tan"
+     ],
+     [
+      0.554,
+      "white"
+     ],
+     [
+      0.646,
+      "white"
+     ],
+     [
+      0.738,
+      "cream"
+     ],
+     [
+      0.823,
+      "darkbrown"
+     ],
+     [
+      0.915,
+      "cream"
+     ]
+    ]
+   },
+   {
+    "shelf_zf": 0.046,
+    "jars": [
+     [
+      0.116,
+      "tan"
+     ],
+     [
+      0.215,
+      "tan"
+     ],
+     [
+      0.399,
+      "darkbrown"
+     ],
+     [
+      0.505,
+      "cream"
+     ]
+    ]
+   }
+  ]
+ },
+ "stair_flat4": {
+  "about": "The raised landing and open stair under the closed stage door (south-south-west flat): IMG_2052 f754/f884 (from above), f1167 (from the north), f1263/f1483 (west post), f1972/f1951 (east post).  Handrail pole and the stick that carries its lower end (the rope is tied there): f754/f884/f1167/f1972, 6 px or better; the pole's upper end runs behind the east post, so the cleat holding it there is not seen.  z is the v4 height; points are [x, y] or [x, y, z].",
+  "deck_z": 7.032,
+  "front_w": [
+   -1.828,
+   -2.548
+  ],
+  "front_e": [
+   -0.527,
+   -2.819
+  ],
+  "corner": [
+   -0.362,
+   -3.026
+  ],
+  "head": [
+   -0.424,
+   -3.254,
+   7.032
+  ],
+  "foot": [
+   0.252,
+   -3.532,
+   5.268
+  ],
+  "flight_width": 0.5,
+  "treads": 9,
+  "post_w": [
+   -1.539,
+   -2.671
+  ],
+  "post_w_size": 0.09,
+  "post_e": [
+   [
+    -0.375,
+    -3.128,
+    5.346
+   ],
+   [
+    -0.366,
+    -2.946,
+    8.25
+   ]
+  ],
+  "post_e_size": 0.12,
+  "post_top": 8.25,
+  "under": [
+   [
+    -0.486,
+    -3.281
+   ],
+   [
+    -1.012,
+    -3.095
+   ]
+  ],
+  "under_size": 0.08,
+  "rails": [
+   [
+    7.246,
+    0.14
+   ],
+   [
+    7.519,
+    0.13
+   ],
+   [
+    7.919,
+    0.15
+   ]
+  ],
+  "rail_t": 0.03,
+  "side_to": [
+   -1.932,
+   -3.46
+  ],
+  "pole": [
+   [
+    0.158,
+    -3.438,
+    6.25
+   ],
+   [
+    -0.271,
+    -3.211,
+    7.3
+   ]
+  ],
+  "pole_r": 0.025,
+  "stick": [
+   [
+    -0.009,
+    -3.242,
+    5.32
+   ],
+   [
+    0.062,
+    -3.438,
+    6.4
+   ]
+  ],
+  "stick_r": 0.022
+ },
+ "corner_fence": {
+  "about": "The short picket run by the south-east corner, one straight run with free picket tops: IMG_2052 f1332 (six picket tops along the run, 2 mm; the rest is behind the spindle), f1305/f1263/f1972 (ends), f807 (line). The lower rail is hidden behind the pit fence and follows the pit fence's.",
+  "east": [
+   2.09,
+   -3.224
+  ],
+  "west": [
+   1.165,
+   -3.372
+  ],
+  "top": 6.164,
+  "picket_z0": 5.328,
+  "picket_w": 0.06,
+  "picket_t": 0.024,
+  "pitch": 0.09,
+  "rails": [
+   [
+    5.658,
+    5.755
+   ],
+   [
+    5.316,
+    5.404
+   ]
+  ],
+  "rail_t": 0.028,
+  "post": 0.045
+ },
+ "kapperij_upper": {
+  "about": "The chisel frame above floor-1, IMG_2052: bolts f805/f890 (0.2-2.4 px), posts f640/f666/f756/f805/f890, strap's far end f1492, drum f805/f890/f1150.  Raw v4; sizes are v4 lengths.  Posts: [[x, y], square size].  mortise: [[x, y], along the guide, across].  drum: [[x, y], bottom z, top z].",
+  "post_near": [
+   [
+    -1.541,
+    -0.115
+   ],
+   0.195
+  ],
+  "post_near_top": 8.223,
+  "bolster": [
+   0.331,
+   8.311
+  ],
+  "post_mid": [
+   [
+    -2.315,
+    -0.486
+   ],
+   0.136
+  ],
+  "post_mid_top": 7.56,
+  "stem": [
+   [
+    -1.847,
+    -0.222
+   ],
+   0.127
+  ],
+  "stem_top": 7.521,
+  "post_far": [
+   [
+    -2.598,
+    -0.528,
+    6.898
+   ],
+   [
+    -2.485,
+    -0.494,
+    8.311
+   ]
+  ],
+  "post_far_size": 0.185,
+  "beam": [
+   [
+    -1.558,
+    0.072
+   ],
+   [
+    -3.088,
+    -0.682
+   ]
+  ],
+  "beam_depth": 0.244,
+  "beam_z": [
+   6.683,
+   6.898
+  ],
+  "strap_z": [
+   6.644,
+   6.859
+  ],
+  "strap_t": 0.016,
+  "bolts": [
+   [
+    -1.584,
+    0.059,
+    6.683
+   ],
+   [
+    -1.68,
+    0.012,
+    6.79
+   ],
+   [
+    -1.794,
+    -0.044,
+    6.742
+   ],
+   [
+    -2.047,
+    -0.169,
+    6.712
+   ],
+   [
+    -2.222,
+    -0.255,
+    6.81
+   ],
+   [
+    -2.432,
+    -0.359,
+    6.771
+   ]
+  ],
+  "mortise": [
+   [
+    -2.053,
+    -0.378
+   ],
+   0.097,
+   0.088
+  ],
+  "drum": [
+   [
+    -1.214,
+    -0.03
+   ],
+   6.059,
+   6.215
+  ],
+  "drum_r": 0.083
+ },
+ "down_stair": {
+  "about": "The north down-stair, drive floor to ground floor, with its hatch and guard. IMG_2052 f1383/f1400/f1414 (posts, boards, raked rails; the lip) and, for what stands below and for the shape only, IMG_2053 f24/f48 (walk 2 before f283 drifts; its rake 67 deg, rail heights within 5 cm of walk 1 and tread spacing are used, never its positions). lip and toward are raw v4 plan points: the middle of the hatch's near lip, and a point 1 m down the flight. Every other pair [s, t] is model metres from the lip: s down the flight, t to its right (east). Things at the foot are measured from where the stringers' top edge meets floors.z['floor-0'] (s) and up from that floor.",
+  "lip": [
+   1.2849,
+   2.5033
+  ],
+  "toward": [
+   0.8475,
+   3.3748
+  ],
+  "rake_deg": 67.0,
+  "riser": 0.243,
+  "hatch": {
+   "s": [
+    0.0,
+    0.89
+   ],
+   "t": [
+    -0.37,
+    0.385
+   ]
+  },
+  "stringer": {
+   "t": [
+    -0.295,
+    0.295
+   ],
+   "thick": 0.048,
+   "width": 0.134
+  },
+  "tread": {
+   "depth": 0.144,
+   "thick": 0.038
+  },
+  "posts": {
+   "knob": {
+    "at": [
+     0.05,
+     -0.44
+    ],
+    "size": 0.07,
+    "top": 6.0985,
+    "cap": 0.025
+   },
+   "second": {
+    "at": [
+     0.04,
+     -0.37
+    ],
+    "size": 0.05,
+    "top": 6.079
+   },
+   "right": {
+    "at": [
+     0.08,
+     0.415
+    ],
+    "size": 0.066,
+    "top": 6.0887
+   },
+   "far": {
+    "at": [
+     1.19,
+     -0.44
+    ],
+    "size": 0.07,
+    "top": 6.079
+   }
+  },
+  "fence_w": {
+   "t": -0.488,
+   "s": [
+    0.015,
+    2.25
+   ],
+   "height": 0.11,
+   "thick": 0.025,
+   "z": [
+    6.0254,
+    5.6988,
+    5.387
+   ]
+  },
+  "fence_e": {
+   "s": 0.08,
+   "t": [
+    0.449,
+    1.67
+   ],
+   "height": 0.09,
+   "thick": 0.025,
+   "z": [
+    6.0692,
+    5.7378
+   ]
+  },
+  "pole_e": {
+   "t": 0.357,
+   "top": [
+    0.07,
+    6.118
+   ],
+   "r": 0.022,
+   "foot_up": 1.03
+  },
+  "pole_w": {
+   "t": -0.32,
+   "top": [
+    0.04,
+    6.079
+   ],
+   "r": 0.022,
+   "foot_up": 1.03
+  },
+  "board_e": {
+   "t": [
+    0.349,
+    0.378
+   ],
+   "top": [
+    -0.02,
+    5.7476
+   ],
+   "width": 0.06
+  },
+  "crossbar": {
+   "from": [
+    -0.533,
+    1.076
+   ],
+   "to": [
+    -0.081,
+    1.219
+   ],
+   "height": 0.09,
+   "t_e": [
+    0.321,
+    0.357
+   ],
+   "t_w": [
+    -0.35,
+    -0.32
+   ]
+  },
+  "prop": {
+   "back": 0.62,
+   "size": [
+    0.09,
+    0.06
+   ],
+   "up": 1.38
+  }
+ },
+ "spoorbalk": {
+  "about": "The upright shaft's foot-bearing beam: its top face along its whole length in recon's stereo and splat points (5.465 true metres, the drive floor 5.223 in the same cloud), stored raw. Its plan (x, y, section width) is unchanged.",
+  "top_z": 5.506
+ }
+}

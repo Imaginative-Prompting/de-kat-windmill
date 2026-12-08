@@ -1,0 +1,535 @@
+{
+  "index": 49,
+  "wp": "WP-24b",
+  "id": "drive-projected",
+  "name": "Drive floor photoreal PBR (IMG_2037 anti-ghosted + 3D wear/dust/AO)",
+  "where_used": "First-floor drive gears & planks (stone-wheel-n/s, lantern, lower-wallower, cam-wheel, upright-shaft, floor-1)",
+  "contract_parts": [
+    "stone-wheel-n",
+    "stone-wheel-s",
+    "lantern",
+    "lower-wallower",
+    "cam-wheel",
+    "upright-shaft",
+    "floor-1"
+  ],
+  "scale_m": [
+    1.0,
+    1.0
+  ],
+  "scale_notes": "0..1 non-overlapping camera-projection UV chart (UVMap_Footage); omit uv_scale_m in GLB extras.library",
+  "footage_provenance": {
+    "clip": "IMG_2037.mov",
+    "source_glb_sha256": "fb7ccc3d3666eb4016a6db690329fa9ce18ab128b5cf123bfa57d8a1758db233",
+    "uv_layer": "UVMap_Footage",
+    "uv_module": "blender/projection/wp24b_uv.py",
+    "release": "release2-photoreal-v2",
+    "release6_drive_gears": {
+      "method": "Replaced smeared camera projections on rotating drive-floor gears (stone-wheel-s/n, lower-wallower, lantern, cam-wheel, upright-shaft) with footage-derived tileable Dutch oak grain + 3D-geometry-driven chalk dust (upward ledges), tallow/beeswax grease wear (cog roots & lantern meshing waist), and warm IMG_2037 colour calibration.",
+      "reference": "IMG_2037.mov"
+    },
+    "release7_cam_wheel_wear": {
+      "method": "Upgraded cam-wheel with mottled dark weathered oak wear, high-contrast dark wooden pegs/cogs (#3f2e20) with mortise-root grime, and TEXCOORD_2 detail partner (weathered-oak/chalk-dusted) on all 6 drive gears.",
+      "reference": "IMG_2037 native 4K crop (local/material-refs/ref_2037_drive.png)"
+    },
+    "release10_cam_wheel_chalk": {
+      "method": "Calibrated drive-projected/cam-wheel to bright matte chalk-white dusted oak (linY ~0.39, R/B ~1.17, matte roughness 0.86-0.95) matching df-2052-cam-w, df-2037-camshaft, df-2052-fence-ne, and 2037 frames (2.4x floor Y) with warm worn oak on east cog contact tips.",
+      "reference": "df-2052-cam-w.png, df-2037-camshaft.png, df-2052-fence-ne.png, ref_2037_drive.png",
+      "achieved_lin_y": 0.3687
+    },
+    "release10_drive_train_calibration": {
+      "method": "Library-only calibration of probe-lit drive-floor machinery against the 4 drive frames (2037, df-2052-cam-w, df-2037-camshaft, df-2052-fence-ne): chalk-dusted cam-wheel, lower-wallower, lower upright-shaft (v=0.72..1.00; upper floors untouched), and pale-dusted camshaft; kept warm honey-oak wood on lantern and stone-wheel-n/s while lifting from R6/R7 dark mahogany.",
+      "variants": {
+        "drive-projected/cam-wheel": {
+          "hex": "#c9c7c1",
+          "linY": 0.5543,
+          "R_B": 1.11
+        },
+        "drive-projected/lower-wallower": {
+          "hex": "#b9b4ab",
+          "linY": 0.4485,
+          "R_B": 1.2
+        },
+        "drive-projected/upright-shaft": {
+          "hex": "#775a41",
+          "linY": 0.2179,
+          "R_B": 1.64
+        },
+        "drive-oak-gears/pale-dusted": {
+          "hex": "#b2b0ab",
+          "linY": 0.4258,
+          "R_B": 1.1
+        },
+        "drive-projected/lantern": {
+          "hex": "#8b7c65",
+          "linY": 0.2211,
+          "R_B": 1.85
+        },
+        "drive-projected/stone-wheel-s": {
+          "hex": "#715d44",
+          "linY": 0.1302,
+          "R_B": 2.41
+        },
+        "drive-projected/stone-wheel-n": {
+          "hex": "#745f44",
+          "linY": 0.1469,
+          "R_B": 2.37
+        }
+      }
+    },
+    "release12_floor1_neutral": {
+      "method": "Neutralized drive-projected/floor-1 basecolor from warm bare brown (#7d6852, sRGB R/B=1.514) to chalk-dusted weathered oak (sRGB R/B=1.15, G/B=1.08) at preserved linY=0.1466 to remove the +0.265..+0.814 warm R/B bias across all 4 drive-floor cameras.",
+      "before": {
+        "hex": "#7d6852",
+        "linY": 0.1467,
+        "sRGB_RB": 1.51
+      },
+      "after": {
+        "hex": "#726b62",
+        "linY": 0.1468,
+        "sRGB_RB": 1.169
+      }
+    }
+  },
+  "sources": [
+    {
+      "role": "anti-ghosted camera projection + 3D wear/dust/AO layers (IMG_2037.mov)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2037.mov",
+      "license": "Project-owned capture"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.56,
+      0.96
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.0,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "stone-wheel-n",
+      "label": "Release 2 drive north stone wheel (anti-ghosted oak + 3D AO/dust/wear)",
+      "blender_name": "mat_proj_stone_wheel_n",
+      "target_object": "part:stone-wheel-n",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 0,
+      "projection_policy": "fallback",
+      "footage_clip": "IMG_2037.mov",
+      "achieved_median_srgb_hex": "#745f44",
+      "target_srgb_hex": "#745f44",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/drive-projected/stone-wheel-n_basecolor_2k.png",
+          "normal": "assets/materials/drive-projected/stone-wheel-n_normal_2k.png",
+          "roughness": "assets/materials/drive-projected/stone-wheel-n_roughness_2k.png",
+          "ao": "assets/materials/drive-projected/stone-wheel-n_ao_2k.png",
+          "orm": "assets/materials/drive-projected/stone-wheel-n_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/drive-projected/stone-wheel-n_basecolor_1k.png",
+          "normal": "assets/materials/drive-projected/stone-wheel-n_normal_1k.png",
+          "roughness": "assets/materials/drive-projected/stone-wheel-n_roughness_1k.png",
+          "ao": "assets/materials/drive-projected/stone-wheel-n_ao_1k.png",
+          "orm": "assets/materials/drive-projected/stone-wheel-n_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/drive-projected/stone-wheel-n_basecolor_2k.ktx2",
+          "normal": "app/public/textures/drive-projected/stone-wheel-n_normal_2k.ktx2",
+          "roughness": "app/public/textures/drive-projected/stone-wheel-n_roughness_2k.ktx2",
+          "ao": "app/public/textures/drive-projected/stone-wheel-n_ao_2k.ktx2",
+          "orm": "app/public/textures/drive-projected/stone-wheel-n_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/drive-projected/stone-wheel-n_basecolor_1k.ktx2",
+          "normal": "app/public/textures/drive-projected/stone-wheel-n_normal_1k.ktx2",
+          "roughness": "app/public/textures/drive-projected/stone-wheel-n_roughness_1k.ktx2",
+          "ao": "app/public/textures/drive-projected/stone-wheel-n_ao_1k.ktx2",
+          "orm": "app/public/textures/drive-projected/stone-wheel-n_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/drive-projected/stone-wheel-n_basecolor.ktx2",
+          "normal": "app/public/textures-phone/drive-projected/stone-wheel-n_normal.ktx2",
+          "orm": "app/public/textures-phone/drive-projected/stone-wheel-n_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/drive-projected/stone-wheel-n_basecolor.ktx2",
+          "orm": "app/public/textures-preview/drive-projected/stone-wheel-n_orm.ktx2"
+        }
+      },
+      "detail": {
+        "material": "weathered-oak",
+        "variant": "chalk-dusted",
+        "strength": 0.75
+      }
+    },
+    {
+      "id": "stone-wheel-s",
+      "label": "Release 2 drive south crown wheel (anti-ghosted oak + 3D AO/dust/wear)",
+      "blender_name": "mat_proj_stone_wheel_s",
+      "target_object": "part:stone-wheel-s",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 0,
+      "projection_policy": "fallback",
+      "footage_clip": "IMG_2037.mov",
+      "achieved_median_srgb_hex": "#715d44",
+      "target_srgb_hex": "#715d44",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/drive-projected/stone-wheel-s_basecolor_2k.png",
+          "normal": "assets/materials/drive-projected/stone-wheel-s_normal_2k.png",
+          "roughness": "assets/materials/drive-projected/stone-wheel-s_roughness_2k.png",
+          "ao": "assets/materials/drive-projected/stone-wheel-s_ao_2k.png",
+          "orm": "assets/materials/drive-projected/stone-wheel-s_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/drive-projected/stone-wheel-s_basecolor_1k.png",
+          "normal": "assets/materials/drive-projected/stone-wheel-s_normal_1k.png",
+          "roughness": "assets/materials/drive-projected/stone-wheel-s_roughness_1k.png",
+          "ao": "assets/materials/drive-projected/stone-wheel-s_ao_1k.png",
+          "orm": "assets/materials/drive-projected/stone-wheel-s_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/drive-projected/stone-wheel-s_basecolor_2k.ktx2",
+          "normal": "app/public/textures/drive-projected/stone-wheel-s_normal_2k.ktx2",
+          "roughness": "app/public/textures/drive-projected/stone-wheel-s_roughness_2k.ktx2",
+          "ao": "app/public/textures/drive-projected/stone-wheel-s_ao_2k.ktx2",
+          "orm": "app/public/textures/drive-projected/stone-wheel-s_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/drive-projected/stone-wheel-s_basecolor_1k.ktx2",
+          "normal": "app/public/textures/drive-projected/stone-wheel-s_normal_1k.ktx2",
+          "roughness": "app/public/textures/drive-projected/stone-wheel-s_roughness_1k.ktx2",
+          "ao": "app/public/textures/drive-projected/stone-wheel-s_ao_1k.ktx2",
+          "orm": "app/public/textures/drive-projected/stone-wheel-s_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/drive-projected/stone-wheel-s_basecolor.ktx2",
+          "normal": "app/public/textures-phone/drive-projected/stone-wheel-s_normal.ktx2",
+          "orm": "app/public/textures-phone/drive-projected/stone-wheel-s_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/drive-projected/stone-wheel-s_basecolor.ktx2",
+          "orm": "app/public/textures-preview/drive-projected/stone-wheel-s_orm.ktx2"
+        }
+      },
+      "detail": {
+        "material": "weathered-oak",
+        "variant": "chalk-dusted",
+        "strength": 0.75
+      }
+    },
+    {
+      "id": "lantern",
+      "label": "Release 2 drive lantern pinion (anti-ghosted oak + 3D AO/dust/wear)",
+      "blender_name": "mat_proj_lantern",
+      "target_object": "part:lantern",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 0,
+      "projection_policy": "fallback",
+      "footage_clip": "IMG_2037.mov",
+      "achieved_median_srgb_hex": "#8b7c65",
+      "target_srgb_hex": "#8b7c65",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/drive-projected/lantern_basecolor_2k.png",
+          "normal": "assets/materials/drive-projected/lantern_normal_2k.png",
+          "roughness": "assets/materials/drive-projected/lantern_roughness_2k.png",
+          "ao": "assets/materials/drive-projected/lantern_ao_2k.png",
+          "orm": "assets/materials/drive-projected/lantern_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/drive-projected/lantern_basecolor_1k.png",
+          "normal": "assets/materials/drive-projected/lantern_normal_1k.png",
+          "roughness": "assets/materials/drive-projected/lantern_roughness_1k.png",
+          "ao": "assets/materials/drive-projected/lantern_ao_1k.png",
+          "orm": "assets/materials/drive-projected/lantern_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/drive-projected/lantern_basecolor_2k.ktx2",
+          "normal": "app/public/textures/drive-projected/lantern_normal_2k.ktx2",
+          "roughness": "app/public/textures/drive-projected/lantern_roughness_2k.ktx2",
+          "ao": "app/public/textures/drive-projected/lantern_ao_2k.ktx2",
+          "orm": "app/public/textures/drive-projected/lantern_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/drive-projected/lantern_basecolor_1k.ktx2",
+          "normal": "app/public/textures/drive-projected/lantern_normal_1k.ktx2",
+          "roughness": "app/public/textures/drive-projected/lantern_roughness_1k.ktx2",
+          "ao": "app/public/textures/drive-projected/lantern_ao_1k.ktx2",
+          "orm": "app/public/textures/drive-projected/lantern_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/drive-projected/lantern_basecolor.ktx2",
+          "normal": "app/public/textures-phone/drive-projected/lantern_normal.ktx2",
+          "orm": "app/public/textures-phone/drive-projected/lantern_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/drive-projected/lantern_basecolor.ktx2",
+          "orm": "app/public/textures-preview/drive-projected/lantern_orm.ktx2"
+        }
+      },
+      "detail": {
+        "material": "weathered-oak",
+        "variant": "chalk-dusted",
+        "strength": 0.75
+      }
+    },
+    {
+      "id": "lower-wallower",
+      "label": "Release 2 drive lower wallower (anti-ghosted oak + 3D AO/dust/wear)",
+      "blender_name": "mat_proj_lower_wallower",
+      "target_object": "part:lower-wallower",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 0,
+      "projection_policy": "fallback",
+      "footage_clip": "IMG_2037.mov",
+      "achieved_median_srgb_hex": "#b9b4ab",
+      "target_srgb_hex": "#b9b4ab",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/drive-projected/lower-wallower_basecolor_2k.png",
+          "normal": "assets/materials/drive-projected/lower-wallower_normal_2k.png",
+          "roughness": "assets/materials/drive-projected/lower-wallower_roughness_2k.png",
+          "ao": "assets/materials/drive-projected/lower-wallower_ao_2k.png",
+          "orm": "assets/materials/drive-projected/lower-wallower_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/drive-projected/lower-wallower_basecolor_1k.png",
+          "normal": "assets/materials/drive-projected/lower-wallower_normal_1k.png",
+          "roughness": "assets/materials/drive-projected/lower-wallower_roughness_1k.png",
+          "ao": "assets/materials/drive-projected/lower-wallower_ao_1k.png",
+          "orm": "assets/materials/drive-projected/lower-wallower_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/drive-projected/lower-wallower_basecolor_2k.ktx2",
+          "normal": "app/public/textures/drive-projected/lower-wallower_normal_2k.ktx2",
+          "roughness": "app/public/textures/drive-projected/lower-wallower_roughness_2k.ktx2",
+          "ao": "app/public/textures/drive-projected/lower-wallower_ao_2k.ktx2",
+          "orm": "app/public/textures/drive-projected/lower-wallower_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/drive-projected/lower-wallower_basecolor_1k.ktx2",
+          "normal": "app/public/textures/drive-projected/lower-wallower_normal_1k.ktx2",
+          "roughness": "app/public/textures/drive-projected/lower-wallower_roughness_1k.ktx2",
+          "ao": "app/public/textures/drive-projected/lower-wallower_ao_1k.ktx2",
+          "orm": "app/public/textures/drive-projected/lower-wallower_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/drive-projected/lower-wallower_basecolor.ktx2",
+          "normal": "app/public/textures-phone/drive-projected/lower-wallower_normal.ktx2",
+          "orm": "app/public/textures-phone/drive-projected/lower-wallower_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/drive-projected/lower-wallower_basecolor.ktx2",
+          "orm": "app/public/textures-preview/drive-projected/lower-wallower_orm.ktx2"
+        }
+      },
+      "detail": {
+        "material": "weathered-oak",
+        "variant": "chalk-dusted",
+        "strength": 0.75
+      }
+    },
+    {
+      "id": "cam-wheel",
+      "label": "Release 2 drive cam wheel (anti-ghosted chalk-dusted oak + 3D AO/dust/wear)",
+      "blender_name": "mat_proj_cam_wheel",
+      "target_object": "part:cam-wheel",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 0,
+      "projection_policy": "fallback",
+      "footage_clip": "IMG_2037.mov",
+      "achieved_median_srgb_hex": "#c9c7c1",
+      "target_srgb_hex": "#c9c7c1",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/drive-projected/cam-wheel_basecolor_2k.png",
+          "normal": "assets/materials/drive-projected/cam-wheel_normal_2k.png",
+          "roughness": "assets/materials/drive-projected/cam-wheel_roughness_2k.png",
+          "ao": "assets/materials/drive-projected/cam-wheel_ao_2k.png",
+          "orm": "assets/materials/drive-projected/cam-wheel_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/drive-projected/cam-wheel_basecolor_1k.png",
+          "normal": "assets/materials/drive-projected/cam-wheel_normal_1k.png",
+          "roughness": "assets/materials/drive-projected/cam-wheel_roughness_1k.png",
+          "ao": "assets/materials/drive-projected/cam-wheel_ao_1k.png",
+          "orm": "assets/materials/drive-projected/cam-wheel_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/drive-projected/cam-wheel_basecolor_2k.ktx2",
+          "normal": "app/public/textures/drive-projected/cam-wheel_normal_2k.ktx2",
+          "roughness": "app/public/textures/drive-projected/cam-wheel_roughness_2k.ktx2",
+          "ao": "app/public/textures/drive-projected/cam-wheel_ao_2k.ktx2",
+          "orm": "app/public/textures/drive-projected/cam-wheel_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/drive-projected/cam-wheel_basecolor_1k.ktx2",
+          "normal": "app/public/textures/drive-projected/cam-wheel_normal_1k.ktx2",
+          "roughness": "app/public/textures/drive-projected/cam-wheel_roughness_1k.ktx2",
+          "ao": "app/public/textures/drive-projected/cam-wheel_ao_1k.ktx2",
+          "orm": "app/public/textures/drive-projected/cam-wheel_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/drive-projected/cam-wheel_basecolor.ktx2",
+          "normal": "app/public/textures-phone/drive-projected/cam-wheel_normal.ktx2",
+          "orm": "app/public/textures-phone/drive-projected/cam-wheel_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/drive-projected/cam-wheel_basecolor.ktx2",
+          "orm": "app/public/textures-preview/drive-projected/cam-wheel_orm.ktx2"
+        }
+      },
+      "detail": {
+        "material": "weathered-oak",
+        "variant": "chalk-dusted",
+        "strength": 0.95
+      }
+    },
+    {
+      "id": "upright-shaft",
+      "label": "Release 2 drive upright shaft (anti-ghosted oak + 3D AO/dust/wear)",
+      "blender_name": "mat_proj_upright_shaft",
+      "target_object": "part:upright-shaft",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 0,
+      "projection_policy": "fallback",
+      "footage_clip": "IMG_2037.mov",
+      "achieved_median_srgb_hex": "#775a41",
+      "target_srgb_hex": "#775a41",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/drive-projected/upright-shaft_basecolor_2k.png",
+          "normal": "assets/materials/drive-projected/upright-shaft_normal_2k.png",
+          "roughness": "assets/materials/drive-projected/upright-shaft_roughness_2k.png",
+          "ao": "assets/materials/drive-projected/upright-shaft_ao_2k.png",
+          "orm": "assets/materials/drive-projected/upright-shaft_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/drive-projected/upright-shaft_basecolor_1k.png",
+          "normal": "assets/materials/drive-projected/upright-shaft_normal_1k.png",
+          "roughness": "assets/materials/drive-projected/upright-shaft_roughness_1k.png",
+          "ao": "assets/materials/drive-projected/upright-shaft_ao_1k.png",
+          "orm": "assets/materials/drive-projected/upright-shaft_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/drive-projected/upright-shaft_basecolor_2k.ktx2",
+          "normal": "app/public/textures/drive-projected/upright-shaft_normal_2k.ktx2",
+          "roughness": "app/public/textures/drive-projected/upright-shaft_roughness_2k.ktx2",
+          "ao": "app/public/textures/drive-projected/upright-shaft_ao_2k.ktx2",
+          "orm": "app/public/textures/drive-projected/upright-shaft_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/drive-projected/upright-shaft_basecolor_1k.ktx2",
+          "normal": "app/public/textures/drive-projected/upright-shaft_normal_1k.ktx2",
+          "roughness": "app/public/textures/drive-projected/upright-shaft_roughness_1k.ktx2",
+          "ao": "app/public/textures/drive-projected/upright-shaft_ao_1k.ktx2",
+          "orm": "app/public/textures/drive-projected/upright-shaft_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/drive-projected/upright-shaft_basecolor.ktx2",
+          "normal": "app/public/textures-phone/drive-projected/upright-shaft_normal.ktx2",
+          "orm": "app/public/textures-phone/drive-projected/upright-shaft_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/drive-projected/upright-shaft_basecolor.ktx2",
+          "orm": "app/public/textures-preview/drive-projected/upright-shaft_orm.ktx2"
+        }
+      },
+      "detail": {
+        "material": "weathered-oak",
+        "variant": "chalk-dusted",
+        "strength": 0.75
+      }
+    },
+    {
+      "id": "floor-1",
+      "label": "Release 2 IMG_2037 static-gated drive-floor planks + 3D AO/dust",
+      "blender_name": "mat_proj_floor_1",
+      "target_object": "part:floor-1",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 15394,
+      "projection_policy": "static_gated",
+      "footage_clip": "IMG_2037.mov",
+      "achieved_median_srgb_hex": "#726b62",
+      "target_srgb_hex": "#726b62",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/drive-projected/floor-1_basecolor_2k.png",
+          "normal": "assets/materials/drive-projected/floor-1_normal_2k.png",
+          "roughness": "assets/materials/drive-projected/floor-1_roughness_2k.png",
+          "ao": "assets/materials/drive-projected/floor-1_ao_2k.png",
+          "orm": "assets/materials/drive-projected/floor-1_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/drive-projected/floor-1_basecolor_1k.png",
+          "normal": "assets/materials/drive-projected/floor-1_normal_1k.png",
+          "roughness": "assets/materials/drive-projected/floor-1_roughness_1k.png",
+          "ao": "assets/materials/drive-projected/floor-1_ao_1k.png",
+          "orm": "assets/materials/drive-projected/floor-1_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/drive-projected/floor-1_basecolor_2k.ktx2",
+          "normal": "app/public/textures/drive-projected/floor-1_normal_2k.ktx2",
+          "roughness": "app/public/textures/drive-projected/floor-1_roughness_2k.ktx2",
+          "ao": "app/public/textures/drive-projected/floor-1_ao_2k.ktx2",
+          "orm": "app/public/textures/drive-projected/floor-1_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/drive-projected/floor-1_basecolor_1k.ktx2",
+          "normal": "app/public/textures/drive-projected/floor-1_normal_1k.ktx2",
+          "roughness": "app/public/textures/drive-projected/floor-1_roughness_1k.ktx2",
+          "ao": "app/public/textures/drive-projected/floor-1_ao_1k.ktx2",
+          "orm": "app/public/textures/drive-projected/floor-1_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/drive-projected/floor-1_basecolor.ktx2",
+          "normal": "app/public/textures-phone/drive-projected/floor-1_normal.ktx2",
+          "orm": "app/public/textures-phone/drive-projected/floor-1_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/drive-projected/floor-1_basecolor.ktx2",
+          "orm": "app/public/textures-preview/drive-projected/floor-1_orm.ktx2"
+        }
+      },
+      "detail": {
+        "material": "drive-floor-boards",
+        "variant": "default",
+        "strength": 1.0
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

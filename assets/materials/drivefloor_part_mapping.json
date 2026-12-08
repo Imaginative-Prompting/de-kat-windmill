@@ -1,0 +1,61 @@
+{
+  "wp": "WP-21c",
+  "source_clip": "IMG_2037.mov",
+  "contract": "docs/contract.md (Materials: the model decides, the app follows)",
+  "description": "Mapping of De Kat drive-floor build_mill.py parts to catalog.json material/variant IDs derived from the 4K IMG_2037 footage.",
+  "parts": {
+    "part:cam-wheel": {
+      "rim_and_arms": { "material": "drive-oak-gears", "variant": "pale-dusted", "blender_name": "mat_drive_oak_gear_pale", "uv_scale_m": [1.5, 1.5] },
+      "cogs": { "material": "drive-gear-cogs", "variant": "default", "blender_name": "mat_drive_gear_cogs", "uv_scale_m": [0.6, 0.6] },
+      "iron_bolts_and_hub": { "material": "drive-iron-bands", "variant": "default", "blender_name": "mat_drive_iron_bands", "uv_scale_m": [0.8, 0.8] },
+      "source_frames": ["frame-00018.png", "frame-00246.png"]
+    },
+    "part:lower-wallower": {
+      "rim_and_hub": { "material": "drive-oak-gears", "variant": "pale-dusted", "blender_name": "mat_drive_oak_gear_pale", "uv_scale_m": [1.5, 1.5] },
+      "cogs": { "material": "drive-gear-cogs", "variant": "default", "blender_name": "mat_drive_gear_cogs", "uv_scale_m": [0.6, 0.6] },
+      "iron_bands": { "material": "drive-iron-bands", "variant": "default", "blender_name": "mat_drive_iron_bands", "uv_scale_m": [0.8, 0.8] },
+      "source_frames": ["frame-00018.png", "frame-00246.png"]
+    },
+    "part:stone-wheel-n": {
+      "rim_and_arms": { "material": "drive-oak-gears", "variant": "warm-rim", "blender_name": "mat_drive_oak_gear_warm", "uv_scale_m": [1.5, 1.5] },
+      "cogs": { "material": "drive-gear-cogs", "variant": "default", "blender_name": "mat_drive_gear_cogs", "uv_scale_m": [0.6, 0.6] },
+      "iron_bolts": { "material": "drive-iron-bands", "variant": "default", "blender_name": "mat_drive_iron_bands", "uv_scale_m": [0.8, 0.8] },
+      "source_frames": ["frame-00246.png"]
+    },
+    "part:stone-wheel-s": {
+      "rim_and_arms": { "material": "drive-oak-gears", "variant": "warm-rim", "blender_name": "mat_drive_oak_gear_warm", "uv_scale_m": [1.5, 1.5] },
+      "cogs": { "material": "drive-gear-cogs", "variant": "default", "blender_name": "mat_drive_gear_cogs", "uv_scale_m": [0.6, 0.6] },
+      "iron_bolts": { "material": "drive-iron-bands", "variant": "default", "blender_name": "mat_drive_iron_bands", "uv_scale_m": [0.8, 0.8] },
+      "source_frames": ["frame-00246.png"]
+    },
+    "part:lantern": {
+      "oak_flanges": { "material": "drive-oak-gears", "variant": "warm-rim", "blender_name": "mat_drive_oak_gear_warm", "uv_scale_m": [1.5, 1.5] },
+      "iron_staves_and_hoops": { "material": "drive-iron-bands", "variant": "default", "blender_name": "mat_drive_iron_bands", "uv_scale_m": [0.8, 0.8] },
+      "source_frames": ["frame-00246.png"]
+    },
+    "part:upright-shaft": {
+      "oak_shaft": { "material": "drive-upright-shaft", "variant": "default", "blender_name": "mat_drive_upright_shaft", "uv_scale_m": [1.2, 1.8] },
+      "iron_bands": { "material": "drive-iron-bands", "variant": "default", "blender_name": "mat_drive_iron_bands", "uv_scale_m": [0.8, 0.8] },
+      "source_frames": ["frame-00018.png", "frame-00246.png"]
+    },
+    "part:camshaft": {
+      "oak_shaft": { "material": "drive-oak-gears", "variant": "pale-dusted", "blender_name": "mat_drive_oak_gear_pale", "uv_scale_m": [1.5, 1.5] },
+      "iron_bands": { "material": "drive-iron-bands", "variant": "default", "blender_name": "mat_drive_iron_bands", "uv_scale_m": [0.8, 0.8] },
+      "source_frames": ["frame-00018.png", "frame-00087.png"]
+    },
+    "part:spindle-n": {
+      "oak_shaft": { "material": "drive-upright-shaft", "variant": "default", "blender_name": "mat_drive_upright_shaft", "uv_scale_m": [1.2, 1.8] },
+      "iron_bands": { "material": "drive-iron-bands", "variant": "default", "blender_name": "mat_drive_iron_bands", "uv_scale_m": [0.8, 0.8] },
+      "source_frames": ["frame-00492.png", "frame-00411.png"]
+    },
+    "part:spindle-s": {
+      "oak_shaft": { "material": "drive-upright-shaft", "variant": "default", "blender_name": "mat_drive_upright_shaft", "uv_scale_m": [1.2, 1.8] },
+      "iron_bands": { "material": "drive-iron-bands", "variant": "default", "blender_name": "mat_drive_iron_bands", "uv_scale_m": [0.8, 0.8] },
+      "source_frames": ["frame-00492.png"]
+    },
+    "part:floor-1": {
+      "floorboards": { "material": "drive-floor-boards", "variant": "default", "blender_name": "mat_drive_floor_boards", "uv_scale_m": [2.0, 2.0] },
+      "source_frames": ["frame-00492.png", "frame-00411.png"]
+    }
+  }
+}

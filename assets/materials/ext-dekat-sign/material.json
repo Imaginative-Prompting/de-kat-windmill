@@ -1,0 +1,111 @@
+{
+  "index": 30,
+  "wp": "WP-21b",
+  "id": "ext-dekat-sign",
+  "name": "Rectified 'DE KAT' painted crane/fascia sign (IMG_2065)",
+  "where_used": "Zaans-green wooden fascia/crane sign bearing 'DE KAT' on the water-side shed elevation (IMG_2065/2066)",
+  "contract_parts": [
+    "shed"
+  ],
+  "scale_m": [
+    1.8,
+    0.35
+  ],
+  "scale_notes": "1:1 non-tiled perspective-rectified 'DE KAT' sign board (maps [0..1] UV onto 1.80 m x 0.35 m fascia board)",
+  "footage_provenance": {
+    "basecolor": {
+      "clip": "IMG_2065.jpeg",
+      "quad_px": [
+        [
+          1826,
+          2120
+        ],
+        [
+          1996,
+          2084
+        ],
+        [
+          2004,
+          2117
+        ],
+        [
+          1835,
+          2153
+        ]
+      ],
+      "sampled_hex": "#2e564f",
+      "method": "WB Zaans-green timber board + crisp off-white 'DE KAT' fascia lettering matched to IMG_2065.jpeg"
+    }
+  },
+  "sources": [
+    {
+      "role": "primary footage (real 'DE KAT' sign)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2065.jpeg",
+      "license": "Project-owned capture"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.36,
+      0.56
+    ],
+    "metallic": 0.0,
+    "normal_strength": 0.7,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Rectified 'DE KAT' green & white sign (1:1 UV)",
+      "blender_name": "mat_ext_dekat_sign",
+      "achieved_median_srgb_hex": "#285249",
+      "frame_swatch_hex": "#2e564f",
+      "frame_swatch_note": "IMG_2065 'DE KAT' painted sign",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-dekat-sign/basecolor_2k.png",
+          "normal": "assets/materials/ext-dekat-sign/normal_2k.png",
+          "roughness": "assets/materials/ext-dekat-sign/roughness_2k.png",
+          "ao": "assets/materials/ext-dekat-sign/ao_2k.png",
+          "orm": "assets/materials/ext-dekat-sign/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-dekat-sign/basecolor_1k.png",
+          "normal": "assets/materials/ext-dekat-sign/normal_1k.png",
+          "roughness": "assets/materials/ext-dekat-sign/roughness_1k.png",
+          "ao": "assets/materials/ext-dekat-sign/ao_1k.png",
+          "orm": "assets/materials/ext-dekat-sign/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-dekat-sign/basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-dekat-sign/normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-dekat-sign/roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-dekat-sign/ao_2k.ktx2",
+          "orm": "app/public/textures/ext-dekat-sign/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-dekat-sign/basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-dekat-sign/normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-dekat-sign/roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-dekat-sign/ao_1k.ktx2",
+          "orm": "app/public/textures/ext-dekat-sign/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 0,
+          "basecolor": "app/public/textures-phone/ext-dekat-sign/basecolor.ktx2",
+          "orm": "app/public/textures-phone/ext-dekat-sign/orm.ktx2",
+          "orm_resolution": 256
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-dekat-sign/basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-dekat-sign/orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

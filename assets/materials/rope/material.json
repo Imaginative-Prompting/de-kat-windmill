@@ -1,0 +1,193 @@
+{
+  "index": 10,
+  "batch": 3,
+  "id": "rope",
+  "name": "Rope",
+  "where_used": "Winding rope (kruireep), brake rope (vangtouw), chopping-chisel hoist ropes (schorttouwen), visitor barrier rope",
+  "contract_parts": [
+    "tail",
+    "brake-lever",
+    "tub"
+  ],
+  "scale_m": [
+    0.25,
+    0.25
+  ],
+  "scale_notes": "Twisted 3-strand natural hemp/manila rope: 0.25 m x 0.25 m tile (winding rope \u00d8 ~35-40 mm, brake/chisel ropes \u00d8 ~20 mm)",
+  "sources": [
+    {
+      "role": "primary",
+      "provider": "ambientCG",
+      "asset_id": "Rope001",
+      "url": "https://ambientcg.com/view?id=Rope001",
+      "license": "CC0 1.0 Universal",
+      "authors": [
+        "Lennart Demes (ambientCG)"
+      ],
+      "source_dimensions_mm": null
+    }
+  ],
+  "colour_references": [
+    {
+      "sample_key": "rope_winding",
+      "source_file": "IMG_2042.mov @ 1.5s",
+      "crop_norm": [
+        0.395,
+        0.335,
+        0.44,
+        0.395
+      ],
+      "sampled_srgb_hex": "#8b7c61",
+      "sampled_linear_rgb": [
+        0.2582,
+        0.2016,
+        0.1195
+      ],
+      "note": "Twisted natural hemp winding rope knotted on tail-beam cleat"
+    },
+    {
+      "sample_key": "rope_indoor",
+      "source_file": "IMG_2053.mov @ 95.0s",
+      "crop_norm": [
+        0.64,
+        0.44,
+        0.72,
+        0.48
+      ],
+      "sampled_srgb_hex": "#a7a396",
+      "sampled_linear_rgb": [
+        0.3864,
+        0.3663,
+        0.305
+      ],
+      "note": "Pale flax/hemp chopping-chisel hoist ropes (schorttouwen)"
+    }
+  ],
+  "footage_ref_image": "local/material-refs/ref_2042_stage_rope.png",
+  "footage_ref_box": [
+    0.34,
+    0.25,
+    0.5,
+    0.48
+  ],
+  "pbr": {
+    "target_srgb_hex": "#8f8066",
+    "target_note": "Outdoor winding rope sampled from IMG_2042 (#8b7c61); indoor flax/hemp hoist rope sampled from IMG_2053 (#a7a396)",
+    "roughness_range": [
+      0.85,
+      0.98
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.15,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Weathered hemp winding/brake rope",
+      "blender_name": "mat_rope",
+      "target_srgb_hex": "#8f8066",
+      "achieved_median_srgb_hex": "#8f8066",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/rope/default_basecolor_2k.png",
+          "normal": "assets/materials/rope/default_normal_2k.png",
+          "roughness": "assets/materials/rope/default_roughness_2k.png",
+          "ao": "assets/materials/rope/default_ao_2k.png",
+          "orm": "assets/materials/rope/default_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/rope/default_basecolor_1k.png",
+          "normal": "assets/materials/rope/default_normal_1k.png",
+          "roughness": "assets/materials/rope/default_roughness_1k.png",
+          "ao": "assets/materials/rope/default_ao_1k.png",
+          "orm": "assets/materials/rope/default_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/rope/default_basecolor_2k.ktx2",
+          "normal": "app/public/textures/rope/default_normal_2k.ktx2",
+          "roughness": "app/public/textures/rope/default_roughness_2k.ktx2",
+          "ao": "app/public/textures/rope/default_ao_2k.ktx2",
+          "orm": "app/public/textures/rope/default_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/rope/default_basecolor_1k.ktx2",
+          "normal": "app/public/textures/rope/default_normal_1k.ktx2",
+          "roughness": "app/public/textures/rope/default_roughness_1k.ktx2",
+          "ao": "app/public/textures/rope/default_ao_1k.ktx2",
+          "orm": "app/public/textures/rope/default_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/rope/default_basecolor.ktx2",
+          "normal": "app/public/textures-phone/rope/default_normal.ktx2",
+          "orm": "app/public/textures-phone/rope/default_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/rope/default_basecolor.ktx2",
+          "orm": "app/public/textures-preview/rope/default_orm.ktx2"
+        }
+      },
+      "median_hex": "#8e806a"
+    },
+    {
+      "id": "indoor",
+      "label": "Natural flax indoor hoist rope",
+      "blender_name": "mat_rope_indoor",
+      "target_srgb_hex": "#b4ac9b",
+      "achieved_median_srgb_hex": "#b4ac9b",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/rope/indoor_basecolor_2k.png",
+          "normal": "assets/materials/rope/indoor_normal_2k.png",
+          "roughness": "assets/materials/rope/indoor_roughness_2k.png",
+          "ao": "assets/materials/rope/indoor_ao_2k.png",
+          "orm": "assets/materials/rope/indoor_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/rope/indoor_basecolor_1k.png",
+          "normal": "assets/materials/rope/indoor_normal_1k.png",
+          "roughness": "assets/materials/rope/indoor_roughness_1k.png",
+          "ao": "assets/materials/rope/indoor_ao_1k.png",
+          "orm": "assets/materials/rope/indoor_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/rope/indoor_basecolor_2k.ktx2",
+          "normal": "app/public/textures/rope/indoor_normal_2k.ktx2",
+          "roughness": "app/public/textures/rope/indoor_roughness_2k.ktx2",
+          "ao": "app/public/textures/rope/indoor_ao_2k.ktx2",
+          "orm": "app/public/textures/rope/indoor_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/rope/indoor_basecolor_1k.ktx2",
+          "normal": "app/public/textures/rope/indoor_normal_1k.ktx2",
+          "roughness": "app/public/textures/rope/indoor_roughness_1k.ktx2",
+          "ao": "app/public/textures/rope/indoor_ao_1k.ktx2",
+          "orm": "app/public/textures/rope/indoor_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/rope/indoor_basecolor.ktx2",
+          "normal": "app/public/textures-phone/rope/indoor_normal.ktx2",
+          "orm": "app/public/textures-phone/rope/indoor_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/rope/indoor_basecolor.ktx2",
+          "orm": "app/public/textures-preview/rope/indoor_orm.ktx2"
+        }
+      },
+      "median_hex": "#c3baa7"
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "ktx2_encoding": {
+    "tool": "basisu 2.50.0",
+    "desktop_2k": "UASTC LDR 4x4 + Zstandard supercompression, mipmaps, sRGB (basecolor) / linear (normal, roughness, ao, orm, metallic)",
+    "phone_1k": "ETC1S q=160 (opaque basecolor) / UASTC+Zstd (RGBA basecolor & linear PBR/normal maps), mipmaps"
+  }
+}

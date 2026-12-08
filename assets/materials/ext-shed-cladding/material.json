@@ -1,0 +1,364 @@
+{
+  "index": 29,
+  "wp": "WP-21b",
+  "id": "ext-shed-cladding",
+  "name": "Shed tarred boarding, red pantiles, green doors & white drying racks (IMG_2058/2065)",
+  "where_used": "Ground-floor shed walls, roof pantiles, doors, and Zaan-side chalk drying shed racks",
+  "contract_parts": [
+    "shed",
+    "drying-shed"
+  ],
+  "scale_m": [
+    2.0,
+    2.0
+  ],
+  "scale_notes": "Tarred boarding 2.0 m, red pantiles 2.0 m, shed door 1.0 m, drying-racks 1:1 elevation onto open drying shed bays",
+  "footage_provenance": {
+    "tarred_boarding": {
+      "clip": "IMG_2065.jpeg",
+      "quad_px": [
+        [
+          2197,
+          1966
+        ],
+        [
+          2520,
+          1966
+        ],
+        [
+          2520,
+          2192
+        ],
+        [
+          2197,
+          2192
+        ]
+      ],
+      "sampled_hex": "#1a1a1f"
+    },
+    "red_pantiles": {
+      "clips": [
+        {
+          "clip": "IMG_2065.jpeg",
+          "quad_px": [
+            [
+              1411,
+              1905
+            ],
+            [
+              1754,
+              1799
+            ],
+            [
+              1774,
+              1950
+            ],
+            [
+              1431,
+              2056
+            ]
+          ]
+        },
+        {
+          "clip": "IMG_2058.jpeg",
+          "quad_px": [
+            [
+              706,
+              2071
+            ],
+            [
+              1109,
+              2071
+            ],
+            [
+              1109,
+              2404
+            ],
+            [
+              665,
+              2404
+            ]
+          ]
+        }
+      ],
+      "sampled_hex": "#4f372f"
+    },
+    "shed_door": {
+      "clip": "IMG_2065.jpeg",
+      "quad_px": [
+        [
+          2032,
+          2171
+        ],
+        [
+          2093,
+          2171
+        ],
+        [
+          2093,
+          2353
+        ],
+        [
+          2032,
+          2353
+        ]
+      ],
+      "sampled_hex": "#1d4f47"
+    },
+    "drying_racks": {
+      "clip": "IMG_2065.jpeg",
+      "quad_px": [
+        [
+          960,
+          2201
+        ],
+        [
+          1306,
+          2201
+        ],
+        [
+          1306,
+          2383
+        ],
+        [
+          960,
+          2383
+        ]
+      ],
+      "sampled_hex": "#a2a19c",
+      "method": "1:1 perspective-rectified drying shed racks & white chalk cakes"
+    },
+    "red_pantiles_colour_fix": "White-referenced against IMG_2065 white rail (#c0cad3 -> wb_gain=[1.119,0.998,0.905]) + IMG_2051 sunlit terracotta roof -> rusty orange-red #c4785c."
+  },
+  "sources": [
+    {
+      "role": "primary footage (shed siding, pantiles, doors, drying racks)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2058.jpeg & IMG_2065.jpeg",
+      "license": "Project-owned capture"
+    },
+    {
+      "role": "fine clapboard & pantile relief",
+      "provider": "Poly Haven / ambientCG",
+      "asset_id": "WoodSiding008 + RoofingTiles008",
+      "url": "https://ambientcg.com/view?id=WoodSiding008",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.42,
+      0.96
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.15,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "tarred-boarding",
+      "label": "Black-tarred horizontal shed clapboard",
+      "blender_name": "mat_ext_tarred_boarding",
+      "achieved_median_srgb_hex": "#1a1a1f",
+      "frame_swatch_hex": "#1a1a1f",
+      "frame_swatch_note": "IMG_2065 black tarred shed siding",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-shed-cladding/tarred-boarding_basecolor_2k.png",
+          "normal": "assets/materials/ext-shed-cladding/tarred-boarding_normal_2k.png",
+          "roughness": "assets/materials/ext-shed-cladding/tarred-boarding_roughness_2k.png",
+          "ao": "assets/materials/ext-shed-cladding/tarred-boarding_ao_2k.png",
+          "orm": "assets/materials/ext-shed-cladding/tarred-boarding_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-shed-cladding/tarred-boarding_basecolor_1k.png",
+          "normal": "assets/materials/ext-shed-cladding/tarred-boarding_normal_1k.png",
+          "roughness": "assets/materials/ext-shed-cladding/tarred-boarding_roughness_1k.png",
+          "ao": "assets/materials/ext-shed-cladding/tarred-boarding_ao_1k.png",
+          "orm": "assets/materials/ext-shed-cladding/tarred-boarding_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-shed-cladding/tarred-boarding_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-shed-cladding/tarred-boarding_normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-shed-cladding/tarred-boarding_roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-shed-cladding/tarred-boarding_ao_2k.ktx2",
+          "orm": "app/public/textures/ext-shed-cladding/tarred-boarding_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-shed-cladding/tarred-boarding_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-shed-cladding/tarred-boarding_normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-shed-cladding/tarred-boarding_roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-shed-cladding/tarred-boarding_ao_1k.ktx2",
+          "orm": "app/public/textures/ext-shed-cladding/tarred-boarding_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/ext-shed-cladding/tarred-boarding_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-shed-cladding/tarred-boarding_normal.ktx2",
+          "orm": "app/public/textures-phone/ext-shed-cladding/tarred-boarding_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-shed-cladding/tarred-boarding_basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-shed-cladding/tarred-boarding_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "red-pantiles",
+      "label": "Weathered Dutch terracotta S-pantiles",
+      "blender_name": "mat_ext_red_pantiles",
+      "achieved_median_srgb_hex": "#785546",
+      "frame_swatch_hex": "#c4785c",
+      "frame_swatch_note": "IMG_2065/2051 rusty orange-red pantiles (rail WB)",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-shed-cladding/red-pantiles_basecolor_2k.png",
+          "normal": "assets/materials/ext-shed-cladding/red-pantiles_normal_2k.png",
+          "roughness": "assets/materials/ext-shed-cladding/red-pantiles_roughness_2k.png",
+          "ao": "assets/materials/ext-shed-cladding/red-pantiles_ao_2k.png",
+          "orm": "assets/materials/ext-shed-cladding/red-pantiles_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-shed-cladding/red-pantiles_basecolor_1k.png",
+          "normal": "assets/materials/ext-shed-cladding/red-pantiles_normal_1k.png",
+          "roughness": "assets/materials/ext-shed-cladding/red-pantiles_roughness_1k.png",
+          "ao": "assets/materials/ext-shed-cladding/red-pantiles_ao_1k.png",
+          "orm": "assets/materials/ext-shed-cladding/red-pantiles_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-shed-cladding/red-pantiles_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-shed-cladding/red-pantiles_normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-shed-cladding/red-pantiles_roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-shed-cladding/red-pantiles_ao_2k.ktx2",
+          "orm": "app/public/textures/ext-shed-cladding/red-pantiles_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-shed-cladding/red-pantiles_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-shed-cladding/red-pantiles_normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-shed-cladding/red-pantiles_roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-shed-cladding/red-pantiles_ao_1k.ktx2",
+          "orm": "app/public/textures/ext-shed-cladding/red-pantiles_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/ext-shed-cladding/red-pantiles_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-shed-cladding/red-pantiles_normal.ktx2",
+          "orm": "app/public/textures-phone/ext-shed-cladding/red-pantiles_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-shed-cladding/red-pantiles_basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-shed-cladding/red-pantiles_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "shed-door",
+      "label": "Zaans-green vertical wooden shed door",
+      "blender_name": "mat_ext_shed_door",
+      "achieved_median_srgb_hex": "#1d4f47",
+      "frame_swatch_hex": "#1d4f47",
+      "frame_swatch_note": "IMG_2065 green shed door planks",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-shed-cladding/shed-door_basecolor_2k.png",
+          "normal": "assets/materials/ext-shed-cladding/shed-door_normal_2k.png",
+          "roughness": "assets/materials/ext-shed-cladding/shed-door_roughness_2k.png",
+          "ao": "assets/materials/ext-shed-cladding/shed-door_ao_2k.png",
+          "orm": "assets/materials/ext-shed-cladding/shed-door_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-shed-cladding/shed-door_basecolor_1k.png",
+          "normal": "assets/materials/ext-shed-cladding/shed-door_normal_1k.png",
+          "roughness": "assets/materials/ext-shed-cladding/shed-door_roughness_1k.png",
+          "ao": "assets/materials/ext-shed-cladding/shed-door_ao_1k.png",
+          "orm": "assets/materials/ext-shed-cladding/shed-door_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-shed-cladding/shed-door_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-shed-cladding/shed-door_normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-shed-cladding/shed-door_roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-shed-cladding/shed-door_ao_2k.ktx2",
+          "orm": "app/public/textures/ext-shed-cladding/shed-door_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-shed-cladding/shed-door_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-shed-cladding/shed-door_normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-shed-cladding/shed-door_roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-shed-cladding/shed-door_ao_1k.ktx2",
+          "orm": "app/public/textures/ext-shed-cladding/shed-door_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/ext-shed-cladding/shed-door_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-shed-cladding/shed-door_normal.ktx2",
+          "orm": "app/public/textures-phone/ext-shed-cladding/shed-door_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-shed-cladding/shed-door_basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-shed-cladding/shed-door_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "drying-racks",
+      "label": "Drying shed white slatted chalk racks (1:1 UV)",
+      "blender_name": "mat_ext_drying_racks",
+      "achieved_median_srgb_hex": "#3a3938",
+      "frame_swatch_hex": "#a2a19c",
+      "frame_swatch_note": "IMG_2065 white drying shed racks",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-shed-cladding/drying-racks_basecolor_2k.png",
+          "normal": "assets/materials/ext-shed-cladding/drying-racks_normal_2k.png",
+          "roughness": "assets/materials/ext-shed-cladding/drying-racks_roughness_2k.png",
+          "ao": "assets/materials/ext-shed-cladding/drying-racks_ao_2k.png",
+          "orm": "assets/materials/ext-shed-cladding/drying-racks_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-shed-cladding/drying-racks_basecolor_1k.png",
+          "normal": "assets/materials/ext-shed-cladding/drying-racks_normal_1k.png",
+          "roughness": "assets/materials/ext-shed-cladding/drying-racks_roughness_1k.png",
+          "ao": "assets/materials/ext-shed-cladding/drying-racks_ao_1k.png",
+          "orm": "assets/materials/ext-shed-cladding/drying-racks_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-shed-cladding/drying-racks_basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-shed-cladding/drying-racks_normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-shed-cladding/drying-racks_roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-shed-cladding/drying-racks_ao_2k.ktx2",
+          "orm": "app/public/textures/ext-shed-cladding/drying-racks_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-shed-cladding/drying-racks_basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-shed-cladding/drying-racks_normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-shed-cladding/drying-racks_roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-shed-cladding/drying-racks_ao_1k.ktx2",
+          "orm": "app/public/textures/ext-shed-cladding/drying-racks_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/ext-shed-cladding/drying-racks_basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-shed-cladding/drying-racks_normal.ktx2",
+          "orm": "app/public/textures-phone/ext-shed-cladding/drying-racks_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-shed-cladding/drying-racks_basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-shed-cladding/drying-racks_orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

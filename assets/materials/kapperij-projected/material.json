@@ -1,0 +1,441 @@
+{
+  "index": 50,
+  "wp": "WP-24b",
+  "id": "kapperij-projected",
+  "name": "Kapperij & Red Room photoreal PBR (IMG_2053 anti-ghosted + 3D wear/dust/AO)",
+  "where_used": "Ground-floor west chopping tub, kapperij frame, stamperpotten & Red Room north runners/bed",
+  "contract_parts": [
+    "tub",
+    "kapperij-frame",
+    "stamperpotten",
+    "runner-n-1",
+    "runner-n-2",
+    "bed-n"
+  ],
+  "scale_m": [
+    1.0,
+    1.0
+  ],
+  "scale_notes": "0..1 non-overlapping camera-projection UV chart (UVMap_Footage); omit uv_scale_m in GLB extras.library",
+  "footage_provenance": {
+    "clip": "IMG_2053.mov",
+    "source_glb_sha256": "fb7ccc3d3666eb4016a6db690329fa9ce18ab128b5cf123bfa57d8a1758db233",
+    "uv_layer": "UVMap_Footage",
+    "uv_module": "blender/projection/wp24b_uv.py",
+    "release": "release2-photoreal-v2",
+    "release6_redroom": {
+      "method": "Re-projected runner-s-1 & bed-s from re-solved rr_t11.5 (spindle_s=162.74 deg) & rr_t11.0 (157.13 deg), white-referenced stone/bed reflectance removing warm orange lamp cast, and added clean unpainted tileable detail partners (granite/default & red-room-pigment/bed-ochre).",
+      "reference": "IMG_2053.mov (rr_t11.5, rr_t11.0)"
+    },
+    "release6_redroom_s2_verdict": {
+      "method": "Added kapperij-projected/runner-s-2 (mat_proj_runner_s_2) and re-projected runner-s-2 (outer foreground, r=0.72 m), runner-s-1 (inner background, r=0.48 m), and bed-s from the bake's verified 3-frame monotonic spindle_s verdict (rr_t11.0=334.88 deg, rr_t11.5=340.85 deg, rr_t13.5=349.55 deg) with pure unpainted granite/default detail partners.",
+      "reference": "IMG_2053.mov (rr_t11.0, rr_t11.5, rr_t13.5) + local/bake/spindle_s_verdict.json"
+    },
+    "release7_drop2_kapperij": {
+      "method": "Re-projected tub & kapperij-frame and re-baked 3D Cycles wear/AO/dust masks for tub, kapperij-frame, and stamperpotten onto Drop 2 (52b57af, resized tapered chopping tub 0.98/0.90 m, 1.52 m guide breast, 0.22 m chisel pitch) from Step-0 IMG_2053 solve (cameras_2053_director.json, f=15.656 mm, tub_rim=34.8 px) with strict rope/window/floor/chisel colour gates and detail partner (kapperij-timber/beam).",
+      "source_glb_sha256": "0c8345a6ba57b90a578ea92ad3ee50b8ca15edb977bd8057371c2cdbc9989e4b",
+      "reference": "IMG_2053.mov (ref2053_kap, kap_f02220, kap_f02670) + local/bake/cameras_2053_director.json"
+    },
+    "release7_swap_north_redroom": {
+      "method": "Re-projected Red Room viewing-window footage (rr_t11.5 @ runner_n2_bearing_deg=145.86 deg & rr_t11.0 @ 145.22 deg, f=15.656 mm, Layout B NORTH Red Room) onto d1b3d19 part:runner-n-2 (outer foreground), part:runner-n-1, and part:bed-n using exact wp24b_uv charts, strictly excluding the vertical mullion & blue glass glare and keeping granite/default @ 0.75 & red-room-pigment/bed-ochre @ 1.0 detail partners.",
+      "source_glb_sha256": "81fe13256c6ea8d1dfcb38777bf2a2bba5e398aa0f9fae7d312b9ef44ca9024b",
+      "reference": "IMG_2053.mov (rr_t11.5, rr_t11.0) + local/bake/cameras_2042_rr_solve.json"
+    },
+    "release12_runner_stone_refit": {
+      "method": "Refit edge-runner stone faces and rims against IMG_2036 (f57, f144, runnerA/B) and IMG_2053 (runner_deadon, redroom): hewn chalk-caked south rolling rim, velvety cream-chalk south faces with weathered brick-red crosses on BOTH runner-s-1 and runner-s-2 (~3% red share), hub crevice AO + chipped bevel relief; pale dressed cream-buff Red Room faces with brick-red cross & golden-ochre rim/bevel crust.",
+      "variants": {
+        "kapperij-projected/runner-n-1": {
+          "hex": "#cc902a",
+          "linY": 0.3706,
+          "R_B": 5.67
+        },
+        "kapperij-projected/runner-n-2": {
+          "hex": "#cb8f2a",
+          "linY": 0.3678,
+          "R_B": 5.59
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "role": "anti-ghosted camera projection + 3D wear/dust/AO layers (IMG_2053.mov)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2053.mov",
+      "license": "Project-owned capture"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.6,
+      0.96
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.0,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "tub",
+      "label": "Release 7 Drop-2 IMG_2053 tapered chopping tub + terracotta-red interior + 3D grime/dust",
+      "blender_name": "mat_proj_tub",
+      "target_object": "part:tub",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 42752,
+      "projection_policy": "multi_gated",
+      "footage_clip": "IMG_2053.mov",
+      "achieved_median_srgb_hex": "#613a29",
+      "target_srgb_hex": "#5e3321",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/kapperij-projected/tub_basecolor_2k.png",
+          "normal": "assets/materials/kapperij-projected/tub_normal_2k.png",
+          "roughness": "assets/materials/kapperij-projected/tub_roughness_2k.png",
+          "ao": "assets/materials/kapperij-projected/tub_ao_2k.png",
+          "orm": "assets/materials/kapperij-projected/tub_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/kapperij-projected/tub_basecolor_1k.png",
+          "normal": "assets/materials/kapperij-projected/tub_normal_1k.png",
+          "roughness": "assets/materials/kapperij-projected/tub_roughness_1k.png",
+          "ao": "assets/materials/kapperij-projected/tub_ao_1k.png",
+          "orm": "assets/materials/kapperij-projected/tub_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/kapperij-projected/tub_basecolor_2k.ktx2",
+          "normal": "app/public/textures/kapperij-projected/tub_normal_2k.ktx2",
+          "roughness": "app/public/textures/kapperij-projected/tub_roughness_2k.ktx2",
+          "ao": "app/public/textures/kapperij-projected/tub_ao_2k.ktx2",
+          "orm": "app/public/textures/kapperij-projected/tub_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/kapperij-projected/tub_basecolor_1k.ktx2",
+          "normal": "app/public/textures/kapperij-projected/tub_normal_1k.ktx2",
+          "roughness": "app/public/textures/kapperij-projected/tub_roughness_1k.ktx2",
+          "ao": "app/public/textures/kapperij-projected/tub_ao_1k.ktx2",
+          "orm": "app/public/textures/kapperij-projected/tub_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/kapperij-projected/tub_basecolor.ktx2",
+          "normal": "app/public/textures-phone/kapperij-projected/tub_normal.ktx2",
+          "orm": "app/public/textures-phone/kapperij-projected/tub_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/kapperij-projected/tub_basecolor.ktx2",
+          "orm": "app/public/textures-preview/kapperij-projected/tub_orm.ktx2"
+        }
+      },
+      "detail": {
+        "material": "kapperij-timber",
+        "variant": "beam",
+        "strength": 0.75
+      }
+    },
+    {
+      "id": "kapperij-frame",
+      "label": "Release 7 Drop-2 IMG_2053 kapperij 1.52 m guide frame + 3D grime/dust/wear",
+      "blender_name": "mat_proj_kapperij_frame",
+      "target_object": "part:kapperij-frame",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 1067,
+      "projection_policy": "multi_gated",
+      "footage_clip": "IMG_2053.mov",
+      "achieved_median_srgb_hex": "#463629",
+      "target_srgb_hex": "#473527",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/kapperij-projected/kapperij-frame_basecolor_2k.png",
+          "normal": "assets/materials/kapperij-projected/kapperij-frame_normal_2k.png",
+          "roughness": "assets/materials/kapperij-projected/kapperij-frame_roughness_2k.png",
+          "ao": "assets/materials/kapperij-projected/kapperij-frame_ao_2k.png",
+          "orm": "assets/materials/kapperij-projected/kapperij-frame_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/kapperij-projected/kapperij-frame_basecolor_1k.png",
+          "normal": "assets/materials/kapperij-projected/kapperij-frame_normal_1k.png",
+          "roughness": "assets/materials/kapperij-projected/kapperij-frame_roughness_1k.png",
+          "ao": "assets/materials/kapperij-projected/kapperij-frame_ao_1k.png",
+          "orm": "assets/materials/kapperij-projected/kapperij-frame_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/kapperij-projected/kapperij-frame_basecolor_2k.ktx2",
+          "normal": "app/public/textures/kapperij-projected/kapperij-frame_normal_2k.ktx2",
+          "roughness": "app/public/textures/kapperij-projected/kapperij-frame_roughness_2k.ktx2",
+          "ao": "app/public/textures/kapperij-projected/kapperij-frame_ao_2k.ktx2",
+          "orm": "app/public/textures/kapperij-projected/kapperij-frame_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/kapperij-projected/kapperij-frame_basecolor_1k.ktx2",
+          "normal": "app/public/textures/kapperij-projected/kapperij-frame_normal_1k.ktx2",
+          "roughness": "app/public/textures/kapperij-projected/kapperij-frame_roughness_1k.ktx2",
+          "ao": "app/public/textures/kapperij-projected/kapperij-frame_ao_1k.ktx2",
+          "orm": "app/public/textures/kapperij-projected/kapperij-frame_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/kapperij-projected/kapperij-frame_basecolor.ktx2",
+          "normal": "app/public/textures-phone/kapperij-projected/kapperij-frame_normal.ktx2",
+          "orm": "app/public/textures-phone/kapperij-projected/kapperij-frame_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/kapperij-projected/kapperij-frame_basecolor.ktx2",
+          "orm": "app/public/textures-preview/kapperij-projected/kapperij-frame_orm.ktx2"
+        }
+      },
+      "detail": {
+        "material": "kapperij-timber",
+        "variant": "beam",
+        "strength": 0.85
+      }
+    },
+    {
+      "id": "stamperpotten",
+      "label": "Release 7 Drop-2 stamperpotten mortar chest (anti-ghosted oak + 3D grime/dust/wear)",
+      "blender_name": "mat_proj_stamperpotten",
+      "target_object": "part:stamperpotten",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 0,
+      "projection_policy": "fallback",
+      "footage_clip": "IMG_2053.mov",
+      "achieved_median_srgb_hex": "#534436",
+      "target_srgb_hex": "#524335",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/kapperij-projected/stamperpotten_basecolor_2k.png",
+          "normal": "assets/materials/kapperij-projected/stamperpotten_normal_2k.png",
+          "roughness": "assets/materials/kapperij-projected/stamperpotten_roughness_2k.png",
+          "ao": "assets/materials/kapperij-projected/stamperpotten_ao_2k.png",
+          "orm": "assets/materials/kapperij-projected/stamperpotten_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/kapperij-projected/stamperpotten_basecolor_1k.png",
+          "normal": "assets/materials/kapperij-projected/stamperpotten_normal_1k.png",
+          "roughness": "assets/materials/kapperij-projected/stamperpotten_roughness_1k.png",
+          "ao": "assets/materials/kapperij-projected/stamperpotten_ao_1k.png",
+          "orm": "assets/materials/kapperij-projected/stamperpotten_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/kapperij-projected/stamperpotten_basecolor_2k.ktx2",
+          "normal": "app/public/textures/kapperij-projected/stamperpotten_normal_2k.ktx2",
+          "roughness": "app/public/textures/kapperij-projected/stamperpotten_roughness_2k.ktx2",
+          "ao": "app/public/textures/kapperij-projected/stamperpotten_ao_2k.ktx2",
+          "orm": "app/public/textures/kapperij-projected/stamperpotten_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/kapperij-projected/stamperpotten_basecolor_1k.ktx2",
+          "normal": "app/public/textures/kapperij-projected/stamperpotten_normal_1k.ktx2",
+          "roughness": "app/public/textures/kapperij-projected/stamperpotten_roughness_1k.ktx2",
+          "ao": "app/public/textures/kapperij-projected/stamperpotten_ao_1k.ktx2",
+          "orm": "app/public/textures/kapperij-projected/stamperpotten_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/kapperij-projected/stamperpotten_basecolor.ktx2",
+          "normal": "app/public/textures-phone/kapperij-projected/stamperpotten_normal.ktx2",
+          "orm": "app/public/textures-phone/kapperij-projected/stamperpotten_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/kapperij-projected/stamperpotten_basecolor.ktx2",
+          "orm": "app/public/textures-preview/kapperij-projected/stamperpotten_orm.ktx2"
+        }
+      },
+      "detail": {
+        "material": "kapperij-timber",
+        "variant": "beam",
+        "strength": 0.85
+      }
+    },
+    {
+      "id": "runner-n-1",
+      "label": "Release 7 Layout-B NORTH Red Room inner runner-n-1 (golden ochre-yellow granite + granite detail)",
+      "blender_name": "mat_proj_runner_n_1",
+      "target_object": "part:runner-n-1",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 0,
+      "projection_policy": "single",
+      "footage_clip": "IMG_2053.mov",
+      "achieved_median_srgb_hex": "#cc902a",
+      "target_srgb_hex": "#cc902a",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/kapperij-projected/runner-n-1_basecolor_2k.png",
+          "normal": "assets/materials/kapperij-projected/runner-n-1_normal_2k.png",
+          "roughness": "assets/materials/kapperij-projected/runner-n-1_roughness_2k.png",
+          "ao": "assets/materials/kapperij-projected/runner-n-1_ao_2k.png",
+          "orm": "assets/materials/kapperij-projected/runner-n-1_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/kapperij-projected/runner-n-1_basecolor_1k.png",
+          "normal": "assets/materials/kapperij-projected/runner-n-1_normal_1k.png",
+          "roughness": "assets/materials/kapperij-projected/runner-n-1_roughness_1k.png",
+          "ao": "assets/materials/kapperij-projected/runner-n-1_ao_1k.png",
+          "orm": "assets/materials/kapperij-projected/runner-n-1_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/kapperij-projected/runner-n-1_basecolor_2k.ktx2",
+          "normal": "app/public/textures/kapperij-projected/runner-n-1_normal_2k.ktx2",
+          "roughness": "app/public/textures/kapperij-projected/runner-n-1_roughness_2k.ktx2",
+          "ao": "app/public/textures/kapperij-projected/runner-n-1_ao_2k.ktx2",
+          "orm": "app/public/textures/kapperij-projected/runner-n-1_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/kapperij-projected/runner-n-1_basecolor_1k.ktx2",
+          "normal": "app/public/textures/kapperij-projected/runner-n-1_normal_1k.ktx2",
+          "roughness": "app/public/textures/kapperij-projected/runner-n-1_roughness_1k.ktx2",
+          "ao": "app/public/textures/kapperij-projected/runner-n-1_ao_1k.ktx2",
+          "orm": "app/public/textures/kapperij-projected/runner-n-1_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/kapperij-projected/runner-n-1_basecolor.ktx2",
+          "normal": "app/public/textures-phone/kapperij-projected/runner-n-1_normal.ktx2",
+          "orm": "app/public/textures-phone/kapperij-projected/runner-n-1_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/kapperij-projected/runner-n-1_basecolor.ktx2",
+          "orm": "app/public/textures-preview/kapperij-projected/runner-n-1_orm.ktx2"
+        }
+      },
+      "detail": {
+        "material": "granite",
+        "variant": "default",
+        "strength": 0.2
+      }
+    },
+    {
+      "id": "runner-n-2",
+      "label": "Release 7 Layout-B NORTH Red Room outer runner-n-2 (rr_t11.5/11.0 projection + golden ochre + granite detail)",
+      "blender_name": "mat_proj_runner_n_2",
+      "target_object": "part:runner-n-2",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 16343,
+      "projection_policy": "single",
+      "footage_clip": "IMG_2053.mov",
+      "achieved_median_srgb_hex": "#cb8f2a",
+      "target_srgb_hex": "#cb8f2a",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/kapperij-projected/runner-n-2_basecolor_2k.png",
+          "normal": "assets/materials/kapperij-projected/runner-n-2_normal_2k.png",
+          "roughness": "assets/materials/kapperij-projected/runner-n-2_roughness_2k.png",
+          "ao": "assets/materials/kapperij-projected/runner-n-2_ao_2k.png",
+          "orm": "assets/materials/kapperij-projected/runner-n-2_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/kapperij-projected/runner-n-2_basecolor_1k.png",
+          "normal": "assets/materials/kapperij-projected/runner-n-2_normal_1k.png",
+          "roughness": "assets/materials/kapperij-projected/runner-n-2_roughness_1k.png",
+          "ao": "assets/materials/kapperij-projected/runner-n-2_ao_1k.png",
+          "orm": "assets/materials/kapperij-projected/runner-n-2_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/kapperij-projected/runner-n-2_basecolor_2k.ktx2",
+          "normal": "app/public/textures/kapperij-projected/runner-n-2_normal_2k.ktx2",
+          "roughness": "app/public/textures/kapperij-projected/runner-n-2_roughness_2k.ktx2",
+          "ao": "app/public/textures/kapperij-projected/runner-n-2_ao_2k.ktx2",
+          "orm": "app/public/textures/kapperij-projected/runner-n-2_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/kapperij-projected/runner-n-2_basecolor_1k.ktx2",
+          "normal": "app/public/textures/kapperij-projected/runner-n-2_normal_1k.ktx2",
+          "roughness": "app/public/textures/kapperij-projected/runner-n-2_roughness_1k.ktx2",
+          "ao": "app/public/textures/kapperij-projected/runner-n-2_ao_1k.ktx2",
+          "orm": "app/public/textures/kapperij-projected/runner-n-2_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/kapperij-projected/runner-n-2_basecolor.ktx2",
+          "normal": "app/public/textures-phone/kapperij-projected/runner-n-2_normal.ktx2",
+          "orm": "app/public/textures-phone/kapperij-projected/runner-n-2_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/kapperij-projected/runner-n-2_basecolor.ktx2",
+          "orm": "app/public/textures-preview/kapperij-projected/runner-n-2_orm.ktx2"
+        }
+      },
+      "detail": {
+        "material": "granite",
+        "variant": "default",
+        "strength": 0.2
+      }
+    },
+    {
+      "id": "bed-n",
+      "label": "Release 7 Layout-B NORTH Red Room bed-n (rr_t11.5/11.0 projection + bed-ochre detail)",
+      "blender_name": "mat_proj_bed_n",
+      "target_object": "part:bed-n",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 115137,
+      "projection_policy": "static_gated",
+      "footage_clip": "IMG_2053.mov",
+      "achieved_median_srgb_hex": "#cfb380",
+      "target_srgb_hex": "#8f7e63",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/kapperij-projected/bed-n_basecolor_2k.png",
+          "normal": "assets/materials/kapperij-projected/bed-n_normal_2k.png",
+          "roughness": "assets/materials/kapperij-projected/bed-n_roughness_2k.png",
+          "ao": "assets/materials/kapperij-projected/bed-n_ao_2k.png",
+          "orm": "assets/materials/kapperij-projected/bed-n_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/kapperij-projected/bed-n_basecolor_1k.png",
+          "normal": "assets/materials/kapperij-projected/bed-n_normal_1k.png",
+          "roughness": "assets/materials/kapperij-projected/bed-n_roughness_1k.png",
+          "ao": "assets/materials/kapperij-projected/bed-n_ao_1k.png",
+          "orm": "assets/materials/kapperij-projected/bed-n_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/kapperij-projected/bed-n_basecolor_2k.ktx2",
+          "normal": "app/public/textures/kapperij-projected/bed-n_normal_2k.ktx2",
+          "roughness": "app/public/textures/kapperij-projected/bed-n_roughness_2k.ktx2",
+          "ao": "app/public/textures/kapperij-projected/bed-n_ao_2k.ktx2",
+          "orm": "app/public/textures/kapperij-projected/bed-n_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/kapperij-projected/bed-n_basecolor_1k.ktx2",
+          "normal": "app/public/textures/kapperij-projected/bed-n_normal_1k.ktx2",
+          "roughness": "app/public/textures/kapperij-projected/bed-n_roughness_1k.ktx2",
+          "ao": "app/public/textures/kapperij-projected/bed-n_ao_1k.ktx2",
+          "orm": "app/public/textures/kapperij-projected/bed-n_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/kapperij-projected/bed-n_basecolor.ktx2",
+          "normal": "app/public/textures-phone/kapperij-projected/bed-n_normal.ktx2",
+          "orm": "app/public/textures-phone/kapperij-projected/bed-n_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/kapperij-projected/bed-n_basecolor.ktx2",
+          "orm": "app/public/textures-preview/kapperij-projected/bed-n_orm.ktx2"
+        }
+      },
+      "detail": {
+        "material": "red-room-pigment",
+        "variant": "bed-ochre",
+        "strength": 1.0
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

@@ -1,0 +1,145 @@
+{
+ "about": "What placed each model part that fills blocks in walk 1's door-to-drive stretch (release-12 build), for splitting the block gate by evidence. Written 7 Dec before any split number existed. Groups: independent = no input from walk 1's drive or stair camera solves; walk1 = position or size measured on walk 1's drive or stair cameras (the release frames the candidate replaces); mixed = partly walk 1, partly another video fitted onto the model, or no stated source. Sources are release 12's blender/ (dimensions.json keys, build_mill.py and props/ line numbers).",
+ "groups": {
+  "independent": {
+   "part:floor-1": "plank deck: outline from the 3D BAG octagon; height from review/track-2052/vertical-stack.json step 3 (walk 1's connected stage solve, 1.75 raw, 1.81 after closure with the ground floor and records), not the release drive frame. Its openings come from 2053 and one stair frame (f689)",
+   "part:base": "walls: 3D BAG footprint (dims.octagon.base_flat_r 3.94 m, rotation_deg). A few interior braces and the wainscot rail are from IMG_2037 f246 and walk 1 t60 (build_mill.py:2818-2833)",
+   "part:weeg": "3D BAG octagon plus stage cameras 2052-t25, st-2052-door-f2, i2051, i2042, st-2046 (dims.octagon.weeg_top_z)",
+   "part:thatch": "stereo on stage and exterior solves (dims.octagon.thatch_profile)",
+   "part:stage": "record 7.10 m (Molendatabase) and AHN (dims.octagon.stage_z, stage.*)",
+   "part:upright-shaft": "stands on the octagon axis (3D BAG centre); section from Commons (dims.upright_shaft.section). Only its foot height is from walk 1 f1972",
+   "part:spindle-n": "record gear counts set its distance from the axis; bearing estimated (dims.spindles.bearing_deg); length is a record",
+   "part:spindle-s": "as spindle-n",
+   "obj:door-flat-2": "certified walk 1 STAGE frames f476-522 (build_mill.py:3114): the same cameras in both sets",
+   "obj:door-flat-4": "IMG_2065, IMG_2068, Commons (build_mill.py:3134)",
+   "part:tail": "exterior clips (dims.tail.*)",
+   "part:winding-wheel": "IMG_2058, IMG_2042 (dims.winding_wheel.*)",
+   "part:stage-gate": "stage cameras",
+   "part:shed": "3D BAG and AHN (dims.shed.*)",
+   "obj:window-flat-0": "stage cameras i2051/i2042 (build_mill.py:3209); placement check lists it 50 cm off (known-r9-se)",
+   "obj:window-flat-3": "stage cameras i2051/i2042; listed 20 cm off (known-r9-se)",
+   "obj:window-flat-5": "stage cameras i2051/i2042",
+   "part:skyline-backdrop": "exterior backdrop",
+   "part:pestle-1": "Commons and 2053 (dims.stamperpotten.*)",
+   "part:pestle-2": "Commons and 2053",
+   "part:chisel-1": "Commons and 2053 (dims.kapperij.chisel_*)",
+   "part:wervelbalk-n": "record spindle length to floor-2 (dims.spindles.z_range)",
+   "obj:stair-0-1-down": "2036-f57, gf-2053-runners-ne, df-2037 (build_mill.py:3829)"
+  },
+  "walk1": {
+   "part:cam-wheel": "certified walk 1 drive track (dims.cam_wheel.rim, gears.pitch_kap; review/track-2052/drive-floor-measurements.json)",
+   "part:camshaft": "certified walk 1 drive track (dims.camshaft.bearing_deg, length, axis_above_floor)",
+   "part:lower-wallower": "height derived from the walk 1 camshaft height and cam-wheel radius (dims.lower_wallower.z, gears.pitch_kap)",
+   "part:spoorbalk": "foot-bearing height from walk 1 f1972 (dims.upright_shaft.foot_above_floor)",
+   "obj:drive-fence-1": "certified walk 1 drive track 6ffa5b3 (props/props.py:929-933)",
+   "obj:drive-fence-2": "certified walk 1 drive track 6ffa5b3 (props/props.py:929-933)",
+   "obj:drive-fence-3": "certified walk 1 drive track, republished d122ab2 (props/props.py:929-966)",
+   "obj:guardrail-stage-door": "stage-door stair box seen in walk 1's stair descent (build_mill.py:3981, a9c642a)",
+   "obj:sign-stage-door-danger": "walk 1 f642 (build_mill.py:4705-4713)",
+   "obj:stair-1-2-flat-4": "walk 1 f807/f685 and df-2052-cam-w (build_mill.py:3865)",
+   "obj:stair-1-2-stage-door": "republished walk 1 d122ab2 (build_mill.py:3856)",
+   "obj:stair-1-2-east": "republished walk 1 d122ab2 (build_mill.py:3848)"
+  },
+  "mixed": {
+   "part:stone-wheel-n": "distance from the axis from record gear counts; height from an IMG_2037 fit checked on walk 1 (dims.lantern.above_floor) plus IMG_2037/Commons offsets",
+   "part:stone-wheel-s": "as stone-wheel-n",
+   "part:lantern": "IMG_2037 fit checked on walk 1 connected/0 (dims.lantern.above_floor)",
+   "part:floor-2": "height from the stack (stage-relative); stairwell openings from walk 1 d122ab2 and f807 (build_mill.py:3848-3872)",
+   "obj:spindle-wrap-n-1": "on the record spindle position; heights estimated looking at walk 1 t51 (props/props.py:14, 906-925)",
+   "obj:spindle-wrap-s-1": "on the record spindle position; sizes estimated (props/props.py:884-903)",
+   "part:kapperij-frame": "IMG_2037, walk 1 t34 and 2053 (build_mill.py:1814-1841)",
+   "obj:guardrail-stair-0-1-down": "hatch frame from 2053/2037 and drive views (build_mill.py:4192)"
+  }
+ },
+ "rules": [
+  {
+   "match": "^obj:(drive-|sign-drive-|lantern-drive-)",
+   "group": "walk1",
+   "evidence": "drive-floor props photo-picked on walk 1 drive frames and IMG_2037 (props/props.py:971, props/displays.py, spec/inventory/drive-floor.json)"
+  },
+  {
+   "match": ".",
+   "group": "mixed",
+   "evidence": "no stated source read for this part"
+  }
+ ],
+ "reread": {
+  "obj:door-flat-6": {
+   "group": "independent",
+   "evidence": "stage and exterior: st-2040-deck-e, ext-2068"
+  },
+  "obj:stage-deck-krui-ogen-ring-1": {
+   "group": "independent",
+   "evidence": "IMG_2051 f145, IMG_2046 f174, IMG_2052 stage walk f166"
+  },
+  "obj:stage-gate-bracket": {
+   "group": "independent",
+   "evidence": "weeg corner c3 (exterior)"
+  },
+  "obj:stage-se-gate-red-bracket-1": {
+   "group": "independent",
+   "evidence": "IMG_2038 / IMG_2039"
+  },
+  "obj:stage-weeg-red-eye-plate-2": {
+   "group": "independent",
+   "evidence": "IMG_2051, IMG_2068"
+  },
+  "obj:stage-weeg-red-eye-plate-3": {
+   "group": "independent",
+   "evidence": "IMG_2051, IMG_2068"
+  },
+  "obj:stage-weeg-red-eye-plate-4": {
+   "group": "independent",
+   "evidence": "IMG_2051, IMG_2068"
+  },
+  "part:stage-gate-se": {
+   "group": "independent",
+   "evidence": "stage (exterior)"
+  },
+  "obj:weeg-bracket-flat-7-1": {
+   "group": "independent",
+   "evidence": "st-2040-deck-e (build_mill.py, flat 7 brackets)"
+  },
+  "obj:weeg-bracket-flat-7-2": {
+   "group": "independent",
+   "evidence": "st-2040-deck-e (build_mill.py, flat 7 brackets)"
+  },
+  "obj:prop-gf-ceiling-lamps": {
+   "group": "independent",
+   "evidence": "ground floor"
+  },
+  "obj:prop-gf-redroom-east-accents": {
+   "group": "independent",
+   "evidence": "ground floor"
+  },
+  "part:runner-lamps": {
+   "group": "independent",
+   "evidence": "ground floor"
+  },
+  "part:chisel-2": {
+   "group": "independent",
+   "evidence": "Wikimedia Commons photos and IMG_2053"
+  },
+  "part:chisel-3": {
+   "group": "independent",
+   "evidence": "Wikimedia Commons photos and IMG_2053"
+  },
+  "part:chisel-4": {
+   "group": "independent",
+   "evidence": "Wikimedia Commons photos and IMG_2053"
+  },
+  "part:wervelbalk-s": {
+   "group": "independent",
+   "evidence": "record, as wervelbalk-n"
+  },
+  "obj:stair-0-1-up": {
+   "group": "mixed",
+   "evidence": "IMG_2053 and walk 1 f689"
+  },
+  "part:stone-wheel-s": {
+   "group": "mixed",
+   "evidence": "as stone-wheel-n: distance from the axis from record gear counts; height from an IMG_2037 fit checked on walk 1 (dims.lantern.above_floor) plus IMG_2037/Commons offsets"
+  }
+ },
+ "reread_about": "Read from the build code after the gate split had run (7 Dec ~06:0x): used by fit.py / geometry_gate.py only; gate_split.py still uses the groups as they stood when the split was made."
+}

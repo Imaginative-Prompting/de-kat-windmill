@@ -1,0 +1,268 @@
+{
+  "index": 25,
+  "wp": "WP-21",
+  "id": "kapperij-timber",
+  "name": "Kapperij stamp-frame timber, red-stained floor & wall boards (IMG_2053)",
+  "where_used": "Ground floor kapperij corner: heavy mortised oak stamp guide beam & posts, red-pigment-splashed floor boards, and interior timber wall boarding",
+  "contract_parts": [
+    "chopping-tub",
+    "floor-0",
+    "base"
+  ],
+  "scale_m": [
+    1.2,
+    1.2
+  ],
+  "scale_notes": "Tileable 1.2 x 1.2 m aged kapperij oak beam/posts, 1.8 x 1.8 m red-dusted pine floor boards, and 1.5 x 1.5 m weathered wall boarding",
+  "footage_provenance": {
+    "basecolor_beam": {
+      "clip": "IMG_2053.mov",
+      "time_s": 95.0,
+      "quad_px": [
+        [
+          2400,
+          1091
+        ],
+        [
+          2696,
+          1091
+        ],
+        [
+          2669,
+          2084
+        ],
+        [
+          2381,
+          2084
+        ]
+      ],
+      "method": "rectify_pixels (rope-free vertical kapperij oak guide post/beam) + illumination evening + seamless cross-feather"
+    },
+    "basecolor_floor_stained": {
+      "clip": "IMG_2053.mov",
+      "time_s": 88.67,
+      "quad_px": [
+        [
+          1805,
+          1955
+        ],
+        [
+          2611,
+          1890
+        ],
+        [
+          2669,
+          2149
+        ],
+        [
+          1766,
+          2149
+        ]
+      ],
+      "method": "rectify_pixels (red Brazilwood powder spilled across pale pine boards) + seamless cross-feather"
+    },
+    "basecolor_wall_boards": {
+      "clip": "IMG_2053.mov",
+      "time_s": 95.0,
+      "quad_px": [
+        [
+          1928,
+          767
+        ],
+        [
+          2350,
+          734
+        ],
+        [
+          2350,
+          1285
+        ],
+        [
+          1928,
+          1285
+        ]
+      ],
+      "method": "rectify_pixels (unobstructed interior plank wall behind barrel) + illumination evening + seamless cross-feather"
+    },
+    "colour_pass": "Release 2 IMG_2053 white-referenced calibration: oiled oak beam #523b28, worn floor #594d40 + red tub splash #822c1b, and pale weathered grey-brown interior wall planks #7f7369 sampled from IMG_2053 kapperij walls."
+  },
+  "sources": [
+    {
+      "role": "primary footage (kapperij beams, red-stained floor, interior wall boards)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2053.mov (88.67 s & 95.00 s)",
+      "license": "Project-owned capture"
+    },
+    {
+      "role": "fine wood & plank grain",
+      "provider": "Poly Haven",
+      "asset_id": "dark_wood + weathered_brown_planks",
+      "url": "https://polyhaven.com/a/weathered_brown_planks",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.7,
+      0.96
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.15,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "beam",
+      "label": "Kapperij heavy mortised oak guide beam & post",
+      "blender_name": "mat_kapperij_beam",
+      "achieved_median_srgb_hex": "#523b28",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/kapperij-timber/beam_basecolor_2k.png",
+          "normal": "assets/materials/kapperij-timber/beam_normal_2k.png",
+          "roughness": "assets/materials/kapperij-timber/beam_roughness_2k.png",
+          "ao": "assets/materials/kapperij-timber/beam_ao_2k.png",
+          "orm": "assets/materials/kapperij-timber/beam_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/kapperij-timber/beam_basecolor_1k.png",
+          "normal": "assets/materials/kapperij-timber/beam_normal_1k.png",
+          "roughness": "assets/materials/kapperij-timber/beam_roughness_1k.png",
+          "ao": "assets/materials/kapperij-timber/beam_ao_1k.png",
+          "orm": "assets/materials/kapperij-timber/beam_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/kapperij-timber/beam_basecolor_2k.ktx2",
+          "normal": "app/public/textures/kapperij-timber/beam_normal_2k.ktx2",
+          "roughness": "app/public/textures/kapperij-timber/beam_roughness_2k.ktx2",
+          "ao": "app/public/textures/kapperij-timber/beam_ao_2k.ktx2",
+          "orm": "app/public/textures/kapperij-timber/beam_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/kapperij-timber/beam_basecolor_1k.ktx2",
+          "normal": "app/public/textures/kapperij-timber/beam_normal_1k.ktx2",
+          "roughness": "app/public/textures/kapperij-timber/beam_roughness_1k.ktx2",
+          "ao": "app/public/textures/kapperij-timber/beam_ao_1k.ktx2",
+          "orm": "app/public/textures/kapperij-timber/beam_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/kapperij-timber/beam_basecolor.ktx2",
+          "normal": "app/public/textures-phone/kapperij-timber/beam_normal.ktx2",
+          "orm": "app/public/textures-phone/kapperij-timber/beam_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/kapperij-timber/beam_basecolor.ktx2",
+          "orm": "app/public/textures-preview/kapperij-timber/beam_orm.ktx2"
+        }
+      },
+      "frame_swatch_hex": "#523b28",
+      "frame_swatch_note": "IMG_2053 76.0s/88.67s dark oiled oak frame"
+    },
+    {
+      "id": "floor-stained",
+      "label": "Kapperij pine floor boards with red pigment spill",
+      "blender_name": "mat_kapperij_floor",
+      "achieved_median_srgb_hex": "#5b4c3f",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/kapperij-timber/floor-stained_basecolor_2k.png",
+          "normal": "assets/materials/kapperij-timber/floor-stained_normal_2k.png",
+          "roughness": "assets/materials/kapperij-timber/floor-stained_roughness_2k.png",
+          "ao": "assets/materials/kapperij-timber/floor-stained_ao_2k.png",
+          "orm": "assets/materials/kapperij-timber/floor-stained_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/kapperij-timber/floor-stained_basecolor_1k.png",
+          "normal": "assets/materials/kapperij-timber/floor-stained_normal_1k.png",
+          "roughness": "assets/materials/kapperij-timber/floor-stained_roughness_1k.png",
+          "ao": "assets/materials/kapperij-timber/floor-stained_ao_1k.png",
+          "orm": "assets/materials/kapperij-timber/floor-stained_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/kapperij-timber/floor-stained_basecolor_2k.ktx2",
+          "normal": "app/public/textures/kapperij-timber/floor-stained_normal_2k.ktx2",
+          "roughness": "app/public/textures/kapperij-timber/floor-stained_roughness_2k.ktx2",
+          "ao": "app/public/textures/kapperij-timber/floor-stained_ao_2k.ktx2",
+          "orm": "app/public/textures/kapperij-timber/floor-stained_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/kapperij-timber/floor-stained_basecolor_1k.ktx2",
+          "normal": "app/public/textures/kapperij-timber/floor-stained_normal_1k.ktx2",
+          "roughness": "app/public/textures/kapperij-timber/floor-stained_roughness_1k.ktx2",
+          "ao": "app/public/textures/kapperij-timber/floor-stained_ao_1k.ktx2",
+          "orm": "app/public/textures/kapperij-timber/floor-stained_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/kapperij-timber/floor-stained_basecolor.ktx2",
+          "normal": "app/public/textures-phone/kapperij-timber/floor-stained_normal.ktx2",
+          "orm": "app/public/textures-phone/kapperij-timber/floor-stained_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/kapperij-timber/floor-stained_basecolor.ktx2",
+          "orm": "app/public/textures-preview/kapperij-timber/floor-stained_orm.ktx2"
+        }
+      },
+      "frame_swatch_hex": "#594d40",
+      "frame_swatch_note": "IMG_2053 76.0s/88.67s dark worn boards + red tub splash"
+    },
+    {
+      "id": "wall-boards",
+      "label": "Kapperij weathered interior wall boarding",
+      "blender_name": "mat_kapperij_wall",
+      "achieved_median_srgb_hex": "#7f7369",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/kapperij-timber/wall-boards_basecolor_2k.png",
+          "normal": "assets/materials/kapperij-timber/wall-boards_normal_2k.png",
+          "roughness": "assets/materials/kapperij-timber/wall-boards_roughness_2k.png",
+          "ao": "assets/materials/kapperij-timber/wall-boards_ao_2k.png",
+          "orm": "assets/materials/kapperij-timber/wall-boards_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/kapperij-timber/wall-boards_basecolor_1k.png",
+          "normal": "assets/materials/kapperij-timber/wall-boards_normal_1k.png",
+          "roughness": "assets/materials/kapperij-timber/wall-boards_roughness_1k.png",
+          "ao": "assets/materials/kapperij-timber/wall-boards_ao_1k.png",
+          "orm": "assets/materials/kapperij-timber/wall-boards_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/kapperij-timber/wall-boards_basecolor_2k.ktx2",
+          "normal": "app/public/textures/kapperij-timber/wall-boards_normal_2k.ktx2",
+          "roughness": "app/public/textures/kapperij-timber/wall-boards_roughness_2k.ktx2",
+          "ao": "app/public/textures/kapperij-timber/wall-boards_ao_2k.ktx2",
+          "orm": "app/public/textures/kapperij-timber/wall-boards_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/kapperij-timber/wall-boards_basecolor_1k.ktx2",
+          "normal": "app/public/textures/kapperij-timber/wall-boards_normal_1k.ktx2",
+          "roughness": "app/public/textures/kapperij-timber/wall-boards_roughness_1k.ktx2",
+          "ao": "app/public/textures/kapperij-timber/wall-boards_ao_1k.ktx2",
+          "orm": "app/public/textures/kapperij-timber/wall-boards_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/kapperij-timber/wall-boards_basecolor.ktx2",
+          "normal": "app/public/textures-phone/kapperij-timber/wall-boards_normal.ktx2",
+          "orm": "app/public/textures-phone/kapperij-timber/wall-boards_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/kapperij-timber/wall-boards_basecolor.ktx2",
+          "orm": "app/public/textures-preview/kapperij-timber/wall-boards_orm.ktx2"
+        }
+      },
+      "frame_swatch_hex": "#7f7369",
+      "frame_swatch_note": "IMG_2053 pale weathered grey-brown interior shed wall planks (white-referenced)"
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

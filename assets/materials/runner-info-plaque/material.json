@@ -1,0 +1,111 @@
+{
+  "index": 21,
+  "wp": "WP-21",
+  "id": "runner-info-plaque",
+  "name": "Ground-floor runner info plaque (rectified from footage)",
+  "where_used": "Framed English visitor information board mounted on the right foreground oak post beside the open runners (IMG_2036)",
+  "contract_parts": [
+    "base"
+  ],
+  "scale_m": [
+    0.55,
+    0.68
+  ],
+  "scale_notes": "1:1 non-tiled perspective-rectified plaque (black wooden frame + red-text printed panel, ~0.55 m W x 0.68 m H)",
+  "footage_provenance": {
+    "basecolor": {
+      "clip": "IMG_2036.mov",
+      "frame": 57,
+      "time_s": 1.9,
+      "quad_px": [
+        [
+          3026,
+          978
+        ],
+        [
+          3694,
+          1017
+        ],
+        [
+          3617,
+          1832
+        ],
+        [
+          2991,
+          1592
+        ]
+      ],
+      "method": "Perspective-rectified frame/panel from IMG_2036 f57 + verbatim 5-paragraph English text verified from 4K IMG_2036 f273 typeset crisp at 2K for tour-distance legibility"
+    },
+    "normal_and_roughness": "Frame bevel relief & matte-laminate vs painted-wood roughness derived directly from rectified plaque"
+  },
+  "sources": [
+    {
+      "role": "primary footage (real De Kat info plaque)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2036.mov (frame 57)",
+      "license": "Project-owned capture"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.42,
+      0.62
+    ],
+    "metallic": 0.0,
+    "normal_strength": 0.6,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Rectified English runner info plaque (1:1 UV)",
+      "blender_name": "mat_runner_info_plaque",
+      "achieved_median_srgb_hex": "#d5cfc7",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-info-plaque/basecolor_2k.png",
+          "normal": "assets/materials/runner-info-plaque/normal_2k.png",
+          "roughness": "assets/materials/runner-info-plaque/roughness_2k.png",
+          "ao": "assets/materials/runner-info-plaque/ao_2k.png",
+          "orm": "assets/materials/runner-info-plaque/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-info-plaque/basecolor_1k.png",
+          "normal": "assets/materials/runner-info-plaque/normal_1k.png",
+          "roughness": "assets/materials/runner-info-plaque/roughness_1k.png",
+          "ao": "assets/materials/runner-info-plaque/ao_1k.png",
+          "orm": "assets/materials/runner-info-plaque/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-info-plaque/basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-info-plaque/normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-info-plaque/roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-info-plaque/ao_2k.ktx2",
+          "orm": "app/public/textures/runner-info-plaque/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-info-plaque/basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-info-plaque/normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-info-plaque/roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-info-plaque/ao_1k.ktx2",
+          "orm": "app/public/textures/runner-info-plaque/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 0,
+          "basecolor": "app/public/textures-phone/runner-info-plaque/basecolor.ktx2",
+          "orm": "app/public/textures-phone/runner-info-plaque/orm.ktx2",
+          "orm_resolution": 256
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-info-plaque/basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-info-plaque/orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

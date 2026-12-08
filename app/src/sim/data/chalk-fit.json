@@ -1,0 +1,120 @@
+{
+  "emptyBedNmPerRadS2": 74400,
+  "breakawayNm": 380,
+  "dimensions": {
+    "camshaft.diameter": 0.5,
+    "cap.curb_z": 16.05,
+    "cap.radius": 3.05,
+    "gears.pitch_cap": 0.14,
+    "gears.pitch_kap": 0.135,
+    "gears.pitch_stone": 0.12,
+    "octagon.base_flat_r": 3.94,
+    "pairs.room": {
+      "n": "red-room",
+      "s": "open"
+    },
+    "runners.n": {
+      "diameter": 1.6,
+      "width": 0.38,
+      "track_radii": [
+        0.48,
+        0.72
+      ]
+    },
+    "runners.s": {
+      "diameter": 1.8,
+      "width": 0.45,
+      "track_radii": [
+        0.52,
+        0.78
+      ]
+    },
+    "sails.lattice_end_r": 10.75,
+    "sails.lattice_start_r": 2,
+    "sails.leading_width": 0.36,
+    "sails.span": 21.8,
+    "sails.trailing_width": 1.7,
+    "sails.twist_deg": [
+      22,
+      3
+    ],
+    "spindles.section": 0.37,
+    "upright_shaft.section": 0.44,
+    "windshaft.diameter": 0.42,
+    "windshaft.hub_x": 4.2,
+    "windshaft.tilt_deg": 13,
+    "windshaft.z_at_axis": 17.28
+  },
+  "provenance": {
+    "refit": "2026-12-01 14:21 (the ground-floor swap, d1b3d19: the open chalk pair is south, the Red Room north). CALIBRATION.md's labs re-run unchanged on the swapped sheet (node tools/simlab.ts, every scenario): all 18 results identical to the pre-swap baseline (cb90ed1), so the coefficients stand; the recorded inputs updated from the sheet: pairs.room, runners.n, runners.s. 2026-12-07 (stone spindles measured on IMG_2052 at 0.37 m square, was 0.30): every scenario re-run, 17 identical to the same day's pre-change run, all-bft5 5.26 -> 5.27 rpm; the coefficients stand; spindles.section updated.",
+    "labs": [
+      "start-bft4: 9.35 rpm at 180 s",
+      "start-7: 26.51 rpm at 180 s",
+      "steady-5-loose: 18.67 rpm at 240 s",
+      "steady-5-both: 1.72 rpm at 240 s",
+      "steady-7-loose: 26.52 rpm at 240 s",
+      "steady-7-both: 5.87 rpm at 240 s",
+      "steady-9-loose: 34.32 rpm at 240 s",
+      "steady-9-both: 12.46 rpm at 240 s",
+      "gust: 9.4 rpm at 150 s",
+      "brake-6rpm: 0 rpm at 30 s, first zero at 5.42 s",
+      "cap-30deg: 4.8 rpm at 240 s",
+      "wind-from-behind: -26.49 rpm at 120 s",
+      "all-bft5: 7.46 rpm at 180 s",
+      "loose: 1.67\u20132.01 m/s at 10 m for 5\u20136.5 rpm; TSR 3.09\u20133.35",
+      "chalk-empty: 2.98\u20133.51 m/s at 10 m for 5\u20136.5 rpm; TSR 1.74\u20131.92",
+      "chalk-charge: 4.81\u20135.13 m/s at 10 m for 5\u20136.5 rpm; TSR 1.08\u20131.31",
+      "chalk-worked: 3.92\u20134.06 m/s at 10 m for 5.75\u20136.5 rpm; TSR 1.51\u20131.66; no steady 5 rpm (the loaded branch's floor is 5.49 rpm)",
+      "morning-replay: 3.2\u20133.31 rpm over IMG_2066; Open-Meteo model wind",
+      "breakaway: first moving run at 3.1 m/s"
+    ],
+    "chargeRefit": "2026-12-05T20:44:34.779Z (release 13, tools/fit-chalk.ts): refitted WITH the session's worked chalk charge on the open bed. The 118500 fit was made on an empty bed and stood for all the working drag in the clip; the worked charge (aa79619, 30 Nov) adds its grinding torque on top, so the drag was counted twice and the app's filmed morning fell from 6 to ~1.5 rpm in 5 min. Target: the running equilibrium at the filmed moment's modelled wind, 5.75 rpm (the middle of the 5\u20136.5). c = 74400 (was 118500): steady 5.76 rpm at 4.10 m/s from 181\u00b0 (from below: 5.76); the app on the replay, 30 min: opened working working from 3 s: mean 6.68, min 4.34 (after 2 min 4.34), 0 s under 3 rpm, 0 declutches; from rest after the tap working from 47 s: mean 6.56, min 4.35 (after 2 min 4.35), 0 s under 3 rpm, 0 declutches.",
+    "chargeRefitSteps": [
+      {
+        "c": 65000,
+        "rpm": 6.672
+      },
+      {
+        "c": 77500,
+        "rpm": 5.162
+      },
+      {
+        "c": 71250,
+        "rpm": 6.123
+      },
+      {
+        "c": 74375,
+        "rpm": 5.763
+      },
+      {
+        "c": 75938,
+        "rpm": 5.524
+      },
+      {
+        "c": 75156,
+        "rpm": 5.652
+      },
+      {
+        "c": 74766,
+        "rpm": 5.709
+      },
+      {
+        "c": 74570,
+        "rpm": 5.737
+      },
+      {
+        "c": 74473,
+        "rpm": 5.75
+      },
+      {
+        "c": 74424,
+        "rpm": 5.757
+      }
+    ],
+    "labsRerun": "release 13, 5 Dec, after the charge refit, the grind refit and the miller's up-to-speed rule (node app/tools/simlab.ts)"
+  },
+  "charge": {
+    "what": "the session's worked beds (grind/worked-bed.ts sessionBed, seeds 1 and 2), the open pair engaged",
+    "chalkBedKg": 12.000000000399993
+  }
+}

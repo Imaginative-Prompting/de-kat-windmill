@@ -1,0 +1,1575 @@
+{
+  "version": 1,
+  "id": "de-kat",
+  "mediaRoot": "../../../data/capture-2026-11-30",
+  "clips": [
+    {
+      "id": "IMG_2036",
+      "file": "IMG_2036.mov",
+      "sha256": "28a1e3b7a0fa3d53ebfd56c3cf0842078934062e2edb6ed22180a1f082c8f5f2",
+      "focal": {
+        "horizontal36mm": 16.583,
+        "method": "free-landmarks",
+        "source": "docs/handoffs/light.md, IMG_2036 layout B f57/f03 free fit"
+      }
+    },
+    {
+      "id": "IMG_2037",
+      "file": "IMG_2037.mov",
+      "sha256": "918b6471e1dc9326f82f1bd99cdf64b0537c5c7b0d8dc56451021c3140cbd3e7",
+      "focal": {
+        "horizontal36mm": 15.675,
+        "method": "sfm",
+        "source": "docs/handoffs/light.md, IMG_2037 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+      }
+    },
+    {
+      "id": "IMG_2038",
+      "file": "IMG_2038.mov",
+      "sha256": "7d0666207e106ed5cb815c89146116f407c7a6603804eff64d71772b9a2cc8c1"
+    },
+    {
+      "id": "IMG_2039",
+      "file": "IMG_2039.mov",
+      "sha256": "bd081964ce49738755e696abe94484865e1976f26fcc213f3d0f6953ae612962"
+    },
+    {
+      "id": "IMG_2040",
+      "file": "IMG_2040.mov",
+      "sha256": "d79e90753f23682bbb31fb708003350b4ca9fad30f525035659af5defbcfb5f8",
+      "focal": {
+        "horizontal36mm": 15.777,
+        "method": "sfm",
+        "source": "docs/handoffs/light.md, IMG_2040 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+      }
+    },
+    {
+      "id": "IMG_2041",
+      "file": "IMG_2041.mov",
+      "sha256": "5df87e8d7dcb3f415d8e594c093cfc4c97d16df6bc4453fea85788bd03f18ccd",
+      "focal": {
+        "horizontal36mm": 15.582,
+        "method": "sfm",
+        "source": "docs/handoffs/light.md, IMG_2041 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+      }
+    },
+    {
+      "id": "IMG_2042",
+      "file": "IMG_2042.mov",
+      "sha256": "0f9eec58edaf7855fe6b86456214a66c4ba758298b72459c6b946cfb00d2f03f",
+      "focal": {
+        "horizontal36mm": 15.795,
+        "method": "sfm",
+        "source": "docs/handoffs/light.md, IMG_2042 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+      }
+    },
+    {
+      "id": "IMG_2043",
+      "file": "IMG_2043.mov",
+      "sha256": "b15113ed7fad01243bb300f4848c94a2b095ef1a6de89fad8bb6bf28e5d25998"
+    },
+    {
+      "id": "IMG_2044",
+      "file": "IMG_2044.mov",
+      "sha256": "2761bb1b3ce7a1f6bc0ddc5e35322792b4509a3fec4563cf38f5ded08c08e1da"
+    },
+    {
+      "id": "IMG_2045",
+      "file": "IMG_2045.mov",
+      "sha256": "1a02c02b647822e6a7b202b8c210ab97e1eda0403db55eff557ac9ab37d32d30",
+      "focal": {
+        "horizontal36mm": 15.61,
+        "method": "sfm",
+        "source": "docs/handoffs/light.md, IMG_2045 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+      }
+    },
+    {
+      "id": "IMG_2046",
+      "file": "IMG_2046.mov",
+      "sha256": "3ce9291dbf6e760aaf91bb5f5d9dc20b26bf06f13fa6c90d0657d22c96770513",
+      "focal": {
+        "horizontal36mm": 15.774,
+        "method": "sfm",
+        "source": "docs/handoffs/light.md, IMG_2046 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+      }
+    },
+    {
+      "id": "IMG_2051",
+      "file": "IMG_2051.mov",
+      "sha256": "3e16b34eaa68d896ff959ca27e4c19b2a3f6458541f572b4e5edc5e1d32ee27f",
+      "focal": {
+        "horizontal36mm": 15.7,
+        "method": "sfm",
+        "source": "docs/handoffs/light.md, IMG_2051 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+      }
+    },
+    {
+      "id": "IMG_2052",
+      "file": "IMG_2052.mov",
+      "sha256": "d294ba6baca7e0f696f944d5e90741f6a465997384e90ff37df38c5cff90eed7",
+      "focal": {
+        "horizontal36mm": 15.656,
+        "method": "sfm",
+        "source": "docs/handoffs/light.md, IMG_2052 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+      }
+    },
+    {
+      "id": "IMG_2053",
+      "file": "IMG_2053.mov",
+      "sha256": "96de2e1196f0481935f5e3a6a25ce5a4de4b5b2032011ca710d0e7423428b635",
+      "focal": {
+        "horizontal36mm": 15.656,
+        "method": "sfm",
+        "source": "docs/handoffs/light.md, IMG_2053 RADIAL SfM, 1920 px width; see alternate fits and control residuals in that row"
+      }
+    },
+    {
+      "id": "IMG_2054",
+      "file": "IMG_2054.mov",
+      "sha256": "8d0cb912e50f4ab4f1d48b01783284cfd156e1fe4410d0eaeb60bb6ce8478288"
+    },
+    {
+      "id": "IMG_2066",
+      "file": "IMG_2066.mov",
+      "sha256": "6c72c6bc3d5d6112b93c41c0ccc2a710fe5fbbb0a842927b50a787e522f838d8"
+    }
+  ],
+  "photos": [
+    {
+      "id": "IMG_2056",
+      "file": "IMG_2056.jpeg",
+      "sha256": "e5867dc4a66f075dde987fc7fb6692f29f663d8270491d36b7ba3df53476dea1"
+    },
+    {
+      "id": "IMG_2058",
+      "file": "IMG_2058.jpeg",
+      "sha256": "c8fee8eaf9c25adfeee7c0cda7f75562ee1e4754779d6e58dfa8e0eb3c414016"
+    },
+    {
+      "id": "IMG_2062",
+      "file": "IMG_2062.jpeg",
+      "sha256": "aa920083ecaa0787b540c8866ce1a6ad7391c01c66ca2a0a4b3265eabe7eddbf"
+    },
+    {
+      "id": "IMG_2065",
+      "file": "IMG_2065.jpeg",
+      "sha256": "9e58fff96fd40a261288985e6168d8193a231ad3146ccbd17d07622fe1d56c09"
+    },
+    {
+      "id": "IMG_2068",
+      "file": "IMG_2068.jpeg",
+      "sha256": "5d3f56098763d2620335f651626686a1762ca4a3ec9dd80bd1eb012ddfbbc816"
+    }
+  ],
+  "floors": [
+    {
+      "id": "ground-floor",
+      "label": "Visitor route and rooms visible through its openings",
+      "media": [
+        "IMG_2036",
+        "IMG_2053",
+        "IMG_2054",
+        "IMG_2056"
+      ]
+    },
+    {
+      "id": "drive-floor",
+      "label": "Visitor drive floor",
+      "media": [
+        "IMG_2037",
+        "IMG_2052"
+      ]
+    },
+    {
+      "id": "stage",
+      "label": "Stage walk and stair transition",
+      "media": [
+        "IMG_2038",
+        "IMG_2039",
+        "IMG_2040",
+        "IMG_2041",
+        "IMG_2042",
+        "IMG_2043",
+        "IMG_2044",
+        "IMG_2045",
+        "IMG_2046",
+        "IMG_2051",
+        "IMG_2052"
+      ]
+    },
+    {
+      "id": "exterior",
+      "label": "Exterior and distant surroundings",
+      "media": [
+        "IMG_2058",
+        "IMG_2062",
+        "IMG_2065",
+        "IMG_2066",
+        "IMG_2068"
+      ]
+    }
+  ],
+  "anchors": [
+    {
+      "id": "down-stair-through-up-ladder",
+      "floor": "ground-floor",
+      "role": "bearing",
+      "feature": "North DOWN stair visible through the SE UP ladder alongside the south open runner and north Red Room window",
+      "source": "docs/ground-floor-swap.md, independent three-bearing resection and visitor identification",
+      "observations": [
+        {
+          "media": "IMG_2053",
+          "timeS": 54.483333333333334,
+          "frame": 934,
+          "pts": 32690
+        }
+      ]
+    },
+    {
+      "id": "stage-rail-joint",
+      "floor": "stage",
+      "role": "control",
+      "feature": "Rail joint on obj:railing-stage-c7-c0",
+      "source": "spec/placement/st-2045-wheel.json, controls[0]; time from local/bake/cameras_coverage.json",
+      "worldXYZm": [
+        8.2121,
+        0.3242,
+        7.999
+      ],
+      "observations": [
+        {
+          "media": "IMG_2045",
+          "timeS": 0.4666666666666667,
+          "pixel": [
+            1202,
+            1468
+          ],
+          "frame": 14,
+          "pts": 280
+        }
+      ]
+    },
+    {
+      "id": "chalk-bed-center",
+      "floor": "ground-floor",
+      "role": "fit",
+      "feature": "Open south chalk bed rim centre (fitted from horizontal circular curb)",
+      "source": "tools/track/reference-2053-world.json (model_reports[0].alignment, target chalk_lip_center, f789)",
+      "worldXYZm": [
+        0.72638,
+        -1.66262,
+        1.008
+      ],
+      "observations": [
+        {
+          "media": "IMG_2053",
+          "frame": 789,
+          "pts": 27615,
+          "timeS": 46.025
+        }
+      ]
+    },
+    {
+      "id": "chalk-lip-east",
+      "floor": "ground-floor",
+      "role": "fit",
+      "feature": "Open south chalk bed wooden curb outer lip (east side)",
+      "source": "tools/track/reference-2053-world.json (model_reports[0].alignment, target chalk_lip, f846)",
+      "worldXYZm": [
+        2.0911317470321014,
+        -1.6365879241544694,
+        1.008
+      ],
+      "observations": [
+        {
+          "media": "IMG_2053",
+          "frame": 846,
+          "pts": 29610,
+          "timeS": 49.35,
+          "pixel": [
+            1776.0,
+            1640.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chalk-lip-north",
+      "floor": "ground-floor",
+      "role": "fit",
+      "feature": "Open south chalk bed wooden curb outer lip (north side)",
+      "source": "tools/track/reference-2053-world.json (model_reports[0].alignment, target chalk_lip, f596)",
+      "worldXYZm": [
+        1.0416550122330068,
+        -0.3345286376828298,
+        1.008
+      ],
+      "observations": [
+        {
+          "media": "IMG_2053",
+          "frame": 596,
+          "pts": 20860,
+          "timeS": 34.766666666666666,
+          "pixel": [
+            1632.0,
+            1876.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chalk-lip-west",
+      "floor": "ground-floor",
+      "role": "fit",
+      "feature": "Open south chalk bed wooden curb outer lip (west side)",
+      "source": "tools/track/reference-2053-world.json (model_reports[0].alignment, target chalk_lip, f1130)",
+      "worldXYZm": [
+        -0.3979425453324681,
+        -2.4366508870175143,
+        1.008
+      ],
+      "observations": [
+        {
+          "media": "IMG_2053",
+          "frame": 1130,
+          "pts": 39550,
+          "timeS": 65.91666666666667,
+          "pixel": [
+            3472.0,
+            760.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tub-lip-west",
+      "floor": "ground-floor",
+      "role": "bearing",
+      "feature": "Kapperij chopping tub west rim (asymmetric west-side machinery landmark)",
+      "source": "tools/track/reference-2053-world.json (model_reports[0].alignment, target tub_lip, f1629)",
+      "worldXYZm": [
+        -3.4995936553651195,
+        -0.7065236550263364,
+        0.9
+      ],
+      "observations": [
+        {
+          "media": "IMG_2053",
+          "frame": 1629,
+          "pts": 57015,
+          "timeS": 95.025,
+          "pixel": [
+            2736.0,
+            1700.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tub-lip-east",
+      "floor": "ground-floor",
+      "role": "fit",
+      "feature": "Kapperij chopping tub east rim",
+      "source": "tools/track/reference-2053-world.json (model_reports[0].alignment, target tub_lip, f1150)",
+      "worldXYZm": [
+        -2.598788228814437,
+        -0.707414997055446,
+        0.9
+      ],
+      "observations": [
+        {
+          "media": "IMG_2053",
+          "frame": 1150,
+          "pts": 40250,
+          "timeS": 67.08333333333333,
+          "pixel": [
+            1924.0,
+            820.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "floor-sw-a",
+      "floor": "ground-floor",
+      "role": "fit",
+      "feature": "Ground walking floor static feature A (SW walkway)",
+      "source": "tools/track/reference-2053-world.json (model_reports[0].alignment, target walking_floor, f1150)",
+      "worldXYZm": [
+        -1.733431257611575,
+        -2.8479144523743547,
+        0.0
+      ],
+      "observations": [
+        {
+          "media": "IMG_2053",
+          "frame": 1150,
+          "pts": 40250,
+          "timeS": 67.08333333333333,
+          "pixel": [
+            1943.7,
+            2111.12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "floor-sw-b",
+      "floor": "ground-floor",
+      "role": "fit",
+      "feature": "Ground walking floor static feature B (SW walkway)",
+      "source": "tools/track/reference-2053-world.json (model_reports[0].alignment, target walking_floor, f1150)",
+      "worldXYZm": [
+        -1.1459729275574377,
+        -2.486763321937464,
+        0.0
+      ],
+      "observations": [
+        {
+          "media": "IMG_2053",
+          "frame": 1150,
+          "pts": 40250,
+          "timeS": 67.08333333333333,
+          "pixel": [
+            2661.32,
+            1975.54
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ctrl-chalk-lip-south",
+      "floor": "ground-floor",
+      "role": "control",
+      "feature": "Held-out control on south chalk bed curb lip (f934)",
+      "source": "tools/track/reference-2053-world.json (model_reports[0].alignment, target chalk_lip, f934)",
+      "worldXYZm": [
+        1.6560091073811654,
+        -2.6621272399486147,
+        1.008
+      ],
+      "observations": [
+        {
+          "media": "IMG_2053",
+          "frame": 934,
+          "pts": 32690,
+          "timeS": 54.483333333333334,
+          "pixel": [
+            1124.0,
+            1400.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ctrl-chalk-lip-nw",
+      "floor": "ground-floor",
+      "role": "control",
+      "feature": "Held-out control on NW chalk bed curb lip (f1554)",
+      "source": "tools/track/reference-2053-world.json (model_reports[0].alignment, target chalk_lip, f1554)",
+      "worldXYZm": [
+        -0.4932491663073677,
+        -1.049652059001129,
+        1.008
+      ],
+      "observations": [
+        {
+          "media": "IMG_2053",
+          "frame": 1554,
+          "pts": 54390,
+          "timeS": 90.65,
+          "pixel": [
+            3156.0,
+            1108.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ctrl-tub-lip-sw",
+      "floor": "ground-floor",
+      "role": "control",
+      "feature": "Held-out control on SW kapperij tub rim (f1164)",
+      "source": "tools/track/reference-2053-world.json (model_reports[0].alignment, target tub_lip, f1164)",
+      "worldXYZm": [
+        -3.4215717746451464,
+        -0.8322613277446167,
+        0.9
+      ],
+      "observations": [
+        {
+          "media": "IMG_2053",
+          "frame": 1164,
+          "pts": 40740,
+          "timeS": 67.9,
+          "pixel": [
+            1504.0,
+            1020.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ctrl-tub-lip-south",
+      "floor": "ground-floor",
+      "role": "control",
+      "feature": "Held-out control on south kapperij tub rim (f1270)",
+      "source": "tools/track/reference-2053-world.json (model_reports[0].alignment, target tub_lip, f1270)",
+      "worldXYZm": [
+        -3.005050735371237,
+        -1.0020250630229874,
+        0.9
+      ],
+      "observations": [
+        {
+          "media": "IMG_2053",
+          "frame": 1270,
+          "pts": 44450,
+          "timeS": 74.08333333333333,
+          "pixel": [
+            1928.0,
+            1548.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ctrl-floor-sw",
+      "floor": "ground-floor",
+      "role": "control",
+      "feature": "Held-out control on ground walking floor (SW walkway, f1150)",
+      "source": "tools/track/reference-2053-world.json (model_reports[0].alignment, target walking_floor, f1150)",
+      "worldXYZm": [
+        -1.8642473766337002,
+        -2.7340329973344186,
+        0.0
+      ],
+      "observations": [
+        {
+          "media": "IMG_2053",
+          "frame": 1150,
+          "pts": 40250,
+          "timeS": 67.08333333333333,
+          "pixel": [
+            1866.51,
+            1976.72
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2052-deck-1",
+      "floor": "stage",
+      "role": "fit",
+      "feature": "Stage deck plank corner 1 (IMG_2052 f549)",
+      "source": "tools/track/reference-2052-world.json (stage_deck extreme spread, f549)",
+      "worldXYZm": [
+        -4.439687794189902,
+        1.7961766651458404,
+        7.104
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 549,
+          "pts": 14823,
+          "timeS": 24.705,
+          "pixel": [
+            707.43,
+            1756.57
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2052-deck-2",
+      "floor": "stage",
+      "role": "fit",
+      "feature": "Stage deck plank corner 2 (IMG_2052 f494)",
+      "source": "tools/track/reference-2052-world.json (stage_deck extreme spread, f549)",
+      "worldXYZm": [
+        -4.423868649226739,
+        1.7610642373499215,
+        7.104
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 549,
+          "pts": 14823,
+          "timeS": 24.705,
+          "pixel": [
+            741.94,
+            1729.46
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2052-deck-3",
+      "floor": "stage",
+      "role": "fit",
+      "feature": "Stage deck plank corner 3 (IMG_2052 f494)",
+      "source": "tools/track/reference-2052-world.json (stage_deck extreme spread, f494)",
+      "worldXYZm": [
+        -5.7054404994907,
+        0.12254566973731074,
+        7.104
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 494,
+          "pts": 13338,
+          "timeS": 22.23,
+          "pixel": [
+            1976.24,
+            2016.65
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2052-deck-4",
+      "floor": "stage",
+      "role": "fit",
+      "feature": "Stage deck plank corner 4 (IMG_2052 f549)",
+      "source": "tools/track/reference-2052-world.json (stage_deck extreme spread, f494)",
+      "worldXYZm": [
+        -5.418769119742601,
+        -0.2568899360173878,
+        7.104
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 494,
+          "pts": 13338,
+          "timeS": 22.23,
+          "pixel": [
+            2212.63,
+            1752.83
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2052-door-jamb",
+      "floor": "stage",
+      "role": "bearing",
+      "feature": "Visitor stage door right jamb on flat 2 WNW (asymmetric stage bearing)",
+      "source": "tools/track/reference-2052-world.json (door_right_axis, f482)",
+      "worldXYZm": [
+        -3.9176659359594668,
+        0.9288440893783521,
+        8.371581694380032
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 482,
+          "pts": 13014,
+          "timeS": 21.69
+        }
+      ]
+    },
+    {
+      "id": "st2052-eave-c4",
+      "floor": "stage",
+      "role": "fit",
+      "feature": "Octagon stage eave corner c4",
+      "source": "tools/track/reference-2052-world.json (eave_c4, f494)",
+      "worldXYZm": [
+        -3.17216,
+        -3.41365,
+        8.26
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 494,
+          "pts": 13338,
+          "timeS": 22.23,
+          "pixel": [
+            2965.0,
+            670.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2052-eave-c3",
+      "floor": "stage",
+      "role": "fit",
+      "feature": "Octagon stage eave corner c3",
+      "source": "tools/track/reference-2052-world.json (eave_c3, f494)",
+      "worldXYZm": [
+        -4.65687,
+        -0.17076,
+        8.26
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 494,
+          "pts": 13338,
+          "timeS": 22.23,
+          "pixel": [
+            2040.0,
+            760.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2052-rail-c45",
+      "floor": "stage",
+      "role": "fit",
+      "feature": "Stage outer railing post c4-5",
+      "source": "tools/track/reference-2052-world.json (rail_c4_5_2, f494)",
+      "worldXYZm": [
+        -1.66605,
+        -7.49097,
+        7.999
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 494,
+          "pts": 13338,
+          "timeS": 22.23,
+          "pixel": [
+            3455.0,
+            715.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2052-ctrl-deck-1",
+      "floor": "stage",
+      "role": "control",
+      "feature": "Held-out stage deck control 1",
+      "source": "tools/track/reference-2052-world.json (stage_deck extreme spread, f549)",
+      "worldXYZm": [
+        -4.782917446852534,
+        1.5864600560931807,
+        7.104
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 549,
+          "pts": 14823,
+          "timeS": 24.705,
+          "pixel": [
+            789.41,
+            2062.35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2052-ctrl-deck-2",
+      "floor": "stage",
+      "role": "control",
+      "feature": "Held-out stage deck control 2",
+      "source": "tools/track/reference-2052-world.json (stage_deck extreme spread, f549)",
+      "worldXYZm": [
+        -4.801362178948868,
+        1.4888250656076931,
+        7.104
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 549,
+          "pts": 14823,
+          "timeS": 24.705,
+          "pixel": [
+            889.07,
+            2043.81
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2052-ctrl-rail-c5",
+      "floor": "stage",
+      "role": "control",
+      "feature": "Stage outer railing corner c5 lower green rail joint (visits/0 pid 721732, 90 obs, 0.84 px; replaces deck toe-board pid 722301)",
+      "source": "local/track/2052/visits/0 pid 721732 verified on native 4K f000493.jpg (review/track-2052/stage-c5-new-control-verify.jpg)",
+      "worldXYZm": [
+        0.29853,
+        -8.14134,
+        7.434
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 494,
+          "pts": 13338,
+          "timeS": 22.23,
+          "pixel": [
+            3135.0,
+            785.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st2052-ctrl-jamb-top",
+      "floor": "stage",
+      "role": "control",
+      "feature": "Held-out stage visitor door left jamb top",
+      "source": "tools/track/reference-2052-world.json (stage_left_jamb_top, f549)",
+      "worldXYZm": [
+        -3.503,
+        1.783,
+        8.5
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 549,
+          "pts": 14823,
+          "timeS": 24.705,
+          "pixel": [
+            660.0,
+            220.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sr2052-lantern",
+      "floor": "drive-floor",
+      "role": "bearing",
+      "feature": "Central drive lantern pinion centre (asymmetric axis vs north stone wheel)",
+      "source": "tools/track/reference-2052-world.json (lantern_center, f680)",
+      "worldXYZm": [
+        0.0,
+        0.0,
+        5.84
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 680,
+          "pts": 18360,
+          "timeS": 30.6
+        }
+      ]
+    },
+    {
+      "id": "sr2052-ngear-1",
+      "floor": "drive-floor",
+      "role": "fit",
+      "feature": "North stone wheel top rim point 1 (f902)",
+      "source": "tools/track/reference-2052-world.json (north_gear_top, f902)",
+      "worldXYZm": [
+        0.45632650778481976,
+        0.7861231159599226,
+        5.86
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 902,
+          "pts": 24354,
+          "timeS": 40.59,
+          "pixel": [
+            1088.0,
+            732.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sr2052-ngear-2",
+      "floor": "drive-floor",
+      "role": "fit",
+      "feature": "North stone wheel top rim point 2 (f710)",
+      "source": "tools/track/reference-2052-world.json (north_gear_top, f710)",
+      "worldXYZm": [
+        -2.095758603407046,
+        1.122394388038204,
+        5.86
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 710,
+          "pts": 19170,
+          "timeS": 31.95,
+          "pixel": [
+            1068.0,
+            1612.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sr2052-ngear-3",
+      "floor": "drive-floor",
+      "role": "fit",
+      "feature": "North stone wheel top rim point 3 (f902)",
+      "source": "tools/track/reference-2052-world.json (north_gear_top, f902)",
+      "worldXYZm": [
+        -2.0450956247746808,
+        1.0083795455311155,
+        5.86
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 902,
+          "pts": 24354,
+          "timeS": 40.59,
+          "pixel": [
+            1484.0,
+            1532.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sr2052-ngear-4",
+      "floor": "drive-floor",
+      "role": "fit",
+      "feature": "North stone wheel top rim point 4 (f902)",
+      "source": "tools/track/reference-2052-world.json (north_gear_top, f902)",
+      "worldXYZm": [
+        -1.935832424599613,
+        0.8234142422035903,
+        5.86
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 902,
+          "pts": 24354,
+          "timeS": 40.59,
+          "pixel": [
+            1700.0,
+            1272.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sr2052-ngear-5",
+      "floor": "drive-floor",
+      "role": "fit",
+      "feature": "North stone wheel top rim point 5 (f800)",
+      "source": "tools/track/reference-2052-world.json (north_gear_top, f800)",
+      "worldXYZm": [
+        -1.7918963743542358,
+        0.6468856216945627,
+        5.86
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 800,
+          "pts": 21600,
+          "timeS": 36.0,
+          "pixel": [
+            1160.0,
+            1228.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sr2052-ctrl-ngear-1",
+      "floor": "drive-floor",
+      "role": "control",
+      "feature": "Held-out north stone wheel rim control 1 (f850)",
+      "source": "tools/track/reference-2052-world.json (north_gear_top, f850)",
+      "worldXYZm": [
+        -1.7178502960254374,
+        0.5744894364242126,
+        5.86
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 850,
+          "pts": 22950,
+          "timeS": 38.25,
+          "pixel": [
+            2312.0,
+            1120.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sr2052-ctrl-ngear-2",
+      "floor": "drive-floor",
+      "role": "control",
+      "feature": "Held-out north stone wheel rim control 2 (f740)",
+      "source": "tools/track/reference-2052-world.json (north_gear_top, f740)",
+      "worldXYZm": [
+        -1.610255315541631,
+        0.4854174270055682,
+        5.86
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 740,
+          "pts": 19980,
+          "timeS": 33.3,
+          "pixel": [
+            1716.0,
+            1112.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sr2052-ctrl-ngear-3",
+      "floor": "drive-floor",
+      "role": "control",
+      "feature": "Held-out north stone wheel rim control 3 (f850)",
+      "source": "tools/track/reference-2052-world.json (north_gear_top, f850)",
+      "worldXYZm": [
+        -1.5254723044028164,
+        0.42629764707875406,
+        5.86
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 850,
+          "pts": 22950,
+          "timeS": 38.25,
+          "pixel": [
+            2340.0,
+            1040.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df2052-upright-axis",
+      "floor": "drive-floor",
+      "role": "fit",
+      "feature": "Central upright shaft axis at drive-floor height (f1067)",
+      "source": "tools/track/reference-2052-world.json (upright_axis, f1067)",
+      "worldXYZm": [
+        0.0,
+        0.0,
+        4.915962696450978
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1067,
+          "pts": 28809,
+          "timeS": 48.015
+        }
+      ]
+    },
+    {
+      "id": "df2052-spindle-n",
+      "floor": "drive-floor",
+      "role": "bearing",
+      "feature": "North stone-wheel spindle axis (asymmetric drive landmark, f1067)",
+      "source": "tools/track/reference-2052-world.json (north_spindle_axis, f1067)",
+      "worldXYZm": [
+        -0.72638,
+        1.66262,
+        4.950542361670256
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1067,
+          "pts": 28809,
+          "timeS": 48.015
+        }
+      ]
+    },
+    {
+      "id": "df2052-boards-1",
+      "floor": "drive-floor",
+      "role": "fit",
+      "feature": "Drive floor deck board corner 1 (f1367)",
+      "source": "tools/track/reference-2052-world.json (drive_boards, f1367)",
+      "worldXYZm": [
+        2.9434182944381018,
+        1.626156631359227,
+        3.7
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1367,
+          "pts": 36909,
+          "timeS": 61.515,
+          "pixel": [
+            2426.58,
+            2048.99
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df2052-boards-2",
+      "floor": "drive-floor",
+      "role": "fit",
+      "feature": "Drive floor deck board corner 2 (f1367)",
+      "source": "tools/track/reference-2052-world.json (drive_boards, f1367)",
+      "worldXYZm": [
+        3.2019484356802277,
+        0.9573855171913968,
+        3.7
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1367,
+          "pts": 36909,
+          "timeS": 61.515,
+          "pixel": [
+            2947.52,
+            2000.06
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df2052-boards-3",
+      "floor": "drive-floor",
+      "role": "fit",
+      "feature": "Drive floor deck board corner 3 (f1261)",
+      "source": "tools/track/reference-2052-world.json (drive_boards, f1261)",
+      "worldXYZm": [
+        1.401811877482818,
+        0.6135411831853261,
+        3.7
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1261,
+          "pts": 34047,
+          "timeS": 56.745,
+          "pixel": [
+            465.37,
+            2072.95
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df2052-camwheel-1",
+      "floor": "drive-floor",
+      "role": "fit",
+      "feature": "Cam wheel outer face point 1 (f1528)",
+      "source": "tools/track/reference-2052-world.json (cam_wheel_outer_face, f1528)",
+      "worldXYZm": [
+        -0.5515715274180035,
+        -0.1710402660390433,
+        5.050046393289087
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1528,
+          "pts": 41256,
+          "timeS": 68.76,
+          "pixel": [
+            1948.0,
+            436.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df2052-wallower-1",
+      "floor": "drive-floor",
+      "role": "fit",
+      "feature": "Lower wallower bottom rim point 1 (f1230)",
+      "source": "tools/track/reference-2052-world.json (lower_wallower_bottom, f1230)",
+      "worldXYZm": [
+        0.5327936223440545,
+        -0.288556040908376,
+        5.182300000000001
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1230,
+          "pts": 33210,
+          "timeS": 55.35,
+          "pixel": [
+            1216.0,
+            436.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df2052-ctrl-boards",
+      "floor": "drive-floor",
+      "role": "control",
+      "feature": "Held-out drive floor deck board control (f1367)",
+      "source": "tools/track/reference-2052-world.json (drive_boards, f1367)",
+      "worldXYZm": [
+        3.19836870566591,
+        0.9875357075567075,
+        3.7
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1367,
+          "pts": 36909,
+          "timeS": 61.515,
+          "pixel": [
+            2922.42,
+            2050.76
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df2052-ctrl-camwheel",
+      "floor": "drive-floor",
+      "role": "control",
+      "feature": "Held-out cam wheel outer face control (f1230)",
+      "source": "tools/track/reference-2052-world.json (cam_wheel_outer_face, f1230)",
+      "worldXYZm": [
+        -0.603114624824663,
+        -0.05306277742616264,
+        5.033023259930239
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1230,
+          "pts": 33210,
+          "timeS": 55.35,
+          "pixel": [
+            2072.0,
+            480.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df2052-ctrl-wallower",
+      "floor": "drive-floor",
+      "role": "control",
+      "feature": "Held-out lower wallower bottom rim control (f1320)",
+      "source": "tools/track/reference-2052-world.json (lower_wallower_bottom, f1320)",
+      "worldXYZm": [
+        0.4310460474362342,
+        -0.4258320534492619,
+        5.182300000000001
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1320,
+          "pts": 35640,
+          "timeS": 59.4,
+          "pixel": [
+            1712.0,
+            940.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df2052-ctrl-upright-foot",
+      "floor": "drive-floor",
+      "role": "control",
+      "feature": "Held-out upright shaft foot at drive floor (the tracking work position_limit check, f1170)",
+      "source": "tools/track/reference-2052-world.json (upright_foot, f1170)",
+      "worldXYZm": [
+        0.0,
+        0.0,
+        4.7
+      ],
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1170,
+          "pts": 31590,
+          "timeS": 52.65
+        }
+      ]
+    },
+    {
+      "id": "df2052-chain-west-1",
+      "floor": "drive-floor",
+      "role": "bearing",
+      "feature": "Flat-2 stair & WNW wall lower shared cluster (chained from certified IMG_2052 stair segment)",
+      "worldXYZm": [
+        -2.1992,
+        -0.25154,
+        4.50622
+      ],
+      "source": "local/track/2052/visits/1 -> visits/2 architectural chain (Flat-2 stair lower)",
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1052,
+          "pts": 28404,
+          "timeS": 47.34
+        }
+      ]
+    },
+    {
+      "id": "df2052-chain-west-2",
+      "floor": "drive-floor",
+      "role": "bearing",
+      "feature": "Flat-2 stair & WNW wall upper shared cluster (chained from certified IMG_2052 stair segment)",
+      "worldXYZm": [
+        -2.33125,
+        -0.3152,
+        4.95656
+      ],
+      "source": "local/track/2052/visits/1 -> visits/2 architectural chain (Flat-2 stair upper)",
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1112,
+          "pts": 30024,
+          "timeS": 50.04
+        }
+      ]
+    },
+    {
+      "id": "df2052-chain-east-1",
+      "floor": "drive-floor",
+      "role": "fit",
+      "feature": "ENE/NNE octagon inner wall shared cluster 1 (chained from certified IMG_2052 stair segment)",
+      "worldXYZm": [
+        3.45893,
+        0.97104,
+        5.48587
+      ],
+      "source": "local/track/2052/visits/1 -> visits/2 architectural chain (ENE/NNE wall cluster 1)",
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1367,
+          "pts": 36909,
+          "timeS": 61.515
+        }
+      ]
+    },
+    {
+      "id": "df2052-chain-east-2",
+      "floor": "drive-floor",
+      "role": "fit",
+      "feature": "ENE/NNE octagon inner wall shared cluster 3 (chained from certified IMG_2052 stair segment)",
+      "worldXYZm": [
+        3.19663,
+        2.05985,
+        5.58953
+      ],
+      "source": "local/track/2052/visits/1 -> visits/2 architectural chain (ENE/NNE wall cluster 3)",
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1367,
+          "pts": 36909,
+          "timeS": 61.515
+        }
+      ]
+    },
+    {
+      "id": "df2052-chain-south-1",
+      "floor": "drive-floor",
+      "role": "fit",
+      "feature": "SSW/SSE octagon inner wall shared cluster 1 (chained from certified IMG_2052 stair segment)",
+      "worldXYZm": [
+        -1.28175,
+        -3.10604,
+        5.01775
+      ],
+      "source": "local/track/2052/visits/1 -> visits/2 architectural chain (SSW/SSE wall cluster 1)",
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1640,
+          "pts": 44280,
+          "timeS": 73.8
+        }
+      ]
+    },
+    {
+      "id": "df2052-ctrl-chain-west-1",
+      "floor": "drive-floor",
+      "role": "control",
+      "feature": "Held-out Flat-2 stair & WNW wall mid shared cluster (visits/1)",
+      "worldXYZm": [
+        -2.21409,
+        -0.17972,
+        4.64663
+      ],
+      "source": "local/track/2052/visits/1 -> visits/2 held-out control (Flat-2 stair mid)",
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1052,
+          "pts": 28404,
+          "timeS": 47.34
+        }
+      ]
+    },
+    {
+      "id": "df2052-ctrl-chain-west-2",
+      "floor": "drive-floor",
+      "role": "control",
+      "feature": "Held-out Flat-2 stair & WNW wall top shared cluster (visits/1)",
+      "worldXYZm": [
+        -2.44137,
+        -0.34618,
+        5.32047
+      ],
+      "source": "local/track/2052/visits/1 -> visits/2 held-out control (Flat-2 stair top)",
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1112,
+          "pts": 30024,
+          "timeS": 50.04
+        }
+      ]
+    },
+    {
+      "id": "df2052-ctrl-chain-east-1",
+      "floor": "drive-floor",
+      "role": "control",
+      "feature": "Held-out ENE/NNE octagon inner wall cluster 2 (visits/1)",
+      "worldXYZm": [
+        3.17067,
+        1.88839,
+        5.58788
+      ],
+      "source": "local/track/2052/visits/1 -> visits/2 held-out control (ENE/NNE wall cluster 2)",
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1367,
+          "pts": 36909,
+          "timeS": 61.515
+        }
+      ]
+    },
+    {
+      "id": "df2052-ctrl-chain-east-2",
+      "floor": "drive-floor",
+      "role": "control",
+      "feature": "Held-out ENE/NNE octagon inner wall cluster 4 (visits/1)",
+      "worldXYZm": [
+        2.97362,
+        2.26817,
+        5.58961
+      ],
+      "source": "local/track/2052/visits/1 -> visits/2 held-out control (ENE/NNE wall cluster 4)",
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1367,
+          "pts": 36909,
+          "timeS": 61.515
+        }
+      ]
+    },
+    {
+      "id": "df2052-ctrl-chain-south-2",
+      "floor": "drive-floor",
+      "role": "control",
+      "feature": "Held-out SSW/SSE octagon inner wall cluster 2 (visits/1)",
+      "worldXYZm": [
+        -0.69504,
+        -3.29423,
+        4.83038
+      ],
+      "source": "local/track/2052/visits/1 -> visits/2 held-out control (SSW/SSE wall cluster 2)",
+      "observations": [
+        {
+          "media": "IMG_2052",
+          "frame": 1972,
+          "pts": 53244,
+          "timeS": 88.74
+        }
+      ]
+    }
+  ],
+  "knownDimensions": [
+    {
+      "id": "stage-height",
+      "between": [
+        "ground datum",
+        "stage deck surface"
+      ],
+      "metres": 7.1,
+      "source": "docs/dimensions.md, octagon.stage_z, Molendatabase record checked against AHN"
+    },
+    {
+      "id": "sail-span",
+      "between": [
+        "tip of installed 2024 stock",
+        "opposite tip of same stock"
+      ],
+      "metres": 21.8,
+      "source": "docs/dimensions.md, sails.span, Vaags stocks 640/641"
+    },
+    {
+      "id": "chalk-bed-lip-radius",
+      "between": [
+        "open chalk bed rim centre",
+        "open chalk bed wooden curb outer lip"
+      ],
+      "metres": 1.365,
+      "source": "blender/dimensions.json (beds.diameter 2.46 m + curb) as modelled in tools/track/reference-2053-world.json (model_radius_m=1.365)"
+    },
+    {
+      "id": "stage-eave-flat-c3-c4",
+      "between": [
+        "octagon eave corner c3",
+        "octagon eave corner c4"
+      ],
+      "metres": 3.5666,
+      "source": "blender/dimensions.json (octagon flat chord at stage eave) via tools/track/reference-2052-world.json"
+    },
+    {
+      "id": "north-stone-wheel-chord",
+      "between": [
+        "north stone wheel rim point 1",
+        "north stone wheel rim point 8"
+      ],
+      "metres": 2.0142,
+      "source": "blender/dimensions.json (stone-wheel-n rim diameter) via tools/track/reference-2052-world.json"
+    },
+    {
+      "id": "drive-spindle-radius",
+      "between": [
+        "upright shaft axis",
+        "north stone-wheel spindle axis"
+      ],
+      "metres": 1.8147,
+      "source": "blender/dimensions.json (spindles.r = 1.814 m) via tools/track/reference-2052-world.json"
+    },
+    {
+      "id": "spindle-to-spindle-span",
+      "between": [
+        "north stone-wheel spindle axis (spindle-n)",
+        "south stone-wheel spindle axis (spindle-s)"
+      ],
+      "metres": 3.6288,
+      "source": "blender/dimensions.json (spindles opposite the 15-stave lantern, r=1.8144 m each, confirmed on ground floor IMG_2053 b5f8b7a)"
+    }
+  ],
+  "inventoryRoot": "../../../spec/inventory"
+}

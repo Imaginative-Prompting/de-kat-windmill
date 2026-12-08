@@ -1,0 +1,297 @@
+{
+ "pack": "2a76a802",
+ "note": "measured on 8be59689 (5ff62a6); release 9 shipped 2a76a802, the same geometry re-packed without textures (b259171), where every entry re-verified",
+ "commit": "5ff62a6",
+ "known": [
+  {
+   "camera": "2042-f93",
+   "object": "obj:window-flat-0",
+   "kind": "offset",
+   "value": 48.7,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "48.7 cm toward 110° (E): confirmed on re-posed 2042-f93 (ctrl_med 4.7 cm) and independently corroborated by st-2040-tail (52.1 cm toward 109° E); model Flat 0 window sits ~50 cm west of photographed window (review/placement/2042-f93/labels.png)"
+  },
+  {
+   "camera": "2051-f195",
+   "object": "obj:stage-gate-bracket",
+   "kind": "offset",
+   "value": 32.8,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "32.8 cm toward 22° (N): confirmed on re-posed level 2051-f195 (ctrl_med 3.7 cm; window-flat-3 3.3 cm, c3-c4 1.5 cm, c4-c5 8.4 cm, c5-c6 0.5 cm): model red gate bracket sits ~33 cm south of the photographed bracket on Flat 3 weeg (review/placement/2051-f195/labels.png)"
+  },
+  {
+   "camera": "2051-f195",
+   "object": "stage-gate",
+   "kind": "offset",
+   "value": 12.4,
+   "class": "state",
+   "owner": "app",
+   "release": "r10",
+   "note": "12.4 cm toward 358° (N): stage-gate is swung open in the photo vs 0 deg closed in static GLB render on re-posed 2051-f195 (ctrl_med 3.7 cm; review/placement/2051-f195/labels.png)"
+  },
+  {
+   "camera": "2052-t25",
+   "object": "stage-gate",
+   "kind": "offset",
+   "value": 15.1,
+   "class": "state",
+   "owner": "app",
+   "release": "r10",
+   "note": "15.1 cm toward 138° (SE): lowered from 29.6 cm after moving floating contacts onto bottom rail-to-deck line; remaining offset is the ~4-6 deg swung-gate state difference matching st-2052-door-f2 (ctrl_med 11.0 cm; review/placement-g/diag_2052-t25_fails.jpg)"
+  },
+  {
+   "camera": "2058",
+   "object": "obj:window-thatch-flat-7",
+   "kind": "offset",
+   "value": 61.4,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "61.4 cm toward 210° (SW): model window sits ~60 cm too low on part:thatch against 3.8 cm octagon controls (review/placement-g/diag_2058_fails.jpg)"
+  },
+  {
+   "camera": "2058",
+   "object": "obj:door-shed-north",
+   "kind": "offset",
+   "value": 73.7,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "73.7 cm toward 65° (NE): north shed door sits lower/shifted on part:shed against 3.8 cm octagon controls (review/placement-g/diag_2058_fails.jpg)"
+  },
+  {
+   "camera": "2058",
+   "object": "obj:window-shed-north-1",
+   "kind": "offset",
+   "value": 44.3,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "44.3 cm toward 65° (NE): north shed window 1 offset on part:shed against 3.8 cm octagon controls (review/placement-g/diag_2058_fails.jpg)"
+  },
+  {
+   "camera": "2058",
+   "object": "obj:window-shed-north-2",
+   "kind": "offset",
+   "value": 30.4,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "30.4 cm toward 65° (NE): north shed window 2 offset on part:shed against 3.8 cm octagon controls (review/placement-g/diag_2058_fails.jpg)"
+  },
+  {
+   "camera": "2058",
+   "object": "obj:door-shed-east-entry",
+   "kind": "offset",
+   "value": 28.3,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "28.3 cm toward 85° (E): east shed entry doorway tracks known part:shed footprint residual against 3.8 cm octagon controls (review/placement-g/diag_2058_fails.jpg)"
+  },
+  {
+   "camera": "2058",
+   "object": "obj:ext-yard-millstones-1",
+   "kind": "offset",
+   "value": 59.3,
+   "class": "model-error",
+   "owner": "audit-g",
+   "release": "r10",
+   "note": "59.3 cm toward 148° (SE): intact millstone aligns in 1:1 crop; compound mesh merges intact + broken millstone 4 m apart into one hull — split into separate obj:* nodes in release 10 (review/placement-g/diag_2058_fails.jpg)"
+  },
+  {
+   "camera": "2065",
+   "object": "crane #1",
+   "kind": "offset",
+   "value": 104.0,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "104.0 cm toward 66° (NE): dock-to-shed casting parallax because part:dock sits ~20 cm low in 2065 so casting onto dock misses; crane wheel aligns horizontally in 1:1 crop (review/placement-g/diag_2065_fails.jpg)"
+  },
+  {
+   "camera": "2065",
+   "object": "crane #2",
+   "kind": "offset",
+   "value": 29.4,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "29.4 cm toward 66° (NE): dock-to-shed casting parallax because part:dock sits ~20 cm low in 2065; crane mast aligns horizontally in 1:1 crop (review/placement-g/diag_2065_fails.jpg)"
+  },
+  {
+   "camera": "2065",
+   "object": "crane #3",
+   "kind": "offset",
+   "value": 183.1,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "183.1 cm toward 66° (NE): dock-to-shed casting parallax because part:dock sits ~20 cm low in 2065; crane jib aligns horizontally in 1:1 crop (review/placement-g/diag_2065_fails.jpg)"
+  },
+  {
+   "camera": "2065",
+   "object": "obj:ext-west-roof-stovepipe-1",
+   "kind": "offset",
+   "value": 70.9,
+   "class": "model-error",
+   "owner": "audit-g",
+   "release": "r10",
+   "note": "70.9 cm toward 167° (S): release-9 pack 8be59689 carries +14 cm anti-clash standoff along 7 deg grazing roof view; already seated flush to 37.56 deg roof slope in release-10 source ebd66b5 (review/placement-g/diag_2065_fails.jpg)"
+  },
+  {
+   "camera": "2065",
+   "object": "obj:ext-drying-shed-racks-1",
+   "kind": "offset",
+   "value": 38.5,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "38.5 cm toward 65° (NE): chalk racks sit inside part:drying-shed bays; offset tracks part:drying-shed footprint residual against 4.9 cm octagon controls (review/placement-g/diag_2065_fails.jpg)"
+  },
+  {
+   "camera": "ext-2068",
+   "object": "obj:door-shed-south-loading",
+   "kind": "offset",
+   "value": 20.2,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "20.2 cm toward 246° (SW): south loading door tracks known part:shed footprint residual against 3.0 cm octagon controls (review/placement-g/diag_ext-2068_fails.jpg)"
+  },
+  {
+   "camera": "ext-2068",
+   "object": "obj:window-shed-south-attic",
+   "kind": "offset",
+   "value": 29.6,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "29.6 cm toward 246° (SW): south attic window tracks known part:shed footprint residual against 3.0 cm octagon controls (review/placement-g/diag_ext-2068_fails.jpg)"
+  },
+  {
+   "camera": "ext-2068",
+   "object": "obj:ext-west-roof-stovepipe-1",
+   "kind": "offset",
+   "value": 42.1,
+   "class": "model-error",
+   "owner": "audit-g",
+   "release": "r10",
+   "note": "42.1 cm toward 342° (N): release-9 pack 8be59689 carries +14 cm anti-clash standoff along grazing roof view; already seated flush to 37.56 deg roof slope in release-10 source ebd66b5 (review/placement-g/diag_ext-2068_fails.jpg)"
+  },
+  {
+   "camera": "ext-2068",
+   "object": "obj:ext-wsw-window-shutter-1",
+   "kind": "offset",
+   "value": 20.1,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "20.1 cm toward 336° (NW): green shutter sits beside window-shed-wsw-2; offset tracks part:shed west wall residual (review/placement-g/diag_ext-2068_fails.jpg)"
+  },
+  {
+   "camera": "ext-2068",
+   "object": "obj:ext-drying-shed-racks-1",
+   "kind": "offset",
+   "value": 10.8,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "10.8 cm toward 65° (NE): 0.8 cm over 10 cm tol; racks align inside part:drying-shed bays in 1:1 crop (review/placement-g/diag_ext-2068_fails.jpg)"
+  },
+  {
+   "camera": "st-2040-deck-e",
+   "object": "obj:weeg-bracket-flat-7-1",
+   "kind": "offset",
+   "value": 23.0,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "23.0 cm toward 137° (SE): wooden bracket sits ~15-23 cm SE of photographed bracket on Flat 7 weeg (review/placement-g/diag_st-2040-deck-e_fails.jpg)"
+  },
+  {
+   "camera": "st-2040-deck-e",
+   "object": "obj:stage-winding-rope-1",
+   "kind": "offset",
+   "value": 28.8,
+   "class": "model-error",
+   "owner": "audit-g",
+   "release": "r10",
+   "note": "28.8 cm toward 173° (S): active deck krui-oog + braided rope sits ~25-29 cm south of photographed staple in st-2040-deck-e (review/placement-g/diag_st-2040-deck-e_fails.jpg)"
+  },
+  {
+   "camera": "st-2040-tail",
+   "object": "obj:window-flat-0",
+   "kind": "offset",
+   "value": 52.1,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "52.1 cm toward 109° (E): confirmed on re-posed unflagged st-2040-tail (ctrl_med 6.0 cm) and independently corroborated by 2042-f93 (48.7 cm toward 110° E); model Flat 0 window sits ~50 cm west of photographed window (review/placement/st-2040-tail/labels.png)"
+  },
+  {
+   "camera": "st-2040-tail",
+   "object": "obj:window-thatch-flat-0",
+   "kind": "offset",
+   "value": 32.3,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "32.3 cm toward 293° (NW): confirmed on re-posed unflagged st-2040-tail (ctrl_med 6.0 cm) and independently seen on st-2041-brake; model Flat 0 thatch window sits offset on part:thatch (review/placement/st-2040-tail/labels.png)"
+  },
+  {
+   "camera": "st-2041-brake",
+   "object": "obj:window-thatch-flat-0",
+   "kind": "offset",
+   "value": 80.9,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "80.9 cm toward 70° (E): model thatch window sits ~200 px higher/right on part:thatch against 10.1 cm controls (review/placement-g/diag_st-2041-brake_fails.jpg)"
+  },
+  {
+   "camera": "st-2045-wheel",
+   "object": "obj:railing-stage-c7-c0",
+   "kind": "offset",
+   "value": 11.5,
+   "class": "re-solve",
+   "owner": "bake",
+   "release": "r10",
+   "note": "11.5 cm toward 234° (SW): 1.5 cm over 10 cm tol on single-frame stage pose (ctrl_med 9.6 cm; review/placement-g/diag_st-2045-wheel_fails.jpg)"
+  },
+  {
+   "camera": "st-2052-door-f2",
+   "object": "obj:door-flat-2",
+   "kind": "offset",
+   "value": 11.5,
+   "class": "state",
+   "owner": "app",
+   "release": "r10",
+   "note": "11.5 cm toward 306° (NW): borderline 1.5 cm over 10 cm tol on re-posed 3a3dda1; open door leaf swings ~106 deg outward from part:weeg (review/track-2052/st-2052-door-f2-before-after.jpg)"
+  },
+  {
+   "camera": "st-2052-door-f2",
+   "object": "obj:window-flat-3",
+   "kind": "offset",
+   "value": 20.0,
+   "class": "model-error",
+   "owner": "model",
+   "release": "r10",
+   "note": "20.0 cm toward 339° (N): confirmed on re-posed 3a3dda1 structural stage solve (ctrl_med 8.1 cm): Flat 3 window sits ~20 cm offset on part:weeg (review/track-2052/st-2052-door-f2-before-after.jpg)"
+  },
+  {
+   "camera": "st-2052-door-f2",
+   "object": "stage-gate",
+   "kind": "offset",
+   "value": 27.8,
+   "class": "state",
+   "owner": "app",
+   "release": "r10",
+   "note": "27.8 cm toward 178° (S): confirmed on re-posed 3a3dda1 with solid deck contact [2110,1455]: gate swung ~4-6 deg further south in the photo than static 0 deg pose (review/track-2052/st-2052-door-f2-before-after.jpg)"
+  }
+ ]
+}

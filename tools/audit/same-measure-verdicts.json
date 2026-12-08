@@ -1,0 +1,50 @@
+{
+  "about": "Same-camera / same-label verdicts scoring the previous release's GLB with the current release's cameras and labels (verified with engine's placement check --pack mode and audit reviews).",
+  "r10": {
+    "st-door-nw-flat2": {
+      "verdict": "improved",
+      "by": "audit-g",
+      "note": "Cleared: scored R9 pack (2a76a802) with R10 cameras & labels — IMPROVED (R9's 11.5 cm label carried R9's hinge point)."
+    },
+    "c-ext-prop-south-gable-exhaust-cowl-and-light": {
+      "verdict": "improved",
+      "by": "audit-g",
+      "note": "Cleared: scored R9 pack (2a76a802) with R10 cameras & labels — IMPROVED (R9's 9.1 cm was the old combined hull; 2065 improved 16.7 -> 12.2 cm)."
+    },
+    "df-board-krommenie-and-notices": {
+      "verdict": "improved",
+      "by": "audit pass D + --pack",
+      "note": "Cleared: --pack confirms improved in all 3 cameras (df-2037-camshaft 59.4 -> 35.9 cm, df-2052-barrels 42.6 -> 22.9 cm, df-2052-fence-nw 64.1 -> 41.2 cm)."
+    },
+    "df-prop-ne-clogs-dustpan-brooms": {
+      "verdict": "improved",
+      "by": "audit pass D + --pack",
+      "note": "Cleared: --pack confirms df-2052-barrels improved 49.1 -> 40.5 cm (-8.6 cm)."
+    },
+    "df-prop-ne-barrels-9stack": {
+      "verdict": "improved",
+      "by": "audit pass D + --pack",
+      "note": "Cleared: --pack confirms df-2052-barrels obj:drive-barrel-6 improved 13.9 -> 10.6 cm (-3.3 cm)."
+    },
+    "window-ext-shed-south-attic": {
+      "verdict": "label-fix",
+      "by": "audit-g",
+      "note": "Label fix: R10 attic window label corrected (offset dropped 49.0 -> 17.3 cm on final dd97c9bc)."
+    },
+    "prop-df-extinguisher-1": {
+      "verdict": "regressed",
+      "by": "audit pass D + --pack",
+      "note": "Confirmed 5-6 cm regression on df-2052-fence-ne (9.6 cm ok -> 15.2 cm FAIL, +5.6 cm; rigid move 8.9 cm); 2037 improved 19.7 -> 10.8 cm."
+    },
+    "st-window-weeg-flat0-and-flat3": {
+      "verdict": "kept-trade",
+      "by": "the review + --pack",
+      "note": "Kept trade on obj:window-flat-0: 2042-f93 improved 49.5 -> 1.1 cm ok (-48.4 cm) & st-2040-tail improved 52.6 -> 17.4 cm (-35.2 cm), trading st-2046-thatch 24.8 -> 43.1 cm (+18.3 cm)."
+    },
+    "window-df-ne-flat": {
+      "verdict": "kept-trade",
+      "by": "the review + --pack",
+      "note": "Kept trade on obj:window-flat-0: 2042-f93 improved 49.5 -> 1.1 cm ok (-48.4 cm) & st-2040-tail improved 52.6 -> 17.4 cm (-35.2 cm), trading st-2046-thatch 24.8 -> 43.1 cm (+18.3 cm)."
+    }
+  }
+}

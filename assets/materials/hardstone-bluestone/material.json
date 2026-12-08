@@ -1,0 +1,124 @@
+{
+  "index": 9,
+  "batch": 3,
+  "id": "hardstone-bluestone",
+  "name": "Hardstone (Belgian bluestone)",
+  "where_used": "The horizontal bed stones (leggers, south bed renewed 2018: \u00d8 246 cm, 67 cm thick, 9 t)",
+  "contract_parts": [
+    "bed-n",
+    "bed-s"
+  ],
+  "scale_m": [
+    1.0,
+    1.0
+  ],
+  "scale_notes": "Belgian bluestone (arduin / petit granit): 1.0 m x 1.0 m tile (fine fossil crinoid flecks on honed \u00d8 2.46 m bed stone)",
+  "sources": [
+    {
+      "role": "primary",
+      "provider": "ambientCG",
+      "asset_id": "Granite006A",
+      "url": "https://ambientcg.com/view?id=Granite006A",
+      "license": "CC0 1.0 Universal",
+      "authors": [
+        "Lennart Demes (ambientCG)"
+      ],
+      "source_dimensions_mm": null
+    }
+  ],
+  "colour_references": [
+    {
+      "sample_key": "hardstone_bluestone_bed",
+      "source_file": "IMG_2036.mov @ 1.0s",
+      "crop_norm": [
+        0.275,
+        0.545,
+        0.325,
+        0.58
+      ],
+      "sampled_srgb_hex": "#8b8482",
+      "sampled_linear_rgb": [
+        0.2582,
+        0.2307,
+        0.2232
+      ],
+      "note": "Belgian bluestone bed surface showing through swept chalk track"
+    }
+  ],
+  "footage_ref_image": "local/material-refs/ref_2036_runners.png",
+  "footage_ref_box": [
+    0.23,
+    0.48,
+    0.65,
+    0.68
+  ],
+  "pbr": {
+    "target_srgb_hex": "#686d73",
+    "target_note": "Sampled from IMG_2036 bed surface peeking through chalk track (#8b8482 with chalk dust), calibrated to honed dark blue-grey Belgian arduin (Commons ref #18-19)",
+    "roughness_range": [
+      0.5,
+      0.72
+    ],
+    "metallic": 0.0,
+    "normal_strength": 0.75,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Belgian bluestone (bed stone)",
+      "blender_name": "mat_hardstone_bluestone",
+      "target_srgb_hex": "#686d73",
+      "achieved_median_srgb_hex": "#686d73",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/hardstone-bluestone/basecolor_2k.png",
+          "normal": "assets/materials/hardstone-bluestone/normal_2k.png",
+          "roughness": "assets/materials/hardstone-bluestone/roughness_2k.png",
+          "ao": "assets/materials/hardstone-bluestone/ao_2k.png",
+          "orm": "assets/materials/hardstone-bluestone/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/hardstone-bluestone/basecolor_1k.png",
+          "normal": "assets/materials/hardstone-bluestone/normal_1k.png",
+          "roughness": "assets/materials/hardstone-bluestone/roughness_1k.png",
+          "ao": "assets/materials/hardstone-bluestone/ao_1k.png",
+          "orm": "assets/materials/hardstone-bluestone/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/hardstone-bluestone/basecolor_2k.ktx2",
+          "normal": "app/public/textures/hardstone-bluestone/normal_2k.ktx2",
+          "roughness": "app/public/textures/hardstone-bluestone/roughness_2k.ktx2",
+          "ao": "app/public/textures/hardstone-bluestone/ao_2k.ktx2",
+          "orm": "app/public/textures/hardstone-bluestone/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/hardstone-bluestone/basecolor_1k.ktx2",
+          "normal": "app/public/textures/hardstone-bluestone/normal_1k.ktx2",
+          "roughness": "app/public/textures/hardstone-bluestone/roughness_1k.ktx2",
+          "ao": "app/public/textures/hardstone-bluestone/ao_1k.ktx2",
+          "orm": "app/public/textures/hardstone-bluestone/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/hardstone-bluestone/basecolor.ktx2",
+          "normal": "app/public/textures-phone/hardstone-bluestone/normal.ktx2",
+          "orm": "app/public/textures-phone/hardstone-bluestone/orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/hardstone-bluestone/basecolor.ktx2",
+          "orm": "app/public/textures-preview/hardstone-bluestone/orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "ktx2_encoding": {
+    "tool": "basisu 2.50.0",
+    "desktop_2k": "UASTC LDR 4x4 + Zstandard supercompression, mipmaps, sRGB (basecolor) / linear (normal, roughness, ao, orm, metallic)",
+    "phone_1k": "ETC1S q=160 (opaque basecolor) / UASTC+Zstd (RGBA basecolor & linear PBR/normal maps), mipmaps"
+  }
+}

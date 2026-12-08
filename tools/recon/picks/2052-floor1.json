@@ -1,0 +1,8 @@
+{
+ "note": "IMG_2052 floor-1: full-resolution pixel polygons on the undistorted B keyframes (local/recon/2052-door-drive/B/ws/images), drawn on visitor-floor planks only (7 Dec)",
+ "frames": {
+  "1197": [[0, 730], [560, 660], [580, 800], [520, 1000], [380, 1079], [0, 1079]],
+  "1217": [[0, 800], [300, 740], [460, 900], [720, 980], [820, 1079], [0, 1079]],
+  "1255": [[0, 930], [110, 900], [220, 1010], [520, 1060], [520, 1079], [0, 1079]]
+ }
+}

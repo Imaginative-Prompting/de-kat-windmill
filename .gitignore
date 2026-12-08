@@ -1,0 +1,44 @@
+# Media is never tracked: `npm run media` downloads the built set into app/public, and docs/BUILDING.md rebuilds it.
+# Source footage, downloads, probes and venvs (the tools' working folders).
+/data/
+/local/
+# Review stills and clips the gates write.
+/review/
+# Blender: exports are rebuilt by blender/*.py; backups never.
+blender/out/
+blender/bake/out/
+*.blend1
+# The app's build output and the models it serves (the asset step copies them from blender/out, or the media download).
+node_modules/
+dist/
+dist-check/
+app/public/models/
+.vite/
+__pycache__/
+*.pyc
+.DS_Store
+# Textures and audio are media: their manifests and the scripts that build them are tracked.
+assets/**/*.png
+assets/**/*.jpg
+assets/**/*.jpeg
+assets/**/*.exr
+assets/**/*.tif
+assets/**/*.ktx2
+assets/**/source/
+app/public/textures/
+app/public/textures-phone/
+app/public/textures-preview/
+app/public/audio/*
+!app/public/audio/SOURCES.md
+# Environment media: HDRIs, props and meshes; small JSON presets and manifests stay tracked.
+assets/**/*.hdr
+assets/**/*.glb
+app/public/env/**
+!app/public/env/**/
+!app/public/env/**/*.json
+# Baked lighting: lightmaps, probe binaries and area GLBs are media; the manifests stay tracked.
+app/public/bake/**
+!app/public/bake/**/
+!app/public/bake/**/*.json
+# The media download's archive and partial files.
+/media/cache/

@@ -1,0 +1,114 @@
+{
+  "index": 43,
+  "wp": "WP-21f",
+  "id": "cap-interior-thatch",
+  "name": "Cap & upper octagon interior reed thatch behind horizontal laths (rietlatten)",
+  "where_used": "Inner surface of upper octagon shell (part:thatch) and cap interior roof lining (part:cap) seen along shaft-up and cap-orbit",
+  "contract_parts": [
+    "thatch",
+    "cap"
+  ],
+  "scale_m": [
+    1.5,
+    1.5
+  ],
+  "scale_notes": "Seamless 1.5 x 1.5 m tile (4 horizontal rietlatten rows at 37.5 cm spacing over pure vertical golden reed thatch)",
+  "estimation_status": "photo-derived",
+  "footage_provenance": {
+    "source_type": "Wikimedia Commons De Kat interior photo (area unfilmed in the 30 Nov capture)",
+    "commons_file": "File:Molen De Kat, achtkantstijl veldkruis.jpg",
+    "author": "Rasbak",
+    "license": "CC BY-SA 3.0",
+    "estimation_status": "photo-derived",
+    "release6_commons_2011": {
+      "confidence": "estimated",
+      "note": "Calibrated from 2011 Wikimedia Commons RCE interior photos of Molen De Kat (bovenwiel, bovenbonkelaar, vangbalk, boventafelement, pentegel bovenas); the 30 Nov 2026 capture did not ascend above the stage."
+    }
+  },
+  "provenance_note": "Directly sampled and flash-neutralized from Rasbak's openly licensed Wikimedia Commons interior photograph of De Kat's upper octagon reed wall and rietlatten.",
+  "sources": [
+    {
+      "role": "primary interior reed thatch & rietlatten photo (De Kat upper octagon)",
+      "provider": "Wikimedia Commons",
+      "asset_id": "File:Molen De Kat, achtkantstijl veldkruis.jpg",
+      "author": "Rasbak",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Molen_De_Kat,_achtkantstijl_veldkruis.jpg"
+    },
+    {
+      "role": "context reference (De Kat upper octagon walls & floor)",
+      "provider": "Wikimedia Commons",
+      "asset_id": "File:Molen De Kat, achtkantstijl ondertafelement veldkruis.jpg",
+      "author": "Rasbak",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Molen_De_Kat,_achtkantstijl_ondertafelement_veldkruis.jpg"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.74,
+      0.96
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.15,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Interior golden reed thatch behind wooden rietlatten (photo-derived)",
+      "blender_name": "mat_cap_interior_thatch",
+      "estimation_status": "photo-derived",
+      "achieved_median_srgb_hex": "#9a877b",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/cap-interior-thatch/basecolor_2k.png",
+          "normal": "assets/materials/cap-interior-thatch/normal_2k.png",
+          "roughness": "assets/materials/cap-interior-thatch/roughness_2k.png",
+          "ao": "assets/materials/cap-interior-thatch/ao_2k.png",
+          "orm": "assets/materials/cap-interior-thatch/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/cap-interior-thatch/basecolor_1k.png",
+          "normal": "assets/materials/cap-interior-thatch/normal_1k.png",
+          "roughness": "assets/materials/cap-interior-thatch/roughness_1k.png",
+          "ao": "assets/materials/cap-interior-thatch/ao_1k.png",
+          "orm": "assets/materials/cap-interior-thatch/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/cap-interior-thatch/basecolor_2k.ktx2",
+          "normal": "app/public/textures/cap-interior-thatch/normal_2k.ktx2",
+          "roughness": "app/public/textures/cap-interior-thatch/roughness_2k.ktx2",
+          "ao": "app/public/textures/cap-interior-thatch/ao_2k.ktx2",
+          "orm": "app/public/textures/cap-interior-thatch/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/cap-interior-thatch/basecolor_1k.ktx2",
+          "normal": "app/public/textures/cap-interior-thatch/normal_1k.ktx2",
+          "roughness": "app/public/textures/cap-interior-thatch/roughness_1k.ktx2",
+          "ao": "app/public/textures/cap-interior-thatch/ao_1k.ktx2",
+          "orm": "app/public/textures/cap-interior-thatch/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/cap-interior-thatch/basecolor.ktx2",
+          "normal": "app/public/textures-phone/cap-interior-thatch/normal.ktx2",
+          "orm": "app/public/textures-phone/cap-interior-thatch/orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/cap-interior-thatch/basecolor.ktx2",
+          "orm": "app/public/textures-preview/cap-interior-thatch/orm.ktx2"
+        }
+      },
+      "confidence": "estimated"
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "confidence": "estimated"
+}

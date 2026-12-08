@@ -1,0 +1,6 @@
+{
+  "groups": [
+    ["df-machine-stone-wheel-s-and-spindle-s", "machine-df-spindle-south", "machine-df-stone-wheel-south"],
+    ["df-machine-stone-wheel-n-and-spindle-n", "machine-df-spindle-north", "machine-df-stone-wheel-north"]
+  ]
+}

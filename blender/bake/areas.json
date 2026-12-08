@@ -1,0 +1,2986 @@
+{
+  "about": "WP-22 baked-lighting area configurations for De Kat (Zaanse Schans). Coordinates in Blender Z-up metres (+X=east, +Y=north, +Z=up). Exported probe grids and manifests convert to glTF Y-up (+X=east, +Y=up, +Z=south).",
+  "lighting_preset_file": "app/public/env/lighting.json",
+  "default_preset": "overcast_30nov",
+  "areas": {
+    "runners-n": {
+      "label": "Ground floor: open chalk runners (Layout B south pair)",
+      "anchor": "anchor:runners-s",
+      "review_tag": "img2036",
+      "reference_frame": "local/projection/2036/frame-00057.png",
+      "static_objects": [
+        {
+          "name": "part:bed-s",
+          "uv_weight": 3.6,
+          "cylindrical_unwrap": true,
+          "cylindrical_center_b": [
+            0.73,
+            -1.66
+          ]
+        },
+        {
+          "name": "part:runner-plaque",
+          "uv_weight": 2.8
+        },
+        {
+          "name": "part:runner-barrier",
+          "uv_weight": 4.5,
+          "smart_angle_limit_deg": 89.0,
+          "min_island_px_1k": 6.0
+        },
+        {
+          "name": "part:runner-lamps",
+          "uv_weight": 1.8
+        },
+        {
+          "name": "part:stair-0-1",
+          "uv_weight": 1.6
+        },
+        {
+          "name": "part:floor-1",
+          "uv_weight": 1.15
+        },
+        {
+          "name": "part:base",
+          "uv_weight": 1.0
+        },
+        {
+          "name": "part:floor-0",
+          "uv_weight": 1.0,
+          "shrink_underground": true
+        },
+        {
+          "name": "part:red-room",
+          "uv_weight": 1.0
+        },
+        {
+          "name": "part:spoorbalk",
+          "uv_weight": 1.4
+        },
+        {
+          "name": "part:kapperij-frame",
+          "uv_weight": 1.4
+        },
+        {
+          "name": "part:shed",
+          "uv_weight": 0.28
+        },
+        {
+          "name": "part:bed-n",
+          "uv_weight": 0.9
+        },
+        {
+          "name": "part:stamperpotten",
+          "uv_weight": 1.0
+        },
+        {
+          "name": "part:tub-ratchet",
+          "uv_weight": 0.9
+        },
+        {
+          "name": "part:runner-rear-fence",
+          "uv_weight": 1.6,
+          "min_island_px_1k": 5.0
+        },
+        {
+          "name": "part:ground-rope-coils",
+          "uv_weight": 1.4,
+          "smart_angle_limit_deg": 89.0,
+          "min_island_px_1k": 5.0
+        },
+        {
+          "name": "part:cap-model",
+          "uv_weight": 1.4
+        },
+        {
+          "name": "part:kapperij-barrels",
+          "uv_weight": 1.0
+        },
+        {
+          "name": "part:kapperij-ropes",
+          "uv_weight": 2.5,
+          "smart_angle_limit_deg": 89.0,
+          "min_island_px_1k": 6.0
+        },
+        {
+          "name": "part:mill-signage",
+          "uv_weight": 1.6
+        },
+        {
+          "name": "part:ground-displays",
+          "uv_weight": 1.2
+        }
+      ],
+      "moving_objects": [
+        "part:spindle-n",
+        "part:stone-wheel-n",
+        "part:runner-frame-n",
+        "part:runner-n-1",
+        "part:runner-n-2",
+        "part:sweeps-n",
+        "part:spindle-s",
+        "part:stone-wheel-s",
+        "part:runner-frame-s",
+        "part:runner-s-1",
+        "part:runner-s-2",
+        "part:sweeps-s",
+        "part:upright-shaft",
+        "part:lantern",
+        "part:lower-wallower",
+        "part:camshaft",
+        "part:cam-wheel",
+        "part:tub",
+        "part:chisel-1",
+        "part:chisel-2",
+        "part:chisel-3",
+        "part:chisel-4",
+        "part:pestle-1",
+        "part:pestle-2"
+      ],
+      "bake": {
+        "samples_diffuse": 256,
+        "samples_ao": 64,
+        "ao_distance_m": 1.25,
+        "ao_blend": 0.15,
+        "margin_px_2k": 10,
+        "uv_pack_margin": 0.0018,
+        "chalk_pair": "s",
+        "chalk_bounce_floor_albedo": [
+          0.38,
+          0.35,
+          0.31
+        ],
+        "chalk_bounce_radius_m": 4.2,
+        "chalk_bounce_center_b": [
+          0.73,
+          -1.66,
+          0.5
+        ],
+        "exposure_scale": 2.0,
+        "calibration_rgb": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_hdr_scale": 4.2
+      },
+      "window_portals": [
+        {
+          "id": "win_n_stair",
+          "above": "floor-0",
+          "note": "Real north exit doorway & north shed window daylight behind DOWN stair (R12 v2: balanced cool spill for rear stone R/B & corridor floor/rr-wall)",
+          "position_b": [
+            2.5,
+            4.95,
+            1.35
+          ],
+          "target_b": [
+            0.95,
+            -0.95,
+            0.55
+          ],
+          "size_x": 1.15,
+          "size_y": 1.85,
+          "sky_color": [
+            0.8192,
+            0.8928,
+            1.0153
+          ],
+          "fallback_power_w": 52.0,
+          "spread_deg": 95.0
+        },
+        {
+          "id": "win_e_shop",
+          "above": "floor-0",
+          "note": "Real east hall entrance passage cool overcast spill from east shop entrance (R12 v3: trimmed 24->10W to keep runner-rim shadow deep & warm)",
+          "position_b": [
+            5.45,
+            -1.65,
+            1.35
+          ],
+          "target_b": [
+            0.73,
+            -1.66,
+            0.85
+          ],
+          "size_x": 1.35,
+          "size_y": 1.85,
+          "sky_color": [
+            0.8308,
+            0.8931,
+            0.9773
+          ],
+          "fallback_power_w": 10.0,
+          "spread_deg": 105.0
+        }
+      ],
+      "interior_lamps": [
+        {
+          "id": "festoon_overhead_se",
+          "above": "floor-0",
+          "note": "Real overhead warm tungsten festoon bulbs above open south runner bed/curb (R12 v3: slightly SW of bed center)",
+          "type": "AREA",
+          "position_b": [
+            0.35,
+            -2.35,
+            2.78
+          ],
+          "target_b": [
+            0.65,
+            -1.75,
+            0.95
+          ],
+          "size_x": 1.1,
+          "size_y": 0.75,
+          "color": [
+            1.0,
+            0.78,
+            0.52
+          ],
+          "power_w": 10.0,
+          "spread_deg": 85.0
+        },
+        {
+          "id": "lamp_bulb_left_fg",
+          "above": "floor-0",
+          "note": "Real bare warm tungsten festoon bulbs visible top-left in IMG_2036 above SW walkway (R12 v3: 135W lifts runner-face & floor from -16% into +-5% PASS)",
+          "type": "POINT",
+          "position_b": [
+            -0.25,
+            -3.05,
+            2.82
+          ],
+          "radius": 0.22,
+          "color": [
+            1.0,
+            0.78,
+            0.52
+          ],
+          "power_w": 135.0
+        },
+        {
+          "id": "lantern_south_post",
+          "above": "floor-0",
+          "note": "The lit lantern on the south corner post (IMG_2053 f804-f930): 5 cm in front of its glass, which build_mill.py puts 1.80 m above floor 0",
+          "type": "POINT",
+          "position_b": [
+            0.57,
+            -4.24,
+            1.8
+          ],
+          "radius": 0.04,
+          "color": [
+            1.0,
+            0.65,
+            0.32
+          ],
+          "power_w": 5.0
+        },
+        {
+          "id": "lantern_east_mid",
+          "above": "floor-0",
+          "note": "The lit box lantern east of the runners (IMG_2036 f57; walk 2 f938/f952/f1546): just under its base, which build_mill.py hangs 2.15 m above floor 0",
+          "type": "POINT",
+          "position_b": [
+            2.34,
+            0.37,
+            2.05
+          ],
+          "radius": 0.14,
+          "color": [
+            1.0,
+            0.65,
+            0.32
+          ],
+          "power_w": 5.0
+        }
+      ],
+      "probe_volume": {
+        "above": "floor-0",
+        "note": "3D irradiance grid enclosing the Layout-B SOUTH open chalk runner sweep volume above bed-s top (R12 v2: 8x8x5 grid + keep_visible spindle-s for real central occlusion)",
+        "bounds_min_b": [
+          -1.25,
+          -3.65,
+          0.82
+        ],
+        "bounds_max_b": [
+          2.75,
+          -0.2,
+          2.65
+        ],
+        "resolution_b": [
+          8,
+          8,
+          5
+        ],
+        "samples_per_probe": 32,
+        "pano_width": 64,
+        "pano_height": 32,
+        "keep_visible": [
+          "part:spindle-s"
+        ]
+      },
+      "extra_probe_volumes": [
+        {
+          "id": "red-room",
+          "above": "floor-0",
+          "owns_bounds": false,
+          "note": "Per-room 3D irradiance grid inside the closed NORTH Red Room walls enclosing runner-n-1/2 (R12 v2: 6x6x4 grid + keep_visible spindle-n)",
+          "bounds_min_b": [
+            -1.95,
+            0.3,
+            0.78
+          ],
+          "bounds_max_b": [
+            0.85,
+            2.85,
+            2.65
+          ],
+          "resolution_b": [
+            6,
+            6,
+            4
+          ],
+          "samples_per_probe": 32,
+          "pano_width": 64,
+          "pano_height": 32,
+          "keep_visible": [
+            "part:spindle-n"
+          ]
+        }
+      ],
+      "reference_camera": {
+        "source": "opencv_cameras",
+        "opencv_cameras_file": "local/bake/cameras_2036_director.json",
+        "frame": 57,
+        "runner_spindle_part": "part:spindle-s",
+        "runner_spindle_deg": 152.55,
+        "width": 1280,
+        "agx_exposure": -0.12
+      },
+      "neighbor_light_areas": [
+        "ground-floor-rest"
+      ],
+      "neighbor_light_scale": 0.85,
+      "neighbor_light_id_scales": {
+        "redroom_overhead": "match_exposure"
+      }
+    },
+    "drive-floor": {
+      "label": "First floor: drive floor (lantern, stone wheels, cam wheel)",
+      "anchor": "anchor:drive-floor",
+      "review_tag": "img2037",
+      "reference_frame": "local/material-refs/ref_2037_drive.png",
+      "static_objects": [
+        {
+          "name": "part:floor-1",
+          "uv_weight": 1.8
+        },
+        {
+          "name": "part:floor-2",
+          "uv_weight": 1.5
+        },
+        {
+          "name": "part:base",
+          "uv_weight": 1.2
+        },
+        {
+          "name": "part:spoorbalk",
+          "uv_weight": 2.0
+        },
+        {
+          "name": "part:stair-1-2",
+          "uv_weight": 1.8
+        },
+        {
+          "name": "part:stair-0-1",
+          "uv_weight": 1.2
+        },
+        {
+          "name": "part:floor-3",
+          "uv_weight": 0.7
+        },
+        {
+          "name": "part:ladder-2-3",
+          "uv_weight": 0.9
+        },
+        {
+          "name": "part:thatch",
+          "uv_weight": 0.5
+        },
+        {
+          "name": "part:weeg",
+          "uv_weight": 0.5
+        },
+        {
+          "name": "part:spindle-wrap-s",
+          "uv_weight": 2.0
+        },
+        {
+          "name": "part:spindle-wrap-n",
+          "uv_weight": 1.8
+        },
+        {
+          "name": "part:drive-fence",
+          "uv_weight": 1.6
+        },
+        {
+          "name": "part:drive-barrels",
+          "uv_weight": 1.6
+        },
+        {
+          "name": "part:mill-signage",
+          "uv_weight": 2.0
+        }
+      ],
+      "moving_objects": [
+        "part:upright-shaft",
+        "part:lantern",
+        "part:lower-wallower",
+        "part:spindle-n",
+        "part:stone-wheel-n",
+        "part:spindle-s",
+        "part:stone-wheel-s",
+        "part:camshaft",
+        "part:cam-wheel"
+      ],
+      "bake": {
+        "samples_diffuse": 256,
+        "samples_ao": 64,
+        "ao_distance_m": 1.25,
+        "ao_blend": 0.24,
+        "margin_px_2k": 10,
+        "uv_pack_margin": 0.002,
+        "exposure_scale": 0.96,
+        "calibration_rgb": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_hdr_scale": 4.8
+      },
+      "window_portals": [
+        {
+          "id": "drive_win_nne",
+          "force_sky_fill": true,
+          "force_sky_fill_why": "R13 (review, 7 Dec): kept although the clear glass also lets the sky in; without these three fills the drive floor read 30 % darker than the frames and far redder (review/light-r13/doors/drive-floor-r12-vs-r13.png).",
+          "note": "Real NNE Flat 0 3x3 weeg window above stage deck (Z=7.34..8.08, daylights SSW walls & floor)",
+          "position_b": [
+            1.538,
+            3.435,
+            7.71
+          ],
+          "target_b": [
+            0.14,
+            -0.31,
+            6.2
+          ],
+          "size_x": 0.78,
+          "size_y": 0.74,
+          "sky_color": [
+            0.7727,
+            0.8426,
+            0.9589
+          ],
+          "fallback_power_w": 38.0,
+          "spread_deg": 125.0
+        },
+        {
+          "id": "drive_door_wnw",
+          "note": "Real WNW Flat 2 open stage doorway above stage deck (R12 v3: 135W drops fence-ne walls-ESE/SSE & camshaft walls-WNW cleanly)",
+          "position_b": [
+            -3.52,
+            1.31,
+            7.7
+          ],
+          "target_b": [
+            0.23,
+            -0.09,
+            6.4
+          ],
+          "size_x": 0.72,
+          "size_y": 1.18,
+          "sky_color": [
+            0.7464,
+            0.8449,
+            1.0133
+          ],
+          "fallback_power_w": 135.0,
+          "spread_deg": 125.0,
+          "force_sky_fill": true
+        },
+        {
+          "id": "drive_win_wsw",
+          "force_sky_fill": true,
+          "force_sky_fill_why": "R13 (review, 7 Dec): kept although the clear glass also lets the sky in; without these three fills the drive floor read 30 % darker than the frames and far redder (review/light-r13/doors/drive-floor-r12-vs-r13.png).",
+          "note": "Real WSW Flat 3 3x3 weeg window above stage deck (R12 v3: 50W drops camshaft:floor below R10 & lowers walls-ESE/SSE)",
+          "position_b": [
+            -3.394,
+            -1.608,
+            7.77
+          ],
+          "target_b": [
+            0.24,
+            0.06,
+            6.2
+          ],
+          "size_x": 0.78,
+          "size_y": 0.74,
+          "sky_color": [
+            0.7492,
+            0.8453,
+            1.001
+          ],
+          "fallback_power_w": 50.0,
+          "spread_deg": 125.0
+        },
+        {
+          "id": "drive_win_sse",
+          "force_sky_fill": true,
+          "force_sky_fill_why": "R13 (review, 7 Dec): kept although the clear glass also lets the sky in; without these three fills the drive floor read 30 % darker than the frames and far redder (review/light-r13/doors/drive-floor-r12-vs-r13.png).",
+          "note": "Real SSE Flat 5 3x3 weeg window above stage deck (R12 v3: 90W aimed lower across floor & NNW wall to lift camshaft:walls-NNW)",
+          "position_b": [
+            1.83,
+            -3.293,
+            7.77
+          ],
+          "target_b": [
+            -0.6,
+            1.5,
+            6.0
+          ],
+          "size_x": 0.78,
+          "size_y": 0.74,
+          "sky_color": [
+            0.7743,
+            0.844,
+            0.94
+          ],
+          "fallback_power_w": 90.0,
+          "spread_deg": 125.0
+        },
+        {
+          "id": "drive_door_ese",
+          "note": "Real ESE Flat 6 open stage doorway above stage deck (R12 v3: 385W balances fence-ne:floor PASS without over-lighting walls-WSW/WNW)",
+          "position_b": [
+            3.52,
+            -1.31,
+            7.7
+          ],
+          "target_b": [
+            -0.23,
+            0.09,
+            6.4
+          ],
+          "size_x": 0.95,
+          "size_y": 1.18,
+          "sky_color": [
+            0.7809,
+            0.8432,
+            0.9284
+          ],
+          "fallback_power_w": 385.0,
+          "spread_deg": 125.0,
+          "force_sky_fill": true
+        }
+      ],
+      "interior_lamps": [
+        {
+          "id": "drive_lantern_rear",
+          "note": "Real hooded warm amber hanging lantern (R12 v3: 80W keeps 2037 walls-ENE inside +-15%)",
+          "type": "AREA",
+          "position_b": [
+            1.78,
+            0.62,
+            6.97
+          ],
+          "target_b": [
+            2.75,
+            1.35,
+            6.97
+          ],
+          "size_x": 0.24,
+          "size_y": 0.24,
+          "spread_deg": 122.0,
+          "color": [
+            1.0,
+            0.567,
+            0.257
+          ],
+          "power_w": 32.0,
+          "r13_note": "3500 K warm bulb at 40 % of 80 W (was 1.0/0.45/0.06): it made the back wall behind the barrels read 0.64 against the 0.41 and much redder (review, 7 Dec). Aimed level, not down: the wall is brightest above the pictures (top/middle/low 0.45/0.54/0.27, ours now 0.40/0.51/0.28, aimed down 0.20/0.40/0.33)."
+        },
+        {
+          "id": "drive_lantern_glow",
+          "note": "Glass side-glow of hooded rear hanging lantern (R12 v3: 18W keeps fence-ne:walls-SSE low)",
+          "type": "POINT",
+          "position_b": [
+            1.72,
+            0.56,
+            6.95
+          ],
+          "radius": 0.14,
+          "color": [
+            1.0,
+            0.49,
+            0.1
+          ],
+          "power_w": 18.0
+        },
+        {
+          "id": "drive_lantern_wsw",
+          "note": "Real warm hanging WSW lantern (db71670 lantern-drive-2; z=5.36 unobstructed; pixel-weighted log-Y LSQ)",
+          "type": "POINT",
+          "position_b": [
+            -2.01,
+            -1.55,
+            6.95
+          ],
+          "radius": 0.14,
+          "color": [
+            1.0,
+            0.55,
+            0.16
+          ],
+          "power_w": 12.0
+        }
+      ],
+      "probe_volume": {
+        "note": "3D irradiance grid enclosing upright shaft, lantern, stone wheels, lower wallower, and cam wheel",
+        "bounds_min_b": [
+          -3.2,
+          -3.2,
+          5.45
+        ],
+        "bounds_max_b": [
+          3.2,
+          3.2,
+          8.6
+        ],
+        "resolution_b": [
+          5,
+          5,
+          3
+        ],
+        "samples_per_probe": 48,
+        "pano_width": 64,
+        "pano_height": 32
+      },
+      "reference_camera": {
+        "source": "opencv_cameras",
+        "opencv_cameras_file": "local/bake/cameras_2037_director.json",
+        "frame": 240,
+        "width": 1280,
+        "agx_exposure": -0.12
+      },
+      "neighbor_light_areas": [
+        "upper-cap"
+      ]
+    },
+    "ground-floor-rest": {
+      "label": "Ground floor: NORTH Red Room (with glazed viewing panes) and WEST chopping tub (kapperij)",
+      "anchor": "anchor:kapperij",
+      "review_tag": "img2053",
+      "reference_frame": "local/material-refs/ref_2053_kapperij.png",
+      "static_objects": [
+        {
+          "name": "part:bed-n",
+          "uv_weight": 2.4,
+          "cylindrical_unwrap": true,
+          "cylindrical_center_b": [
+            -0.73,
+            1.66
+          ]
+        },
+        {
+          "name": "part:red-room",
+          "uv_weight": 2.0
+        },
+        {
+          "name": "part:kapperij-frame",
+          "uv_weight": 2.6
+        },
+        {
+          "name": "part:stamperpotten",
+          "uv_weight": 2.2
+        },
+        {
+          "name": "part:tub-ratchet",
+          "uv_weight": 2.4
+        },
+        {
+          "name": "part:floor-0",
+          "uv_weight": 0.95,
+          "shrink_underground": true
+        },
+        {
+          "name": "part:floor-1",
+          "uv_weight": 1.0
+        },
+        {
+          "name": "part:base",
+          "uv_weight": 0.9
+        },
+        {
+          "name": "part:shed",
+          "uv_weight": 0.5
+        },
+        {
+          "name": "part:bed-s",
+          "uv_weight": 1.0,
+          "cylindrical_unwrap": true,
+          "cylindrical_center_b": [
+            0.73,
+            -1.66
+          ]
+        },
+        {
+          "name": "part:runner-barrier",
+          "uv_weight": 2.5,
+          "smart_angle_limit_deg": 89.0,
+          "min_island_px_1k": 6.0
+        },
+        {
+          "name": "part:runner-plaque",
+          "uv_weight": 1.0
+        },
+        {
+          "name": "part:runner-lamps",
+          "uv_weight": 0.8
+        },
+        {
+          "name": "part:stair-0-1",
+          "uv_weight": 0.9
+        },
+        {
+          "name": "part:spoorbalk",
+          "uv_weight": 0.9
+        },
+        {
+          "name": "part:kapperij-barrels",
+          "uv_weight": 1.8
+        },
+        {
+          "name": "part:kapperij-ropes",
+          "uv_weight": 3.0,
+          "smart_angle_limit_deg": 89.0,
+          "min_island_px_1k": 6.0
+        },
+        {
+          "name": "part:ground-rope-coils",
+          "uv_weight": 1.4
+        },
+        {
+          "name": "part:cap-model",
+          "uv_weight": 1.6
+        },
+        {
+          "name": "part:runner-rear-fence",
+          "uv_weight": 1.0
+        },
+        {
+          "name": "part:mill-signage",
+          "uv_weight": 1.6
+        },
+        {
+          "name": "part:ground-displays",
+          "uv_weight": 1.2
+        }
+      ],
+      "moving_objects": [
+        "part:spindle-n",
+        "part:stone-wheel-n",
+        "part:runner-frame-n",
+        "part:runner-n-1",
+        "part:runner-n-2",
+        "part:sweeps-n",
+        "part:tub",
+        "part:chisel-1",
+        "part:chisel-2",
+        "part:chisel-3",
+        "part:chisel-4",
+        "part:pestle-1",
+        "part:pestle-2"
+      ],
+      "bake": {
+        "samples_diffuse": 256,
+        "samples_ao": 64,
+        "ao_distance_m": 1.25,
+        "ao_blend": 0.12,
+        "margin_px_2k": 10,
+        "uv_pack_margin": 0.0018,
+        "exposure_scale": 4.05,
+        "calibration_rgb": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_hdr_scale": 6.5
+      },
+      "window_portals": [
+        {
+          "id": "kap_win_w1",
+          "above": "floor-0",
+          "note": "Real north kapperij 4x4 dark-green WSW window under DE KAT (R10 d3f90f8: o_in=-4.888m, s=[-1.71,-0.54], z=[0.73,1.94])",
+          "position_b": [
+            -4.892,
+            -0.911,
+            1.333
+          ],
+          "target_b": [
+            -2.546,
+            0.114,
+            1.023
+          ],
+          "size_x": 1.02,
+          "size_y": 1.03,
+          "sky_color": [
+            0.7609,
+            0.8568,
+            1.0106
+          ],
+          "fallback_power_w": 198.0,
+          "spread_deg": 135.0,
+          "force_portal": true
+        },
+        {
+          "id": "kap_win_w2",
+          "above": "floor-0",
+          "note": "Real south kapperij 3x4 white WSW casement window (R10 d3f90f8: o_in=-4.888m, s=[-0.32,+1.11], z=[0.71,1.91])",
+          "position_b": [
+            -4.284,
+            -2.302,
+            1.308
+          ],
+          "target_b": [
+            -1.939,
+            -1.277,
+            0.998
+          ],
+          "size_x": 1.27,
+          "size_y": 1.02,
+          "sky_color": [
+            0.7609,
+            0.8568,
+            1.0106
+          ],
+          "fallback_power_w": 198.0,
+          "spread_deg": 135.0,
+          "force_portal": true
+        },
+        {
+          "id": "kap_win_w3",
+          "above": "floor-0",
+          "note": "Real SW garland 4x4 dark-green WSW window behind drying shed (3736ccc o_w=-5.11m, s=[+2.60,+3.85], z=[0.70,2.08]; NO WSW door)",
+          "position_b": [
+            -3.169,
+            -4.904,
+            1.39
+          ],
+          "target_b": [
+            -0.823,
+            -3.879,
+            1.05
+          ],
+          "size_x": 1.25,
+          "size_y": 1.38,
+          "sky_color": [
+            0.7608,
+            0.8568,
+            1.011
+          ],
+          "fallback_power_w": 176.0,
+          "spread_deg": 135.0,
+          "force_portal": true
+        },
+        {
+          "id": "shop_win_e1",
+          "note": "Real single 16-pane ENE Kalverringdijk shop window (3736ccc o_e=+10.15m, s=[6.10,7.10], z=[1.18,2.26])",
+          "position_b": [
+            11.72,
+            -2.082,
+            1.72
+          ],
+          "target_b": [
+            7.816,
+            -3.787,
+            1.1
+          ],
+          "size_x": 1.0,
+          "size_y": 1.08,
+          "sky_color": [
+            0.7937,
+            0.854,
+            0.9413
+          ],
+          "fallback_power_w": 120.0,
+          "spread_deg": 125.0
+        },
+        {
+          "id": "east_entrance_door",
+          "above": "floor-0",
+          "note": "Real wide-open ENE visitor entrance door (3736ccc o_e=+10.15m, s=[2.46,3.70], z=[0.004,2.18])",
+          "position_b": [
+            10.309,
+            1.143,
+            0.592
+          ],
+          "target_b": [
+            6.406,
+            -0.563,
+            0.6
+          ],
+          "size_x": 1.24,
+          "size_y": 2.18,
+          "sky_color": [
+            0.7951,
+            0.8541,
+            0.9369
+          ],
+          "fallback_power_w": 180.0,
+          "spread_deg": 135.0
+        },
+        {
+          "id": "redroom_win_nw",
+          "above": "floor-0",
+          "note": "Real cool overcast NW window daylight inside rotated 3736ccc Red Room against part:base Flat 1/2 (R10 calibrated on app f596 panes mask: Y 0.124, R/B 2.25)",
+          "position_b": [
+            -0.979,
+            3.742,
+            1.49
+          ],
+          "target_b": [
+            -0.73,
+            1.66,
+            0.95
+          ],
+          "size_x": 0.67,
+          "size_y": 1.06,
+          "sky_color": [
+            0.7651,
+            0.843,
+            0.977
+          ],
+          "fallback_power_w": 0.15,
+          "spread_deg": 80.0
+        },
+        {
+          "id": "redroom_win_ne",
+          "above": "floor-0",
+          "note": "Real cool overcast N/NE daylight inside rotated 3736ccc Red Room against part:base Flat 1 (R10 calibrated on app f596 panes mask: Y 0.124, R/B 2.25)",
+          "position_b": [
+            -0.394,
+            3.504,
+            1.55
+          ],
+          "target_b": [
+            -0.73,
+            1.66,
+            1.05
+          ],
+          "size_x": 1.15,
+          "size_y": 1.15,
+          "sky_color": [
+            0.7497,
+            0.8196,
+            0.9378
+          ],
+          "fallback_power_w": 0.15,
+          "spread_deg": 105.0
+        }
+      ],
+      "interior_lamps": [
+        {
+          "id": "kap_hall_lamp",
+          "above": "floor-0",
+          "note": "Real 6-bulb warm yellow festoon string above kapperij chopping frame & tub (3736ccc part:runner-lamps)",
+          "type": "AREA",
+          "position_b": [
+            -2.65,
+            -0.65,
+            2.75
+          ],
+          "target_b": [
+            -3.05,
+            -0.45,
+            1.05
+          ],
+          "size_x": 1.2,
+          "size_y": 0.65,
+          "color": [
+            1.0,
+            0.86,
+            0.68
+          ],
+          "power_w": 10.0,
+          "spread_deg": 120.0
+        },
+        {
+          "id": "redroom_overhead",
+          "above": "floor-0",
+          "note": "Real warm amber overhead ceiling fixture inside Red Room (R12 v3: 5.0W @ exp 4.05 = 20.25 W*exp, deep amber [1.0,0.26,0.01] for f596 panes Y ~0% & warm R/B without rr-t11 clip)",
+          "type": "AREA",
+          "position_b": [
+            0.28,
+            1.35,
+            2.55
+          ],
+          "target_b": [
+            -0.55,
+            1.66,
+            1.05
+          ],
+          "size_x": 0.6,
+          "size_y": 0.6,
+          "spread_deg": 115.0,
+          "color": [
+            1.0,
+            0.26,
+            0.01
+          ],
+          "power_w": 5.0
+        },
+        {
+          "id": "kap_win_fill_1",
+          "above": "floor-0",
+          "type": "AREA",
+          "position_b": [
+            -4.783,
+            -0.863,
+            1.319
+          ],
+          "target_b": [
+            -2.546,
+            0.114,
+            1.023
+          ],
+          "size_x": 1.02,
+          "size_y": 1.03,
+          "color": [
+            0.761,
+            0.857,
+            1.011
+          ],
+          "power_w": 25.0,
+          "spread_deg": 135.0,
+          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
+        },
+        {
+          "id": "kap_win_fill_2",
+          "above": "floor-0",
+          "type": "AREA",
+          "position_b": [
+            -4.284,
+            -2.302,
+            1.308
+          ],
+          "target_b": [
+            -1.939,
+            -1.277,
+            0.998
+          ],
+          "size_x": 1.27,
+          "size_y": 1.02,
+          "color": [
+            0.761,
+            0.857,
+            1.011
+          ],
+          "power_w": 32.0,
+          "spread_deg": 135.0,
+          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
+        },
+        {
+          "id": "kap_win_fill_3",
+          "above": "floor-0",
+          "type": "AREA",
+          "position_b": [
+            -3.169,
+            -4.904,
+            1.39
+          ],
+          "target_b": [
+            -2.069,
+            -4.424,
+            0.0
+          ],
+          "size_x": 1.25,
+          "size_y": 1.38,
+          "color": [
+            0.761,
+            0.857,
+            1.011
+          ],
+          "power_w": 51.0,
+          "spread_deg": 110.0,
+          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
+        }
+      ],
+      "probe_volume": {
+        "above": "floor-0",
+        "note": "3D irradiance grid covering WEST chopping tub/chisels/stamperpotten and SW kapperij track corner (y_min=-3.0m, cleanly separated from Red Room extra probe grid to prevent cross-wall amber bleed)",
+        "bounds_min_b": [
+          -4.6,
+          -3.0,
+          0.45
+        ],
+        "bounds_max_b": [
+          -0.6,
+          0.25,
+          2.55
+        ],
+        "resolution_b": [
+          5,
+          5,
+          3
+        ],
+        "samples_per_probe": 32,
+        "pano_width": 64,
+        "pano_height": 32
+      },
+      "extra_probe_volumes": [
+        {
+          "id": "red-room",
+          "above": "floor-0",
+          "owns_bounds": true,
+          "note": "Per-room 3D irradiance grid inside closed NORTH Red Room walls enclosing runner-n-1/2 (R12 v2: 6x6x4 grid + keep_visible spindle-n)",
+          "bounds_min_b": [
+            -1.95,
+            0.3,
+            0.78
+          ],
+          "bounds_max_b": [
+            0.85,
+            2.85,
+            2.65
+          ],
+          "resolution_b": [
+            6,
+            6,
+            4
+          ],
+          "samples_per_probe": 32,
+          "pano_width": 64,
+          "pano_height": 32,
+          "keep_visible": [
+            "part:spindle-n"
+          ]
+        }
+      ],
+      "reference_camera": {
+        "source": "opencv_cameras",
+        "opencv_cameras_file": "local/bake/cameras_2053_director.json",
+        "frame": 1629,
+        "width": 1280,
+        "agx_exposure": -0.12
+      },
+      "neighbor_light_areas": [
+        "runners-n"
+      ]
+    },
+    "stage-exterior": {
+      "label": "Stage and exterior: thatch, weeg, stage deck, sheds, quay, and overcast sky",
+      "anchor": "anchor:stage-floor",
+      "review_tag": "img2065",
+      "reference_frame": "data/capture-2026-11-30/IMG_2065.jpeg",
+      "static_objects": [
+        {
+          "name": "part:stage",
+          "uv_weight": 1.45
+        },
+        {
+          "name": "part:thatch",
+          "uv_weight": 1.35
+        },
+        {
+          "name": "part:weeg",
+          "uv_weight": 1.65
+        },
+        {
+          "name": "part:curb",
+          "uv_weight": 1.45
+        },
+        {
+          "name": "part:base",
+          "uv_weight": 1.0
+        },
+        {
+          "name": "part:shed",
+          "uv_weight": 1.1
+        },
+        {
+          "name": "part:drying-shed",
+          "uv_weight": 1.35
+        },
+        {
+          "name": "part:quay",
+          "uv_weight": 0.65
+        },
+        {
+          "name": "part:dock",
+          "uv_weight": 1.15
+        },
+        {
+          "name": "part:crane",
+          "uv_weight": 1.5
+        },
+        {
+          "name": "part:mill-signage",
+          "uv_weight": 1.2
+        }
+      ],
+      "moving_objects": [
+        "part:cap",
+        "part:cap-frame",
+        "part:tail",
+        "part:winding-wheel",
+        "part:windshaft",
+        "part:sails",
+        "part:sail-1",
+        "part:sail-2",
+        "part:sail-3",
+        "part:sail-4",
+        "part:brake-wheel",
+        "part:brake-blocks",
+        "part:brake-lever",
+        "part:stage-gate",
+        "part:stage-gate-se"
+      ],
+      "bake": {
+        "samples_diffuse": 96,
+        "samples_ao": 48,
+        "ao_distance_m": 3.5,
+        "ao_blend": 0.34,
+        "margin_px_2k": 10,
+        "uv_pack_margin": 0.0018,
+        "exposure_scale": 1.32,
+        "calibration_rgb": [
+          1.05,
+          1.02,
+          0.96
+        ]
+      },
+      "window_portals": [],
+      "interior_lamps": [],
+      "probe_volume": {
+        "note": "3D exterior overcast irradiance grid enclosing the turning cap, tail, winding wheel, and 21.76m sail sweep",
+        "bounds_min_b": [
+          -11.5,
+          -11.5,
+          6.8
+        ],
+        "bounds_max_b": [
+          11.5,
+          11.5,
+          27.5
+        ],
+        "resolution_b": [
+          4,
+          4,
+          4
+        ],
+        "samples_per_probe": 32,
+        "pano_width": 64,
+        "pano_height": 32
+      },
+      "reference_camera": {
+        "source": "match_cameras",
+        "match_cameras_file": "blender/out/match_cameras.json",
+        "key": "2065",
+        "width": 1200,
+        "height": 900,
+        "agx_exposure": -0.12
+      }
+    },
+    "upper-cap": {
+      "label": "Upper floors (floors 2-4, shaft-up) and cap interior (cap-orbit, between-cogs)",
+      "anchor": "anchor:cap-centre",
+      "calibration": "estimated",
+      "calibration_note": "Estimated exposure (no footage inside cap): calibrated to drive-floor IMG_2037 luminance and overcast daylight through the cap windshaft/eaves gaps and upper octagon windows under Khronos PBR Neutral.",
+      "review_tag": "img2037_cal",
+      "reference_frame": "local/material-refs/ref_2037_drive.png",
+      "static_objects": [
+        {
+          "name": "part:cap",
+          "uv_weight": 2.0
+        },
+        {
+          "name": "part:cap-frame",
+          "uv_weight": 2.4
+        },
+        {
+          "name": "part:curb",
+          "uv_weight": 2.0
+        },
+        {
+          "name": "part:floor-3",
+          "uv_weight": 1.25
+        },
+        {
+          "name": "part:floor-2",
+          "uv_weight": 1.2
+        },
+        {
+          "name": "part:ladder-3-cap",
+          "uv_weight": 1.8
+        },
+        {
+          "name": "part:ladder-2-3",
+          "uv_weight": 1.6
+        },
+        {
+          "name": "part:thatch",
+          "uv_weight": 1.0
+        },
+        {
+          "name": "part:weeg",
+          "uv_weight": 1.0
+        },
+        {
+          "name": "part:floor-1",
+          "uv_weight": 0.5
+        },
+        {
+          "name": "part:stair-1-2",
+          "uv_weight": 0.6
+        },
+        {
+          "name": "part:mill-signage",
+          "uv_weight": 1.2
+        }
+      ],
+      "moving_objects": [
+        "part:upright-shaft",
+        "part:wallower",
+        "part:windshaft",
+        "part:brake-wheel",
+        "part:brake-blocks",
+        "part:brake-lever",
+        "part:stage-gate",
+        "part:stage-gate-se"
+      ],
+      "bake": {
+        "samples_diffuse": 256,
+        "samples_ao": 64,
+        "ao_distance_m": 1.4,
+        "ao_blend": 0.28,
+        "margin_px_2k": 10,
+        "uv_pack_margin": 0.002,
+        "exposure_scale": 1.85,
+        "calibration_rgb": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_hdr_scale": 4.2
+      },
+      "window_portals": [
+        {
+          "id": "cap_windshaft_gap",
+          "note": "Overcast daylight entering around the windshaft breast opening at the front of the cap",
+          "position_b": [
+            2.25,
+            0.0,
+            17.55
+          ],
+          "target_b": [
+            -0.3,
+            0.0,
+            16.9
+          ],
+          "size_x": 0.95,
+          "size_y": 0.95,
+          "sky_color": [
+            0.772,
+            0.8313,
+            0.9139
+          ],
+          "fallback_power_w": 115.0,
+          "spread_deg": 100.0
+        },
+        {
+          "id": "cap_tail_hatch",
+          "note": "Cool overcast daylight entering the rear cap tail/hatch opening and eaves gap",
+          "position_b": [
+            -2.25,
+            0.0,
+            17.15
+          ],
+          "target_b": [
+            0.45,
+            0.0,
+            16.95
+          ],
+          "size_x": 1.1,
+          "size_y": 0.85,
+          "sky_color": [
+            0.7104,
+            0.8033,
+            0.9579
+          ],
+          "fallback_power_w": 75.0,
+          "spread_deg": 100.0
+        },
+        {
+          "id": "floor3_thatch_win_e",
+          "note": "Real Flat-7 thatch window above floor-3 illuminating ladder-3-cap & wallower underside (Z=13.30..14.11)",
+          "position_b": [
+            2.3,
+            1.08,
+            13.7
+          ],
+          "target_b": [
+            0.0,
+            0.0,
+            13.5
+          ],
+          "size_x": 0.85,
+          "size_y": 0.75,
+          "sky_color": [
+            0.7447,
+            0.8008,
+            0.8814
+          ],
+          "fallback_power_w": 70.0,
+          "spread_deg": 100.0
+        },
+        {
+          "id": "floor3_shutter_w",
+          "note": "Real Flat-3 thatch window above floor-3 (Z=13.26..14.09)",
+          "position_b": [
+            -2.3,
+            -1.08,
+            13.68
+          ],
+          "target_b": [
+            0.0,
+            0.0,
+            13.1
+          ],
+          "size_x": 0.9,
+          "size_y": 0.8,
+          "sky_color": [
+            0.7129,
+            0.8034,
+            0.9493
+          ],
+          "fallback_power_w": 75.0,
+          "spread_deg": 100.0
+        },
+        {
+          "id": "floor2_thatch_win_w",
+          "note": "Real Flat-2 thatch window above floor-2 (Datum A floor-2=8.70, window-thatch-flat-2 Z=10.31..11.15)",
+          "position_b": [
+            -3.1,
+            0.85,
+            10.73
+          ],
+          "target_b": [
+            0.0,
+            0.0,
+            9.8
+          ],
+          "size_x": 0.8,
+          "size_y": 0.8,
+          "sky_color": [
+            0.7256,
+            0.8219,
+            0.986
+          ],
+          "fallback_power_w": 95.0,
+          "spread_deg": 100.0
+        }
+      ],
+      "interior_lamps": [
+        {
+          "id": "cap_work_lamp",
+          "note": "Warm amber work lamp inside cap matched to IMG_2037 drive-floor warmth under Neutral",
+          "type": "POINT",
+          "position_b": [
+            -1.15,
+            1.25,
+            18.15
+          ],
+          "radius": 0.14,
+          "color": [
+            1.0,
+            0.56,
+            0.16
+          ],
+          "power_w": 135.0
+        },
+        {
+          "id": "floor3_upper_lamp",
+          "note": "Warm upper floor-3 work lamp below curb bouncing light up through curb into cap",
+          "type": "POINT",
+          "position_b": [
+            -0.95,
+            1.15,
+            15.15
+          ],
+          "radius": 0.14,
+          "color": [
+            1.0,
+            0.54,
+            0.15
+          ],
+          "power_w": 95.0
+        },
+        {
+          "id": "floor3_lamp",
+          "note": "Warm work lamp on floor-3 along shaft-up track",
+          "type": "POINT",
+          "position_b": [
+            1.35,
+            -1.1,
+            13.45
+          ],
+          "radius": 0.14,
+          "color": [
+            1.0,
+            0.54,
+            0.15
+          ],
+          "power_w": 85.0
+        }
+      ],
+      "probe_volume": {
+        "note": "3D irradiance grid spanning floors 2-4 (shaft-up) and cap interior (wallower, brake wheel, windshaft, brake blocks/lever)",
+        "bounds_min_b": [
+          -2.6,
+          -2.4,
+          8.65
+        ],
+        "bounds_max_b": [
+          3.2,
+          2.4,
+          18.8
+        ],
+        "resolution_b": [
+          4,
+          4,
+          5
+        ],
+        "samples_per_probe": 48,
+        "pano_width": 64,
+        "pano_height": 32
+      },
+      "reference_camera": {
+        "source": "manual",
+        "position_b": [
+          -1.8,
+          -1.45,
+          17.55
+        ],
+        "target_b": [
+          0.55,
+          0.1,
+          16.95
+        ],
+        "focal_length_mm": 18.0,
+        "width": 1280,
+        "height": 720,
+        "agx_exposure": -0.12,
+        "ref_label": "Calibration ref: IMG_2037 drive floor (cap exposure = ESTIMATED)"
+      },
+      "neighbor_light_areas": [
+        "drive-floor"
+      ]
+    },
+    "whole-mill": {
+      "label": "Whole mill unified physical bake (all 38 static parts, 6 probe grids, exposure_scale=1.0; per-room adaptation in room_exposures)",
+      "anchor": "anchor:stage-floor",
+      "calibration": "physical-unified",
+      "calibration_note": "Single physical Cycles solve at exposure_scale=1.0 across the entire mill; per-room eye adaptation lives in room_exposures data only.",
+      "static_objects": [
+        {
+          "name": "part:bed-s",
+          "uv_weight": 3.0,
+          "cylindrical_unwrap": true,
+          "cylindrical_center_b": [
+            0.73,
+            -1.66
+          ]
+        },
+        {
+          "name": "part:bed-n",
+          "uv_weight": 2.2,
+          "cylindrical_unwrap": true,
+          "cylindrical_center_b": [
+            -0.73,
+            1.66
+          ]
+        },
+        {
+          "name": "part:runner-barrier",
+          "uv_weight": 3.2,
+          "smart_angle_limit_deg": 89.0,
+          "min_island_px_1k": 4.0
+        },
+        {
+          "name": "part:runner-plaque",
+          "uv_weight": 2.4
+        },
+        {
+          "name": "part:runner-lamps",
+          "uv_weight": 1.6
+        },
+        {
+          "name": "part:runner-rear-fence",
+          "uv_weight": 1.6,
+          "min_island_px_1k": 4.0
+        },
+        {
+          "name": "part:red-room",
+          "uv_weight": 1.8
+        },
+        {
+          "name": "part:kapperij-frame",
+          "uv_weight": 2.4
+        },
+        {
+          "name": "part:stamperpotten",
+          "uv_weight": 2.0
+        },
+        {
+          "name": "part:tub-ratchet",
+          "uv_weight": 2.2
+        },
+        {
+          "name": "part:kapperij-barrels",
+          "uv_weight": 1.6
+        },
+        {
+          "name": "part:kapperij-ropes",
+          "uv_weight": 2.4,
+          "smart_angle_limit_deg": 89.0,
+          "min_island_px_1k": 4.0
+        },
+        {
+          "name": "part:cap-model",
+          "uv_weight": 1.5
+        },
+        {
+          "name": "part:ground-displays",
+          "uv_weight": 1.4
+        },
+        {
+          "name": "part:floor-0",
+          "uv_weight": 2.6,
+          "shrink_underground": true
+        },
+        {
+          "name": "part:floor-1",
+          "uv_weight": 1.65
+        },
+        {
+          "name": "part:floor-2",
+          "uv_weight": 1.3
+        },
+        {
+          "name": "part:floor-3",
+          "uv_weight": 1.15
+        },
+        {
+          "name": "part:spoorbalk",
+          "uv_weight": 1.8
+        },
+        {
+          "name": "part:stair-0-1",
+          "uv_weight": 1.5
+        },
+        {
+          "name": "part:stair-1-2",
+          "uv_weight": 1.6
+        },
+        {
+          "name": "part:ladder-2-3",
+          "uv_weight": 1.5
+        },
+        {
+          "name": "part:ladder-3-cap",
+          "uv_weight": 1.6
+        },
+        {
+          "name": "part:spindle-wrap-s",
+          "uv_weight": 1.8
+        },
+        {
+          "name": "part:spindle-wrap-n",
+          "uv_weight": 1.8
+        },
+        {
+          "name": "part:drive-fence",
+          "uv_weight": 1.6
+        },
+        {
+          "name": "part:drive-barrels",
+          "uv_weight": 1.6
+        },
+        {
+          "name": "part:mill-signage",
+          "uv_weight": 1.8
+        },
+        {
+          "name": "part:base",
+          "uv_weight": 1.35
+        },
+        {
+          "name": "part:weeg",
+          "uv_weight": 1.35
+        },
+        {
+          "name": "part:curb",
+          "uv_weight": 1.5
+        },
+        {
+          "name": "part:stage",
+          "uv_weight": 1.45
+        },
+        {
+          "name": "part:thatch",
+          "uv_weight": 1.5,
+          "smart_angle_limit_deg": 89.0,
+          "min_island_px_1k": 3.0
+        },
+        {
+          "name": "part:shed",
+          "uv_weight": 0.85
+        },
+        {
+          "name": "part:drying-shed",
+          "uv_weight": 1.0
+        },
+        {
+          "name": "part:crane",
+          "uv_weight": 1.3
+        },
+        {
+          "name": "part:dock",
+          "uv_weight": 0.9
+        },
+        {
+          "name": "part:quay",
+          "uv_weight": 0.35
+        }
+      ],
+      "moving_objects": [
+        "part:brake-blocks",
+        "part:brake-lever",
+        "part:brake-wheel",
+        "part:cam-wheel",
+        "part:camshaft",
+        "part:chisel-1",
+        "part:chisel-2",
+        "part:chisel-3",
+        "part:chisel-4",
+        "part:lantern",
+        "part:lower-wallower",
+        "part:pestle-1",
+        "part:pestle-2",
+        "part:runner-frame-n",
+        "part:runner-frame-s",
+        "part:runner-n-1",
+        "part:runner-n-2",
+        "part:runner-s-1",
+        "part:runner-s-2",
+        "part:sail-1",
+        "part:sail-2",
+        "part:sail-3",
+        "part:sail-4",
+        "part:sails",
+        "part:stage-gate",
+        "part:stage-gate-se",
+        "part:stone-wheel-n",
+        "part:stone-wheel-s",
+        "part:sweeps-n",
+        "part:sweeps-s",
+        "part:tail",
+        "part:tub",
+        "part:wallower",
+        "part:wervelbalk-n",
+        "part:wervelbalk-s",
+        "part:winding-wheel",
+        "part:windshaft"
+      ],
+      "rotational_occluders": [
+        "part:lower-wallower",
+        "part:stone-wheel-n",
+        "part:stone-wheel-s"
+      ],
+      "bake": {
+        "samples_diffuse": 256,
+        "samples_ao": 32,
+        "ao_distance_m": 1.5,
+        "ao_blend": 0.12,
+        "margin_px_2k": 14,
+        "uv_pack_margin": 0.001,
+        "visibility_weighting": true,
+        "denoise_bilateral": true,
+        "denoise_radius": 4,
+        "denoise_sigma_s": 2.5,
+        "denoise_sigma_r": 0.35,
+        "denoise_passes": 2,
+        "chalk_pair": "s",
+        "chalk_bounce_floor_albedo": [
+          0.38,
+          0.35,
+          0.31
+        ],
+        "chalk_bounce_radius_m": 4.2,
+        "chalk_bounce_center_b": [
+          0.73,
+          -1.66,
+          0.5
+        ],
+        "exposure_scale": 1.0,
+        "calibration_rgb": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_hdr_scale": 4.0,
+        "default_min_island_px_1k": 1.5
+      },
+      "window_portals": [
+        {
+          "id": "win_n_stair",
+          "above": "floor-0",
+          "note": "Real north exit doorway (R12 root-cause fix: 105W cool daylight aimed down rr-corridor floor & rear stone)",
+          "position_b": [
+            2.5,
+            4.95,
+            1.35
+          ],
+          "target_b": [
+            2.5,
+            2.052,
+            0.574
+          ],
+          "size_x": 1.15,
+          "size_y": 1.85,
+          "sky_color": [
+            0.7704,
+            0.8698,
+            1.0411
+          ],
+          "fallback_power_w": 95.0,
+          "spread_deg": 100.0
+        },
+        {
+          "id": "win_e_shop",
+          "above": "floor-0",
+          "note": "Real east hall entrance passage cool overcast spill from east shop entrance (R12 v3: trimmed 24->10W to keep runner-rim shadow deep & warm)",
+          "position_b": [
+            5.45,
+            -1.65,
+            1.35
+          ],
+          "target_b": [
+            0.73,
+            -1.66,
+            0.85
+          ],
+          "size_x": 1.35,
+          "size_y": 1.85,
+          "sky_color": [
+            0.8238,
+            0.8926,
+            1.0031
+          ],
+          "fallback_power_w": 10.0,
+          "spread_deg": 105.0
+        },
+        {
+          "id": "kap_win_w1",
+          "above": "floor-0",
+          "note": "Real north kapperij 4x4 dark-green WSW window under DE KAT (R10 d3f90f8: o_in=-4.888m, s=[-1.71,-0.54], z=[0.73,1.94])",
+          "position_b": [
+            -4.892,
+            -0.911,
+            1.333
+          ],
+          "target_b": [
+            -2.546,
+            0.114,
+            1.023
+          ],
+          "size_x": 1.02,
+          "size_y": 1.03,
+          "sky_color": [
+            0.7791,
+            0.856,
+            0.9645
+          ],
+          "fallback_power_w": 198.0,
+          "spread_deg": 135.0,
+          "force_portal": true
+        },
+        {
+          "id": "kap_win_w2",
+          "above": "floor-0",
+          "note": "Real south kapperij 3x4 white WSW casement window (R10 d3f90f8: o_in=-4.888m, s=[-0.32,+1.11], z=[0.71,1.91])",
+          "position_b": [
+            -4.284,
+            -2.302,
+            1.308
+          ],
+          "target_b": [
+            -1.939,
+            -1.277,
+            0.998
+          ],
+          "size_x": 1.27,
+          "size_y": 1.02,
+          "sky_color": [
+            0.7791,
+            0.856,
+            0.9645
+          ],
+          "fallback_power_w": 198.0,
+          "spread_deg": 135.0,
+          "force_portal": true
+        },
+        {
+          "id": "kap_win_w3",
+          "above": "floor-0",
+          "note": "Real SW garland 4x4 dark-green WSW window behind drying shed (3736ccc o_w=-5.11m, s=[+2.60,+3.85], z=[0.70,2.08]; NO WSW door)",
+          "position_b": [
+            -3.169,
+            -4.904,
+            1.39
+          ],
+          "target_b": [
+            -0.823,
+            -3.879,
+            1.05
+          ],
+          "size_x": 1.25,
+          "size_y": 1.38,
+          "sky_color": [
+            0.7789,
+            0.856,
+            0.9649
+          ],
+          "fallback_power_w": 176.0,
+          "spread_deg": 135.0,
+          "force_portal": true
+        },
+        {
+          "id": "shop_win_e1",
+          "note": "Real single 16-pane ENE Kalverringdijk shop window (3736ccc o_e=+10.15m, s=[6.10,7.10], z=[1.18,2.26])",
+          "position_b": [
+            11.72,
+            -2.082,
+            1.72
+          ],
+          "target_b": [
+            7.816,
+            -3.787,
+            1.1
+          ],
+          "size_x": 1.0,
+          "size_y": 1.08,
+          "sky_color": [
+            0.7808,
+            0.8541,
+            0.978
+          ],
+          "fallback_power_w": 120.0,
+          "spread_deg": 125.0,
+          "force_portal": true
+        },
+        {
+          "id": "east_entrance_door",
+          "above": "floor-0",
+          "note": "Real wide-open ENE visitor entrance door (3736ccc o_e=+10.15m, s=[2.46,3.70], z=[0.004,2.18])",
+          "position_b": [
+            10.309,
+            1.143,
+            0.592
+          ],
+          "target_b": [
+            6.406,
+            -0.563,
+            0.6
+          ],
+          "size_x": 1.24,
+          "size_y": 2.18,
+          "sky_color": [
+            0.7821,
+            0.8541,
+            0.9746
+          ],
+          "fallback_power_w": 180.0,
+          "spread_deg": 135.0,
+          "force_portal": true
+        },
+        {
+          "id": "redroom_win_nw",
+          "above": "floor-0",
+          "note": "Real cool overcast NW window daylight inside rotated 3736ccc Red Room against part:base Flat 1/2 (R10 calibrated on app f596 panes mask: Y 0.124, R/B 2.25)",
+          "position_b": [
+            -0.979,
+            3.742,
+            1.49
+          ],
+          "target_b": [
+            -0.73,
+            1.66,
+            0.95
+          ],
+          "size_x": 0.67,
+          "size_y": 1.06,
+          "sky_color": [
+            0.7469,
+            0.8448,
+            1.0126
+          ],
+          "fallback_power_w": 0.15,
+          "spread_deg": 80.0
+        },
+        {
+          "id": "redroom_win_ne",
+          "above": "floor-0",
+          "note": "Real cool overcast N/NE daylight inside rotated 3736ccc Red Room against part:base Flat 1 (R10 calibrated on app f596 panes mask: Y 0.124, R/B 2.25)",
+          "position_b": [
+            -0.394,
+            3.504,
+            1.55
+          ],
+          "target_b": [
+            -0.73,
+            1.66,
+            1.05
+          ],
+          "size_x": 1.15,
+          "size_y": 1.15,
+          "sky_color": [
+            0.7301,
+            0.8213,
+            0.9792
+          ],
+          "fallback_power_w": 0.15,
+          "spread_deg": 105.0
+        },
+        {
+          "id": "drive_win_nne",
+          "force_sky_fill": true,
+          "force_sky_fill_why": "R13 (review, 7 Dec): kept although the clear glass also lets the sky in; without these three fills the drive floor read 30 % darker than the frames and far redder (review/light-r13/doors/drive-floor-r12-vs-r13.png).",
+          "note": "Real NNE Flat 0 window (R12 root-cause fix: 78deg spread aimed down to avoid walls-SSE flood)",
+          "position_b": [
+            1.538,
+            3.435,
+            7.71
+          ],
+          "target_b": [
+            0.551,
+            1.231,
+            7.063
+          ],
+          "size_x": 0.78,
+          "size_y": 0.74,
+          "sky_color": [
+            0.7548,
+            0.8439,
+            0.9987
+          ],
+          "fallback_power_w": 36.0,
+          "spread_deg": 95.0
+        },
+        {
+          "id": "drive_door_wnw",
+          "note": "Real WNW stage door (R12 root-cause fix: tightened 82deg spread aimed down onto WNW floor so it does not blast walls-SSE)",
+          "position_b": [
+            -3.52,
+            1.31,
+            7.7
+          ],
+          "target_b": [
+            -1.257,
+            0.468,
+            7.053
+          ],
+          "size_x": 0.72,
+          "size_y": 1.18,
+          "sky_color": [
+            0.7535,
+            0.8452,
+            0.9892
+          ],
+          "fallback_power_w": 125.0,
+          "spread_deg": 100.0,
+          "force_sky_fill": true
+        },
+        {
+          "id": "drive_win_wsw",
+          "force_sky_fill": true,
+          "force_sky_fill_why": "R13 (review, 7 Dec): kept although the clear glass also lets the sky in; without these three fills the drive floor read 30 % darker than the frames and far redder (review/light-r13/doors/drive-floor-r12-vs-r13.png).",
+          "note": "Real WSW Flat 3 3x3 weeg window above stage deck (R12 v3: 50W drops camshaft:floor below R10 & lowers walls-ESE/SSE)",
+          "position_b": [
+            -3.394,
+            -1.608,
+            7.77
+          ],
+          "target_b": [
+            -1.212,
+            -0.574,
+            7.123
+          ],
+          "size_x": 0.78,
+          "size_y": 0.74,
+          "sky_color": [
+            0.7673,
+            0.8445,
+            0.9554
+          ],
+          "fallback_power_w": 48.0,
+          "spread_deg": 100.0
+        },
+        {
+          "id": "drive_win_sse",
+          "force_sky_fill": true,
+          "force_sky_fill_why": "R13 (review, 7 Dec): kept although the clear glass also lets the sky in; without these three fills the drive floor read 30 % darker than the frames and far redder (review/light-r13/doors/drive-floor-r12-vs-r13.png).",
+          "note": "Real SSE Flat 5 window (R12 root-cause fix: aimed across at walls-NNW Z=7.05 to fix walls-NNW -38%)",
+          "position_b": [
+            1.83,
+            -3.293,
+            7.77
+          ],
+          "target_b": [
+            0.657,
+            -1.182,
+            7.123
+          ],
+          "size_x": 0.78,
+          "size_y": 0.74,
+          "sky_color": [
+            0.7826,
+            0.8428,
+            0.9268
+          ],
+          "fallback_power_w": 85.0,
+          "spread_deg": 100.0
+        },
+        {
+          "id": "drive_door_ese",
+          "note": "Real ESE stage door (restored 125deg full doorway hemisphere so 2037:floor directly below sill receives real sky light)",
+          "position_b": [
+            3.52,
+            -1.31,
+            7.7
+          ],
+          "target_b": [
+            1.257,
+            -0.468,
+            7.053
+          ],
+          "size_x": 0.95,
+          "size_y": 1.18,
+          "sky_color": [
+            0.7799,
+            0.8424,
+            0.9388
+          ],
+          "fallback_power_w": 430.0,
+          "spread_deg": 125.0,
+          "force_sky_fill": true
+        },
+        {
+          "id": "cap_windshaft_gap",
+          "note": "Overcast daylight entering around the windshaft breast opening at the front of the cap",
+          "position_b": [
+            2.25,
+            0.0,
+            17.55
+          ],
+          "target_b": [
+            -0.3,
+            0.0,
+            16.9
+          ],
+          "size_x": 0.95,
+          "size_y": 0.95,
+          "sky_color": [
+            0.7655,
+            0.8309,
+            0.9372
+          ],
+          "fallback_power_w": 115.0,
+          "spread_deg": 100.0
+        },
+        {
+          "id": "cap_tail_hatch",
+          "note": "Cool overcast daylight entering the rear cap tail/hatch opening and eaves gap",
+          "position_b": [
+            -2.25,
+            0.0,
+            17.15
+          ],
+          "target_b": [
+            0.45,
+            0.0,
+            16.95
+          ],
+          "size_x": 1.1,
+          "size_y": 0.85,
+          "sky_color": [
+            0.7244,
+            0.803,
+            0.9194
+          ],
+          "fallback_power_w": 75.0,
+          "spread_deg": 100.0
+        },
+        {
+          "id": "floor3_thatch_win_e",
+          "note": "Real Flat-7 thatch window above floor-3 illuminating ladder-3-cap & wallower underside (Z=13.30..14.11)",
+          "position_b": [
+            2.3,
+            1.08,
+            13.7
+          ],
+          "target_b": [
+            0.0,
+            0.0,
+            13.5
+          ],
+          "size_x": 0.85,
+          "size_y": 0.75,
+          "sky_color": [
+            0.7322,
+            0.801,
+            0.917
+          ],
+          "fallback_power_w": 70.0,
+          "spread_deg": 100.0
+        },
+        {
+          "id": "floor3_shutter_w",
+          "note": "Real Flat-3 thatch window above floor-3 (Z=13.26..14.09)",
+          "position_b": [
+            -2.3,
+            -1.08,
+            13.68
+          ],
+          "target_b": [
+            0.0,
+            0.0,
+            13.1
+          ],
+          "size_x": 0.9,
+          "size_y": 0.8,
+          "sky_color": [
+            0.7297,
+            0.8027,
+            0.9071
+          ],
+          "fallback_power_w": 75.0,
+          "spread_deg": 100.0
+        },
+        {
+          "id": "floor2_thatch_win_w",
+          "note": "Real Flat-2 thatch window above floor-2 (Datum A floor-2=8.70, window-thatch-flat-2 Z=10.31..11.15)",
+          "position_b": [
+            -3.1,
+            0.85,
+            10.73
+          ],
+          "target_b": [
+            0.0,
+            0.0,
+            9.8
+          ],
+          "size_x": 0.8,
+          "size_y": 0.8,
+          "sky_color": [
+            0.7343,
+            0.8221,
+            0.959
+          ],
+          "fallback_power_w": 95.0,
+          "spread_deg": 100.0
+        }
+      ],
+      "interior_lamps": [
+        {
+          "id": "festoon_overhead_se",
+          "above": "floor-0",
+          "note": "Real overhead warm tungsten festoon bulbs above open south runner bed/curb (R12 v3: slightly SW of bed center)",
+          "type": "AREA",
+          "position_b": [
+            0.35,
+            -2.35,
+            2.78
+          ],
+          "target_b": [
+            0.65,
+            -1.75,
+            0.95
+          ],
+          "size_x": 1.1,
+          "size_y": 0.75,
+          "color": [
+            1.0,
+            0.78,
+            0.52
+          ],
+          "power_w": 10.0,
+          "spread_deg": 85.0
+        },
+        {
+          "id": "lamp_bulb_left_fg",
+          "above": "floor-0",
+          "note": "Real bare warm tungsten festoon bulbs visible top-left in IMG_2036 above SW walkway (R12 v3: 135W lifts runner-face & floor from -16% into +-5% PASS)",
+          "type": "POINT",
+          "position_b": [
+            -0.25,
+            -3.05,
+            2.82
+          ],
+          "radius": 0.22,
+          "color": [
+            1.0,
+            0.78,
+            0.52
+          ],
+          "power_w": 135.0
+        },
+        {
+          "id": "lantern_south_post",
+          "above": "floor-0",
+          "note": "The lit lantern on the south corner post (IMG_2053 f804-f930): 5 cm in front of its glass, which build_mill.py puts 1.80 m above floor 0",
+          "type": "POINT",
+          "position_b": [
+            0.57,
+            -4.24,
+            1.8
+          ],
+          "radius": 0.04,
+          "color": [
+            1.0,
+            0.65,
+            0.32
+          ],
+          "power_w": 5.0
+        },
+        {
+          "id": "lantern_east_mid",
+          "above": "floor-0",
+          "note": "The lit box lantern east of the runners (IMG_2036 f57; walk 2 f938/f952/f1546): just under its base, which build_mill.py hangs 2.15 m above floor 0",
+          "type": "POINT",
+          "position_b": [
+            2.34,
+            0.37,
+            2.05
+          ],
+          "radius": 0.14,
+          "color": [
+            1.0,
+            0.65,
+            0.32
+          ],
+          "power_w": 5.0
+        },
+        {
+          "id": "kap_hall_lamp",
+          "above": "floor-0",
+          "note": "Real 6-bulb warm yellow festoon string above kapperij chopping frame & tub (3736ccc part:runner-lamps)",
+          "type": "AREA",
+          "position_b": [
+            -2.65,
+            -0.65,
+            2.75
+          ],
+          "target_b": [
+            -3.05,
+            -0.45,
+            1.05
+          ],
+          "size_x": 1.2,
+          "size_y": 0.65,
+          "color": [
+            1.0,
+            0.86,
+            0.68
+          ],
+          "power_w": 10.0,
+          "spread_deg": 120.0
+        },
+        {
+          "id": "redroom_overhead",
+          "above": "floor-0",
+          "note": "Real warm amber Red Room overhead fixture (R12 root-cause fix: 6.2W deeper amber [1.0,0.20,0.005] + re-baked red-room probes)",
+          "type": "AREA",
+          "position_b": [
+            0.28,
+            1.35,
+            2.55
+          ],
+          "target_b": [
+            -0.55,
+            1.66,
+            1.05
+          ],
+          "size_x": 0.6,
+          "size_y": 0.6,
+          "spread_deg": 115.0,
+          "color": [
+            1.0,
+            0.2,
+            0.005
+          ],
+          "power_w": 6.2
+        },
+        {
+          "id": "drive_lantern_rear",
+          "note": "Real hooded warm amber lantern (R12 root-cause fix: 96deg hood cutoff stops warm amber spillover onto walls-SSE)",
+          "type": "AREA",
+          "position_b": [
+            1.78,
+            0.62,
+            6.97
+          ],
+          "target_b": [
+            2.75,
+            1.35,
+            6.97
+          ],
+          "size_x": 0.24,
+          "size_y": 0.24,
+          "spread_deg": 96.0,
+          "color": [
+            1.0,
+            0.567,
+            0.257
+          ],
+          "power_w": 30.0,
+          "r13_note": "3500 K warm bulb at 40 % of 75 W (was 1.0/0.45/0.06): it made the back wall behind the barrels read 0.64 against the 0.41 and much redder (review, 7 Dec). Aimed level, not down: the wall is brightest above the pictures (top/middle/low 0.45/0.54/0.27, ours now 0.40/0.51/0.28, aimed down 0.20/0.40/0.33)."
+        },
+        {
+          "id": "drive_lantern_glow",
+          "note": "Glass side-glow of hooded rear lantern (R12 root-cause fix: trimmed 18->9W to stop warm R/B spillover onto walls-SSE)",
+          "type": "POINT",
+          "position_b": [
+            1.72,
+            0.56,
+            6.95
+          ],
+          "radius": 0.14,
+          "color": [
+            1.0,
+            0.49,
+            0.1
+          ],
+          "power_w": 9.0
+        },
+        {
+          "id": "drive_lantern_wsw",
+          "note": "Real warm hanging WSW lantern (db71670 lantern-drive-2; z=5.36 unobstructed; pixel-weighted log-Y LSQ)",
+          "type": "POINT",
+          "position_b": [
+            -2.01,
+            -1.55,
+            6.95
+          ],
+          "radius": 0.14,
+          "color": [
+            1.0,
+            0.55,
+            0.16
+          ],
+          "power_w": 12.0
+        },
+        {
+          "id": "cap_work_lamp",
+          "note": "Warm amber work lamp inside cap matched to IMG_2037 drive-floor warmth under Neutral",
+          "type": "POINT",
+          "position_b": [
+            -1.15,
+            1.25,
+            18.15
+          ],
+          "radius": 0.14,
+          "color": [
+            1.0,
+            0.56,
+            0.16
+          ],
+          "power_w": 135.0
+        },
+        {
+          "id": "floor3_upper_lamp",
+          "note": "Warm upper floor-3 work lamp below curb bouncing light up through curb into cap",
+          "type": "POINT",
+          "position_b": [
+            -0.95,
+            1.15,
+            15.15
+          ],
+          "radius": 0.14,
+          "color": [
+            1.0,
+            0.54,
+            0.15
+          ],
+          "power_w": 95.0
+        },
+        {
+          "id": "floor3_lamp",
+          "note": "Warm work lamp on floor-3 along shaft-up track",
+          "type": "POINT",
+          "position_b": [
+            1.35,
+            -1.1,
+            13.45
+          ],
+          "radius": 0.14,
+          "color": [
+            1.0,
+            0.54,
+            0.15
+          ],
+          "power_w": 85.0
+        },
+        {
+          "id": "kap_win_fill_1",
+          "above": "floor-0",
+          "type": "AREA",
+          "position_b": [
+            -4.783,
+            -0.863,
+            1.319
+          ],
+          "target_b": [
+            -2.546,
+            0.114,
+            1.023
+          ],
+          "size_x": 1.02,
+          "size_y": 1.03,
+          "color": [
+            0.761,
+            0.857,
+            1.011
+          ],
+          "power_w": 25.0,
+          "spread_deg": 135.0,
+          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
+        },
+        {
+          "id": "kap_win_fill_2",
+          "above": "floor-0",
+          "type": "AREA",
+          "position_b": [
+            -4.284,
+            -2.302,
+            1.308
+          ],
+          "target_b": [
+            -1.939,
+            -1.277,
+            0.998
+          ],
+          "size_x": 1.27,
+          "size_y": 1.02,
+          "color": [
+            0.761,
+            0.857,
+            1.011
+          ],
+          "power_w": 32.0,
+          "spread_deg": 135.0,
+          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
+        },
+        {
+          "id": "kap_win_fill_3",
+          "above": "floor-0",
+          "type": "AREA",
+          "position_b": [
+            -3.169,
+            -4.904,
+            1.39
+          ],
+          "target_b": [
+            -2.069,
+            -4.424,
+            0.0
+          ],
+          "size_x": 1.25,
+          "size_y": 1.38,
+          "color": [
+            0.761,
+            0.857,
+            1.011
+          ],
+          "power_w": 51.0,
+          "spread_deg": 110.0,
+          "r13_note": "R13 (recon, 7 Dec): daylight fill fitted on five of the walk-2 views (blender/bake/fit_door_fills.py; review/light-r13/gf-fit/). Without it the stamper corner read level 0.28 and red:blue 1.94 against the 0.36 / 1.37. Window 1 is capped at 25 W: at the fitted 88 W the corner post beside it went cream. Bake only: the app's shafts read window_portals, not this."
+        }
+      ],
+      "probe_volume": {
+        "note": "3D exterior overcast irradiance grid enclosing the turning cap, tail, winding wheel, and 21.76m sail sweep",
+        "bounds_min_b": [
+          -11.5,
+          -11.5,
+          6.8
+        ],
+        "bounds_max_b": [
+          11.5,
+          11.5,
+          27.5
+        ],
+        "resolution_b": [
+          4,
+          4,
+          4
+        ],
+        "samples_per_probe": 32,
+        "pano_width": 64,
+        "pano_height": 32
+      },
+      "extra_probe_volumes": [
+        {
+          "id": "runners-n",
+          "above": "floor-0",
+          "owns_bounds": true,
+          "note": "3D irradiance grid enclosing the Layout-B SOUTH open chalk runner sweep volume above bed-s top (R12 v2: 8x8x5 grid + keep_visible spindle-s for real central occlusion)",
+          "bounds_min_b": [
+            -1.25,
+            -3.65,
+            0.82
+          ],
+          "bounds_max_b": [
+            2.75,
+            -0.2,
+            2.65
+          ],
+          "resolution_b": [
+            8,
+            8,
+            5
+          ],
+          "samples_per_probe": 32,
+          "pano_width": 64,
+          "pano_height": 32,
+          "keep_visible": [
+            "part:spindle-s"
+          ]
+        },
+        {
+          "id": "red-room",
+          "above": "floor-0",
+          "owns_bounds": true,
+          "note": "Per-room 3D irradiance grid inside closed NORTH Red Room walls enclosing runner-n-1/2 (R12 v2: 6x6x4 grid + keep_visible spindle-n)",
+          "bounds_min_b": [
+            -1.95,
+            0.3,
+            0.78
+          ],
+          "bounds_max_b": [
+            0.85,
+            2.85,
+            2.65
+          ],
+          "resolution_b": [
+            6,
+            6,
+            4
+          ],
+          "samples_per_probe": 32,
+          "pano_width": 64,
+          "pano_height": 32,
+          "keep_visible": [
+            "part:spindle-n"
+          ]
+        },
+        {
+          "id": "kapperij",
+          "above": "floor-0",
+          "owns_bounds": true,
+          "note": "3D irradiance grid covering WEST chopping tub/chisels/stamperpotten and SW kapperij track corner (y_min=-3.0m, cleanly separated from Red Room extra probe grid to prevent cross-wall amber bleed)",
+          "bounds_min_b": [
+            -4.6,
+            -3.0,
+            0.45
+          ],
+          "bounds_max_b": [
+            -0.6,
+            0.25,
+            2.55
+          ],
+          "resolution_b": [
+            5,
+            5,
+            3
+          ],
+          "samples_per_probe": 32,
+          "pano_width": 64,
+          "pano_height": 32
+        },
+        {
+          "id": "drive-floor",
+          "owns_bounds": true,
+          "note": "3D irradiance grid enclosing upright shaft, lantern, stone wheels, lower wallower, and cam wheel",
+          "bounds_min_b": [
+            -3.2,
+            -3.2,
+            5.45
+          ],
+          "bounds_max_b": [
+            3.2,
+            3.2,
+            8.6
+          ],
+          "resolution_b": [
+            5,
+            5,
+            3
+          ],
+          "samples_per_probe": 32,
+          "pano_width": 64,
+          "pano_height": 32
+        },
+        {
+          "id": "upper-cap",
+          "owns_bounds": true,
+          "note": "Interior upper octagon & cap volume [-2.6..3.2, -2.4..2.4, 8.65..18.8]: keeps moving part:cap interior thatch inside upper-cap via -0.4m inward normal while exterior cap thatch stays on stage-exterior via +0.4m outward normal",
+          "bounds_min_b": [
+            -2.6,
+            -2.4,
+            8.65
+          ],
+          "bounds_max_b": [
+            3.2,
+            2.4,
+            18.8
+          ],
+          "resolution_b": [
+            4,
+            4,
+            5
+          ],
+          "samples_per_probe": 32,
+          "pano_width": 64,
+          "pano_height": 32
+        }
+      ],
+      "room_exposures": [
+        {
+          "id": "stage-exterior",
+          "outdoors": true,
+          "bounds_min_b": [
+            -11.5,
+            -11.5,
+            6.8
+          ],
+          "bounds_max_b": [
+            11.5,
+            11.5,
+            27.5
+          ],
+          "exposure_scale": 1.18,
+          "calibration_rgb": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "id": "runners-n",
+          "above": "floor-0",
+          "bounds_min_b": [
+            -2.05,
+            -4.2,
+            0.05
+          ],
+          "bounds_max_b": [
+            3.2,
+            -0.2,
+            2.65
+          ],
+          "exposure_scale": 1.84,
+          "calibration_rgb": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "id": "red-room",
+          "above": "floor-0",
+          "bounds_min_b": [
+            -1.95,
+            0.3,
+            0.05
+          ],
+          "bounds_max_b": [
+            0.85,
+            2.85,
+            2.65
+          ],
+          "exposure_scale": 2.0,
+          "calibration_rgb": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "id": "ground-floor-rest",
+          "above": "floor-0",
+          "bounds_min_b": [
+            -4.05,
+            -2.65,
+            0.05
+          ],
+          "bounds_max_b": [
+            -2.05,
+            0.25,
+            2.55
+          ],
+          "exposure_scale": 2.6,
+          "calibration_rgb": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "r13_note": "was 3.9: with the sky now coming through the glass, 3.9 blew the stamper corner out (level 0.55 against the 0.36)."
+        },
+        {
+          "id": "drive-floor",
+          "bounds_min_b": [
+            -2.72,
+            -2.72,
+            5.45
+          ],
+          "bounds_max_b": [
+            2.72,
+            2.72,
+            8.6
+          ],
+          "exposure_scale": 0.98,
+          "calibration_rgb": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "id": "upper-cap",
+          "bounds_min_b": [
+            -1.9,
+            -1.9,
+            8.65
+          ],
+          "bounds_max_b": [
+            1.9,
+            1.9,
+            11.8
+          ],
+          "exposure_scale": 1.85,
+          "calibration_rgb": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "id": "upper-cap",
+          "bounds_min_b": [
+            -1.5,
+            -1.5,
+            11.8
+          ],
+          "bounds_max_b": [
+            1.5,
+            1.5,
+            16.1
+          ],
+          "exposure_scale": 1.85,
+          "calibration_rgb": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "id": "upper-cap",
+          "bounds_min_b": [
+            -1.85,
+            -1.65,
+            16.1
+          ],
+          "bounds_max_b": [
+            1.85,
+            1.85,
+            17.9
+          ],
+          "exposure_scale": 1.85,
+          "calibration_rgb": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "id": "upper-cap",
+          "bounds_min_b": [
+            1.85,
+            -1.15,
+            16.5
+          ],
+          "bounds_max_b": [
+            2.6,
+            0.7,
+            17.8
+          ],
+          "exposure_scale": 1.85,
+          "calibration_rgb": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "id": "upper-cap",
+          "bounds_min_b": [
+            -2.22,
+            -1.15,
+            17.25
+          ],
+          "bounds_max_b": [
+            -1.85,
+            1.15,
+            17.8
+          ],
+          "exposure_scale": 1.85,
+          "calibration_rgb": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "id": "upper-cap",
+          "bounds_min_b": [
+            -1.15,
+            1.85,
+            16.1
+          ],
+          "bounds_max_b": [
+            1.15,
+            2.3,
+            17.8
+          ],
+          "exposure_scale": 1.85,
+          "calibration_rgb": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    }
+  }
+}

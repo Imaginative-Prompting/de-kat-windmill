@@ -1,0 +1,1036 @@
+{
+  "floor": "stage",
+  "pass": "c",
+  "auditor": "audit-c",
+  "date": "2026-12-01",
+  "compared_against": "spec/inventory/stage.json (17 items, b0d172c)",
+  "search_method": {
+    "clips_audited": [
+      {
+        "clip": "IMG_2052.mov (t\u22480.00-28.98s, stage)",
+        "total_frames": 645,
+        "frames_inspected": 645,
+        "how": "All 645 stage-floor proxies (frames 0..644) in local/track/2052/frames/ rendered into 26 sequential 5x5 contact sheets (every frame inspected), plus 7 native 4K frames and 3 targeted 4K crops."
+      },
+      {
+        "clip": "IMG_2038.mov",
+        "total_frames": 151,
+        "frames_inspected": 151,
+        "how": "All 151 frames decoded on CPU (nice -n 10), rendered into 5 sequential 6x6 contact sheets (every frame 0..150 inspected), plus 2 native 4K frames, 3 crops, and 1 gridded 4K frame."
+      },
+      {
+        "clip": "IMG_2039.mov",
+        "total_frames": 508,
+        "frames_inspected": 508,
+        "how": "All 508 frames decoded on CPU (nice -n 10), rendered into 15 sequential 6x6 contact sheets (every frame 0..507 inspected), plus 3 native 4K frames, 3 crops, and 1 gridded 4K frame (portrait 2160x3840)."
+      },
+      {
+        "clip": "IMG_2040.mov",
+        "total_frames": 259,
+        "frames_inspected": 259,
+        "how": "All 259 frames decoded on CPU (nice -n 10), rendered into 8 sequential 6x6 contact sheets (every frame 0..258 inspected), plus 5 native 4K frames, 3 crops, and 1 gridded 4K frame."
+      },
+      {
+        "clip": "IMG_2041.mov",
+        "total_frames": 160,
+        "frames_inspected": 160,
+        "how": "All 160 frames decoded on CPU (nice -n 10), rendered into 5 sequential 6x6 contact sheets (every frame 0..159 inspected), plus 3 native 4K frames and 2 crops."
+      },
+      {
+        "clip": "IMG_2042.mov",
+        "total_frames": 99,
+        "frames_inspected": 99,
+        "how": "All 99 frames decoded on CPU (nice -n 10), rendered into 3 sequential 6x6 contact sheets (every frame 0..98 inspected), plus 2 native 4K frames and 2 crops."
+      },
+      {
+        "clip": "IMG_2043.mov",
+        "total_frames": 153,
+        "frames_inspected": 153,
+        "how": "All 153 frames decoded on CPU (nice -n 10), rendered into 5 sequential 6x6 contact sheets (every frame 0..152 inspected)."
+      },
+      {
+        "clip": "IMG_2044.mov",
+        "total_frames": 138,
+        "frames_inspected": 138,
+        "how": "All 138 frames decoded on CPU (nice -n 10), rendered into 4 sequential 6x6 contact sheets (every frame 0..137 inspected; telephoto of neighboring De Zoeker)."
+      },
+      {
+        "clip": "IMG_2045.mov",
+        "total_frames": 199,
+        "frames_inspected": 199,
+        "how": "All 199 frames decoded on CPU (nice -n 10), rendered into 6 sequential 6x6 contact sheets (every frame 0..198 inspected), plus 5 native 4K frames, 5 crops, and 1 gridded 4K frame."
+      },
+      {
+        "clip": "IMG_2046.mov",
+        "total_frames": 178,
+        "frames_inspected": 178,
+        "how": "All 178 frames decoded on CPU (nice -n 10), rendered into 5 sequential 6x6 contact sheets (every frame 0..177 inspected), plus 2 native 4K frames, 2 crops, and 1 gridded 4K frame."
+      },
+      {
+        "clip": "IMG_2051.mov",
+        "total_frames": 340,
+        "frames_inspected": 340,
+        "how": "All 340 frames decoded on CPU (nice -n 10), rendered into 10 sequential 6x6 contact sheets (every frame 0..339 inspected), plus 4 native 4K frames, 4 crops, and 1 gridded 4K frame."
+      }
+    ],
+    "summary": {
+      "total_video_frames_inspected": 2830,
+      "additions_found": 8,
+      "merged_items_flagged_wrong_or_duplicate": 9
+    }
+  },
+  "items": [
+    {
+      "id": "c-st-window-weeg-se-past-gate",
+      "kind": "window",
+      "description": "Third dark-green-framed multi-pane casement window set low in the pale-mint horizontal-clapboard weeg wall immediately past the SE stage barrier gate (st-fence-stage-gate-se), visible at oblique angle directly south/SW of the gate's red wall bracket. Merged list st-window-weeg-flat0-and-flat3 only lists the two windows on Flat 0 (behind winding wheel) and Flat 3 (beyond west gate).",
+      "relative_position": "Set in the weeg flat immediately clockwise (south/SW) of st-fence-stage-gate-se and its red wall bracket, facing the S/SW sail-sweep zone.",
+      "size": "approx 0.85 m wide x 0.75 m tall (matching Flat 0 and Flat 3 weeg windows)",
+      "evidence": [
+        {
+          "clip": "IMG_2038",
+          "frame": 8,
+          "pts": 160,
+          "time_s": 0.2667,
+          "where": "lower right-center on pale-mint weeg wall immediately beyond SE barrier gate and red bracket",
+          "end_frame": 35,
+          "end_pts": 700,
+          "end_time_s": 1.1667
+        },
+        {
+          "clip": "IMG_2038",
+          "frame": 148,
+          "pts": 2960,
+          "time_s": 4.9333,
+          "where": "center-left behind green SE gate wire mesh on pale-mint clapboard flat",
+          "end_frame": 150,
+          "end_pts": 3000,
+          "end_time_s": 5.0
+        },
+        {
+          "clip": "IMG_2039",
+          "frame": 12,
+          "pts": 240,
+          "time_s": 0.4,
+          "where": "lower right on pale-mint weeg flat directly past SE gate top rail",
+          "end_frame": 70,
+          "end_pts": 1400,
+          "end_time_s": 2.3333
+        },
+        {
+          "clip": "IMG_2039",
+          "frame": 450,
+          "pts": 9000,
+          "time_s": 15.0,
+          "where": "lower right on pale-mint weeg flat immediately past SE gate",
+          "end_frame": 507,
+          "end_pts": 10140,
+          "end_time_s": 16.9
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2038",
+          "time_s": 0.2667,
+          "frame": 8,
+          "pts": 160,
+          "pixels": [
+            [
+              2445,
+              1940
+            ],
+            [
+              2515,
+              2005
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        },
+        {
+          "clip": "IMG_2039",
+          "time_s": 15.0,
+          "frame": 450,
+          "pts": 9000,
+          "pixels": [
+            [
+              1560,
+              3530
+            ],
+            [
+              1635,
+              3650
+            ]
+          ],
+          "image_size": [
+            2160,
+            3840
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Current mill.glb only contains obj:window-flat-0 and obj:window-flat-3 on the weeg skirt; this third weeg window past stage-gate-se is absent."
+      }
+    },
+    {
+      "id": "c-st-prop-se-gate-red-bracket",
+      "kind": "prop",
+      "description": "Bright-red painted rectangular wall mounting plate with black forged-iron eye and knotted natural-hemp tie cord bolted to the pale-mint weeg corner beneath the thatch overhang, anchoring the inner end of st-fence-stage-gate-se (identical in type to prop-stage-gate-bracket on the west gate). Merged list prop-stage-gate-bracket only records the west gate's red bracket at Flat 2/3.",
+      "relative_position": "Mounted at ~0.9 m height beneath the lower green-meshed thatch skirt at the weeg corner between st-door-se-closed and c-st-window-weeg-se-past-gate, anchoring st-fence-stage-gate-se.",
+      "size": "approx 0.22 m wide x 0.24 m tall",
+      "evidence": [
+        {
+          "clip": "IMG_2038",
+          "frame": 8,
+          "pts": 160,
+          "time_s": 0.2667,
+          "where": "lower right at inner end of green SE gate beneath thatch skirt",
+          "end_frame": 35,
+          "end_pts": 700,
+          "end_time_s": 1.1667
+        },
+        {
+          "clip": "IMG_2038",
+          "frame": 148,
+          "pts": 2960,
+          "time_s": 4.9333,
+          "where": "upper center (rotated view) showing red rectangular plate and knotted rope lashing SE gate to wall",
+          "end_frame": 150,
+          "end_pts": 3000,
+          "end_time_s": 5.0
+        },
+        {
+          "clip": "IMG_2039",
+          "frame": 12,
+          "pts": 240,
+          "time_s": 0.4,
+          "where": "lower right edge where green SE gate meets pale-mint weeg corner",
+          "end_frame": 70,
+          "end_pts": 1400,
+          "end_time_s": 2.3333
+        },
+        {
+          "clip": "IMG_2039",
+          "frame": 450,
+          "pts": 9000,
+          "time_s": 15.0,
+          "where": "lower right corner beneath thatch skirt at inner end of SE gate",
+          "end_frame": 507,
+          "end_pts": 10140,
+          "end_time_s": 16.9
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2038",
+          "time_s": 0.2667,
+          "frame": 8,
+          "pts": 160,
+          "pixels": [
+            [
+              2755,
+              2010
+            ],
+            [
+              2780,
+              2140
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        },
+        {
+          "clip": "IMG_2039",
+          "time_s": 15.0,
+          "frame": 450,
+          "pts": 9000,
+          "pixels": [
+            [
+              1880,
+              3660
+            ]
+          ],
+          "image_size": [
+            2160,
+            3840
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Current mill.glb only includes singular obj:stage-gate-bracket on the west gate; no matching red wall bracket exists for part:stage-gate-se."
+      }
+    },
+    {
+      "id": "c-st-prop-weeg-red-eye-plates-additional",
+      "kind": "prop",
+      "description": "Two additional bright-red painted rectangular steel/timber wall mounting plates carrying projecting black forged-iron eyes bolted beneath the lower thatch overhang at other octagonal weeg corners: (1) Flat 1/2 corner immediately left (north) of the open NW stage door st-door-nw-flat2, and (2) Flat 3/4 corner immediately south of the Flat 3 weeg window. Together with prop-stage-gate-bracket (Flat 2/3), the Flat 0/1 plate (misdescribed as a recess in st-prop-weeg-brackets-and-red-recess), and c-st-prop-se-gate-red-bracket, they form an octagonal ring of mooring/gate-anchor eye plates so the removable safety gates can be relocated as the cap rotates.",
+      "relative_position": "Mounted at ~0.95 m height directly under the thatch overhang at the Flat 1/2 corner (left of open NW stage door) and the Flat 3/4 corner (beyond Flat 3 weeg window).",
+      "size": "each approx 0.22 m wide x 0.20 m tall",
+      "evidence": [
+        {
+          "clip": "IMG_2046",
+          "frame": 174,
+          "pts": 3480,
+          "time_s": 5.8,
+          "where": "center at Flat 1/2 corner directly left of open dark-green NW door showing red plate and projecting black iron eye",
+          "end_frame": 177,
+          "end_pts": 3540,
+          "end_time_s": 5.9
+        },
+        {
+          "clip": "IMG_2051",
+          "frame": 145,
+          "pts": 2900,
+          "time_s": 4.8333,
+          "where": "center-left at far Flat 3/4 weeg corner just under thatch overhang past Flat 3 window",
+          "end_frame": 195,
+          "end_pts": 3900,
+          "end_time_s": 6.5
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2046",
+          "time_s": 5.8,
+          "frame": 174,
+          "pts": 3480,
+          "pixels": [
+            [
+              2210,
+              1340
+            ],
+            [
+              2210,
+              1860
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        },
+        {
+          "clip": "IMG_2051",
+          "time_s": 4.8333,
+          "frame": 145,
+          "pts": 2900,
+          "pixels": [
+            [
+              1380,
+              1170
+            ],
+            [
+              1415,
+              1450
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Only obj:stage-gate-bracket (Flat 2/3) exists in mill.glb; the Flat 1/2 and Flat 3/4 red wall eye plates (and Flat 0/1) are absent."
+      }
+    },
+    {
+      "id": "c-st-prop-deck-krui-ogen-ring",
+      "kind": "prop",
+      "description": "Continuous octagonal ring of flush-set hinged forged-iron deck anchor staples/rings (krui-ogen) recessed into rectangular notched slots cut between the 3rd and 4th outer stage deck floorboards around all visible flats (~2-3 staples per flat, ~1.5-2.0 m spacing). Most lie folded flat inside their plank notches when unused (clearly visible on W/SW Flat 3-4, NW Flat 2, N/NE Flat 0-1), while a second active anchor ring directly beneath the winding wheel is raised and shackled to a thick hemp tail-mooring rope. Merged list prop-stage-deck-cleat-chain only records the single raised staple opposite Flat 7.",
+      "relative_position": "Recessed into notched gaps between the 3rd and 4th floorboards inward from the outer stage railing around every visible flat of prop-stage-deck.",
+      "size": "each notched slot/iron staple approx 0.26 m long x 0.08 m wide",
+      "evidence": [
+        {
+          "clip": "IMG_2051",
+          "frame": 145,
+          "pts": 2900,
+          "time_s": 4.8333,
+          "where": "center-lower deck planks showing 3 folded iron krui-ogen staples along W/SW Flat 3-4",
+          "end_frame": 195,
+          "end_pts": 3900,
+          "end_time_s": 6.5
+        },
+        {
+          "clip": "IMG_2046",
+          "frame": 174,
+          "pts": 3480,
+          "time_s": 5.8,
+          "where": "lower-right deck planks showing 2 folded iron krui-ogen staples on NW Flat 2 in front of west gate",
+          "end_frame": 177,
+          "end_pts": 3540,
+          "end_time_s": 5.9
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 166,
+          "pts": 4482,
+          "time_s": 7.47,
+          "where": "center-left beneath west gate showing 2 folded iron krui-ogen staples in notched plank seams",
+          "end_frame": 173,
+          "end_pts": 4671,
+          "end_time_s": 7.785
+        },
+        {
+          "clip": "IMG_2042",
+          "frame": 5,
+          "pts": 100,
+          "time_s": 0.1667,
+          "where": "center deck planks showing notched krui-ogen slots on N/NE Flat 0-1",
+          "end_frame": 35,
+          "end_pts": 700,
+          "end_time_s": 1.1667
+        },
+        {
+          "clip": "IMG_2045",
+          "frame": 142,
+          "pts": 2840,
+          "time_s": 4.7333,
+          "where": "lower-right deck planks directly under winding wheel showing active raised iron ring + folded staple further left",
+          "end_frame": 145,
+          "end_pts": 2900,
+          "end_time_s": 4.8333
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2051",
+          "time_s": 4.8333,
+          "frame": 145,
+          "pts": 2900,
+          "pixels": [
+            [
+              2055,
+              1865
+            ],
+            [
+              2130,
+              1525
+            ],
+            [
+              1930,
+              1320
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        },
+        {
+          "clip": "IMG_2046",
+          "time_s": 5.8,
+          "frame": 174,
+          "pts": 3480,
+          "pixels": [
+            [
+              3340,
+              1795
+            ],
+            [
+              2955,
+              1510
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        },
+        {
+          "clip": "IMG_2045",
+          "time_s": 4.7333,
+          "frame": 142,
+          "pts": 2840,
+          "pixels": [
+            [
+              2705,
+              2110
+            ],
+            [
+              1085,
+              990
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "No deck anchor staples (krui-ogen) or plank notches exist on part:stage in mill.glb."
+      }
+    },
+    {
+      "id": "c-st-prop-deck-lightning-cable",
+      "kind": "prop",
+      "description": "Continuous bare/weathered metallic lightning-protection grounding conductor cable (bliksemafleider) secured by periodic metal saddle clips flat along the outermost stage deck plank immediately inside the dark-grey outer timber curb/kickboard around the entire visible octagonal perimeter.",
+      "relative_position": "Runs continuously along the outermost deck floorboard directly inside the base of st-fence-outer-railing around the NE, E, SE, N, NW, and W/SW flats.",
+      "size": "cable diameter ~10-12 mm; perimeter length ~35 m (octagonal loop)",
+      "evidence": [
+        {
+          "clip": "IMG_2040",
+          "frame": 168,
+          "pts": 3360,
+          "time_s": 5.6,
+          "where": "mid-lower frame wrapping cleanly around NE outer deck corner with metal saddle clips",
+          "end_frame": 179,
+          "end_pts": 3580,
+          "end_time_s": 5.9667
+        },
+        {
+          "clip": "IMG_2040",
+          "frame": 240,
+          "pts": 4800,
+          "time_s": 8.0,
+          "where": "left outer deck edge running toward SE corner",
+          "end_frame": 258,
+          "end_pts": 5160,
+          "end_time_s": 8.6
+        },
+        {
+          "clip": "IMG_2042",
+          "frame": 5,
+          "pts": 100,
+          "time_s": 0.1667,
+          "where": "right outer deck edge along N/NE flat inside bottom railing curb",
+          "end_frame": 98,
+          "end_pts": 1960,
+          "end_time_s": 3.2667
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 15,
+          "pts": 405,
+          "time_s": 0.675,
+          "where": "right edge along NW outer deck plank with saddle clips",
+          "end_frame": 35,
+          "end_pts": 945,
+          "end_time_s": 1.575
+        },
+        {
+          "clip": "IMG_2051",
+          "frame": 145,
+          "pts": 2900,
+          "time_s": 4.8333,
+          "where": "lower-right along W/SW outer deck curb",
+          "end_frame": 195,
+          "end_pts": 3900,
+          "end_time_s": 6.5
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2040",
+          "time_s": 5.6,
+          "frame": 168,
+          "pts": 3360,
+          "pixels": [
+            [
+              120,
+              1300
+            ],
+            [
+              1600,
+              1225
+            ],
+            [
+              1880,
+              1275
+            ],
+            [
+              2600,
+              1690
+            ],
+            [
+              3260,
+              2075
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        },
+        {
+          "clip": "IMG_2051",
+          "time_s": 4.8333,
+          "frame": 145,
+          "pts": 2900,
+          "pixels": [
+            [
+              2490,
+              1400
+            ],
+            [
+              2655,
+              1715
+            ],
+            [
+              2835,
+              2080
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Not present on part:stage or outer railing nodes in mill.glb."
+      }
+    },
+    {
+      "id": "c-st-prop-sw-inner-plinth-hemp-rope-coil",
+      "kind": "prop",
+      "description": "Compact coil of thick natural-hemp/tan twisted rope resting on the wet stage deck planks tucked tightly against the dark-grey weeg plinth corner immediately past the third weeg window in the S/SW sail-sweep zone. Distinct from st-prop-west-deck-rope-coil (the thin dark cable/cord with metal connector lying on the opposite outer side of the deck against the SW railing \u2014 both appear simultaneously in IMG_2039 f0012 and f0450).",
+      "relative_position": "On prop-stage-deck tucked directly against the inner dark weeg plinth corner immediately clockwise (SW) of c-st-window-weeg-se-past-gate.",
+      "size": "approx 0.25 m diameter x 0.10 m high coil (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2038",
+          "frame": 8,
+          "pts": 160,
+          "time_s": 0.2667,
+          "where": "lower center-right tucked against inner weeg plinth corner past 3rd weeg window",
+          "end_frame": 35,
+          "end_pts": 700,
+          "end_time_s": 1.1667
+        },
+        {
+          "clip": "IMG_2038",
+          "frame": 148,
+          "pts": 2960,
+          "time_s": 4.9333,
+          "where": "center-left at inner weeg corner beyond green SE gate",
+          "end_frame": 150,
+          "end_pts": 3000,
+          "end_time_s": 5.0
+        },
+        {
+          "clip": "IMG_2039",
+          "frame": 12,
+          "pts": 240,
+          "time_s": 0.4,
+          "where": "lower right-center tucked against weeg corner plinth (same frame shows dark outer coil on left)",
+          "end_frame": 70,
+          "end_pts": 1400,
+          "end_time_s": 2.3333
+        },
+        {
+          "clip": "IMG_2039",
+          "frame": 450,
+          "pts": 9000,
+          "time_s": 15.0,
+          "where": "lower right-center against weeg plinth corner",
+          "end_frame": 507,
+          "end_pts": 10140,
+          "end_time_s": 16.9
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2039",
+          "time_s": 15.0,
+          "frame": 450,
+          "pts": 9000,
+          "pixels": [
+            [
+              1435,
+              3405
+            ]
+          ],
+          "image_size": [
+            2160,
+            3840
+          ]
+        },
+        {
+          "clip": "IMG_2038",
+          "time_s": 0.2667,
+          "frame": 8,
+          "pts": 160,
+          "pixels": [
+            [
+              2325,
+              1875
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Not present in mill.glb."
+      }
+    },
+    {
+      "id": "c-st-prop-tail-anchor-hemp-rope-and-shackle",
+      "kind": "prop",
+      "description": "Second active tail-mooring line consisting of a thick braided natural-hemp rope (kruireep) descending from the tail pole/winding-wheel foot and clipped via a galvanized U-shackle with a red-painted pin onto the forged-iron deck ring directly beneath the winding wheel, plus a thin tan wheel-locking cord tied from the lower white tail-pole cross-cleat up to a white winding-wheel handle to prevent rotation. Distinct from the taut grey braided winding rope anchored to the East/SE deck staple opposite Flat 7.",
+      "relative_position": "Runs diagonally downward from the lower green tail pole directly beneath part:winding-wheel to the active iron deck ring on the N/NE stage deck; thin locking cord spans from the lower white tail-pole cleat to a right-side white wheel handle.",
+      "size": "hemp rope ~35 mm diam x ~1.4 m visible span; galvanized shackle ~0.12 m; lock cord ~1.8 m",
+      "evidence": [
+        {
+          "clip": "IMG_2045",
+          "frame": 142,
+          "pts": 2840,
+          "time_s": 4.7333,
+          "where": "lower center-right showing thick braided hemp rope, galvanized red-pin U-shackle, and iron deck ring beneath winding wheel",
+          "end_frame": 145,
+          "end_pts": 2900,
+          "end_time_s": 4.8333
+        },
+        {
+          "clip": "IMG_2045",
+          "frame": 120,
+          "pts": 2400,
+          "time_s": 4.0,
+          "where": "center-right showing thin tan wheel-locking cord tied from lower white tail cleat up to a white handle on the red rim",
+          "end_frame": 135,
+          "end_pts": 2700,
+          "end_time_s": 4.5
+        },
+        {
+          "clip": "IMG_2045",
+          "frame": 10,
+          "pts": 200,
+          "time_s": 0.3333,
+          "where": "right side showing thin locking cord knotted around white wheel handle",
+          "end_frame": 30,
+          "end_pts": 600,
+          "end_time_s": 1.0
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2045",
+          "time_s": 4.7333,
+          "frame": 142,
+          "pts": 2840,
+          "pixels": [
+            [
+              2675,
+              2055
+            ],
+            [
+              2480,
+              1850
+            ],
+            [
+              2120,
+              1560
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Neither the hemp tail-anchor rope/shackle nor the wheel-locking cord exists on part:tail or part:winding-wheel in mill.glb."
+      }
+    },
+    {
+      "id": "c-st-window-cap-rear-openings",
+      "kind": "window",
+      "description": "Pair of recessed dark rear cap gable openings/hatches (kapdeurtjes) with crisp white-painted wooden frames set beneath the rear thatched cap overhang flanking the top of the green tail pole, directly above two projecting white-painted cap tail-beam ends with bright-red painted bottom/end caps.",
+      "relative_position": "At the rear face of part:cap (~16.5-17.5 m height) directly under the thatched cap eaves, one on each side of the upper tail-pole attachment.",
+      "size": "each opening approx 0.55 m wide x 0.70 m tall (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2045",
+          "frame": 72,
+          "pts": 1440,
+          "time_s": 2.4,
+          "where": "upper center looking up rear of cap showing both white-framed recessed cap openings flanking tail pole and white/red beam ends",
+          "end_frame": 89,
+          "end_pts": 1780,
+          "end_time_s": 2.9667
+        },
+        {
+          "clip": "IMG_2041",
+          "frame": 90,
+          "pts": 1800,
+          "time_s": 3.0,
+          "where": "upper center-right looking up tail pole showing white-framed rear cap openings",
+          "end_frame": 120,
+          "end_pts": 2400,
+          "end_time_s": 4.0
+        },
+        {
+          "clip": "IMG_2040",
+          "frame": 40,
+          "pts": 800,
+          "time_s": 1.3333,
+          "where": "upper center-right rear cap gable beneath thatch overhang",
+          "end_frame": 55,
+          "end_pts": 1100,
+          "end_time_s": 1.8333
+        }
+      ],
+      "plan_points": [],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "High on part:cap (no floor plan_points); white-framed rear cap gable openings are not separately modeled or inventoried in stage.json."
+      }
+    }
+  ],
+  "wrong_or_duplicate_items": [
+    {
+      "merged_id": "st-window-thatch-upper",
+      "verdict": "MERGE BUG + DUPLICATE OF window-stage-thatch-openings",
+      "reason": "Pass A's window-stage-skirt-flat-3 (the low weeg clapboard window on Flat 3, model.node obj:window-flat-3) was mistakenly merged into Pass B's st-window-thatch-upper (upper thatch windows). As a result, st-window-thatch-upper carries the wrong model.node (obj:window-flat-3) and duplicates item 15 (window-stage-thatch-openings), while Flat 3's weeg window is already included in item 11 (st-window-weeg-flat0-and-flat3).",
+      "evidence": [
+        {
+          "clip": "IMG_2051",
+          "frame": 195,
+          "pts": 3900,
+          "time_s": 6.5,
+          "where": "shows Flat 3 3x3 dark-green weeg window low in pale-mint clapboard (obj:window-flat-3)"
+        },
+        {
+          "clip": "IMG_2051",
+          "frame": 242,
+          "pts": 4840,
+          "time_s": 8.0667,
+          "where": "shows upper recessed thatch windows on Flat 3 and Flat 4 (separate from weeg windows)"
+        }
+      ]
+    },
+    {
+      "merged_id": "wall-stage-skirt-weeg",
+      "verdict": "DUPLICATE OVERLAP WITH st-wall-weeg-and-thatch + MISDESCRIPTION",
+      "reason": "Item 1 (Pass A wall-stage-skirt-weeg) and Item 14 (Pass B composite st-wall-weeg-and-thatch) both inventory the octagonal pale-mint clapboard weeg wall. Item 1 also misdescribes the bright-red wall plates with iron eyes under the thatch as \"recessed bright-red beam pockets\".",
+      "evidence": [
+        {
+          "clip": "IMG_2046",
+          "frame": 15,
+          "pts": 300,
+          "time_s": 0.5,
+          "where": "shows red rectangular wall plate with projecting iron eye on Flat 0/1 rather than a structural beam pocket"
+        }
+      ]
+    },
+    {
+      "merged_id": "prop-stage-deck-cleat-chain",
+      "verdict": "WRONG MATERIAL (BRAIDED ROPE, NOT STEEL CHAIN)",
+      "reason": "Describes \"a heavy taut galvanized steel tail-winding chain running up to the winding-wheel drum\" from the iron deck staple opposite Flat 7. Native 4K frame IMG_2040 f0240 proves the taut line hooked via a metal thimble eye into the forged-iron deck staple is a braided grey/white rope, not a galvanized steel chain.",
+      "evidence": [
+        {
+          "clip": "IMG_2040",
+          "frame": 240,
+          "pts": 4800,
+          "time_s": 8.0,
+          "where": "center-lower deck clearly shows braided grey/white rope with metal thimble eye hooked into forged-iron staple"
+        }
+      ]
+    },
+    {
+      "merged_id": "window-stage-thatch-openings",
+      "verdict": "WRONG PANE COUNT (2x3, NOT 2x2) + MISSING RED TRIM ON UPPER LOFT WINDOW",
+      "reason": "Describes mid-height thatch windows on Flat 0 and Flat 3 as \"2x2\" and high narrow windows as \"dark-green loft windows\". Native 4K frames IMG_2041 f0090 and IMG_2051 f0242 prove the mid-height windows are 2x3 (6-pane) light-green casements in bright-green frames with red outer trim edges, and the upper Flat 4 loft window also has light-green multi-pane sash and bright-red outer trim.",
+      "evidence": [
+        {
+          "clip": "IMG_2041",
+          "frame": 90,
+          "pts": 1800,
+          "time_s": 3.0,
+          "where": "lower-center shows 2x3 (6-pane) Flat 0 mid-height thatch window with red outer trim"
+        },
+        {
+          "clip": "IMG_2051",
+          "frame": 242,
+          "pts": 4840,
+          "time_s": 8.0667,
+          "where": "shows 2x3 (6-pane) Flat 3 mid-height thatch window and red-trimmed multi-pane Flat 4 upper loft window"
+        }
+      ]
+    },
+    {
+      "merged_id": "st-prop-weeg-brackets-and-red-recess",
+      "verdict": "MISIDENTIFICATION (RED WALL PLATE WITH IRON EYE, NOT RECESS)",
+      "reason": "Describes the Flat 0/1 feature left of window-flat-0 as \"a rectangular red-painted recess/socket\". Native 4K frame IMG_2046 f0015 proves it is a flush bright-red rectangular wall plate carrying a projecting black forged-iron eye/hook, matching the stage-gate mounting plates at Flat 2/3, Flat 1/2, Flat 3/4, and the SE gate corner.",
+      "evidence": [
+        {
+          "clip": "IMG_2046",
+          "frame": 15,
+          "pts": 300,
+          "time_s": 0.5,
+          "where": "center-right shows flush red wall plate with projecting black forged-iron eye beneath thatch"
+        }
+      ]
+    },
+    {
+      "merged_id": "st-prop-west-deck-rope-coil",
+      "verdict": "MATERIAL DETAIL CORRECTION (BLACK CABLE/CORD WITH METAL COUPLING)",
+      "reason": "Described as a \"loose coil of dark rope\". Native 4K frames IMG_2039 f0012, IMG_2039 f0450, and IMG_2051 f0145 show a thin black rubber-sheathed cord/cable with a bright metallic connector/clip lying against the SW outer railing corner (distinct from the thick natural-hemp rope coil against the inner weeg plinth).",
+      "evidence": [
+        {
+          "clip": "IMG_2039",
+          "frame": 450,
+          "pts": 9000,
+          "time_s": 15.0,
+          "where": "lower-left against SW outer railing shows thin black cable/cord with bright metallic connector"
+        },
+        {
+          "clip": "IMG_2051",
+          "frame": 145,
+          "pts": 2900,
+          "time_s": 4.8333,
+          "where": "center-background at SW outer railing corner shows same black cord with silver connector"
+        }
+      ]
+    },
+    {
+      "merged_id": "st-machine-tail-and-winding-wheel",
+      "verdict": "INCOMPLETE DETAIL (Y-BRACED 12 SPOKES, 3 WHITE CLEATS, RED-CAPPED WINDING DRUM)",
+      "reason": "Each of the 12 main winding-wheel spokes has an angled green Y-brace meeting the red iron rim (24 rim contacts, 12 white-tipped handles, 6-wedge RWB-green octagonal hub nut with 12 red hub bolts). The tail pole carries 3 white wooden cleats (upper cross-cleat with red through-pin, middle angled side cleat, lower cross-cleat) plus a dark-green cylindrical winding drum (kruias) with bright-red end cap holding ~10 turns of grey rope.",
+      "evidence": [
+        {
+          "clip": "IMG_2045",
+          "frame": 120,
+          "pts": 2400,
+          "time_s": 4.0,
+          "where": "full face of winding wheel showing 12 Y-braced spokes, 6-wedge octagonal hub nut, and 12 red hub bolts"
+        },
+        {
+          "clip": "IMG_2046",
+          "frame": 15,
+          "pts": 300,
+          "time_s": 0.5,
+          "where": "side view of tail pole showing 3 white cleats, red pin, and red-capped dark-green winding drum"
+        },
+        {
+          "clip": "IMG_2042",
+          "frame": 92,
+          "pts": 1840,
+          "time_s": 3.0667,
+          "where": "shows grey winding rope wrapped ~10 turns around winding drum"
+        }
+      ]
+    },
+    {
+      "merged_id": "st-machine-cap-sails-and-brake-lever",
+      "verdict": "TRIM PATTERN DETAIL (VERTICAL BLUE/WHITE PANELS WITH RED SQUARES, NOT LOZENGES)",
+      "reason": "Describes cap fascia as \"red-white-blue-green lozenge fascia trim\". Native 4K frames IMG_2051 f0242 and IMG_2045 f0072 show alternating vertical blue and white panels with small red square accents at the top of the white dividers over a white lower band with a thin red stripe.",
+      "evidence": [
+        {
+          "clip": "IMG_2051",
+          "frame": 242,
+          "pts": 4840,
+          "time_s": 8.0667,
+          "where": "upper center clearly shows vertical blue/white cap collar panels with red top squares and lower red-striped white band"
+        },
+        {
+          "clip": "IMG_2045",
+          "frame": 72,
+          "pts": 1440,
+          "time_s": 2.4,
+          "where": "upper center rear cap collar matches same blue/white/red panel motif"
+        }
+      ]
+    },
+    {
+      "merged_id": "st-door-nw-flat2",
+      "verdict": "MISSING HARDWARE DETAILS (DOORS & WEST GATE STAND)",
+      "reason": "Grouped hardware details omitted from existing stage door/gate descriptions: (1) st-door-nw-flat2 exterior dark-green face carries a white tapered wooden handle with iron latch hook and lower black strap hinge (IMG_2046 f0174), and the white right jamb has an iron latch catch plate (IMG_2052 f0594); (2) st-door-se-closed carries a bright-red horizontal bar handle/latch projecting from its light blue-grey face (IMG_2040 f0255); (3) st-fence-stage-gate-west rests on a central green wooden A-frame floor foot and is lashed to the outer railing by a knotted hemp cord (IMG_2046 f0174, IMG_2052 f0166).",
+      "evidence": [
+        {
+          "clip": "IMG_2046",
+          "frame": 174,
+          "pts": 3480,
+          "time_s": 5.8,
+          "where": "shows exterior dark-green face of NW door with white handle/hook & lower strap hinge, plus central green A-frame floor stand on west gate"
+        },
+        {
+          "clip": "IMG_2040",
+          "frame": 255,
+          "pts": 5100,
+          "time_s": 8.5,
+          "where": "left-center past Flat 7 corner shows bright-red horizontal bar handle/latch projecting from st-door-se-closed"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 166,
+          "pts": 4482,
+          "time_s": 7.47,
+          "where": "right side shows knotted hemp cord tying outer post of west gate to outer railing, and bottom-center shows green A-frame foot"
+        }
+      ]
+    }
+  ],
+  "open_dispute_frames": [
+    {
+      "dispute": "second_stage_door_flat (st-door-se-closed; noted only; not decided here per brief)",
+      "frames_bearing_on_dispute": [
+        {
+          "clip": "IMG_2040",
+          "frame": 240,
+          "pts": 4800,
+          "time_s": 8.0,
+          "where": "looking SE past Flat 7 (two dark-green vertical brackets): closed light-blue-grey door sits on the very next flat clockwise past Flat 7 corner, directly north of st-fence-stage-gate-se"
+        },
+        {
+          "clip": "IMG_2040",
+          "frame": 255,
+          "pts": 5100,
+          "time_s": 8.5,
+          "where": "closer view of same corner showing light-blue-grey door with projecting red horizontal handle/latch immediately clockwise of Flat 7"
+        },
+        {
+          "clip": "IMG_2038",
+          "frame": 8,
+          "pts": 160,
+          "time_s": 0.2667,
+          "where": "standing beside the closed light-blue-grey door looking SW past st-fence-stage-gate-se: shows the light-blue-grey door face at right edge, red gate bracket at corner, 3rd weeg window on next flat clockwise, and green drying-shed gable on far left"
+        },
+        {
+          "clip": "IMG_2038",
+          "frame": 148,
+          "pts": 2960,
+          "time_s": 4.9333,
+          "where": "rotated view looking down along st-fence-stage-gate-se showing light-blue-grey door edge at top immediately adjacent to gate corner and 3rd weeg window beyond gate"
+        },
+        {
+          "clip": "IMG_2039",
+          "frame": 12,
+          "pts": 240,
+          "time_s": 0.4,
+          "where": "looking SW past st-fence-stage-gate-se across S/SW deck to the same SW railing corner where the black cord coil sits (connecting directly to IMG_2051 f0145 from the opposite NW side)"
+        },
+        {
+          "clip": "IMG_2039",
+          "frame": 450,
+          "pts": 9000,
+          "time_s": 15.0,
+          "where": "clear unobstructed view of same S/SW stage arc past SE gate connecting 3rd weeg window, inner hemp coil, and outer SW black cord coil"
+        }
+      ]
+    }
+  ]
+}

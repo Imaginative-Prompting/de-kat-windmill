@@ -1,0 +1,313 @@
+{
+  "floor": "stage",
+  "pass": "g",
+  "auditor": "audit-g",
+  "date": "2026-12-01",
+  "compared_against": "spec/inventory/stage.json (revision post-pass-f, 30 items)",
+  "result": "NIL_NO_NEW_OMISSIONS",
+  "proof_sheets": [
+    "review/audit-g/stage-pass-f-and-flats-3d-proof.jpg",
+    "review/audit-g/stage-pass-g-nil-coverage-proof.jpg"
+  ],
+  "search_method": {
+    "total_video_frames_inspected": 2947,
+    "total_contact_sheets_inspected": 110,
+    "native_4k_video_frames_inspected": 45,
+    "native_exterior_stills_inspected": 4,
+    "decoding_and_ordinals": "Every frame of all 12 briefed clips decoded on CPU at nice -n 10 (-hwaccel none -vsync 0; zero GPU tickets) with zero-based presentation ordinals and exact PTS probed via ffprobe; all 611 IMG_2052 ordinals and PTS cross-checked verbatim against local/track/2052/frames.json (0 mismatches). Exact 3D octagon corner lines c0..c7 (from blender/dimensions.json octagon.rotation_deg=24.6 deg and octagon.thatch_profile) projected onto IMG_2058.jpeg, IMG_2065.jpeg, and IMG_2068.jpeg via blender/bake/cameras_exterior_octagon_only.json to verify every flat and opening geometrically.",
+    "clips_audited": [
+      {
+        "clip": "IMG_2038.mov",
+        "total_frames": 151,
+        "frames_inspected": 151,
+        "sheets": 6,
+        "native_4k_frames": [
+          {"frame": 4, "pts": 80, "time_s": 0.133333},
+          {"frame": 50, "pts": 1000, "time_s": 1.666667},
+          {"frame": 104, "pts": 2080, "time_s": 3.466667},
+          {"frame": 148, "pts": 2960, "time_s": 4.933333}
+        ],
+        "flats_seen": ["Flat 5 (weeg + lower thatch)", "Flat 6 (open SE door, doorstop, SE gate corner)"],
+        "how": "All 151 frames (f0000-f0150, pts 0-3000) visually inspected on 6 labeled 5x6 contact sheets plus 4 native 4K frames at 1:1/2x crop."
+      },
+      {
+        "clip": "IMG_2039.mov",
+        "total_frames": 508,
+        "frames_inspected": 508,
+        "sheets": 22,
+        "native_4k_frames": [
+          {"frame": 20, "pts": 400, "time_s": 0.666667},
+          {"frame": 295, "pts": 5900, "time_s": 9.833333},
+          {"frame": 325, "pts": 6500, "time_s": 10.833333},
+          {"frame": 450, "pts": 9000, "time_s": 15.0}
+        ],
+        "flats_seen": ["Flat 5 (weeg window, plinth hemp coil, full blank reed thatch)", "Flat 4/5 corner", "SW outer deck/railing/black cord/long pole", "cap underside & sails"],
+        "how": "All 508 portrait frames (f0000-f0507, pts 0-10140) visually inspected on 22 labeled 6x4 contact sheets plus 4 native 4K frames at 1:1/2x crop."
+      },
+      {
+        "clip": "IMG_2040.mov",
+        "total_frames": 259,
+        "frames_inspected": 259,
+        "sheets": 9,
+        "native_4k_frames": [
+          {"frame": 5, "pts": 100, "time_s": 0.166667},
+          {"frame": 49, "pts": 980, "time_s": 1.633333},
+          {"frame": 135, "pts": 2700, "time_s": 4.5},
+          {"frame": 165, "pts": 3300, "time_s": 5.5},
+          {"frame": 240, "pts": 4800, "time_s": 8.0},
+          {"frame": 255, "pts": 5100, "time_s": 8.5}
+        ],
+        "flats_seen": ["Flat 7 (weeg brackets, full thatch with upper-loft window)", "Flat 0 (weeg window, 7/0 red eye-plate)", "Flat 6 (open SE door, Flat 6/7 corner verified no red plate)", "rear cap gable + hoist ring + E/SE deck & active krui-oog"],
+        "how": "All 259 frames (f0000-f0258, pts 0-5160) visually inspected on 9 labeled 5x6 contact sheets plus 6 native 4K frames at 1:1/3x crop."
+      },
+      {
+        "clip": "IMG_2041.mov",
+        "total_frames": 160,
+        "frames_inspected": 160,
+        "sheets": 6,
+        "native_4k_frames": [
+          {"frame": 4, "pts": 80, "time_s": 0.133333},
+          {"frame": 40, "pts": 800, "time_s": 1.333333},
+          {"frame": 90, "pts": 1800, "time_s": 3.0},
+          {"frame": 95, "pts": 1900, "time_s": 3.166667},
+          {"frame": 150, "pts": 3000, "time_s": 5.0}
+        ],
+        "flats_seen": ["Flat 0 (weeg window, mid-height thatch window, upper blank thatch)", "Flat 7 (upper-loft thatch window on left)", "Flat 1 (oblique blank right)", "rear cap gable, hoist ring, brake lever & winding wheel"],
+        "how": "All 160 frames (f0000-f0159, pts 0-3180) visually inspected on 6 labeled 5x6 contact sheets plus 5 native 4K frames at 1:1/3x crop."
+      },
+      {
+        "clip": "IMG_2042.mov",
+        "total_frames": 99,
+        "frames_inspected": 99,
+        "sheets": 4,
+        "native_4k_frames": [
+          {"frame": 50, "pts": 1000, "time_s": 1.666667},
+          {"frame": 93, "pts": 1860, "time_s": 3.1}
+        ],
+        "flats_seen": ["Flat 0 (weeg window, 0/1 red eye-plate)", "N/NE deck, winding wheel foot, hemp mooring rope & shackle, krui-ogen, lightning cable"],
+        "how": "All 99 frames (f0000-f0098, pts 0-1960) visually inspected on 4 labeled 5x6 contact sheets plus 2 native 4K frames at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2043.mov",
+        "total_frames": 153,
+        "frames_inspected": 153,
+        "sheets": 6,
+        "native_4k_frames": [],
+        "flats_seen": ["NE outer railing corner only (overlooking Zaan and De Zoeker)"],
+        "how": "All 153 frames (f0000-f0152, pts 0-3040) visually inspected on 6 labeled 5x6 contact sheets."
+      },
+      {
+        "clip": "IMG_2044.mov",
+        "total_frames": 138,
+        "frames_inspected": 138,
+        "sheets": 5,
+        "native_4k_frames": [],
+        "flats_seen": ["None (telephoto across Zaan at neighboring mill De Zoeker)"],
+        "how": "All 138 frames (f0000-f0137, pts 0-2740) visually inspected on 5 labeled 5x6 contact sheets."
+      },
+      {
+        "clip": "IMG_2045.mov",
+        "total_frames": 199,
+        "frames_inspected": 199,
+        "sheets": 7,
+        "native_4k_frames": [
+          {"frame": 10, "pts": 200, "time_s": 0.333333},
+          {"frame": 70, "pts": 1400, "time_s": 2.333333},
+          {"frame": 72, "pts": 1440, "time_s": 2.4},
+          {"frame": 132, "pts": 2640, "time_s": 4.4}
+        ],
+        "flats_seen": ["Flat 0 (lower thatch, 0/1 red eye-plate)", "Flat 1 (blank weeg & thatch)", "winding wheel, tail pole, rear cap 3-bay gable + hoist ring, N/NE outer railing"],
+        "how": "All 199 frames (f0000-f0198, pts 0-3960) visually inspected on 7 labeled 5x6 contact sheets plus 4 native 4K frames at 1:1/3x crop."
+      },
+      {
+        "clip": "IMG_2046.mov",
+        "total_frames": 178,
+        "frames_inspected": 178,
+        "sheets": 6,
+        "native_4k_frames": [
+          {"frame": 14, "pts": 280, "time_s": 0.466667},
+          {"frame": 70, "pts": 1400, "time_s": 2.333333},
+          {"frame": 174, "pts": 3480, "time_s": 5.8}
+        ],
+        "flats_seen": ["Flat 1 (complete blank weeg & reed thatch bottom-to-top)", "Flat 0/1 & Flat 1/2 red eye-plates", "Flat 2 (open NW door exterior & west gate)", "tail pole cleats/pulley/shackle/conductor wire"],
+        "how": "All 178 frames (f0000-f0177, pts 0-3540) visually inspected on 6 labeled 5x6 contact sheets plus 3 native 4K frames at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2051.mov",
+        "total_frames": 340,
+        "frames_inspected": 340,
+        "sheets": 12,
+        "native_4k_frames": [
+          {"frame": 70, "pts": 1400, "time_s": 2.333333},
+          {"frame": 145, "pts": 2900, "time_s": 4.833333},
+          {"frame": 200, "pts": 4000, "time_s": 6.666667},
+          {"frame": 242, "pts": 4840, "time_s": 8.066667},
+          {"frame": 276, "pts": 5520, "time_s": 9.2}
+        ],
+        "flats_seen": ["Flat 2 (mid-height thatch window, Flat 2/3 red bracket)", "Flat 3 (weeg window, upper-loft thatch window, Flat 3/4 red eye-plate + catenary rope)", "W/SW deck, west gate, SW outer corner rope coil + long pole, cap collar & sails"],
+        "how": "All 340 frames (f0000-f0339, pts 0-6780) visually inspected on 12 labeled 5x6 contact sheets plus 5 native 4K frames at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2052.mov",
+        "total_frames": 2042,
+        "frames_inspected": 611,
+        "frame_range": "f0000-f0610 (pts 0-16470, t=0.000-27.450 s)",
+        "sheets": 21,
+        "native_4k_frames": [
+          {"frame": 163, "pts": 4401, "time_s": 7.335},
+          {"frame": 193, "pts": 5211, "time_s": 8.685},
+          {"frame": 255, "pts": 6885, "time_s": 11.475},
+          {"frame": 313, "pts": 8451, "time_s": 14.085},
+          {"frame": 550, "pts": 14850, "time_s": 24.75},
+          {"frame": 594, "pts": 16038, "time_s": 26.73},
+          {"frame": 608, "pts": 16416, "time_s": 27.36}
+        ],
+        "flats_seen": ["Flat 2 (open NW stage door & red-trimmed dormer cheek, mid-height thatch window)", "Flat 3 (weeg window, upper-loft thatch window)", "W/NW stage deck, west gate, krui-ogen, lightning cable, cap collar & sails"],
+        "how": "All 611 stage frames (f0000-f0610) verified against local/track/2052/frames.json and visually inspected on 21 labeled 5x6 contact sheets plus 7 native 4K frames at 1:1/4x crop."
+      },
+      {
+        "clip": "IMG_2066.mov",
+        "total_frames": 151,
+        "frames_inspected": 151,
+        "sheets": 6,
+        "native_4k_frames": [
+          {"frame": 50, "pts": 1000, "time_s": 1.666667},
+          {"frame": 65, "pts": 1300, "time_s": 2.166667},
+          {"frame": 80, "pts": 1600, "time_s": 2.666667},
+          {"frame": 95, "pts": 1900, "time_s": 3.166667},
+          {"frame": 100, "pts": 2000, "time_s": 3.333333},
+          {"frame": 110, "pts": 2200, "time_s": 3.666667},
+          {"frame": 120, "pts": 2400, "time_s": 4.0},
+          {"frame": 130, "pts": 2600, "time_s": 4.333333}
+        ],
+        "flats_seen": ["Flat 3 (grazing left edge)", "Flat 4 (closed SW door, mid-height thatch window)", "Flat 5 (weeg window, blank reed thatch)", "Flat 6 (mid-height thatch window f-st-window-thatch-flat6-mid AND upper cap-collar hatch f-st-prop-thatch-flat6-upper-hatch)", "front cap & sails"],
+        "how": "All 151 frames (f0000-f0150, pts 0-3000) visually inspected on 6 labeled 5x6 contact sheets plus 8 zoomed native 4K frames (f0050-f0130) examined at 1:1 and 3x-4x crop."
+      },
+      {
+        "clip": "IMG_2058.jpeg, IMG_2062.jpeg, IMG_2065.jpeg, IMG_2068.jpeg",
+        "total_frames": 4,
+        "frames_inspected": 4,
+        "how": "All 4 EXIF-transposed native-resolution stills (4032x3024 / 3024x4032) inspected in full and at 1:1, 2x, 3x, and 4x crops covering every octagon flat, stage wall, cap gable/beard/ridge, and sail, with exact 3D octagon corner-line (c0..c7) projection overlays rendered from blender/bake/cameras_exterior_octagon_only.json on IMG_2058, IMG_2065, and IMG_2068."
+      }
+    ],
+    "flat_by_flat_top_to_bottom_audit": [
+      {
+        "flat": 0,
+        "bearing_deg": 20.4,
+        "compass": "NNE",
+        "weeg_features": "3x3 dark-green window (st-window-weeg-flat0-and-flat3); corner red eye-plates at c0 (7/0) and c1 (0/1)",
+        "thatch_openings": "Mid-height recessed 2x3 thatch window (z~10 m, window-stage-thatch-openings); upper thatch blank to collar",
+        "verified_in": ["IMG_2058.jpeg (1:1 + 3D overlay c0-c1)", "IMG_2041 f0000-f0159 (4K f0004/f0040)", "IMG_2042 f0000-f0098 (4K f0093)", "IMG_2040 f0090-f0145 (4K f0135)", "IMG_2045 f0000-f0145"]
+      },
+      {
+        "flat": 1,
+        "bearing_deg": 335.4,
+        "compass": "NNW",
+        "weeg_features": "Blank pale-mint clapboard weeg; corner red eye-plates at c1 (0/1) and c2 (1/2)",
+        "thatch_openings": "NONE (confirmed blank reed thatch bottom to cap collar)",
+        "verified_in": ["IMG_2046 f0000-f0177 (4K f0070)", "IMG_2058.jpeg (1:1 + 3D overlay c1-c2)", "IMG_2062.jpeg (1:1)", "IMG_2045 f0040-f0145"]
+      },
+      {
+        "flat": 2,
+        "bearing_deg": 290.4,
+        "compass": "WNW",
+        "weeg_features": "Open visitor stage door (st-door-nw-flat2, dark-green ext, blue-grey int, red-trimmed curved dormer cheek, white doorstop catch); corner red eye-plate at c2 (1/2) and west-gate red bracket at c3 (2/3)",
+        "thatch_openings": "Mid-height recessed 2x3 thatch window (z~10 m, window-stage-thatch-openings); upper thatch blank to collar",
+        "verified_in": ["IMG_2062.jpeg (1:1)", "IMG_2052 f0170-f0610 (4K f0193/f0550/f0594)", "IMG_2051 f0210-f0339 (4K f0242)", "IMG_2046 f0135-f0177 (4K f0174)"]
+      },
+      {
+        "flat": 3,
+        "bearing_deg": 245.4,
+        "compass": "WSW",
+        "weeg_features": "3x3 dark-green window (st-window-weeg-flat0-and-flat3); west-gate red bracket at c3 (2/3) and red eye-plate at c4 (3/4) with dark catenary rope to Flat 4 door",
+        "thatch_openings": "Upper-loft recessed 2x3 thatch window (z~13 m, window-stage-thatch-openings); mid & collar thatch blank",
+        "verified_in": ["IMG_2068.jpeg (1:1 + 3D overlay c3-c4)", "IMG_2051 f0000-f0339 (4K f0145/f0200/f0242)", "IMG_2052 f0145-f0325 (4K f0193)", "IMG_2065.jpeg (grazing left edge c3-c4)"]
+      },
+      {
+        "flat": 4,
+        "bearing_deg": 200.4,
+        "compass": "SSW",
+        "weeg_features": "Closed dark-green stage door (d-st-door-sw-flat4-closed, white frame, tapered handle, symmetrical red-trimmed dormer cheeks, catenary rope from 3/4 plate); corner red eye-plates at c4 (3/4) and c5 (4/5)",
+        "thatch_openings": "Mid-height recessed 2x3 thatch window (z~10 m, e-st-window-thatch-flat4-mid); upper thatch blank to collar",
+        "verified_in": ["IMG_2068.jpeg (1:1 + 3D overlay c4-c5)", "IMG_2065.jpeg (1:1 + 3D overlay c4-c5)", "IMG_2066 f0000-f0150 (4K f0080/f0110)"]
+      },
+      {
+        "flat": 5,
+        "bearing_deg": 155.4,
+        "compass": "SSE",
+        "weeg_features": "3x3 dark-green window (c-st-window-weeg-se-past-gate); corner red eye-plate at c5 (4/5) and SE-gate red bracket at c6 (5/6)",
+        "thatch_openings": "NONE (confirmed blank reed thatch bottom to cap collar)",
+        "verified_in": ["IMG_2068.jpeg (1:1 + 3D overlay c5-c6)", "IMG_2065.jpeg (1:1 + 3D overlay c5-c6)", "IMG_2066 f0000-f0150 (4K f0080/f0110)", "IMG_2038 f0000-f0150 (4K f0004/f0148)", "IMG_2039 f0000-f0507 (4K f0020/f0450)"]
+      },
+      {
+        "flat": 6,
+        "bearing_deg": 110.4,
+        "compass": "ESE",
+        "weeg_features": "Open SE stage door (st-door-se-closed, blue-grey int with red bar latch, white doorstop catch, dark-green ext); SE-gate red bracket at c6 (5/6), NO red eye-plate at c7 (6/7) verified in 4K IMG_2040 f0255",
+        "thatch_openings": "TWO CONFIRMED OPENINGS (Pass F additions verified on Flat 6 by 3D projection c6-c7): (1) mid-height recessed green-framed thatch window f-st-window-thatch-flat6-mid (z~10 m) and (2) tall narrow vertical dark-green recessed timber hatch f-st-prop-thatch-flat6-upper-hatch flush beneath green cap-collar skirt (z~14.4-16.0 m)",
+        "verified_in": ["IMG_2065.jpeg (1:1 + 3D overlay c6-c7)", "IMG_2066 f0040-f0150 (4K 3x-4x f0050/f0080/f0100/f0110/f0120/f0130)", "IMG_2038 f0000-f0150 (weeg/door)", "IMG_2040 f0215-f0258 (weeg/door/6-7 corner)", "IMG_2068.jpeg (open door back at far right edge)", "IMG_2058.jpeg (grazing left silhouette c7)"]
+      },
+      {
+        "flat": 7,
+        "bearing_deg": 65.4,
+        "compass": "ENE",
+        "weeg_features": "Two vertical dark-green tapered/notched wooden wall brackets (st-prop-weeg-brackets-and-red-recess); NO plate at c7 (6/7), red eye-plate at c0 (7/0)",
+        "thatch_openings": "Upper-loft recessed 2x3 thatch window (z~13 m, window-stage-thatch-openings); mid & collar thatch blank",
+        "verified_in": ["IMG_2058.jpeg (1:1 + 3D overlay c7-c0)", "IMG_2040 f0000-f0135 & f0215-f0258 (4K f0005/f0049/f0255)", "IMG_2041 f0080-f0159"]
+      }
+    ]
+  },
+  "pass_f_verification": {
+    "status": "both_confirmed_on_flat6_by_3d_projection_and_4k",
+    "items_checked": [
+      {
+        "id": "f-st-window-thatch-flat6-mid",
+        "verdict": "CONFIRMED",
+        "confirmed_flat": 6,
+        "flat_bearing_deg": 110.4,
+        "evidence_checked": "IMG_2066.mov f0050 (pts 1000, t=1.667 s), f0080 (pts 1600, t=2.667 s), f0100 (pts 2000, t=3.333 s), f0110 (pts 2200, t=3.667 s), f0120 (pts 2400, t=4.000 s), f0130 (pts 2600, t=4.333 s) at 3x-4x 4K crop, plus 3D octagon corner-line projection on IMG_2065.jpeg (cameras_exterior_octagon_only.json, camera at [18.52, -73.65, 2.30], bearing from octagon 165.9 deg SSE).",
+        "notes": "Independently confirmed real and dead-center on SE/ESE Flat 6 (strictly between projected corner c6 pale-grey weathered hip ridge and right silhouette c7, at z~10 m matching the even-flat mid-height tier on Flats 0, 2, and 4). Recessed dark top reveal, vertical green frame, and angled green sill are cleanly resolved across multiple sail angles in IMG_2066."
+      },
+      {
+        "id": "f-st-prop-thatch-flat6-upper-hatch",
+        "verdict": "CONFIRMED",
+        "confirmed_flat": 6,
+        "flat_bearing_deg": 110.4,
+        "evidence_checked": "IMG_2065.jpeg (native 4032x3024 with 3D octagon projection overlay from cameras_exterior_octagon_only.json) and IMG_2066.mov f0050, f0100, f0110, f0120, f0130 at 3x-4x 4K crop.",
+        "notes": "Independently confirmed real and dead-center on upper SE/ESE Flat 6 (strictly between projected corner c6 pink line and c7 white line in review/audit-g/stage-pass-f-and-flats-3d-proof.jpg Panel 2). Tall narrow vertical dark-green recessed timber hatch/opening abutting the underside of the dark-green horizontal cap-collar skirt (kruiring) and terminating in a crisp horizontal bottom sill directly above f-st-window-thatch-flat6-mid."
+      }
+    ]
+  },
+  "items": [],
+  "wrong_items": [],
+  "existing_item_refinements": [
+    {
+      "id": "c-st-window-cap-rear-openings",
+      "type": "minor_descriptive_refinement",
+      "evidence": [
+        {"clip": "IMG_2058.jpeg", "frame": 0, "pts": 0, "time_s": 0.0, "where": "rear thatched cap gable under eaves at 4x native crop"},
+        {"clip": "IMG_2040", "frame": 49, "pts": 980, "time_s": 1.633333, "where": "upper-center rear cap gable under thatch overhang at 3x 4K"},
+        {"clip": "IMG_2041", "frame": 90, "pts": 1800, "time_s": 3.0, "where": "upper-center rear cap gable at 3x 4K"}
+      ],
+      "detail": "Not a new omission (already cataloged by Pass C), but 4x native IMG_2058.jpeg and 3x 4K IMG_2040 f0049 / IMG_2041 f0090 show the white-framed rear cap gable dormer is a THREE-bay trapezoidal opening divided by four white jambs/mullions (left trapezoid bay, center rectangular bay directly behind the top of the green tail pole, and right trapezoid bay through which the green brake lever vangstok emerges), rather than only a pair of two openings; also note two smaller white timber corbels between the two larger white-and-red rear tail-beam ends."
+    }
+  ],
+  "ruled_out_4k_candidates": [
+    {
+      "candidate": "Dark flat wooden/zinc cap ridge saddle (nokvorst) atop rear/front thatched cap peak (IMG_2058.jpeg, IMG_2065.jpeg)",
+      "resolution": "Integral roof-ridge finish of the thatched cap shell (part:cap, already covered by st-machine-cap-sails-and-brake-lever and exterior.json:ext-machine-cap-beard-and-sails), not a separate omitted fixture."
+    },
+    {
+      "candidate": "Bright orange-red timber visible inside notched floorboard slot beside west stage gate (IMG_2052 f0163, pts 4401, t=7.335 s)",
+      "resolution": "Confirmed at 4x 4K: orange-red lead-primed (menie) top face of the radial stage deck joist visible around the folded black forged-iron krui-oog staple (already in prop-stage-deck and c-st-prop-deck-krui-ogen-ring), confirming Pass F's rule-out."
+    },
+    {
+      "candidate": "Small loose corner tab of green bird-netting mesh hanging beneath reed eave on Flat 2 left of Flat 2/3 bracket (IMG_2052 f0550, pts 14850, t=24.750 s)",
+      "resolution": "Ruled out at 2x 4K: loose flap of the lower green bird-netting mesh (part of st-wall-weeg-and-thatch), not a bracket or hardware."
+    },
+    {
+      "candidate": "Rear cap circular hoist ring d-st-prop-cap-rear-hoist-ring verification (IMG_2040 f0049, IMG_2041 f0090, IMG_2045 f0072, IMG_2058.jpeg)",
+      "resolution": "Confirmed genuine at 3x-4x 4K: daylight is visible directly through the circular iron eye-ring on the projecting dark-green cylindrical bracket centered beneath the rear cap eave."
+    }
+  ]
+}

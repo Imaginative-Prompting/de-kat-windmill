@@ -1,0 +1,137 @@
+{
+  "index": 35,
+  "wp": "WP-21c",
+  "id": "drive-upright-shaft",
+  "name": "Drive-floor heavy aged oak upright shaft (IMG_2037)",
+  "where_used": "Upright shaft (koningsspil), camshaft (wentelas), and upper drive-floor spindle timber (vertical grain along V)",
+  "scale_m": [
+    1.2,
+    1.8
+  ],
+  "sources": [
+    {
+      "provider": "Imaginative Prompting 4K footage",
+      "asset_id": "IMG_2037.mov (f18 0.60s & f246 8.21s)",
+      "license": "Project Footage",
+      "url": "local/projection/2037/frame-00018.png"
+    },
+    {
+      "provider": "Poly Haven (soft grain blend)",
+      "asset_id": "weathered-oak",
+      "license": "CC0 1.0 Universal",
+      "url": "https://polyhaven.com/textures"
+    }
+  ],
+  "footage_provenance": {
+    "lower_shaft_below_wallower": {
+      "clip": "IMG_2037.mov",
+      "frame": 18,
+      "time_s": 0.6,
+      "quad_px": [
+        [
+          2135,
+          767
+        ],
+        [
+          2327,
+          767
+        ],
+        [
+          2327,
+          1134
+        ],
+        [
+          2135,
+          1134
+        ]
+      ],
+      "sampled_wb_hex": "#9c847b"
+    },
+    "upper_shaft_above_lantern": {
+      "clip": "IMG_2037.mov",
+      "frame": 246,
+      "time_s": 8.21,
+      "quad_px": [
+        [
+          1029,
+          97
+        ],
+        [
+          1236,
+          97
+        ],
+        [
+          1236,
+          454
+        ],
+        [
+          1029,
+          454
+        ]
+      ],
+      "sampled_wb_hex": "#675445"
+    }
+  },
+  "pbr": {
+    "metallic": 0.0,
+    "roughness_range": [
+      0.68,
+      0.9
+    ],
+    "normal_convention": "OpenGL",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Weathered grimy aged oak upright shaft",
+      "blender_name": "mat_drive_upright_shaft",
+      "achieved_median_srgb_hex": "#886648",
+      "frame_swatch_hex": "#6b594d",
+      "frame_swatch_note": "IMG_2037 f18/f246 weathered oak upright shaft",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/drive-upright-shaft/basecolor_2k.png",
+          "normal": "assets/materials/drive-upright-shaft/normal_2k.png",
+          "roughness": "assets/materials/drive-upright-shaft/roughness_2k.png",
+          "ao": "assets/materials/drive-upright-shaft/ao_2k.png",
+          "orm": "assets/materials/drive-upright-shaft/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/drive-upright-shaft/basecolor_1k.png",
+          "normal": "assets/materials/drive-upright-shaft/normal_1k.png",
+          "roughness": "assets/materials/drive-upright-shaft/roughness_1k.png",
+          "ao": "assets/materials/drive-upright-shaft/ao_1k.png",
+          "orm": "assets/materials/drive-upright-shaft/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/drive-upright-shaft/basecolor_2k.ktx2",
+          "normal": "app/public/textures/drive-upright-shaft/normal_2k.ktx2",
+          "roughness": "app/public/textures/drive-upright-shaft/roughness_2k.ktx2",
+          "ao": "app/public/textures/drive-upright-shaft/ao_2k.ktx2",
+          "orm": "app/public/textures/drive-upright-shaft/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/drive-upright-shaft/basecolor_1k.ktx2",
+          "normal": "app/public/textures/drive-upright-shaft/normal_1k.ktx2",
+          "roughness": "app/public/textures/drive-upright-shaft/roughness_1k.ktx2",
+          "ao": "app/public/textures/drive-upright-shaft/ao_1k.ktx2",
+          "orm": "app/public/textures/drive-upright-shaft/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/drive-upright-shaft/basecolor.ktx2",
+          "normal": "app/public/textures-phone/drive-upright-shaft/normal.ktx2",
+          "orm": "app/public/textures-phone/drive-upright-shaft/orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/drive-upright-shaft/basecolor.ktx2",
+          "orm": "app/public/textures-preview/drive-upright-shaft/orm.ktx2"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "about": "Linear RGB albedo gains on the shed's tarred boards (its walls, and the dark texels of the drying shed) and on its tiled roof. Read by app/src/render/shed-surface.ts and blender/bake/shed_calibration.py.",
+  "tar": [
+    4.92,
+    5.76,
+    5.56
+  ],
+  "roof": [
+    1.373,
+    0.961,
+    0.935
+  ],
+  "provenance": {
+    "derived_by": "tools/materials/calibrate_r13_shed.py",
+    "targets": "the videos, each against its own sky: IMG_2066 laid onto IMG_2065 (tar: the shed walls; roof) and IMG_2051 (roof)",
+    "video_on_photo": [
+      {
+        "at_s": 2.4,
+        "inliers": 538,
+        "median_px": 0.26
+      },
+      {
+        "at_s": 2.9,
+        "inliers": 535,
+        "median_px": 0.24
+      },
+      {
+        "at_s": 3.4,
+        "inliers": 459,
+        "median_px": 0.23
+      }
+    ],
+    "surfaces": {
+      "walls": {
+        "2065": {
+          "pixels": 68516,
+          "his_rgb": [
+            36.5,
+            44.4,
+            53.3
+          ],
+          "app_before_rgb": [
+            12.0,
+            12.0,
+            18.0
+          ],
+          "app_after_rgb": [
+            36.5,
+            44.3,
+            53.3
+          ],
+          "solved_alone": [
+            4.921,
+            5.762,
+            5.561
+          ],
+          "model_error_levels": 0.9,
+          "exposure": [
+            1.113,
+            1.129,
+            1.153
+          ]
+        }
+      },
+      "roof": {
+        "2065": {
+          "pixels": 1801,
+          "his_rgb": [
+            130.3,
+            84.3,
+            74.1
+          ],
+          "app_before_rgb": [
+            123.0,
+            98.0,
+            85.0
+          ],
+          "app_after_rgb": [
+            140.6,
+            96.4,
+            82.8
+          ],
+          "solved_alone": [
+            1.147,
+            0.686,
+            0.701
+          ],
+          "model_error_levels": 0.2,
+          "exposure": [
+            1.113,
+            1.129,
+            1.153
+          ]
+        },
+        "2051": {
+          "pixels": 6970,
+          "his_rgb": [
+            158.2,
+            107.6,
+            88.2
+          ],
+          "app_before_rgb": [
+            126.0,
+            93.0,
+            79.0
+          ],
+          "app_after_rgb": [
+            145.8,
+            91.2,
+            76.3
+          ],
+          "solved_alone": [
+            1.643,
+            1.345,
+            1.247
+          ],
+          "model_error_levels": 0.6,
+          "exposure": [
+            0.821
+          ]
+        }
+      },
+      "drying": {
+        "2065": {
+          "pixels": 3799,
+          "his_rgb": [
+            28.1,
+            37.2,
+            48.7
+          ],
+          "app_before_rgb": [
+            10.0,
+            10.0,
+            17.0
+          ],
+          "app_after_rgb": [
+            35.7,
+            44.0,
+            53.8
+          ],
+          "solved_alone": [
+            3.696,
+            4.488,
+            4.596
+          ],
+          "model_error_levels": 0.9,
+          "exposure": [
+            1.113,
+            1.129,
+            1.153
+          ]
+        }
+      }
+    }
+  }
+}

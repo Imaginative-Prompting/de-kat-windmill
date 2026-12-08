@@ -1,0 +1,62 @@
+{
+  "schema": "windmill-phone-budget-v1",
+  "device": {
+    "name": "iPhone portrait (quiet WebKit)",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "deviceScaleFactor": 3,
+    "hasTouch": true,
+    "isMobile": true,
+    "transcodeFormat": "ASTC_4x4",
+    "bytesPerBlock": 16,
+    "blockDim": 4
+  },
+  "gateBrowsers": [
+    "webkit"
+  ],
+  "openingTracks": [
+    "water",
+    "runners-open",
+    "drive-loop"
+  ],
+  "openingBandwidthMbps": 20,
+  "phoneOpening": {
+    "mbps": 3, "rttMs": 60, "revealSec": 5,
+    "encoding": "cloudflare",
+    "compressionNote": "Release 11 returned Brotli for JS and gzip for GLB on 3 Dec. Model JS and CSS with Brotli quality 5, HTML no-transform as identity, and the Worker's GLB and legacy BIN CompressionStream with default gzip. Where a verified opening packet has a prebuilt Brotli sibling, send those exact bytes. CSS, HTML and Brotli quality are estimates pending authenticated wire counts."
+  },
+  "slowLinkOpening": { "mbps": 3, "rttMs": 200, "revealSec": 5 },
+  "limits": {
+    "peakDrawCallsPerFrame": 150,
+    "peakTrianglesInView": 1000000,
+    "residentTextureMemoryMB": 250,
+    "revealMB": 33,
+    "revealSec": 15,
+    "allReadySec": 17,
+    "sessionTotalMB": 60,
+    "trackP95RafMs": 20
+  },
+  "notes": {
+    "units": "Decimal MB (1,000,000 bytes). All ceilings are inclusive (measured <= limit passes; measured > limit exits 1).",
+    "peakDrawCallsPerFrame": "Maximum draw calls in a single frame across all camera tracks (live WebKit renderer.info.render.calls after load-time batching, or batched static rail estimate in --static-only mode).",
+    "peakTrianglesInView": "Maximum triangles rendered in a single frame across all camera tracks (live WebKit renderer.info.render.triangles, or batched static rail estimate in --static-only mode).",
+    "residentTextureMemoryMB": "Live GPU VRAM for all resident textures (incl. mips, ASTC 4x4, HDRI/PMREM, lightmaps) measured AFTER riding all 12 tracks on the 390x844 @3x quiet WebKit phone tier (or static shipped estimate in --static-only mode).",
+    "sessionTotalMB": "Total HTTP response bytes downloaded on the phone tier after riding all 12 tracks (<= 60 MB).",
+    "trackP95RafMs": "Worst per-track 95th-percentile raw requestAnimationFrame interval (ms, unclamped) while riding every track in quiet WebKit at 390x844 @3x.",
+    "revealMB": "HTTP bytes transferred at 20 Mbit/s until the loading screen lifts on a finished first view (W.loading.revealedAt: the opening track's maps at the tier it needs, every area's light, the warm pass), for each opening track in openingTracks (<= 33 MB; release 8, the review's decision of 1 Dec: measured max 28.9 MB). Replaces firstTexturedViewMB and fullDetailMB, which now happen behind the loading screen.",
+    "revealSec": "Wall-clock seconds at 20 Mbit/s until W.loading.revealedAt on the 390x844 @3x quiet WebKit phone tier, for each opening track (<= 15 s; measured max 12.6 s). Replaces firstTexturedViewSec.",
+    "allReadySec": "Seconds at 20 Mbit/s until every map is in at its full tier (W.loading.allReadyAt, phase 2's end: from then on any track switch is immediate), for each opening track (<= 17 s; measured max 14.1 s)."
+  },
+  "desktopInfo": {
+    "bandwidthMbps": 30,
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "revealSec": 25,
+    "note": "Informational, not gated (release 8, the review): Chromium at this size and bandwidth (a desktop ), the first opening track's reveal; aim <= revealSec."
+  },
+  "known": []
+}

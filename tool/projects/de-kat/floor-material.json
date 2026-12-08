@@ -1,0 +1,43 @@
+{
+  "mode": "tile",
+  "surface": "Chalk-dusted floor below the open runner",
+  "media": "IMG_2036",
+  "frame": 57,
+  "pts": 1140,
+  "time_s": 1.9,
+  "quad_px": [
+    [
+      1200,
+      2041
+    ],
+    [
+      1620,
+      2036
+    ],
+    [
+      1631,
+      2141
+    ],
+    [
+      1184,
+      2144
+    ]
+  ],
+  "size_m": [
+    0.48,
+    0.24
+  ],
+  "scale_basis": "Estimated local tile span. This crop shows exposed dust below the visitor rope. Its four corners have not been surveyed.",
+  "metres_per_pixel": 0.0015,
+  "delight_strength": 0.88,
+  "white_balance_gain": [
+    0.94,
+    0.99,
+    1.08
+  ],
+  "normal_rms": 6,
+  "roughness_range": [
+    0.78,
+    0.96
+  ]
+}

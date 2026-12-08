@@ -1,0 +1,16 @@
+{
+ "note": "IMG_2052 drive floor: the ISO 7010 F001 'fire extinguisher' sign on the north-east post, above the framed photo, as a second ruler (7 Dec). Such signs are sold as 100, 150 or 200 mm squares; with the scale already known to a few percent only one of those can be it. Corners (outer white edge) on the undistorted workspace frames of local/recon/2052-door-drive/B/ws/images: top-left, top-right, bottom-right, bottom-left.",
+ "rects": {
+  "F001 sign on the NE post, free": {
+   "frame": 1354,
+   "corners": [[511.4, 171.1], [564.9, 173.4], [572.9, 216.5], [520.1, 214.9]],
+   "bright": true
+  },
+  "F001 sign on the NE post, held square": {
+   "frame": 1354,
+   "corners": [[511.4, 171.1], [564.9, 173.4], [572.9, 216.5], [520.1, 214.9]],
+   "bright": true,
+   "aspect": 1.0
+  }
+ }
+}

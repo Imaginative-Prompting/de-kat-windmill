@@ -1,0 +1,56 @@
+{
+ "about": "IMG_2052 first floor (walk 1, piece B, in v4): the corner posts' vertical edges on the stereo workspace's undistorted images. Same format as 2053-posts.json; positions stated at z_ref.",
+ "workspace": "local/recon/2052-door-drive/B/ws",
+ "world": "local/recon/2052-door-drive/v4/world-B.json",
+ "frames": "local/recon/2052-door-drive/B/ws/images",
+ "points": "local/recon/2052-door-drive/v4/points.ply",
+ "z_ref": 6.2,
+ "model_corner_r": 4.265,
+ "model_side": 0.34,
+ "posts": {
+  "c0": {
+   "side": "north-east, with the fire extinguisher and the framed photo",
+   "az": 42.9,
+   "r0": 4.26,
+   "views": {
+    "1367": [[[613, 620], [624, 700], [642, 860]], [[633, 620], [642, 700], [656, 860]], [[778, 520], [783, 640], [792, 760]]],
+    "1354": [[[465, 520], [478, 640], [499, 800]], [[488, 520], [501, 640], [522, 800]], [[644, 520], [657, 620], [679, 760]]]
+   },
+   "corners": {"1367": ["outer left", "inner left", "inner right"], "1354": ["outer left", "inner left", "inner right"]},
+   "z": [0, 0],
+   "note_z": "no dense points: on this face they lie on the extinguisher and the framed photo, 5-15 cm in front of the post",
+   "mount": {"kind": "red", "face": "inner", "off_m": 0.09, "sigma_m": [0.03, 0.08],
+             "views": {"1354": [612, 610], "1367": [748, 695], "1383": [920, 535], "1140": [270, 605], "1118": [492, 560]}}
+  },
+  "c1": {
+   "side": "east, left of the stair, with the hanging iron tool",
+   "az": 87.9,
+   "r0": 4.23,
+   "xy0": [4.22, 0.31],
+   "z": [5.5, 6.9],
+   "views": {
+    "1367": [[[1597, 330], [1595, 520], [1594, 760]], [[1640, 340], [1642, 540], [1635, 760]], [[1775, 320], [1772, 440], [1767, 520]]]
+   },
+   "corners": {"1367": ["outer left", "inner left", "inner right"]}
+  },
+  "c2": {
+   "side": "south-east, behind the stair with the fire extinguisher",
+   "az": 132.9,
+   "r0": 4.18,
+   "z": [0, 0],
+   "note_z": "no usable dense points: what is there is the extinguisher, the hose reel and the braces",
+   "note_views": "only the right edge above the extinguisher is crisp; all views come from nearly one direction, so the extinguisher holds the distance",
+   "views": {
+    "1262": [[[204, 193], [218, 234], [233, 276]]],
+    "1305": [[[289, 371], [296, 412], [303, 452]]],
+    "1315": [[[300, 391], [306, 433], [313, 474]]],
+    "1321": [[[301, 406], [307, 448], [313, 490]]],
+    "1860": [[[24, 140], [54, 199], [84, 258]]],
+    "1866": [[[10, 147], [42, 206], [74, 264]]]
+   },
+   "corners": {"1262": ["inner right"], "1305": ["inner right"], "1315": ["inner right"], "1321": ["inner right"], "1860": ["inner right"], "1866": ["inner right"]},
+   "mount": {"kind": "red", "face": "inner", "off_m": 0.09, "sigma_m": [0.03, 0.08],
+             "views": {"1164": [840, 340], "1203": [701, 349], "1228": [397, 357], "1255": [272, 337], "1282": [266, 460], "1305": [303, 531], "1321": [310, 572], "1333": [399, 579], "1868": [105, 376]}}
+  }
+ }
+}

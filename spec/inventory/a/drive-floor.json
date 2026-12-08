@@ -1,0 +1,1763 @@
+{
+  "floor": "drive-floor",
+  "pass": "A",
+  "auditor": "materials",
+  "clips_audited": [
+    {
+      "clip": "IMG_2037",
+      "file": "data/capture-2026-11-30/IMG_2037.mov",
+      "duration_s": 18.7,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "method": "2 fps full end-to-end contact-sheet review (37 frames) plus 3 native 4K gridded keyframes"
+    },
+    {
+      "clip": "IMG_2052",
+      "file": "data/capture-2026-11-30/IMG_2052.mov",
+      "duration_s": 91.9,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "method": "2 fps full end-to-end contact-sheet review (184 frames; drive-floor & stage-door landing segment t=25.5-91.9s) plus 9 native 4K gridded keyframes"
+    }
+  ],
+  "boundary": [
+    {
+      "wall": "wall-df-octagon-ne-gallery",
+      "beyond": "exterior octagonal timber wall / thatch skirt on north-east flats behind the KROMMENIE sign, pigment-jar cabinet, Zaan panorama, barrel stack, and stair-0-1-down hatch: interior wall surface and windows only"
+    },
+    {
+      "wall": "wall-df-octagon-se-safety",
+      "beyond": "exterior octagonal timber wall on south-east flats behind the SE fire extinguisher, red hose reel, EXIT light, small window, and stair-0-1-up landing: interior wall surface and window only"
+    },
+    {
+      "wall": "wall-df-octagon-west-stage",
+      "beyond": "exterior stage deck beyond door-flat-2 (stage entry door at top of stair-1-2-stage-door) and exterior west/south-west octagonal timber flats: closed wall surface and stage doorway leading to stage inventory"
+    },
+    {
+      "wall": "wall-df-upper-loft-boundary",
+      "beyond": "upper mill lofts and cap above floor-2 / ladder-2-3 (off-limits to visitors; only what is visible from the stage-door landing and floor-1 is included)"
+    }
+  ],
+  "items": [
+    {
+      "id": "wall-df-octagon-ne-gallery",
+      "kind": "wall",
+      "description": "North-east interior octagonal timber-framed walls with diagonal wind-braces holding the KROMMENIE sign, fire extinguisher, pigment-jar display cabinet, Zaan panorama, wooden clogs, dustpan, broom, and stacked pigment barrels.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.25,
+          "end_s": 1.75,
+          "where": "upper right background behind EXIT board"
+        },
+        {
+          "clip": "IMG_2037",
+          "time_s": 6.25,
+          "end_s": 11.25,
+          "where": "center background behind yellow-wrapped spindle"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 47.25,
+          "end_s": 52.75,
+          "where": "left background descending stair-1-2-stage-door"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 60.75,
+          "end_s": 64.75,
+          "where": "full close-up sweep across barrel gallery and EXIT stair hatch"
+        }
+      ],
+      "relative_position": "Forms the north and north-east perimeter of the drive floor behind stair-0-1-down and the 9-barrel display stack, meeting stair-1-2-east on the right.",
+      "size_m": "two octagon flats ~3.6 m each, wall height ~3.4 m",
+      "model": {
+        "status": "present",
+        "node": "part:octagon"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 61.785,
+          "pixels": [
+            [
+              1480,
+              1980
+            ],
+            [
+              2100,
+              1890
+            ],
+            [
+              2950,
+              1790
+            ],
+            [
+              3480,
+              1730
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 1373
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 63.765,
+          "pixels": [
+            [
+              400,
+              1100
+            ],
+            [
+              1160,
+              880
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 1417
+        }
+      ]
+    },
+    {
+      "id": "wall-df-octagon-se-safety",
+      "kind": "wall",
+      "description": "South-east and south interior octagonal timber-framed walls with diagonal braces holding the second red fire extinguisher, red wall-mounted fire hose reel, illuminated EXIT light, small high window, and timber partition by stair-0-1-up.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 6.25,
+          "end_s": 11.75,
+          "where": "right side of frame showing red extinguisher, barrel, white wall rope, EXIT light, and window"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 55.25,
+          "end_s": 59.75,
+          "where": "left background showing red extinguisher, red hose reel, EXIT light, and high window"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 82.25,
+          "end_s": 90.25,
+          "where": "left background past picket fence"
+        }
+      ],
+      "relative_position": "Forms the south-east and south perimeter of the drive floor beside stair-0-1-up and stair-1-2-east.",
+      "size_m": "two octagon flats ~3.6 m each, wall height ~3.4 m",
+      "model": {
+        "status": "present",
+        "node": "part:octagon"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 9.273333,
+          "pixels": [
+            [
+              2720,
+              1960
+            ],
+            [
+              3120,
+              2060
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 278
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 59.265,
+          "pixels": [
+            [
+              640,
+              1620
+            ],
+            [
+              1020,
+              1590
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 1317
+        }
+      ]
+    },
+    {
+      "id": "wall-df-octagon-west-stage",
+      "kind": "wall",
+      "description": "West and south-west interior octagonal timber walls surrounding stair-1-2-stage-door, the stage entry door landing, and the vertical stamper-beam guide frame.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 26.25,
+          "end_s": 47.25,
+          "where": "entering stage door, looking over upper gears, and descending stair-1-2-stage-door"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 66.25,
+          "end_s": 77.75,
+          "where": "background behind vertical cam wheel and stamper beams"
+        }
+      ],
+      "relative_position": "Forms the west/south-west perimeter of the drive floor adjacent to the kapperij camshaft, stamper beams, and stair-1-2-stage-door.",
+      "size_m": "two octagon flats ~3.6 m each, wall height ~3.4 m",
+      "model": {
+        "status": "present",
+        "node": "part:octagon"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 68.76,
+          "pixels": [
+            [
+              3100,
+              1850
+            ],
+            [
+              3580,
+              1650
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 1528
+        }
+      ]
+    },
+    {
+      "id": "wall-df-upper-loft-boundary",
+      "kind": "wall",
+      "description": "Upper floor-2 mezzanine framing, timber beams, and slatted loft walls above the drive floor surrounding the crown wheel, stone wheels, and ladder-2-3.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 28.75,
+          "end_s": 41.25,
+          "where": "upper half of frame from stage-door landing"
+        },
+        {
+          "clip": "IMG_2037",
+          "time_s": 6.25,
+          "end_s": 10.75,
+          "where": "ceiling beams above giant horizontal drive wheels"
+        }
+      ],
+      "relative_position": "Above the drive floor at floor-2 level (~6.4 m) bounding the visitor-accessible interior from the closed upper lofts.",
+      "size_m": "octagon diameter ~7.2 m",
+      "model": {
+        "status": "present",
+        "node": "part:floor-2"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 36.27,
+          "pixels": [
+            [
+              2450,
+              960
+            ],
+            [
+              2950,
+              1020
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 806
+        }
+      ]
+    },
+    {
+      "id": "machine-df-king-shaft",
+      "kind": "machine",
+      "description": "Massive octagonal/square vertical central timber king shaft (koningsspil) wrapped with white rope bands, carrying the horizontal iron-hooped lower wallower/spur gear wheel meshing with the vertical cam wheel and upper lantern pinion.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.25,
+          "end_s": 11.25,
+          "where": "center vertical shaft and toothed drum"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 48.25,
+          "end_s": 60.25,
+          "where": "center rotating shaft and spur gear"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 66.25,
+          "end_s": 91.75,
+          "where": "close-up foreground rotating king shaft and lower gear mesh"
+        }
+      ],
+      "relative_position": "Dead center of the drive floor, rising through floor-1 and floor-2 between the two runner spindles.",
+      "size_m": "shaft cross-section ~0.42 x 0.42 m; lower gear diameter ~1.25 m",
+      "model": {
+        "status": "present",
+        "node": "part:lantern"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 68.76,
+          "pixels": [
+            [
+              1440,
+              1980
+            ],
+            [
+              1680,
+              1960
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 1528
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 83.25,
+          "pixels": [
+            [
+              2120,
+              1810
+            ],
+            [
+              2380,
+              1810
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 1850
+        }
+      ]
+    },
+    {
+      "id": "machine-df-cam-wheel",
+      "kind": "machine",
+      "description": "Large vertical whitewashed wooden spoked gear wheel (cam wheel / wentelas wheel) rotating in a floor slot, meshing with the king shaft's lower spur wheel to drive the horizontal kapperij camshaft.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.25,
+          "end_s": 14.25,
+          "where": "prominent left/center rotating white gear wheel"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 28.75,
+          "end_s": 41.25,
+          "where": "lower center seen from stage-door landing"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 47.25,
+          "end_s": 60.25,
+          "where": "center-right rotating white wheel"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 65.75,
+          "end_s": 91.75,
+          "where": "right foreground close-up"
+        }
+      ],
+      "relative_position": "Mounted vertically immediately west/north-west of machine-df-king-shaft, dipping down through a rectangular floor-1 slot.",
+      "size_m": "diameter ~2.3 m, rim width ~0.28 m",
+      "model": {
+        "status": "present",
+        "node": "part:cam-wheel"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.766667,
+          "pixels": [
+            [
+              1580,
+              2060
+            ],
+            [
+              1980,
+              2040
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 23
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 83.25,
+          "pixels": [
+            [
+              2520,
+              1860
+            ],
+            [
+              3120,
+              2040
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 1850
+        }
+      ]
+    },
+    {
+      "id": "machine-df-camshaft-stampers",
+      "kind": "machine",
+      "description": "Horizontal whitewashed wooden 4-cam camshaft (wentelas) supported on timber A-frame pillow blocks with a long diagonal wooden lever bar overhead, lifting 4 vertical square timber stamper poles guided by an iron-bolted crossbeam.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.25,
+          "end_s": 6.25,
+          "where": "left half close-up of horizontal cam barrel, pillow block, and diagonal lever"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 33.25,
+          "end_s": 41.25,
+          "where": "lower right foreground from stage-door landing showing 4 vertical stamper poles and bolted guide bar"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 57.75,
+          "end_s": 59.75,
+          "where": "right edge showing stamper poles and cams"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 66.25,
+          "end_s": 71.75,
+          "where": "right side showing 4 stamper poles rising and falling"
+        }
+      ],
+      "relative_position": "Extends horizontally westward from the hub of machine-df-cam-wheel across the west pit directly above the ground-floor kapperij chopping machine.",
+      "size_m": "camshaft length ~2.2 m, diameter ~0.48 m; 4 stamper poles ~0.16 x 0.16 m square",
+      "model": {
+        "status": "present",
+        "node": "part:camshaft"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.766667,
+          "pixels": [
+            [
+              220,
+              1980
+            ],
+            [
+              1320,
+              1940
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 23
+        }
+      ]
+    },
+    {
+      "id": "machine-df-stone-wheel-north",
+      "kind": "machine",
+      "description": "Giant horizontal overhead whitewashed wooden cogged drive wheel meshing with the central lantern pinion to drive the north runner spindle (all-grey wrap).",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 6.75,
+          "end_s": 10.75,
+          "where": "far upper left edge"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 28.75,
+          "end_s": 41.75,
+          "where": "left foreground close-up from stage-door landing"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 47.25,
+          "end_s": 51.75,
+          "where": "top of frame descending stair-1-2-stage-door"
+        }
+      ],
+      "relative_position": "Mounted overhead at ~2.5 m above floor-1 directly atop machine-df-spindle-north (all-grey wrap), meshing with the central lantern pinion.",
+      "size_m": "diameter ~2.5 m, rim thickness ~0.26 m",
+      "model": {
+        "status": "present",
+        "node": "part:stone-wheel-n"
+      }
+    },
+    {
+      "id": "machine-df-stone-wheel-south",
+      "kind": "machine",
+      "description": "Giant horizontal overhead wooden cogged drive wheel (stone wheel / spoorwiel) meshing with the king shaft's upper lantern pinion to drive the south runner spindle (yellow+grey wrap).",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 6.25,
+          "end_s": 11.75,
+          "where": "upper right giant rotating horizontal cog wheel above yellow+grey wrap"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 28.75,
+          "end_s": 41.25,
+          "where": "background upper horizontal wheel from stage-door landing"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 57.75,
+          "end_s": 60.25,
+          "where": "upper left overhead rotating wheel above yellow+grey wrap"
+        }
+      ],
+      "relative_position": "Mounted overhead at ~2.5 m above floor-1 directly atop machine-df-spindle-south (yellow+grey wrap), opposite machine-df-stone-wheel-north.",
+      "size_m": "diameter ~2.5 m, rim thickness ~0.26 m",
+      "model": {
+        "status": "present",
+        "node": "part:stone-wheel-s"
+      }
+    },
+    {
+      "id": "machine-df-spindle-north",
+      "kind": "machine",
+      "description": "Vertical timber runner spindle with iron clamp bars passing down through a chalk-dusted circular floor-1 opening, wrapped in a tall snap-buttoned GREY fabric dust sleeve (north side, adjacent to the NE KROMMENIE / barrel gallery and stair-0-1-down).",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 47.25,
+          "end_s": 57.75,
+          "where": "center-right foreground descending stair and walking past grey dust wrap beside NE barrel gallery"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 65.25,
+          "end_s": 66.25,
+          "where": "center foreground grey wrap"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 73.75,
+          "end_s": 81.25,
+          "where": "right foreground and downward close-up into floor opening"
+        }
+      ],
+      "relative_position": "North side of the central machinery pit adjacent to the NE KROMMENIE / barrel gallery and stair-0-1-down.",
+      "size_m": "shaft ~0.35 m square; grey wrap height ~1.05 m; floor hole diameter ~0.55 m",
+      "model": {
+        "status": "present",
+        "node": "obj:spindle-wrap-n-1"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 50.265,
+          "pixels": [
+            [
+              1620,
+              1780
+            ],
+            [
+              1860,
+              1780
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 1117
+        }
+      ]
+    },
+    {
+      "id": "machine-df-spindle-south",
+      "kind": "machine",
+      "description": "Vertical timber runner spindle with iron clamping collars passing down through a round floor-1 opening lit warm orange from the ground floor below, wrapped in a bright YELLOW upper and GREY lower fabric dust skirt (south side, confirmed by SE drive-hose-reel-1, drive-extinguisher-2, and stair-0-1-up behind it).",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.25,
+          "end_s": 1.25,
+          "where": "far right edge yellow wrap"
+        },
+        {
+          "clip": "IMG_2037",
+          "time_s": 5.75,
+          "end_s": 18.25,
+          "where": "center-right full height in front of SE fire extinguisher & stair-0-1-up, and downward close-up into warm-lit floor hole"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 55.25,
+          "end_s": 60.25,
+          "where": "center-left yellow/grey wrapped shaft in front of SE red hose reel & SE EXIT light"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 70.25,
+          "end_s": 72.25,
+          "where": "left side yellow wrap"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 82.25,
+          "end_s": 91.75,
+          "where": "left-center yellow/grey wrapped shaft in front of SE red hose reel"
+        }
+      ],
+      "relative_position": "South side of the central machinery pit directly in front of the SE wall landmarks (drive-hose-reel-1, drive-extinguisher-2, stair-0-1-up).",
+      "size_m": "shaft ~0.35 m square; dust wrap height ~0.95 m; floor hole diameter ~0.55 m",
+      "model": {
+        "status": "present",
+        "node": "obj:spindle-wrap-s-1"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 13.778333,
+          "pixels": [
+            [
+              1720,
+              1280
+            ],
+            [
+              2250,
+              1260
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 413
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 83.25,
+          "pixels": [
+            [
+              1280,
+              1400
+            ],
+            [
+              1460,
+              1400
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 1850
+        }
+      ]
+    },
+    {
+      "id": "fence-df-central-pit",
+      "kind": "fence",
+      "description": "Continuous multi-segment dark-wood vertical-picket safety railing enclosing the entire central drive machinery pit (king shaft, cam wheel, camshaft, and both runner spindles) around the visitor walkway.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.25,
+          "end_s": 18.25,
+          "where": "foreground and midground encircling cam wheel, camshaft, and north spindle"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 47.25,
+          "end_s": 60.25,
+          "where": "foreground wrapping around south spindle and central pit"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 65.25,
+          "end_s": 91.75,
+          "where": "left, foreground, and background encircling central machinery"
+        }
+      ],
+      "relative_position": "Forms a continuous polygonal perimeter around machine-df-king-shaft, machine-df-cam-wheel, machine-df-camshaft-stampers, and both spindles, separating them from the outer perimeter visitor walkway.",
+      "size_m": "height ~0.92 m, total perimeter ~16 m across 6-7 angled runs",
+      "model": {
+        "status": "misplaced",
+        "node": "part:drive-fence"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.766667,
+          "pixels": [
+            [
+              2350,
+              1180
+            ],
+            [
+              2950,
+              1280
+            ],
+            [
+              3120,
+              1650
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 23
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 55.755,
+          "pixels": [
+            [
+              460,
+              1920
+            ],
+            [
+              1600,
+              2060
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 1239
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 83.25,
+          "pixels": [
+            [
+              650,
+              2060
+            ],
+            [
+              1340,
+              1460
+            ],
+            [
+              1680,
+              1280
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 1850
+        }
+      ]
+    },
+    {
+      "id": "fence-df-se-stair-corner",
+      "kind": "fence",
+      "description": "Two-segment oak vertical-picket corner guardrail protecting the floor-1 arrival opening of stair-0-1-up on the south-east side.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 9.25,
+          "end_s": 11.75,
+          "where": "lower right corner beneath SE EXIT light"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 58.75,
+          "end_s": 59.75,
+          "where": "background left next to red fire hose reel"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 82.75,
+          "end_s": 89.75,
+          "where": "left background below red hose reel"
+        }
+      ],
+      "relative_position": "At the SE corner of floor-1 immediately in front of prop-df-hose-reel and around the top of stair-0-1-up.",
+      "size_m": "run ~1.2 m, height ~0.75 m",
+      "model": {
+        "status": "present",
+        "node": "obj:drive-corner-stair-fence"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 9.273333,
+          "pixels": [
+            [
+              3340,
+              2110
+            ],
+            [
+              3720,
+              2110
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 278
+        }
+      ]
+    },
+    {
+      "id": "sign-df-krommenie",
+      "kind": "sign",
+      "description": "Large blue rectangular heritage plaque reading 'KROMMENIE' with a circled white 'K' logo mounted on the NE octagon wall.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.25,
+          "end_s": 1.75,
+          "where": "upper right background"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 48.25,
+          "end_s": 51.25,
+          "where": "upper left background"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 61.25,
+          "end_s": 62.75,
+          "where": "left foreground close-up"
+        }
+      ],
+      "relative_position": "Mounted on wall-df-octagon-ne-gallery immediately left of the fire-extinguisher post and above sign-df-notice.",
+      "size_m": "width ~0.95 m, height ~0.62 m",
+      "model": {
+        "status": "present",
+        "node": "obj:sign-drive-krommenie"
+      }
+    },
+    {
+      "id": "sign-df-notice",
+      "kind": "sign",
+      "description": "Small white rectangular printed information sheet mounted on the wall directly below the blue KROMMENIE sign.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.25,
+          "end_s": 1.25,
+          "where": "below KROMMENIE sign"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 48.75,
+          "end_s": 50.75,
+          "where": "left below KROMMENIE sign"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 61.25,
+          "end_s": 62.75,
+          "where": "lower left directly under KROMMENIE sign"
+        }
+      ],
+      "relative_position": "On wall-df-octagon-ne-gallery directly underneath sign-df-krommenie.",
+      "size_m": "width ~0.34 m, height ~0.42 m",
+      "model": {
+        "status": "present",
+        "node": "obj:sign-drive-notice"
+      }
+    },
+    {
+      "id": "prop-df-extinguisher-1",
+      "kind": "prop",
+      "description": "Red cylindrical fire extinguisher mounted on the upright timber post between the KROMMENIE sign and the 9-barrel pigment stack, with a small red extinguisher pictogram sign high above it.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.25,
+          "end_s": 1.25,
+          "where": "far right behind visitor"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 48.25,
+          "end_s": 51.75,
+          "where": "left-center background"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 60.75,
+          "end_s": 62.75,
+          "where": "center-left foreground close-up"
+        }
+      ],
+      "relative_position": "Mounted at ~1.0 m height on the upright octagon corner post immediately left of prop-df-barrel-stack and below board-df-extinguisher-photo.",
+      "size_m": "diameter ~0.16 m, height ~0.52 m",
+      "model": {
+        "status": "present",
+        "node": "obj:drive-extinguisher-1"
+      }
+    },
+    {
+      "id": "board-df-extinguisher-photo",
+      "kind": "board",
+      "description": "Framed black-and-white historical mill interior photograph mounted on the upright post directly above the NE fire extinguisher.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 49.25,
+          "end_s": 51.25,
+          "where": "left above red fire extinguisher"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 61.25,
+          "end_s": 62.25,
+          "where": "center-left directly above prop-df-extinguisher-1"
+        }
+      ],
+      "relative_position": "On the upright post immediately above prop-df-extinguisher-1 and below the small red fire-extinguisher pictogram plaque.",
+      "size_m": "width ~0.40 m, height ~0.32 m",
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "cabinet-df-pigment-jars",
+      "kind": "cabinet",
+      "description": "Wall-mounted green-painted glazed wooden display cabinet containing 5 shelves lined with ~45 miniature colourful glass pigment bottles.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 48.25,
+          "end_s": 51.75,
+          "where": "left background above barrels"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 60.75,
+          "end_s": 62.75,
+          "where": "upper center close-up"
+        }
+      ],
+      "relative_position": "Mounted on wall-df-octagon-ne-gallery directly above the left end of prop-df-barrel-stack and left of board-df-zaan-panorama.",
+      "size_m": "width ~0.55 m, depth ~0.14 m, height ~0.80 m",
+      "model": {
+        "status": "present",
+        "node": "obj:drive-cabinet-1"
+      }
+    },
+    {
+      "id": "board-df-zaan-panorama",
+      "kind": "board",
+      "description": "Wide framed double-tier panoramic painting/print of the Zaanse Schans windmills along the river, with a small white caption card beneath its center.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 6.75,
+          "end_s": 10.75,
+          "where": "center background between king shaft and yellow spindle"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 48.75,
+          "end_s": 52.75,
+          "where": "left background"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 60.75,
+          "end_s": 62.75,
+          "where": "upper right-center close-up"
+        }
+      ],
+      "relative_position": "Mounted on wall-df-octagon-ne-gallery directly above prop-df-barrel-stack, right of cabinet-df-pigment-jars and left of prop-df-wall-clogs.",
+      "size_m": "width ~1.05 m, height ~0.60 m",
+      "model": {
+        "status": "present",
+        "node": "obj:sign-drive-panorama"
+      }
+    },
+    {
+      "id": "prop-df-wall-clogs",
+      "kind": "prop",
+      "description": "Pair of bright yellow wooden Dutch clogs (klompen) hanging on the diagonal timber brace immediately right of the Zaan panorama.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 7.75,
+          "end_s": 10.75,
+          "where": "center background right of panorama"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 52.75,
+          "end_s": 53.75,
+          "where": "far left background"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 61.25,
+          "end_s": 62.25,
+          "where": "right-center close-up"
+        }
+      ],
+      "relative_position": "Hanging on wall-df-octagon-ne-gallery immediately right of board-df-zaan-panorama and above prop-df-dustpan.",
+      "size_m": "each ~0.30 m long",
+      "model": {
+        "status": "present",
+        "node": "obj:drive-clog-1"
+      }
+    },
+    {
+      "id": "prop-df-dustpan",
+      "kind": "prop",
+      "description": "Metal dustpan hanging flat on the timber wall directly below the hanging yellow clogs.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 61.25,
+          "end_s": 62.25,
+          "where": "right edge below prop-df-wall-clogs"
+        }
+      ],
+      "relative_position": "Hanging on wall-df-octagon-ne-gallery below prop-df-wall-clogs and left of prop-df-broom.",
+      "size_m": "width ~0.22 m, height ~0.32 m",
+      "model": {
+        "status": "present",
+        "node": "obj:drive-dustpan-1"
+      }
+    },
+    {
+      "id": "prop-df-broom",
+      "kind": "prop",
+      "description": "Long-handled floor broom and small hand brush hanging on the wall beside the foot of stair-1-2-east.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 61.25,
+          "end_s": 62.25,
+          "where": "far right beside stair-1-2-east"
+        }
+      ],
+      "relative_position": "Hanging on wall-df-octagon-ne-gallery right of prop-df-dustpan and immediately left of stair-1-2-east.",
+      "size_m": "length ~1.25 m",
+      "model": {
+        "status": "present",
+        "node": "obj:drive-broom-1"
+      }
+    },
+    {
+      "id": "prop-df-barrel-stack",
+      "kind": "prop",
+      "description": "Two-tier display of 9 labelled wooden pigment barrels (6 on floor: Venetiaans rood, Umber, Lak rood, Gebrande aarde, cream-top, dark-hoop; 3 on elevated rear rack: Kalk rood, yellow-band, green-band Kalkgroen).",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 7.75,
+          "end_s": 10.75,
+          "where": "center background below panorama"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 48.25,
+          "end_s": 53.75,
+          "where": "left background"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 60.75,
+          "end_s": 62.75,
+          "where": "center-right foreground close-up"
+        }
+      ],
+      "relative_position": "Lined along wall-df-octagon-ne-gallery directly below cabinet-df-pigment-jars and board-df-zaan-panorama, between prop-df-extinguisher-1 and stair-1-2-east.",
+      "size_m": "each barrel ~0.36 m dia x 0.52 m H; total row width ~2.5 m",
+      "model": {
+        "status": "present",
+        "node": "part:drive-barrels"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 61.785,
+          "pixels": [
+            [
+              1820,
+              2020
+            ],
+            [
+              2140,
+              1910
+            ],
+            [
+              2440,
+              1850
+            ],
+            [
+              2720,
+              1840
+            ],
+            [
+              2950,
+              1780
+            ],
+            [
+              3220,
+              1760
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 1373
+        }
+      ]
+    },
+    {
+      "id": "stair-0-1-down-hatch",
+      "kind": "stair",
+      "description": "Floor-1 stairwell hatch and 3-sided open timber safety railing at the top of the NE down-ladder descending to the ground-floor NE hallway.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.25,
+          "end_s": 1.75,
+          "where": "center-right background below EXIT board"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 48.25,
+          "end_s": 50.75,
+          "where": "lower left corner"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 62.25,
+          "end_s": 64.75,
+          "where": "center foreground close-up looking down hatch"
+        }
+      ],
+      "relative_position": "Against the north/NE octagon wall immediately west of sign-df-krommenie and prop-df-extinguisher-1.",
+      "size_m": "railing enclosure ~1.1 x 1.3 m, height ~0.92 m",
+      "model": {
+        "status": "present",
+        "node": "obj:stair-0-1-down"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 63.765,
+          "pixels": [
+            [
+              1800,
+              1480
+            ],
+            [
+              2180,
+              2040
+            ],
+            [
+              3120,
+              1520
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 1417
+        }
+      ]
+    },
+    {
+      "id": "sign-df-exit-backwards-board",
+      "kind": "sign",
+      "description": "Large upright rope-bordered cream backboard mounted behind the stair-0-1-down hatch reading 'EXIT' in large black letters above a yellow 'CAUTION WALK DOWN STAIRS BACKWARDS' pictogram.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.25,
+          "end_s": 1.75,
+          "where": "center-right background behind cam wheel"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 62.75,
+          "end_s": 64.75,
+          "where": "center foreground close-up"
+        }
+      ],
+      "relative_position": "Mounted upright along the rear edge of stair-0-1-down-hatch facing the center of the drive floor.",
+      "size_m": "width ~0.85 m, height ~1.25 m",
+      "model": {
+        "status": "present",
+        "node": "obj:sign-drive-exit-board"
+      }
+    },
+    {
+      "id": "prop-df-exit-trash-barrel",
+      "kind": "prop",
+      "description": "Wooden oak barrel lined with a black plastic garbage bag tucked on the floor immediately right of the stair-0-1-down railing.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 62.25,
+          "end_s": 64.25,
+          "where": "right side of stair-0-1-down-hatch railing"
+        }
+      ],
+      "relative_position": "Between stair-0-1-down-hatch and the KROMMENIE wall flat, immediately left of prop-df-extinguisher-1.",
+      "size_m": "diameter ~0.42 m, height ~0.65 m",
+      "model": {
+        "status": "missing",
+        "node": null
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 63.765,
+          "pixels": [
+            [
+              3120,
+              1440
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 1417
+        }
+      ]
+    },
+    {
+      "id": "sign-df-exit-light-n",
+      "kind": "sign",
+      "description": "Illuminated green running-man EXIT light box and green vertical downward-pointing wooden arrow mounted on the wall above stair-0-1-down.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.25,
+          "end_s": 1.25,
+          "where": "upper right next to EXIT board and KROMMENIE"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 47.25,
+          "end_s": 51.25,
+          "where": "bright green light on left wall"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 62.25,
+          "end_s": 62.75,
+          "where": "upper left beside KROMMENIE"
+        }
+      ],
+      "relative_position": "Mounted on wall-df-octagon-ne-gallery immediately left of sign-df-krommenie and directly above stair-0-1-down-hatch.",
+      "size_m": "EXIT light ~0.32 x 0.16 m; green arrow ~0.18 x 0.65 m",
+      "model": {
+        "status": "present",
+        "node": "obj:sign-drive-exit-light"
+      }
+    },
+    {
+      "id": "prop-df-extinguisher-2",
+      "kind": "prop",
+      "description": "Second red wall-mounted fire extinguisher affixed to the SE octagon upright timber post beside the red hose reel and SE corner barrel.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 6.25,
+          "end_s": 11.75,
+          "where": "right midground on timber post"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 55.25,
+          "end_s": 59.75,
+          "where": "far left midground on upright post"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 82.75,
+          "end_s": 84.75,
+          "where": "far left edge"
+        }
+      ],
+      "relative_position": "Mounted on the SE upright post immediately left of prop-df-hose-reel and above prop-df-se-corner-barrel.",
+      "size_m": "diameter ~0.16 m, height ~0.52 m",
+      "model": {
+        "status": "present",
+        "node": "obj:drive-extinguisher-2"
+      }
+    },
+    {
+      "id": "prop-df-se-corner-barrel",
+      "kind": "prop",
+      "description": "Single small hooped wooden barrel standing on the floor at the SE wall beside the second fire extinguisher and timber partition.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 7.75,
+          "end_s": 10.75,
+          "where": "lower right beside prop-df-extinguisher-2"
+        }
+      ],
+      "relative_position": "On the floor against wall-df-octagon-se-safety immediately left of prop-df-extinguisher-2.",
+      "size_m": "diameter ~0.38 m, height ~0.55 m",
+      "model": {
+        "status": "present",
+        "node": "obj:drive-barrel-10"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 9.273333,
+          "pixels": [
+            [
+              2830,
+              1980
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 278
+        }
+      ]
+    },
+    {
+      "id": "prop-df-wall-rope",
+      "kind": "prop",
+      "description": "White hemp rope loop hanging across the timber wall panel between stair-1-2-east and the SE fire extinguisher.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 7.75,
+          "end_s": 10.75,
+          "where": "mid-right spanning timber wall left of red extinguisher"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 58.75,
+          "end_s": 59.75,
+          "where": "far left next to red extinguisher"
+        }
+      ],
+      "relative_position": "On wall-df-octagon-se-safety immediately left of prop-df-extinguisher-2.",
+      "size_m": "span ~0.9 m",
+      "model": {
+        "status": "present",
+        "node": "obj:drive-wall-rope-1"
+      }
+    },
+    {
+      "id": "prop-df-hose-reel",
+      "kind": "prop",
+      "description": "Circular red wall-mounted emergency fire-hose reel affixed low on the SE octagon wall beside the stair-0-1-up landing.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 58.25,
+          "end_s": 59.75,
+          "where": "left background below SE EXIT light"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 82.25,
+          "end_s": 90.25,
+          "where": "left background behind central fence"
+        }
+      ],
+      "relative_position": "Mounted at ~0.85 m height on wall-df-octagon-se-safety immediately right of prop-df-extinguisher-2 and behind fence-df-se-stair-corner.",
+      "size_m": "diameter ~0.52 m, depth ~0.22 m",
+      "model": {
+        "status": "misplaced",
+        "node": "obj:drive-hose-reel-1"
+      }
+    },
+    {
+      "id": "sign-df-exit-light-se",
+      "kind": "sign",
+      "description": "Second illuminated green running-man EXIT light box mounted on the SE wall directly below the SE window and above stair-0-1-up.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 8.75,
+          "end_s": 10.75,
+          "where": "far right below window"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 48.25,
+          "end_s": 50.75,
+          "where": "upper right green light"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 55.25,
+          "end_s": 59.75,
+          "where": "upper left-center below small window"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 82.25,
+          "end_s": 85.25,
+          "where": "upper left below window"
+        }
+      ],
+      "relative_position": "Mounted on wall-df-octagon-se-safety directly underneath window-df-se-small and above prop-df-hose-reel.",
+      "size_m": "width ~0.32 m, height ~0.16 m",
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "sign-df-no-entry",
+      "kind": "sign",
+      "description": "White-and-black painted 'NO' / 'NO ENTRY' warning sign mounted on the barrier/railing at the foot of the closed east/south stair.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 48.75,
+          "end_s": 59.75,
+          "where": "left/center background beside stair-1-2-east"
+        }
+      ],
+      "relative_position": "Mounted on the timber rail blocking public access to stair-1-2-east beside the SE walkway.",
+      "size_m": "width ~0.48 m, height ~0.35 m",
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "stair-1-2-stage-door",
+      "kind": "stair",
+      "description": "Steep wooden visitor staircase ascending clockwise from the west/north-west side of floor-1 up to the stage-door entry landing (door-flat-2).",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 25.75,
+          "end_s": 47.75,
+          "where": "looking down from stage door and descending stair to floor-1"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 53.25,
+          "end_s": 55.25,
+          "where": "upper left background climbing toward window"
+        }
+      ],
+      "relative_position": "Connects the floor-1 visitor walkway to the stage-door landing at door-flat-2.",
+      "size_m": "width ~0.78 m, vertical rise ~2.4 m",
+      "model": {
+        "status": "present",
+        "node": "obj:stair-1-2-stage-door"
+      }
+    },
+    {
+      "id": "guardrail-stage-door-landing",
+      "kind": "fence",
+      "description": "Raw-timber 3-rail horizontal safety guardrail protecting the interior drop at the stage-door landing above stair-1-2-stage-door.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 25.75,
+          "end_s": 32.75,
+          "where": "center foreground directly inside stage door"
+        }
+      ],
+      "relative_position": "Immediately inside door-flat-2 at the top landing of stair-1-2-stage-door, overlooking machine-df-stone-wheel-south.",
+      "size_m": "width ~1.45 m, height ~1.05 m",
+      "model": {
+        "status": "present",
+        "node": "obj:guardrail-stage-door"
+      }
+    },
+    {
+      "id": "sign-stage-door-danger",
+      "kind": "sign",
+      "description": "Circular white-and-red warning plaque reading 'DANGER WALK DOWN STAIRS BACKWARDS' with staircase pictogram mounted on the left cheek wall inside the stage door.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 22.25,
+          "end_s": 29.75,
+          "where": "left interior cheek wall immediately inside open stage door"
+        }
+      ],
+      "relative_position": "Mounted at ~1.4 m above the landing on the left timber wall inside door-flat-2.",
+      "size_m": "diameter ~0.30 m",
+      "model": {
+        "status": "present",
+        "node": "obj:sign-stage-door-danger"
+      }
+    },
+    {
+      "id": "stair-1-2-east",
+      "kind": "stair",
+      "description": "Wide open-riser wooden staircase ascending from the east/south-east walkway beside the 9-barrel gallery up to the east mezzanine platform (blocked from visitor entry by sign-df-no-entry).",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 6.75,
+          "end_s": 10.75,
+          "where": "background behind yellow spindle"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 50.25,
+          "end_s": 61.75,
+          "where": "background/right side climbing beside barrel gallery"
+        }
+      ],
+      "relative_position": "Against the east octagon wall immediately right of prop-df-barrel-stack and prop-df-broom.",
+      "size_m": "width ~0.85 m, vertical rise ~2.6 m",
+      "model": {
+        "status": "present",
+        "node": "obj:stair-1-2-east"
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 61.785,
+          "pixels": [
+            [
+              3580,
+              1860
+            ],
+            [
+              3780,
+              1880
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ],
+          "frame": 1373
+        }
+      ]
+    },
+    {
+      "id": "stair-2-3-upper-ladder",
+      "kind": "stair",
+      "description": "Steep wooden mill ladder ascending from the floor-2 mezzanine platform up into the cap/upper lofts.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 33.25,
+          "end_s": 41.25,
+          "where": "upper right background behind hanging box lantern"
+        }
+      ],
+      "relative_position": "Rising from the floor-2 mezzanine platform above the south-east side of the drive floor.",
+      "size_m": "width ~0.68 m, rise ~2.8 m",
+      "model": {
+        "status": "present",
+        "node": "part:ladder-2-3"
+      }
+    },
+    {
+      "id": "window-df-ne-flat",
+      "kind": "window",
+      "description": "Multi-pane daylight casement window set high in the north-east octagonal timber wall above the EXIT hatch and KROMMENIE sign.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.25,
+          "end_s": 1.25,
+          "where": "top right above green EXIT light"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 28.75,
+          "end_s": 37.75,
+          "where": "distant upper center-right window seen from stage door"
+        }
+      ],
+      "relative_position": "High on wall-df-octagon-ne-gallery above sign-df-exit-light-n.",
+      "size_m": "width ~0.80 m, height ~0.85 m",
+      "model": {
+        "status": "present",
+        "node": "obj:window-flat-0"
+      }
+    },
+    {
+      "id": "window-df-se-small",
+      "kind": "window",
+      "description": "Multi-pane daylight casement window set on the south-east octagonal flat directly above the SE illuminated EXIT light.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 8.25,
+          "end_s": 10.75,
+          "where": "far right above green EXIT light"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 55.25,
+          "end_s": 59.75,
+          "where": "upper left-center above EXIT light"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 82.75,
+          "end_s": 84.75,
+          "where": "upper left above EXIT light"
+        }
+      ],
+      "relative_position": "In wall-df-octagon-se-safety directly above sign-df-exit-light-se.",
+      "size_m": "width ~0.80 m, height ~0.75 m",
+      "model": {
+        "status": "present",
+        "node": "obj:window-flat-3"
+      }
+    },
+    {
+      "id": "window-df-west-upper",
+      "kind": "window",
+      "description": "Multi-pane daylight casement window set on the west/north-west octagonal wall above the visitor walkway and stairs.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.25,
+          "end_s": 1.25,
+          "where": "top left corner"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 53.25,
+          "end_s": 55.25,
+          "where": "upper left above stairs"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 71.75,
+          "end_s": 76.25,
+          "where": "upper background behind visitors"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 86.25,
+          "end_s": 87.25,
+          "where": "upper center-right"
+        }
+      ],
+      "relative_position": "High on wall-df-octagon-west-stage overlooking the western walkway.",
+      "size_m": "width ~0.75 m, height ~0.80 m",
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "lamp-df-lantern-1",
+      "kind": "lamp",
+      "description": "Warm-lit hanging rectangular dark-framed glass box lantern suspended overhead on the east/north-east side above the drive gears.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 0.25,
+          "end_s": 1.25,
+          "where": "top right edge"
+        },
+        {
+          "clip": "IMG_2037",
+          "time_s": 6.25,
+          "end_s": 10.75,
+          "where": "center glowing lantern behind king shaft"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 28.75,
+          "end_s": 41.25,
+          "where": "center-left background glowing lantern"
+        }
+      ],
+      "relative_position": "Suspended from floor-2 beams on the NE side between the king shaft and wall-df-octagon-ne-gallery.",
+      "size_m": "width ~0.22 m, height ~0.38 m",
+      "model": {
+        "status": "present",
+        "node": "obj:lantern-drive-1"
+      }
+    },
+    {
+      "id": "lamp-df-lantern-2",
+      "kind": "lamp",
+      "description": "Second warm-lit hanging rectangular dark-framed glass box lantern suspended overhead on the south-west side near the stamper poles and ladder-2-3.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 28.75,
+          "end_s": 41.25,
+          "where": "right-center foreground glowing lantern"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 55.25,
+          "end_s": 59.75,
+          "where": "upper right overhead"
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 66.25,
+          "end_s": 73.25,
+          "where": "top center overhead"
+        }
+      ],
+      "relative_position": "Suspended from floor-2 beams on the SW side near the stamper beams and machine-df-cam-wheel.",
+      "size_m": "width ~0.22 m, height ~0.38 m",
+      "model": {
+        "status": "present",
+        "node": "obj:lantern-drive-2"
+      }
+    }
+  ]
+}

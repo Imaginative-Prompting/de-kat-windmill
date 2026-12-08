@@ -1,0 +1,400 @@
+{
+  "index": 51,
+  "wp": "WP-21g",
+  "id": "mill-props",
+  "name": "De Kat interior props textiles & enamel (spindle dust apron & red extinguisher/drum)",
+  "where_used": "part:spindle-wrap-n/-s (hood canvas), part:drive-barrels (red wall fire extinguisher), part:kapperij-barrels (red pigment drum)",
+  "contract_parts": [
+    "spindle-wrap-n",
+    "spindle-wrap-s",
+    "drive-barrels",
+    "kapperij-barrels"
+  ],
+  "scale_m": [
+    0.6,
+    0.6
+  ],
+  "scale_notes": "Tileable 0.6 m canvas weave / painted enamel repeat; tile-unit TEXCOORD_0 = co / 0.6",
+  "footage_provenance": {
+    "apron-yellow": {
+      "clip": "IMG_2037.mov",
+      "time_s": 8.2,
+      "sampled_srgb": "#cb9f5a"
+    },
+    "apron-grey": {
+      "clip": "IMG_2052.mov",
+      "time_s": 53.0,
+      "sampled_srgb": "#7f7d7b",
+      "method": "Chalk-referenced physical albedo on IMG_2052 f1178 (wrap lower sRGB 97.7,99.6,96.5 divided by adjacent chalk-dusted cam-wheel teeth 168.5,176.2,166.2 @ ~0.70 neutral reflectance -> 21.5% linear reflectance, #7e7b7e..#7f7d7b; consistent with IMG_2037 unsullied sample #757273 and weathered neutral cotton canvas RAL 7037 Dusty Grey ~#7d7f7d; zero light-cast compensation)."
+    },
+    "red-enamel": {
+      "clip": "IMG_2037.mov",
+      "time_s": 8.2,
+      "sampled_srgb": "#511b1e"
+    },
+    "holiday-garland": {
+      "clip": "IMG_2053.mov",
+      "frames": [
+        3,
+        111,
+        695,
+        1744
+      ]
+    },
+    "hood-grey": {
+      "clip": "IMG_2052.mov",
+      "frames": [
+        884,
+        1243,
+        1260,
+        1972
+      ],
+      "albedo_srgb": "#716f6d"
+    },
+    "hood-yellow": {
+      "clip": "IMG_2052.mov",
+      "frames": [
+        884,
+        1243,
+        1260,
+        1972
+      ],
+      "albedo_srgb": "#c69a55"
+    }
+  },
+  "sources": [
+    {
+      "role": "primary footage colour & texture reference (IMG_2037 & IMG_2053)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2037.mov (t=8.2s), IMG_2053.mov (t=86.5s)",
+      "license": "Project-owned capture"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.24,
+      0.96
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.0,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "apron-yellow",
+      "label": "Ochre-yellow canvas upper spindle dust apron (IMG_2037)",
+      "blender_name": "mat_prop_apron_yellow",
+      "footage_clip": "IMG_2037.mov (t=8.2s)",
+      "achieved_median_srgb_hex": "#ab8038",
+      "target_srgb_hex": "#bf9350",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-props/apron-yellow_basecolor_2k.png",
+          "normal": "assets/materials/mill-props/apron-yellow_normal_2k.png",
+          "roughness": "assets/materials/mill-props/apron-yellow_roughness_2k.png",
+          "ao": "assets/materials/mill-props/apron-yellow_ao_2k.png",
+          "orm": "assets/materials/mill-props/apron-yellow_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-props/apron-yellow_basecolor_1k.png",
+          "normal": "assets/materials/mill-props/apron-yellow_normal_1k.png",
+          "roughness": "assets/materials/mill-props/apron-yellow_roughness_1k.png",
+          "ao": "assets/materials/mill-props/apron-yellow_ao_1k.png",
+          "orm": "assets/materials/mill-props/apron-yellow_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-props/apron-yellow_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-props/apron-yellow_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-props/apron-yellow_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-props/apron-yellow_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-props/apron-yellow_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-props/apron-yellow_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-props/apron-yellow_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-props/apron-yellow_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-props/apron-yellow_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-props/apron-yellow_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/mill-props/apron-yellow_basecolor.ktx2",
+          "normal": "app/public/textures-phone/mill-props/apron-yellow_normal.ktx2",
+          "orm": "app/public/textures-phone/mill-props/apron-yellow_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-props/apron-yellow_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-props/apron-yellow_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "apron-grey",
+      "label": "Weathered neutral-grey canvas (IMG_2052 f1178/1289 & IMG_2037)",
+      "blender_name": "mat_prop_apron_grey",
+      "footage_clip": "IMG_2052.mov (53s/58s) & IMG_2037.mov",
+      "achieved_median_srgb_hex": "#706e6c",
+      "target_srgb_hex": "#706e6c",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-props/apron-grey_basecolor_2k.png",
+          "normal": "assets/materials/mill-props/apron-grey_normal_2k.png",
+          "roughness": "assets/materials/mill-props/apron-grey_roughness_2k.png",
+          "ao": "assets/materials/mill-props/apron-grey_ao_2k.png",
+          "orm": "assets/materials/mill-props/apron-grey_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-props/apron-grey_basecolor_1k.png",
+          "normal": "assets/materials/mill-props/apron-grey_normal_1k.png",
+          "roughness": "assets/materials/mill-props/apron-grey_roughness_1k.png",
+          "ao": "assets/materials/mill-props/apron-grey_ao_1k.png",
+          "orm": "assets/materials/mill-props/apron-grey_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-props/apron-grey_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-props/apron-grey_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-props/apron-grey_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-props/apron-grey_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-props/apron-grey_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-props/apron-grey_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-props/apron-grey_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-props/apron-grey_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-props/apron-grey_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-props/apron-grey_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/mill-props/apron-grey_basecolor.ktx2",
+          "normal": "app/public/textures-phone/mill-props/apron-grey_normal.ktx2",
+          "orm": "app/public/textures-phone/mill-props/apron-grey_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-props/apron-grey_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-props/apron-grey_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "red-enamel",
+      "label": "Painted red steel fire extinguisher & pigment drum (IMG_2037 / IMG_2053)",
+      "blender_name": "mat_prop_red_enamel",
+      "footage_clip": "IMG_2037.mov & IMG_2053.mov",
+      "achieved_median_srgb_hex": "#55171a",
+      "target_srgb_hex": "#55171a",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-props/red-enamel_basecolor_2k.png",
+          "normal": "assets/materials/mill-props/red-enamel_normal_2k.png",
+          "roughness": "assets/materials/mill-props/red-enamel_roughness_2k.png",
+          "ao": "assets/materials/mill-props/red-enamel_ao_2k.png",
+          "orm": "assets/materials/mill-props/red-enamel_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-props/red-enamel_basecolor_1k.png",
+          "normal": "assets/materials/mill-props/red-enamel_normal_1k.png",
+          "roughness": "assets/materials/mill-props/red-enamel_roughness_1k.png",
+          "ao": "assets/materials/mill-props/red-enamel_ao_1k.png",
+          "orm": "assets/materials/mill-props/red-enamel_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-props/red-enamel_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-props/red-enamel_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-props/red-enamel_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-props/red-enamel_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-props/red-enamel_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-props/red-enamel_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-props/red-enamel_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-props/red-enamel_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-props/red-enamel_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-props/red-enamel_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 0,
+          "basecolor": "app/public/textures-phone/mill-props/red-enamel_basecolor.ktx2",
+          "orm": "app/public/textures-phone/mill-props/red-enamel_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-props/red-enamel_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-props/red-enamel_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "holiday-garland",
+      "label": "Evergreen pine-needle Christmas garland (SW window, Red Room ENE window, NE window, TV frame & East cogwheel)",
+      "blender_name": "mat_prop_holiday_garland",
+      "footage_clip": "IMG_2053.mov (f3, f111, f695, f1744)",
+      "achieved_median_srgb_hex": "#1e3b1e",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-props/holiday-garland_basecolor_2k.png",
+          "normal": "assets/materials/mill-props/holiday-garland_normal_2k.png",
+          "roughness": "assets/materials/mill-props/holiday-garland_roughness_2k.png",
+          "ao": "assets/materials/mill-props/holiday-garland_ao_2k.png",
+          "orm": "assets/materials/mill-props/holiday-garland_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-props/holiday-garland_basecolor_1k.png",
+          "normal": "assets/materials/mill-props/holiday-garland_normal_1k.png",
+          "roughness": "assets/materials/mill-props/holiday-garland_roughness_1k.png",
+          "ao": "assets/materials/mill-props/holiday-garland_ao_1k.png",
+          "orm": "assets/materials/mill-props/holiday-garland_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-props/holiday-garland_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-props/holiday-garland_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-props/holiday-garland_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-props/holiday-garland_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-props/holiday-garland_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-props/holiday-garland_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-props/holiday-garland_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-props/holiday-garland_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-props/holiday-garland_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-props/holiday-garland_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "basecolor": "app/public/textures-phone/mill-props/holiday-garland_basecolor.ktx2",
+          "normal": "app/public/textures-phone/mill-props/holiday-garland_normal.ktx2",
+          "orm": "app/public/textures-phone/mill-props/holiday-garland_orm.ktx2",
+          "resolution": 256,
+          "normal_resolution": 256,
+          "orm_resolution": 256
+        },
+        "ktx2_preview": {
+          "basecolor": "app/public/textures-preview/mill-props/holiday-garland_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-props/holiday-garland_orm.ktx2",
+          "resolution": 128
+        }
+      }
+    },
+    {
+      "id": "hood-grey",
+      "label": "Grey coated canvas of the stone-spindle hoods (IMG_2052)",
+      "blender_name": "mat_prop_hood_grey",
+      "footage_clip": "IMG_2052.mov (f884-f1972)",
+      "achieved_median_srgb_hex": "#716f6d",
+      "target_srgb_hex": "#716f6d",
+      "roughness_range": [
+        0.29,
+        0.46
+      ],
+      "orm_height_mm": 0.3,
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-props/hood-grey_basecolor_2k.png",
+          "normal": "assets/materials/mill-props/hood-grey_normal_2k.png",
+          "roughness": "assets/materials/mill-props/hood-grey_roughness_2k.png",
+          "ao": "assets/materials/mill-props/hood-grey_ao_2k.png",
+          "orm": "assets/materials/mill-props/hood-grey_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-props/hood-grey_basecolor_1k.png",
+          "normal": "assets/materials/mill-props/hood-grey_normal_1k.png",
+          "roughness": "assets/materials/mill-props/hood-grey_roughness_1k.png",
+          "ao": "assets/materials/mill-props/hood-grey_ao_1k.png",
+          "orm": "assets/materials/mill-props/hood-grey_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-props/hood-grey_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-props/hood-grey_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-props/hood-grey_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-props/hood-grey_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-props/hood-grey_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-props/hood-grey_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-props/hood-grey_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-props/hood-grey_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-props/hood-grey_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-props/hood-grey_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/mill-props/hood-grey_basecolor.ktx2",
+          "normal": "app/public/textures-phone/mill-props/hood-grey_normal.ktx2",
+          "orm": "app/public/textures-phone/mill-props/hood-grey_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-props/hood-grey_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-props/hood-grey_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "hood-yellow",
+      "label": "Yellow coated canvas of the south spindle's upper hood (IMG_2052)",
+      "blender_name": "mat_prop_hood_yellow",
+      "footage_clip": "IMG_2052.mov (f884-f1972)",
+      "achieved_median_srgb_hex": "#c69a55",
+      "target_srgb_hex": "#c69a55",
+      "roughness_range": [
+        0.29,
+        0.46
+      ],
+      "orm_height_mm": 0.3,
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/mill-props/hood-yellow_basecolor_2k.png",
+          "normal": "assets/materials/mill-props/hood-yellow_normal_2k.png",
+          "roughness": "assets/materials/mill-props/hood-yellow_roughness_2k.png",
+          "ao": "assets/materials/mill-props/hood-yellow_ao_2k.png",
+          "orm": "assets/materials/mill-props/hood-yellow_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/mill-props/hood-yellow_basecolor_1k.png",
+          "normal": "assets/materials/mill-props/hood-yellow_normal_1k.png",
+          "roughness": "assets/materials/mill-props/hood-yellow_roughness_1k.png",
+          "ao": "assets/materials/mill-props/hood-yellow_ao_1k.png",
+          "orm": "assets/materials/mill-props/hood-yellow_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/mill-props/hood-yellow_basecolor_2k.ktx2",
+          "normal": "app/public/textures/mill-props/hood-yellow_normal_2k.ktx2",
+          "roughness": "app/public/textures/mill-props/hood-yellow_roughness_2k.ktx2",
+          "ao": "app/public/textures/mill-props/hood-yellow_ao_2k.ktx2",
+          "orm": "app/public/textures/mill-props/hood-yellow_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/mill-props/hood-yellow_basecolor_1k.ktx2",
+          "normal": "app/public/textures/mill-props/hood-yellow_normal_1k.ktx2",
+          "roughness": "app/public/textures/mill-props/hood-yellow_roughness_1k.ktx2",
+          "ao": "app/public/textures/mill-props/hood-yellow_ao_1k.ktx2",
+          "orm": "app/public/textures/mill-props/hood-yellow_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/mill-props/hood-yellow_basecolor.ktx2",
+          "normal": "app/public/textures-phone/mill-props/hood-yellow_normal.ktx2",
+          "orm": "app/public/textures-phone/mill-props/hood-yellow_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/mill-props/hood-yellow_basecolor.ktx2",
+          "orm": "app/public/textures-preview/mill-props/hood-yellow_orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

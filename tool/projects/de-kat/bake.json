@@ -1,0 +1,39 @@
+{
+  "model": "../../../blender/out/mill.glb",
+  "areasConfig": "../../../blender/bake/areas.json",
+  "projectRoot": "../../..",
+  "gpuQueue": "../../../../pipelines/lyric-video/tools/gpu.py",
+  "who": "capture-tool-2",
+  "maxTicketMinutes": 15,
+  "areas": {
+    "runners-n": {
+      "phoneBudgetKB": 1200,
+      "resDesktop": 2048,
+      "resPhone": 1024,
+      "checkExtrasNodes": ["part:bed-n", "part:runner-n-1", "part:spindle-n"]
+    },
+    "ground-floor-rest": {
+      "phoneBudgetKB": 1200,
+      "resDesktop": 2048,
+      "resPhone": 1024,
+      "checkExtrasNodes": ["part:bed-s", "part:shed"]
+    },
+    "drive-floor": {
+      "fitRecipe": "drive-light.json",
+      "phoneBudgetKB": 1200,
+      "resDesktop": 2048,
+      "resPhone": 1024,
+      "checkExtrasNodes": ["part:spindle-n", "part:lantern"]
+    },
+    "stage-exterior": {
+      "phoneBudgetKB": 1200,
+      "resDesktop": 2048,
+      "resPhone": 1024
+    },
+    "upper-cap": {
+      "phoneBudgetKB": 1200,
+      "resDesktop": 2048,
+      "resPhone": 1024
+    }
+  }
+}

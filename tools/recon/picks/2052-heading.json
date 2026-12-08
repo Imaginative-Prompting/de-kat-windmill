@@ -1,0 +1,28 @@
+{
+ "note": "Mapped things seen from the stage in IMG_2052 (frames 0-540, measurement world v4), for heading.py (7 Dec): how far v4's compass is off map north. map_xy = Dutch national grid relative to site.origin_rd [116312.2, 498741.13], from OpenStreetMap (osm id) or the registry's roofs (3D BAG pand). A view is read to sub-pixel from the frame: 'edges' = the two sides of a thin dark thing against the sky (x at the first and last row of each side), 'dip' = a very thin one (its darkness-weighted middle near that x), 'pixel' = a hand pick. check_only targets are not fitted: their identity on the map was inferred from the answer.",
+ "cameras": "local/track/2052/world-candidate-r13-v4/cameras.json",
+ "frames": "local/track/2052/keyframes",
+ "pose_sd_deg": 0.1,
+ "upright_prior_m": 0.7,
+ "targets": [
+  {"id": "chimney, 569 m south", "source": "osm node/6236981344", "map_xy": [-185.9, -540.2], "map_sd_m": 1.5,
+   "views": [{"frame": 368, "edges": [[950, 953], [957, 961]], "rows": [855, 935], "reach": 4},
+             {"frame": 414, "edges": [[1352, 1354], [1358, 1360]], "rows": [945, 1010], "reach": 4}]},
+  {"id": "chimney pair, 727 m south-west", "source": "osm node/6236950541 (one node for the pair)", "map_xy": [-526.7, -509.1], "map_sd_m": 3.5,
+   "views": [{"frame": 368, "dip": 1844.5, "rows": [866, 905]},
+             {"frame": 368, "dip": 1859.5, "rows": [866, 905]}]},
+  {"id": "De Zoeker's tower, 109 m north", "source": "osm way/837624418 (octagon outline, area centre)", "map_xy": [-14.80, 108.24], "map_sd_m": 0.8,
+   "views": [{"frame": 24, "edges": [[2259, 2248], [2387.5, 2396.5]], "rows": [142, 192], "reach": 4},
+             {"frame": 41, "edges": [[2374, 2351], [2505, 2515]], "rows": [105, 190], "reach": 5}]},
+  {"id": "shed ridge middle, 72 m south", "source": "3D BAG 0479100000058636, the two ridge ends", "map_xy": [-1.735, -73.50], "map_sd_m": 0.5,
+   "views": [{"frame": 453, "pixel": [1565.5, 1176.0], "pick_sd_px": 1.5}]},
+  {"id": "shed gable apex, 87 m south", "source": "3D BAG 0479100000008077, north ridge end", "map_xy": [5.61, -87.23], "map_sd_m": 0.6,
+   "views": [{"frame": 453, "pixel": [1436.0, 1155.2], "pick_sd_px": 1.5}]},
+  {"id": "house gable apex, 83 m north", "source": "3D BAG 0479100000002971, east gable (ridge and eave middle)", "map_xy": [3.21, 82.23], "map_sd_m": 0.7,
+   "views": [{"frame": 24, "pixel": [2742, 212], "pick_sd_px": 2.0}]},
+  {"id": "chimney, 815 m south-west", "source": "osm node/6236950543", "map_xy": [-646.2, -506.2], "map_sd_m": 1.5, "check_only": true,
+   "views": [{"frame": 368, "edges": [[2017, 2015], [2023, 2025]], "rows": [915, 950], "reach": 4}]}
+ ],
+ "registry_wall": {"file": "local/sources/3dbag/pand_2702.json", "about": "De Kat's own footprint: its north wall, 15 m, parallel to one face of the octagon"},
+ "v4_wall_fit_face_deg": 17.8
+}

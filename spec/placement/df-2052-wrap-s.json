@@ -1,0 +1,300 @@
+{
+  "camera": "df-2052-wrap-s",
+  "controls": [
+    {
+      "on": "part:spoorbalk",
+      "his": [
+        2100,
+        1640
+      ],
+      "model_xyz": [
+        0.19030008634175832,
+        0.1496998902415073,
+        5.486003371238708
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:spoorbalk",
+      "his": [
+        1450,
+        1160
+      ],
+      "model_xyz": [
+        0.4354994208697251,
+        -1.0041002511811927,
+        5.426003371238709
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:spoorbalk",
+      "his": [
+        2700,
+        1860
+      ],
+      "model_xyz": [
+        -0.0549997287471931,
+        0.4703000317220223,
+        5.426003371238709
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:base",
+      "his": [
+        440,
+        100
+      ],
+      "model_xyz": [
+        1.3586,
+        -3.6344,
+        6.6909
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:floor-1",
+      "his": [
+        1240,
+        1780
+      ],
+      "model_xyz": [
+        0.8217999999999999,
+        -0.2703,
+        5.29
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:drive-fence-1",
+      "features": [
+        {
+          "his": [
+            1565,
+            325
+          ],
+          "model_xyz": [
+            -0.21400045583802174,
+            -1.9539998276178454,
+            6.144996965307938
+          ],
+          "note": "SW back-wing end post top"
+        },
+        {
+          "his": [
+            1685,
+            865
+          ],
+          "model_xyz": [
+            -0.21400045583802174,
+            -1.9539998276178454,
+            5.294996965307939
+          ],
+          "note": "SW back-wing end post floor-1 base"
+        },
+        {
+          "his": [
+            1255,
+            435
+          ],
+          "model_xyz": [
+            0.2583995563879763,
+            -2.1776998017995095,
+            6.114996965307939
+          ],
+          "note": "SW back-wing top rail beside spindle wrap"
+        },
+        {
+          "his": [
+            1400,
+            885
+          ],
+          "model_xyz": [
+            0.2583995563879763,
+            -2.1776998017995095,
+            5.324996965307938
+          ],
+          "note": "SW back-wing bottom rail beside spindle wrap"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:spindle-wrap-s-1",
+      "features": [
+        {
+          "his": [
+            790,
+            195
+          ],
+          "model_xyz": [
+            1.0107,
+            -1.5622,
+            6.5129
+          ],
+          "note": "yellow wrap top-left corner"
+        },
+        {
+          "his": [
+            1065,
+            150
+          ],
+          "model_xyz": [
+            0.4765,
+            -1.4838,
+            6.5058
+          ],
+          "note": "yellow wrap top-right corner"
+        },
+        {
+          "his": [
+            890,
+            505
+          ],
+          "model_xyz": [
+            0.9972,
+            -1.5638,
+            6.1754
+          ],
+          "note": "waist belt left edge"
+        },
+        {
+          "his": [
+            1165,
+            470
+          ],
+          "model_xyz": [
+            0.4698,
+            -1.5064,
+            6.1827
+          ],
+          "note": "waist belt right edge"
+        },
+        {
+          "his": [
+            1185,
+            730
+          ],
+          "model_xyz": [
+            0.5433,
+            -1.43,
+            5.8171
+          ],
+          "note": "grey skirt bottom-right"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:sign-drive-exit-light",
+      "on": "part:base",
+      "contacts": [
+        [
+          340,
+          50
+        ],
+        [
+          410,
+          65
+        ],
+        [
+          480,
+          75
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-hose-reel-1",
+      "on": "part:base",
+      "contacts": [
+        [
+          210,
+          880
+        ],
+        [
+          310,
+          910
+        ],
+        [
+          410,
+          930
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-fence-2",
+      "features": [
+        {
+          "his": [
+            870,
+            640
+          ],
+          "model_xyz": [
+            0.7409999479377973,
+            -0.9680002119319884,
+            6.154999357859293
+          ],
+          "note": "SE corner post top"
+        },
+        {
+          "his": [
+            1235,
+            1365
+          ],
+          "model_xyz": [
+            0.7409999479377973,
+            -0.9680002119319884,
+            5.294999357859293
+          ],
+          "note": "SE corner post floor-1 base"
+        },
+        {
+          "his": [
+            1115,
+            1690
+          ],
+          "model_xyz": [
+            0.897600051068082,
+            -0.4670002441679333,
+            5.324999357859293
+          ],
+          "note": "mid-run picket bottom"
+        },
+        {
+          "his": [
+            1030,
+            2125
+          ],
+          "model_xyz": [
+            0.9847001346633099,
+            -0.0609002620973792,
+            5.324999357859293
+          ],
+          "note": "near-run picket bottom"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "red-room",
+      "reason": "below floor-1 deck in df-2052-wrap-s"
+    },
+    {
+      "id": "obj:drive-corner-stair-fence",
+      "reason": "floor-1 feet occluded behind foreground pit picket fence obj:drive-fence-1 in df-2052-wrap-s (only top rail peeks above foreground fence)"
+    },
+    {
+      "id": "obj:prop-gf-west-sw-bench-and-casks",
+      "reason": "ground-floor bench/casks below floor-1 pit opening, occluded behind cam-wheel and floor-1 planking in df-2052-wrap-s"
+    },
+    {
+      "id": "obj:stair-1-2-flat-4",
+      "reason": "upper stair treads behind cam-wheel at top center; floor-1 base occluded behind cam-wheel and drive-fence-1 in df-2052-wrap-s"
+    }
+  ]
+}

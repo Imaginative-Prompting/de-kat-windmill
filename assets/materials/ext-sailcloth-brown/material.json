@@ -1,0 +1,163 @@
+{
+  "index": 31,
+  "wp": "WP-21b",
+  "id": "ext-sailcloth-brown",
+  "name": "Weathered russet-brown sailcloth (lowest-motion-blur IMG_2038 & IMG_2065)",
+  "where_used": "Four Oud-Hollands sails (sails.py cloth_variant='brown', 30 Nov weathered brown cotton canvas)",
+  "contract_parts": [
+    "sails",
+    "sail-1",
+    "sail-2",
+    "sail-3",
+    "sail-4"
+  ],
+  "scale_m": [
+    0.8,
+    0.8
+  ],
+  "scale_notes": "Tileable 0.8 x 0.8 m heavy tan-barked russet-brown woven cotton sailcloth (double-sided)",
+  "footage_provenance": {
+    "basecolor": {
+      "clips": [
+        {
+          "clip": "IMG_2038.mov",
+          "time_s": 0.2,
+          "sharpness": 987.3,
+          "quad_px": [
+            [
+              929,
+              177
+            ],
+            [
+              1198,
+              147
+            ],
+            [
+              1213,
+              270
+            ],
+            [
+              945,
+              302
+            ]
+          ],
+          "role": "lowest-motion-blur close sail bay cloth"
+        },
+        {
+          "clip": "IMG_2065.jpeg",
+          "quad_px": [
+            [
+              1109,
+              1255
+            ],
+            [
+              1391,
+              1113
+            ],
+            [
+              1419,
+              1173
+            ],
+            [
+              1137,
+              1315
+            ]
+          ],
+          "role": "front-lit brown canvas albedo reference"
+        }
+      ],
+      "sampled_hex": "#443435",
+      "method": "rectify_pixels on lowest-blur sail bay + CC0 Fabric030 fine canvas weave"
+    },
+    "wb_fix": {
+      "file": "IMG_2065.jpeg",
+      "white_ref_rail_wb_gain": [
+        1.119,
+        0.998,
+        0.905
+      ],
+      "raw_sampled_hex": "#444145",
+      "wb_brown_grey_hex": "#4f463a",
+      "note": "White-referenced to IMG_2065 white stage rail to eliminate cool-blue/purple cast under Khronos PBR Neutral + overcast sky."
+    }
+  },
+  "sources": [
+    {
+      "role": "primary footage (lowest-blur brown sailcloth)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2038.mov (0.20 s) & IMG_2065.jpeg",
+      "license": "Project-owned capture"
+    },
+    {
+      "role": "fine canvas weave micro-grain",
+      "provider": "ambientCG",
+      "asset_id": "Fabric030",
+      "url": "https://ambientcg.com/view?id=Fabric030",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.84,
+      0.96
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.0,
+    "alpha_mode": "OPAQUE",
+    "double_sided": true
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Weathered russet-brown woven cotton sailcloth",
+      "blender_name": "mat_ext_sailcloth_brown",
+      "achieved_median_srgb_hex": "#383433",
+      "frame_swatch_hex": "#4f463a",
+      "frame_swatch_note": "IMG_2065 WB weathered brown-grey sailcloth",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-sailcloth-brown/basecolor_2k.png",
+          "normal": "assets/materials/ext-sailcloth-brown/normal_2k.png",
+          "roughness": "assets/materials/ext-sailcloth-brown/roughness_2k.png",
+          "ao": "assets/materials/ext-sailcloth-brown/ao_2k.png",
+          "orm": "assets/materials/ext-sailcloth-brown/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-sailcloth-brown/basecolor_1k.png",
+          "normal": "assets/materials/ext-sailcloth-brown/normal_1k.png",
+          "roughness": "assets/materials/ext-sailcloth-brown/roughness_1k.png",
+          "ao": "assets/materials/ext-sailcloth-brown/ao_1k.png",
+          "orm": "assets/materials/ext-sailcloth-brown/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-sailcloth-brown/basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-sailcloth-brown/normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-sailcloth-brown/roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-sailcloth-brown/ao_2k.ktx2",
+          "orm": "app/public/textures/ext-sailcloth-brown/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-sailcloth-brown/basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-sailcloth-brown/normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-sailcloth-brown/roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-sailcloth-brown/ao_1k.ktx2",
+          "orm": "app/public/textures/ext-sailcloth-brown/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/ext-sailcloth-brown/basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-sailcloth-brown/normal.ktx2",
+          "orm": "app/public/textures-phone/ext-sailcloth-brown/orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-sailcloth-brown/basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-sailcloth-brown/orm.ktx2"
+        }
+      },
+      "median_hex": "#383433"
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

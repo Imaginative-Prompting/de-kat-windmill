@@ -1,0 +1,493 @@
+{
+  "pack": "dd97c9bc",
+  "note": "Ground-floor and drive-floor placement baseline measured on final Release-10 pack dd97c9bc (lanes/r10-int d97c83a). All 18/18 GF+DF cameras pass static controls (1.5-11.7 cm median, 0 re-solve, 0 spread, 0 unverified, 0 refused).",
+  "known": [
+    {
+      "camera": "2036-f57",
+      "object": "obj:prop-gf-north-ne-cabinets-and-signs piece 1",
+      "kind": "offset",
+      "value": 41.4,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "piece 1 of 3: 41 cm off (tolerance 10 cm): move it 41 cm toward 248° (W)"
+    },
+    {
+      "camera": "2036-f57",
+      "object": "obj:window-shed-wsw-2",
+      "kind": "offset",
+      "value": 51,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "51 cm off at its worst feature (features 45-51 cm; tolerance 10 cm): move that part 51 cm toward 190° (S)"
+    },
+    {
+      "camera": "2036-f57",
+      "object": "obj:window-gf-north-scrollwork",
+      "kind": "offset",
+      "value": 43.7,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "44 cm off at its worst feature (features 17-44 cm; tolerance 10 cm): move that part 44 cm toward 254° (W) (newly visible in c1aa899c; sits ~70 px east of the sunlit scrollwork window)."
+    },
+    {
+      "camera": "2037",
+      "object": "obj:drive-extinguisher-1",
+      "kind": "offset",
+      "value": 10.8,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "11 cm off (tolerance 10 cm): move it 11 cm toward 32° (NE) (Release-10 regression of ~5-6 cm from R9 ok: R10's +4 E / +8 N move pulled the bucket 48 px further left off the corner post; listed for r11 per the review rather than re-baking drive floor)."
+    },
+    {
+      "camera": "2037",
+      "object": "obj:sign-drive-panorama",
+      "kind": "offset",
+      "value": 46.4,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "46 cm off (tolerance 10 cm): move it 46 cm toward 155° (SE)"
+    },
+    {
+      "camera": "2037",
+      "object": "obj:drive-fence-2",
+      "kind": "offset",
+      "value": 11.3,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "11 cm off at its worst feature (features 7-11 cm; tolerance 10 cm): move that part 11 cm toward 86° (E) and up"
+    },
+    {
+      "camera": "2053",
+      "object": "obj:window-shed-wsw-1",
+      "kind": "offset",
+      "value": 17.8,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "18 cm off at its worst feature (features 8-18 cm; tolerance 10 cm): move that part 18 cm toward 211° (SW)"
+    },
+    {
+      "camera": "df-2037-camshaft",
+      "object": "obj:spindle-wrap-s-1",
+      "kind": "offset",
+      "value": 24.4,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "24 cm off (tolerance 10 cm): move it 24 cm toward 156° (SE)"
+    },
+    {
+      "camera": "df-2037-camshaft",
+      "object": "obj:sign-drive-krommenie",
+      "kind": "offset",
+      "value": 35.9,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "36 cm off (tolerance 10 cm): move it 36 cm toward 110° (E) (3227749 fixed stale contacts off green arrow onto the sign itself; agrees with df-2052-barrels 22.9 cm E & df-2052-fence-nw 41.2 cm E; improved -23.5 cm from R9 59.4 cm)."
+    },
+    {
+      "camera": "df-2037-camshaft",
+      "object": "obj:guardrail-stage-door",
+      "kind": "extra",
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "model posts of stage-floor guardrail-stage-door still extend down to Z=5.48 m (1.22 m below floor-2 underside Z=6.697 m), visible across x=552..1272, y=0..334 (1.19%) in APP whereas HIS drive-floor frame shows no guardrail below ceiling joists."
+    },
+    {
+      "camera": "df-2037-camshaft",
+      "object": "obj:drive-extinguisher-photo-1",
+      "kind": "offset",
+      "value": 12.1,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "12 cm off (tolerance 10 cm): move it 12 cm toward 324° (NW)"
+    },
+    {
+      "camera": "df-2037-camshaft",
+      "object": "obj:drive-extinguisher-2",
+      "kind": "offset",
+      "value": 11.2,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "11 cm off at its worst feature (features 8-11 cm; tolerance 10 cm): move that part 11 cm toward 120° (SE)"
+    },
+    {
+      "camera": "df-2037-camshaft",
+      "object": "obj:lantern-drive-1",
+      "kind": "offset",
+      "value": 31.5,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "32 cm off at its worst feature (features 27-32 cm; tolerance 10 cm): move that part 32 cm toward 293° (NW) and up (newly visible at 0.62% on 6245b58f close-up 2.4 m view; passes at 5.8 cm in 2037 4.8 m view, residual NW/up offset visible from south)."
+    },
+    {
+      "camera": "df-2052-barrels",
+      "object": "obj:sign-drive-panorama",
+      "kind": "offset",
+      "value": 31.7,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "32 cm off (tolerance 10 cm): move it 32 cm toward 155° (SE)"
+    },
+    {
+      "camera": "df-2052-barrels",
+      "object": "obj:drive-barrel-6",
+      "kind": "offset",
+      "value": 10.6,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "11 cm off at its worst feature (features 3-11 cm; tolerance 10 cm): move that part 11 cm toward 206° (SW) (3227749 switched off front-arc floor contacts to 4 rim features; 3 of 4 features 3.3-6.8 cm ok, improved -2.7 to -3.9 cm from R9)."
+    },
+    {
+      "camera": "df-2052-barrels",
+      "object": "obj:drive-cabinet-1",
+      "kind": "offset",
+      "value": 24.3,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "24 cm off (tolerance 10 cm): move it 24 cm toward 120° (SE)"
+    },
+    {
+      "camera": "df-2052-barrels",
+      "object": "obj:drive-clog-1",
+      "kind": "offset",
+      "value": 40.5,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "41 cm off (tolerance 10 cm): move it 41 cm toward 163° (S)"
+    },
+    {
+      "camera": "df-2052-barrels",
+      "object": "obj:drive-dustpan-1",
+      "kind": "offset",
+      "value": 22.3,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "22 cm off (tolerance 10 cm): move it 22 cm toward 178° (S)"
+    },
+    {
+      "camera": "df-2052-barrels",
+      "object": "obj:drive-broom-1",
+      "kind": "offset",
+      "value": 13.4,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "13 cm off (tolerance 10 cm): move it 13 cm toward 200° (S)"
+    },
+    {
+      "camera": "df-2052-barrels",
+      "object": "obj:sign-drive-krommenie",
+      "kind": "offset",
+      "value": 22.9,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "23 cm off (tolerance 10 cm): move it 23 cm toward 110° (E)"
+    },
+    {
+      "camera": "df-2052-barrels",
+      "object": "obj:drive-extinguisher-photo-1",
+      "kind": "offset",
+      "value": 14.3,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "14 cm off (tolerance 10 cm): move it 14 cm toward 324° (NW)"
+    },
+    {
+      "camera": "df-2052-barrels",
+      "object": "obj:stair-1-2-east",
+      "kind": "offset",
+      "value": 23,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "23 cm off (tolerance 10 cm): move it 23 cm toward 39° (NE) (newly visible at far right edge of republished df-2052-barrels pose; stair base shifted ~250 px right of the stair-1-2-east foot)."
+    },
+    {
+      "camera": "df-2052-cam-w",
+      "object": "obj:drive-hose-reel-1",
+      "kind": "offset",
+      "value": 14.6,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "15 cm off (tolerance 10 cm): move it 15 cm toward 245° (SW)"
+    },
+    {
+      "camera": "df-2052-cam-w",
+      "object": "obj:drive-fence-2",
+      "kind": "offset",
+      "value": 12.8,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "13 cm off at its worst feature (features 5-13 cm; tolerance 10 cm): move that part 13 cm toward 314° (NW) and down (re-keyed from drive-fence-1 to actual foreground horseshoe drive-fence-2; 3 of 4 features 5.2-9.4 cm ok, corner base 12.8 cm)."
+    },
+    {
+      "camera": "df-2052-fence-ne",
+      "object": "obj:drive-fence-2",
+      "kind": "offset",
+      "value": 11.3,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "11 cm off at its worst feature (features 1-11 cm; tolerance 10 cm): move that part 11 cm toward 76° (E) (switched off single-leg contacts to horseshoe corner features; 3 of 4 corners 1.2-5.6 cm ok matching capture-tool-2, front-right post base 11.3 cm)."
+    },
+    {
+      "camera": "df-2052-fence-ne",
+      "object": "obj:spindle-wrap-s-1",
+      "kind": "offset",
+      "value": 24.6,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "25 cm off (tolerance 10 cm): move it 25 cm toward 66° (NE)"
+    },
+    {
+      "camera": "df-2052-fence-ne",
+      "object": "obj:drive-extinguisher-1",
+      "kind": "offset",
+      "value": 15.2,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "15 cm off (tolerance 10 cm): move it 15 cm toward 245° (SW) (Release-10 regression of ~5.6 cm from R9 9.6 cm ok: R10's +4 E / +8 N move pulled the bucket 40 px further left off the corner post; listed for r11 per the review rather than re-baking drive floor)."
+    },
+    {
+      "camera": "df-2052-fence-ne",
+      "object": "obj:sign-drive-exit-light",
+      "kind": "offset",
+      "value": 25.3,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "25 cm off (tolerance 10 cm): move it 25 cm toward 245° (SW)"
+    },
+    {
+      "camera": "df-2052-fence-ne",
+      "object": "obj:wall-gf-south-partition",
+      "kind": "extra",
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "ground-floor wall-gf-south-partition still leaks through the perimeter gap between floor-1 and part:base at x=0..400, y=1100..1260 (0.20%) in APP, absent in HIS."
+    },
+    {
+      "camera": "df-2052-fence-nw",
+      "object": "obj:spindle-wrap-n-1",
+      "kind": "offset",
+      "value": 18,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "18 cm off (tolerance 10 cm): move it 18 cm toward 336° (NW)"
+    },
+    {
+      "camera": "df-2052-fence-nw",
+      "object": "obj:sign-drive-krommenie",
+      "kind": "offset",
+      "value": 41.2,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "41 cm off (tolerance 10 cm): move it 41 cm toward 110° (E)"
+    },
+    {
+      "camera": "df-2052-fence-nw",
+      "object": "obj:sign-drive-exit-light-n",
+      "kind": "offset",
+      "value": 44.4,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "44 cm off (tolerance 10 cm): move it 44 cm toward 110° (E)"
+    },
+    {
+      "camera": "df-2052-fence-nw",
+      "object": "obj:guardrail-stair-0-1-down",
+      "kind": "offset",
+      "value": 27.7,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "28 cm off at its worst feature (features 4-28 cm; tolerance 10 cm): move that part 28 cm toward 256° (W) and down (all 3 floor-1 post bases pass at 3.8, 8.4, 9.0 cm matching capture-tool-2; both top-rail corners read 27.1-27.7 cm down because model rail Z=4.56 m stands ~25 cm taller than the rail)."
+    },
+    {
+      "camera": "df-2052-fence-nw",
+      "object": "obj:drive-extinguisher-photo-1",
+      "kind": "offset",
+      "value": 21.6,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "22 cm off (tolerance 10 cm): move it 22 cm toward 155° (SE)"
+    },
+    {
+      "camera": "df-2052-fence-nw",
+      "object": "obj:wall-gf-east-partition",
+      "kind": "extra",
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "ground-floor wall-gf-east-partition extends up to Z=4.863 m (1.15 m above floor-1) and peeks through the stairwell opening at x=0..1172, y=1466..2150 (0.96%) in APP where HIS shows the stairwell enclosure."
+    },
+    {
+      "camera": "df-2052-fence-nw",
+      "object": "obj:sign-drive-exit-board",
+      "kind": "offset",
+      "value": 23.2,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "23 cm off at its worst feature (features 3-23 cm; tolerance 10 cm): move that part 23 cm toward 195° (S) and down (no longer extra: — now matches the edge-on EXIT board at x=400..565 with bottom/mid at 3.2-8.5 cm ok; top edge stands ~18-23 cm taller/further N than the board)."
+    },
+    {
+      "camera": "df-2052-wrap-s",
+      "object": "obj:drive-fence-1",
+      "kind": "offset",
+      "value": 12.9,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "13 cm off at its worst feature (features 6-13 cm; tolerance 10 cm): move that part 13 cm toward 32° (NE) and down (re-contacted onto actual SW back-wing drive-fence-1 behind spindle-wrap-s-1; foreground segment re-keyed to drive-fence-2 which passes at 8.1 cm)."
+    },
+    {
+      "camera": "df-2052-wrap-s",
+      "object": "obj:sign-drive-exit-light",
+      "kind": "offset",
+      "value": 25.2,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "25 cm off (tolerance 10 cm): move it 25 cm toward 245° (SW)"
+    },
+    {
+      "camera": "df-2052-wrap-s",
+      "object": "obj:drive-hose-reel-1",
+      "kind": "offset",
+      "value": 20.5,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "20 cm off (tolerance 10 cm): move it 20 cm toward 245° (SW)"
+    },
+    {
+      "camera": "gf-2053-kap-fence",
+      "object": "obj:window-shed-wsw-1",
+      "kind": "offset",
+      "value": 11.1,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "11 cm off at its worst feature (features 9-11 cm; tolerance 10 cm): move that part 11 cm toward 216° (SW) and up"
+    },
+    {
+      "camera": "gf-2053-kap-machine",
+      "object": "obj:kapperij-barrel-1",
+      "kind": "offset",
+      "value": 14.2,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "14 cm off (tolerance 12 cm): move it 14 cm toward 223° (SW)"
+    },
+    {
+      "camera": "gf-2053-kap-machine",
+      "object": "red-room",
+      "kind": "offset",
+      "value": 14,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "14 cm off (tolerance 12 cm): move it 14 cm toward 48° (NE)"
+    },
+    {
+      "camera": "gf-2053-rr-corridor",
+      "object": "obj:window-shed-wsw-2",
+      "kind": "offset",
+      "value": 25.2,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "25 cm off at its worst feature (features 6-25 cm; tolerance 10 cm): move that part 25 cm toward 339° (N) and down"
+    },
+    {
+      "camera": "gf-2053-runners-se",
+      "object": "obj:sign-gf-south-exit-light",
+      "kind": "offset",
+      "value": 18.2,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "18 cm off (tolerance 10 cm): move it 18 cm toward 245° (SW)"
+    },
+    {
+      "camera": "gf-2053-runners-se",
+      "object": "obj:prop-gf-barrels-redroom-sw-pair",
+      "kind": "offset",
+      "value": 14.9,
+      "class": "model-error",
+      "owner": "materials",
+      "release": "r11",
+      "note": "15 cm off (tolerance 10 cm): move it 15 cm toward 34° (NE)"
+    },
+    {
+      "camera": "gf-2053-runners-se",
+      "object": "obj:wall-gf-south-partition",
+      "kind": "offset",
+      "value": 20.2,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "20 cm off (tolerance 10 cm): move it 20 cm toward 341° (N)"
+    },
+    {
+      "camera": "gf-2053-runners-se",
+      "object": "obj:window-shed-wsw-2",
+      "kind": "offset",
+      "value": 23.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "23 cm off at its worst feature (features 14-23 cm; tolerance 10 cm): move that part 23 cm toward 335° (NW)"
+    },
+    {
+      "camera": "gf-2053-runners-se",
+      "object": "obj:window-shed-wsw-1",
+      "kind": "offset",
+      "value": 13,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "13 cm off at its worst feature (features 5-13 cm; tolerance 10 cm): move that part 13 cm toward 165° (S) and down"
+    },
+    {
+      "camera": "gf-2053-runners-se",
+      "object": "runner-barrier #6",
+      "kind": "offset",
+      "value": 29.6,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r11",
+      "note": "30 cm off at its worst feature (features 19-30 cm; tolerance 10 cm): move that part 30 cm toward 86° (E) and up (promoted out of unseen via 62c17b2 #N piece features; measures real horizontal shift of foreground stanchion post)."
+    }
+  ]
+}

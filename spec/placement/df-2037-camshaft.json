@@ -1,0 +1,481 @@
+{
+  "camera": "df-2037-camshaft",
+  "controls": [
+    {
+      "on": "part:base",
+      "his": [
+        3220,
+        560
+      ],
+      "model_xyz": [
+        2.7753,
+        3.0107,
+        6.6399
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:base",
+      "his": [
+        1080,
+        560
+      ],
+      "model_xyz": [
+        -3.3097,
+        2.2431,
+        6.5117
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:spoorbalk",
+      "his": [
+        2310,
+        1460
+      ],
+      "model_xyz": [
+        0.0823998804365056,
+        -0.2073000475254398,
+        5.426003371238709
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:spoorbalk",
+      "his": [
+        2710,
+        1980
+      ],
+      "model_xyz": [
+        0.3918993749592014,
+        -1.0837002260342052,
+        5.416103371238709
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:floor-1",
+      "his": [
+        1220,
+        1960
+      ],
+      "model_xyz": [
+        -1.07,
+        -1.1844,
+        5.29
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:drive-fence-2",
+      "features": [
+        {
+          "his": [
+            2380,
+            790
+          ],
+          "model_xyz": [
+            0.44370031846578467,
+            0.8319998492668449,
+            6.064799205271403
+          ],
+          "note": "back run top rail at shaft"
+        },
+        {
+          "his": [
+            2380,
+            1210
+          ],
+          "model_xyz": [
+            0.48760031443114576,
+            0.8123998402300796,
+            5.3565992052714035
+          ],
+          "note": "back run bottom rail at shaft"
+        },
+        {
+          "his": [
+            2985,
+            795
+          ],
+          "model_xyz": [
+            1.0575002438043837,
+            0.4692997229168111,
+            6.118399205271404
+          ],
+          "note": "front corner post top"
+        },
+        {
+          "his": [
+            2875,
+            1320
+          ],
+          "model_xyz": [
+            1.0788002474479081,
+            0.4869997185322297,
+            5.358599205271403
+          ],
+          "note": "front corner post foot"
+        },
+        {
+          "his": [
+            3200,
+            965
+          ],
+          "model_xyz": [
+            0.8209999991529966,
+            -0.7192002283999039,
+            6.135999205271403
+          ],
+          "note": "right run top rail near spindle wrap"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:spindle-wrap-s-1",
+      "on": "part:spindle-s",
+      "contacts": [
+        [
+          3620,
+          1400
+        ],
+        [
+          3680,
+          1600
+        ],
+        [
+          3740,
+          1800
+        ]
+      ]
+    },
+    {
+      "id": "obj:sign-drive-krommenie",
+      "features": [
+        {
+          "his": [
+            2900,
+            380
+          ],
+          "model_xyz": [
+            1.545397220256785,
+            3.5243746698981098,
+            7.119999523162842
+          ],
+          "note": "top-left corner"
+        },
+        {
+          "his": [
+            3140,
+            380
+          ],
+          "model_xyz": [
+            2.2951972721898737,
+            3.2454748095160406,
+            7.119999523162842
+          ],
+          "note": "top-right corner"
+        },
+        {
+          "his": [
+            3130,
+            535
+          ],
+          "model_xyz": [
+            2.2951972721898737,
+            3.2454748095160406,
+            6.539999523162842
+          ],
+          "note": "bottom-right corner"
+        },
+        {
+          "his": [
+            2865,
+            538
+          ],
+          "model_xyz": [
+            1.545397220256785,
+            3.5243746698981098,
+            6.539999523162842
+          ],
+          "note": "bottom-left corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "extra:obj:guardrail-stage-door",
+      "on": "floor-2",
+      "contacts": []
+    },
+    {
+      "id": "obj:drive-extinguisher-photo-1",
+      "features": [
+        {
+          "his": [
+            3185,
+            422
+          ],
+          "model_xyz": [
+            2.521399805325791,
+            2.872200258260718,
+            7.125
+          ],
+          "note": "top-left frame corner"
+        },
+        {
+          "his": [
+            3365,
+            412
+          ],
+          "model_xyz": [
+            2.669099888953364,
+            2.515600292898398,
+            7.125
+          ],
+          "note": "top-right frame corner"
+        },
+        {
+          "his": [
+            3240,
+            535
+          ],
+          "model_xyz": [
+            2.595299847139578,
+            2.6939002755912838,
+            6.837
+          ],
+          "note": "bottom frame midpoint (BR corner occluded by visitor hat)"
+        },
+        {
+          "his": [
+            3160,
+            535
+          ],
+          "model_xyz": [
+            2.521399805325791,
+            2.872200258260718,
+            6.837
+          ],
+          "note": "bottom-left frame corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:drive-extinguisher-2",
+      "features": [
+        {
+          "his": [
+            3245,
+            625
+          ],
+          "model_xyz": [
+            2.6345998561324433,
+            2.6960001099443205,
+            6.512659591021809
+          ],
+          "note": "red cylinder top shoulder"
+        },
+        {
+          "his": [
+            3225,
+            675
+          ],
+          "model_xyz": [
+            2.603800146155264,
+            2.7411003080073177,
+            6.323059591021808
+          ],
+          "note": "red cylinder left mid-body"
+        },
+        {
+          "his": [
+            3275,
+            675
+          ],
+          "model_xyz": [
+            2.6977997757480483,
+            2.683499703527683,
+            6.331259591021809
+          ],
+          "note": "red cylinder right mid-body"
+        },
+        {
+          "his": [
+            3225,
+            735
+          ],
+          "model_xyz": [
+            2.6412998271943935,
+            2.691500066859078,
+            6.112059591021809
+          ],
+          "note": "red cylinder bottom base"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:sign-drive-exit-board",
+      "features": [
+        {
+          "his": [
+            2380,
+            560
+          ],
+          "model_xyz": [
+            0.5589496282004112,
+            3.209335047823319,
+            6.590000152587891
+          ],
+          "note": "EXIT board top-left corner"
+        },
+        {
+          "his": [
+            2615,
+            555
+          ],
+          "model_xyz": [
+            1.2820497150596544,
+            3.5018348330953,
+            6.590000152587891
+          ],
+          "note": "EXIT board top-right corner"
+        },
+        {
+          "his": [
+            2365,
+            745
+          ],
+          "model_xyz": [
+            0.5589496282004112,
+            3.209335047823319,
+            6.050000152587891
+          ],
+          "note": "EXIT board left edge midpoint above fence"
+        },
+        {
+          "his": [
+            2585,
+            748
+          ],
+          "model_xyz": [
+            1.2820497150596544,
+            3.5018348330953,
+            6.050000152587891
+          ],
+          "note": "EXIT board right edge midpoint above fence"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:lantern-drive-1",
+      "features": [
+        {
+          "his": [
+            3218,
+            118
+          ],
+          "model_xyz": [
+            1.6325,
+            0.6475,
+            7.167
+          ],
+          "note": "lantern glass bottom-left corner"
+        },
+        {
+          "his": [
+            3332,
+            102
+          ],
+          "model_xyz": [
+            1.8075,
+            0.6475,
+            7.167
+          ],
+          "note": "lantern glass bottom-front corner"
+        },
+        {
+          "his": [
+            3372,
+            128
+          ],
+          "model_xyz": [
+            1.8075,
+            0.4725,
+            7.167
+          ],
+          "note": "lantern glass bottom-right corner"
+        },
+        {
+          "his": [
+            3245,
+            5
+          ],
+          "model_xyz": [
+            1.6325,
+            0.6475,
+            7.371
+          ],
+          "note": "lantern left body upper edge"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:stair-1-2-stage-door",
+      "reason": "behind upper left beams in df-2037-camshaft"
+    },
+    {
+      "id": "obj:drive-fence-3",
+      "reason": "partially occluded behind cam wheel and visitor in df-2037-camshaft (measured in df-2052-fence-nw)"
+    },
+    {
+      "id": "obj:sign-ground-verfwaren",
+      "reason": "below floor-1 pit opening in df-2037-camshaft"
+    },
+    {
+      "id": "red-room",
+      "reason": "ground-floor red-room lies below floor-1 pit opening, occluded behind cam-wheel and floor-1 joists in df-2037-camshaft"
+    },
+    {
+      "id": "obj:guardrail-stair-0-1-down",
+      "reason": "stairwell guardrail floor-1 posts and left span occluded behind foreground drive-fence-2 and EXIT board in df-2037-camshaft (measured in df-2052-fence-nw)"
+    },
+    {
+      "id": "obj:drive-cabinet-1",
+      "reason": "completely occluded behind foreground timber strut at x=3400..3840, y=0..750 and standing visitor in df-2037-camshaft (measured in df-2052-barrels)"
+    },
+    {
+      "id": "obj:drive-barrel-1",
+      "reason": "completely occluded behind standing visitor in dark coat and foreground yellow spindle-wrap-s-1 in df-2037-camshaft (measured in df-2052-barrels)"
+    },
+    {
+      "id": "obj:drive-barrel-2",
+      "reason": "completely occluded behind standing visitor in dark coat and foreground yellow spindle-wrap-s-1 in df-2037-camshaft (measured in df-2052-barrels)"
+    },
+    {
+      "id": "obj:drive-barrel-7",
+      "reason": "completely occluded behind foreground yellow spindle-wrap-s-1 and standing visitor in df-2037-camshaft (measured in df-2052-barrels)"
+    },
+    {
+      "id": "obj:drive-barrel-8",
+      "reason": "completely occluded behind foreground yellow spindle-wrap-s-1 in df-2037-camshaft (measured in df-2052-barrels)"
+    },
+    {
+      "id": "obj:drive-barrel-9",
+      "reason": "completely occluded behind foreground yellow spindle-wrap-s-1 in df-2037-camshaft (measured in df-2052-barrels)"
+    },
+    {
+      "id": "obj:drive-fence-1",
+      "reason": "0.40% sliver at bottom edge completely occluded behind foreground grey spindle-wrap-s-1 skirt and diagonal cam-wheel beam in df-2037-camshaft (measured in df-2052-wrap-s and df-2052-cam-w)"
+    }
+  ]
+}

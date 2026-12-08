@@ -1,0 +1,274 @@
+{
+  "camera": "2065",
+  "controls": [
+    {
+      "on": "part:stage",
+      "his": [
+        1135,
+        1876
+      ],
+      "model_xyz": [
+        -8.3947,
+        -0.3529,
+        6.988
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:stage",
+      "his": [
+        1578,
+        1816
+      ],
+      "model_xyz": [
+        0.3529,
+        -8.3947,
+        6.988
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        1518,
+        1226
+      ],
+      "model_xyz": [
+        -2.6982,
+        -0.0989,
+        16.046
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        1882,
+        1218
+      ],
+      "model_xyz": [
+        2.6982,
+        0.0989,
+        16.046
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "crane",
+      "features": [
+        {
+          "his": [
+            1796,
+            2200
+          ],
+          "model_xyz": [
+            5.4505,
+            -18.3647,
+            2.155
+          ],
+          "note": "hoist wheel central drum top rim"
+        },
+        {
+          "his": [
+            1786,
+            2121
+          ],
+          "model_xyz": [
+            5.2635,
+            -18.7326,
+            3.0636
+          ],
+          "note": "green jib top-left end"
+        },
+        {
+          "his": [
+            2025,
+            2080
+          ],
+          "model_xyz": [
+            7.9105,
+            -18.9364,
+            3.3036
+          ],
+          "note": "green jib top-right tip"
+        },
+        {
+          "his": [
+            1834,
+            2350
+          ],
+          "model_xyz": [
+            5.8472,
+            -18.7573,
+            0.6040000000000001
+          ],
+          "note": "white vertical post bottom-left at base"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:ext-west-roof-stovepipe-1",
+      "features": [
+        {
+          "his": [
+            1482,
+            2008
+          ],
+          "model_xyz": [
+            0.07600007010973768,
+            -11.770800030074504,
+            4.802499429728534
+          ],
+          "note": "stovepipe cap top-left"
+        },
+        {
+          "his": [
+            1495,
+            2008
+          ],
+          "model_xyz": [
+            0.3197000327896486,
+            -11.715099866790991,
+            4.802499429728534
+          ],
+          "note": "stovepipe cap top-right"
+        },
+        {
+          "his": [
+            1484,
+            2054
+          ],
+          "model_xyz": [
+            0.09340008203606433,
+            -11.788600018416178,
+            3.9767994297285334
+          ],
+          "note": "stovepipe base left at roof tiles"
+        },
+        {
+          "his": [
+            1496,
+            2046
+          ],
+          "model_xyz": [
+            0.28000010441464274,
+            -11.821999893390704,
+            4.075999429728533
+          ],
+          "note": "stovepipe base right at roof tiles"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:ext-south-exhaust-cowl-and-light-1",
+      "on": "part:shed",
+      "contacts": [
+        [
+          2117,
+          2060
+        ],
+        [
+          2133,
+          2060
+        ],
+        [
+          2124,
+          2076
+        ],
+        [
+          2234,
+          2010
+        ],
+        [
+          2244,
+          2020
+        ],
+        [
+          2238,
+          2036
+        ]
+      ]
+    },
+    {
+      "id": "obj:door-shed-south-loading",
+      "on": "part:shed",
+      "contacts": [
+        [
+          2025,
+          2152
+        ],
+        [
+          2162,
+          2152
+        ],
+        [
+          2167,
+          2358
+        ],
+        [
+          2027,
+          2358
+        ]
+      ]
+    },
+    {
+      "id": "obj:ext-drying-shed-racks-1",
+      "features": [
+        {
+          "his": [
+            974,
+            2236
+          ],
+          "model_xyz": [
+            -2.2399,
+            -22.547,
+            2.0455
+          ],
+          "note": "west bay top-left chalk rack outer corner"
+        },
+        {
+          "his": [
+            1288,
+            2236
+          ],
+          "model_xyz": [
+            0.4794999999999999,
+            -21.3698,
+            2.0455
+          ],
+          "note": "east bay top-right chalk rack outer corner"
+        },
+        {
+          "his": [
+            1288,
+            2376
+          ],
+          "model_xyz": [
+            0.4794999999999999,
+            -21.3698,
+            0.5405
+          ],
+          "note": "east bay bottom-right chalk rack outer corner"
+        },
+        {
+          "his": [
+            974,
+            2376
+          ],
+          "model_xyz": [
+            -2.2399,
+            -22.547,
+            0.5405
+          ],
+          "note": "west bay bottom-left chalk rack outer corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": []
+}

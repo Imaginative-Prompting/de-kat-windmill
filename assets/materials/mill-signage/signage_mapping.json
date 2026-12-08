@@ -1,0 +1,127 @@
+{
+  "about": "Complete De Kat signage material & placement mapping for the model build (build_mill.py). All signs use 1:1 [0..1] TEXCOORD_0 on a front-facing quad of physical_size_m [width_m, height_m].",
+  "uv_convention": "1:1 non-tiled [0..1] on front face (u=0 left, u=1 right, v=0 bottom, v=1 top); stamp extras.library = {material, variant} and uv_scale_m = [1.0, 1.0].",
+  "signs": [
+    {
+      "id": "runner-info-plaque",
+      "variant": "default",
+      "blender_name": "mat_runner_info_plaque",
+      "physical_size_m": [
+        0.55,
+        0.68
+      ],
+      "alpha_mode": "OPAQUE",
+      "location": "Ground floor \u2014 mounted on foreground right oak post beside north chalk runners (part:runner-plaque, already wired!)",
+      "footage": "IMG_2036.mov f57/f273"
+    },
+    {
+      "id": "runner-barrier-rope",
+      "variant": "danger-sign",
+      "blender_name": "mat_runner_danger_sign",
+      "physical_size_m": [
+        0.22,
+        0.11
+      ],
+      "alpha_mode": "OPAQUE",
+      "location": "Ground floor \u2014 hanging black DANGER skull placard on visitor barrier rope (part:runner-barrier, already wired!)",
+      "footage": "IMG_2036.mov f57"
+    },
+    {
+      "id": "ext-dekat-sign",
+      "variant": "default",
+      "blender_name": "mat_ext_dekat_sign",
+      "physical_size_m": [
+        1.8,
+        0.35
+      ],
+      "alpha_mode": "OPAQUE",
+      "location": "Exterior water-side shed fascia \u2014 'DE KAT' Zaans-green sign (part:shed, already wired!)",
+      "footage": "IMG_2065.jpeg"
+    },
+    {
+      "id": "mill-signage",
+      "variant": "drive-exit-board",
+      "blender_name": "mat_sign_drive_exit_board",
+      "physical_size_m": [
+        0.72,
+        1.15
+      ],
+      "alpha_mode": "OPAQUE",
+      "location": "Drive floor (floor-1, z ~ 4.4\u20135.6 m) \u2014 upright white rope-bordered EXIT + yellow CAUTION board at top of stair-0-1 balustrade facing west/north toward gears",
+      "footage": "IMG_2052.mov t=63.5s & IMG_2037.mov t=1.5s"
+    },
+    {
+      "id": "mill-signage",
+      "variant": "drive-exit-light",
+      "blender_name": "mat_sign_drive_exit_light",
+      "physical_size_m": [
+        0.36,
+        0.18
+      ],
+      "alpha_mode": "OPAQUE",
+      "emissive": true,
+      "location": "Drive floor (floor-1, z ~ 5.5 m) \u2014 illuminated green ISO emergency EXIT box mounted on timber brace above stair-0-1 landing (visible right of IMG_2037)",
+      "footage": "IMG_2037.mov t=10.0s"
+    },
+    {
+      "id": "mill-signage",
+      "variant": "stage-door-danger",
+      "blender_name": "mat_sign_stage_door_danger",
+      "physical_size_m": [
+        0.32,
+        0.32
+      ],
+      "alpha_mode": "MASK",
+      "location": "Stage door entry (floor-2 / stair-1-2 top, z ~ 8.3 m) \u2014 round red DANGER walk-down-backwards disc on left wooden stair cheek just inside stage door",
+      "footage": "IMG_2052.mov t=29.0s"
+    },
+    {
+      "id": "mill-signage",
+      "variant": "drive-krommenie-board",
+      "blender_name": "mat_sign_drive_krommenie_board",
+      "physical_size_m": [
+        0.95,
+        0.68
+      ],
+      "alpha_mode": "OPAQUE",
+      "location": "Drive floor (floor-1, z ~ 5.1 m) \u2014 slate-blue KROMMENIE 'K' board on north-east octagon wall beside stair-0-1 (visible upper-right of IMG_2037 t=1.5s)",
+      "footage": "IMG_2052.mov t=61.5s & IMG_2037.mov t=1.5s"
+    },
+    {
+      "id": "mill-signage",
+      "variant": "drive-wall-panorama",
+      "blender_name": "mat_sign_drive_wall_panorama",
+      "physical_size_m": [
+        1.1,
+        0.62
+      ],
+      "alpha_mode": "OPAQUE",
+      "location": "Drive floor (floor-1, z ~ 5.2 m) \u2014 framed sepia Zaanse panorama print on east octagon wall above pigment barrels (visible center-left of IMG_2037 t=10s)",
+      "footage": "IMG_2052.mov t=61.5s & IMG_2037.mov t=10.0s"
+    },
+    {
+      "id": "mill-signage",
+      "variant": "drive-wall-notice",
+      "blender_name": "mat_sign_drive_wall_notice",
+      "physical_size_m": [
+        0.3,
+        0.42
+      ],
+      "alpha_mode": "OPAQUE",
+      "location": "Drive floor (floor-1, z ~ 4.9 m) \u2014 white 4-language stairs notice pinned to wall/railing below Krommenie board & near stair exit",
+      "footage": "IMG_2052.mov t=61.5s & IMG_2037.mov t=1.5s/10.0s"
+    },
+    {
+      "id": "mill-signage",
+      "variant": "ground-verfwaren-board",
+      "blender_name": "mat_sign_ground_verfwaren_board",
+      "physical_size_m": [
+        1.2,
+        0.55
+      ],
+      "alpha_mode": "OPAQUE",
+      "location": "Ground floor (floor-0, z ~ 2.9 m) \u2014 vintage painted 'ALLE Verfwaren in deze FABRIEK' board mounted high on inner timber casing near red-room / runners",
+      "footage": "IMG_2053.mov t=26.0s"
+    }
+  ]
+}

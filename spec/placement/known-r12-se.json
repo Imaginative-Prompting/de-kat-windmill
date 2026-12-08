@@ -1,0 +1,516 @@
+{
+  "pack": "6fc20559b682c280",
+  "note": "Stage and exterior placement baseline for release 12, pack 6fc20559 (the app, 5 Dec; labels f508947, re-read on this pack). Release 11's entries (known-r11-se.json, pack 2502b57a) carried with this pack's values, release r12 -> r13. Entries worse than release 11 say R12 REGRESSION in their note. Also R12 REGRESSION, owner the model build, release r13, not an entry because the gate fails nothing for it: the thatch eave pulled in 26.1 cm (4e1a707, d64b5d9; the frames show it where 2502b57a and 1f7a99c9 had it). Thatch controls read on the new eave sit 22-33 cm off: 2042-f93 26.1, 2051-f195 32.6, 2052-t25 22.5, ext-2068 27.9 and 22.1, st-2040-tail 31.4, st-2046-thatch 23.1 and 23.4, st-2052-door-f2 22.2; they only set each camera's tolerance (st-2046-thatch 12.1, 10 without them) and no object passes only because of them. It exposes stage-weeg-red-eye-plate-3 under the eave in st-2040-tail, where the frame shows a red eye plate ~135 px left and lower on the next face (listed unseen there).",
+  "known": [
+    {
+      "camera": "2042-f93",
+      "object": "obj:railing-stage-c0-c1",
+      "kind": "offset",
+      "value": 56.9,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "R12 REGRESSION: worse than release 11's 28.9 (now 56.9): 6fc20559 moved two posts of every stage railing segment 18.6 cm along the rail (post feet at 170 and 480 cm along it on 1f7a99c9, 188.6 and 461.5 on 6fc20559; 1f7a99c9 had already re-built the segments, 192->240 vertices); 57 cm off at its worst feature (features 30-57 cm; tolerance 10 cm): move that part 57 cm toward 65° (NE) and down"
+    },
+    {
+      "camera": "2051-f195",
+      "object": "obj:window-flat-3",
+      "kind": "offset",
+      "value": 10.6,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (14.2), within 5 cm; 11 cm off at its worst feature (features 3-11 cm; tolerance 10 cm): move that part 11 cm toward 194° (S)"
+    },
+    {
+      "camera": "2051-f195",
+      "object": "obj:stage-gate-bracket",
+      "kind": "offset",
+      "value": 16.5,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (16.5), within 5 cm; 16 cm off at its worst feature (features 10-16 cm; tolerance 10 cm): move that part 16 cm toward 359° (N)"
+    },
+    {
+      "camera": "2051-f195",
+      "object": "obj:railing-stage-c3-c4",
+      "kind": "offset",
+      "value": 15.2,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "improved from release 11's 48.9; 15 cm off at its worst feature (features 4-15 cm; tolerance 10 cm): move that part 15 cm toward 65° (NE) and down"
+    },
+    {
+      "camera": "2051-f195",
+      "object": "obj:railing-stage-c4-c5",
+      "kind": "offset",
+      "value": 17.7,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "R12 REGRESSION (small, within the 5 cm ratchet): release 11's 16.4, now 17.7: 6fc20559 moved two posts of every stage railing segment 18.6 cm along the rail (post feet at 170 and 480 cm along it on 1f7a99c9, 188.6 and 461.5 on 6fc20559; 1f7a99c9 had already re-built the segments, 192->240 vertices); 18 cm off at its worst feature (features 3-18 cm; tolerance 10 cm): move that part 18 cm toward 231° (SW)"
+    },
+    {
+      "camera": "2051-f195",
+      "object": "obj:railing-stage-c5-c6",
+      "kind": "offset",
+      "value": 39.2,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "R12 REGRESSION: worse than release 11's 20.5 (now 39.2): 6fc20559 moved two posts of every stage railing segment 18.6 cm along the rail (post feet at 170 and 480 cm along it on 1f7a99c9, 188.6 and 461.5 on 6fc20559; 1f7a99c9 had already re-built the segments, 192->240 vertices); 39 cm off at its worst feature (features 16-39 cm; tolerance 10 cm): move that part 39 cm toward 37° (NE)"
+    },
+    {
+      "camera": "2051-f195",
+      "object": "stage-gate",
+      "kind": "offset",
+      "value": 14,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "R12 REGRESSION (small, within the 5 cm ratchet): release 11's 12.6, now 14: the stage gate re-modelled (1416->1560 vertices, 0.7 cm; on 1f7a99c9); 14 cm off (tolerance 10 cm): move it 14 cm toward 115° (SE)"
+    },
+    {
+      "camera": "2052-t25",
+      "object": "stage-gate",
+      "kind": "offset",
+      "value": 14.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (13.9), within 5 cm; 14 cm off (tolerance 10 cm): move it 14 cm toward 160° (S)"
+    },
+    {
+      "camera": "2052-t25",
+      "object": "obj:door-flat-2",
+      "kind": "offset",
+      "value": 15.5,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (16.8), within 5 cm; 15 cm off at its worst feature (features 2-15 cm; tolerance 10 cm): move that part 15 cm toward 37° (NE) and up"
+    },
+    {
+      "camera": "2052-t25",
+      "object": "obj:window-flat-3",
+      "kind": "offset",
+      "value": 23.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "improved from release 11's 30.1; 23 cm off at its worst feature (features 5-23 cm; tolerance 10 cm): move that part 23 cm toward 163° (S) and up"
+    },
+    {
+      "camera": "2052-t25",
+      "object": "obj:sign-stage-door-danger",
+      "kind": "offset",
+      "value": 31.6,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (30.9), within 5 cm; 32 cm off at its worst feature (features 28-32 cm; tolerance 10 cm): move that part 32 cm toward 337° (NW)"
+    },
+    {
+      "camera": "2052-t29",
+      "object": "(controls)",
+      "kind": "re-solve",
+      "value": 20.2,
+      "class": "re-solve",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11; 2052-t29 controls dropped 175.1 -> 20.2 cm after Release 11 re-stack (view opens into drive floor), still above the 15 cm re-solve limit so its two objects (obj:sign-stage-door-danger, obj:lantern-dri"
+    },
+    {
+      "camera": "2058",
+      "object": "obj:window-thatch-flat-7",
+      "kind": "offset",
+      "value": 12,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (13.5), within 5 cm; 12 cm off at its worst feature (features 5-12 cm; tolerance 10 cm): move that part 12 cm toward 289° (W)"
+    },
+    {
+      "camera": "2058",
+      "object": "obj:door-shed-north",
+      "kind": "offset",
+      "value": 17.3,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (16.5), within 5 cm; 17 cm off at its worst feature (features 7-17 cm; tolerance 10 cm): move that part 17 cm toward 293° (NW) and down"
+    },
+    {
+      "camera": "2058",
+      "object": "obj:window-shed-north-1",
+      "kind": "offset",
+      "value": 20.9,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "improved from release 11's 28.9; 21 cm off at its worst feature (features 6-21 cm; tolerance 10 cm): move that part 21 cm toward 291° (W) and up"
+    },
+    {
+      "camera": "2058",
+      "object": "obj:window-shed-north-2",
+      "kind": "offset",
+      "value": 11.9,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "improved from release 11's 32.5; 12 cm off at its worst feature (features 7-12 cm; tolerance 10 cm): move that part 12 cm toward 120° (SE) and up"
+    },
+    {
+      "camera": "2058",
+      "object": "obj:door-shed-east-entry",
+      "kind": "offset",
+      "value": 28.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "improved from release 11's 47.6; 28 cm off at its worst feature (features 16-28 cm; tolerance 10 cm): move that part 28 cm toward 283° (W) and up"
+    },
+    {
+      "camera": "2058",
+      "object": "obj:ext-yard-millstones-1 piece 2",
+      "kind": "offset",
+      "value": 23.2,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r13",
+      "note": "listed in release 11 (23.2), within 5 cm; piece 2 of 2: 23 cm off (tolerance 10 cm): move it 23 cm toward 59° (NE)"
+    },
+    {
+      "camera": "2058",
+      "object": "obj:ext-north-outhouse-and-bench-1 piece 2",
+      "kind": "offset",
+      "value": 10.7,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r13",
+      "note": "listed in release 11 (10.7), within 5 cm; piece 2 of 3: 11 cm off (tolerance 10 cm): move it 11 cm toward 246° (SW)"
+    },
+    {
+      "camera": "2058",
+      "object": "obj:railing-stage-c7-c0",
+      "kind": "offset",
+      "value": 18.2,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (19.8), within 5 cm; 18 cm off at its worst feature (features 9-18 cm; tolerance 10 cm): move that part 18 cm toward 103° (E)"
+    },
+    {
+      "camera": "2058",
+      "object": "obj:railing-stage-c0-c1",
+      "kind": "offset",
+      "value": 12.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "improved from release 11's 28.4; 12 cm off at its worst feature (features 5-12 cm; tolerance 10 cm): move that part 12 cm toward 117° (SE) and down"
+    },
+    {
+      "camera": "2058",
+      "object": "obj:railing-stage-c1-c2",
+      "kind": "offset",
+      "value": 17.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "R12 REGRESSION (small, within the 5 cm ratchet): release 11's 13.5, now 17.4: 6fc20559 moved two posts of every stage railing segment 18.6 cm along the rail (post feet at 170 and 480 cm along it on 1f7a99c9, 188.6 and 461.5 on 6fc20559; 1f7a99c9 had already re-built the segments, 192->240 vertices); 17 cm off at its worst feature (features 2-17 cm; tolerance 10 cm): move that part 17 cm toward 299° (NW) and down"
+    },
+    {
+      "camera": "2065",
+      "object": "crane",
+      "kind": "offset",
+      "value": 19,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 as crane #2 (19.9); 19 cm off at its worst feature (features 1-19 cm; tolerance 10 cm): move that part 19 cm toward 76° (E)"
+    },
+    {
+      "camera": "2065",
+      "object": "obj:ext-west-roof-stovepipe-1",
+      "kind": "offset",
+      "value": 28.4,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r13",
+      "note": "listed in release 11 (28.4), within 5 cm; 28 cm off at its worst feature (features 0-28 cm; tolerance 10 cm): move that part 28 cm toward 261° (W) and down"
+    },
+    {
+      "camera": "2065",
+      "object": "obj:ext-south-exhaust-cowl-and-light-1 piece 1",
+      "kind": "offset",
+      "value": 24.2,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r13",
+      "note": "listed in release 11 (23.9), within 5 cm; piece 1 of 2: 24 cm off (tolerance 10 cm): move it 24 cm toward 66° (NE)"
+    },
+    {
+      "camera": "2065",
+      "object": "obj:ext-south-exhaust-cowl-and-light-1 piece 2",
+      "kind": "offset",
+      "value": 31.3,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r13",
+      "note": "listed in release 11 (31.3), within 5 cm; piece 2 of 2: 31 cm off (tolerance 10 cm): move it 31 cm toward 66° (NE)"
+    },
+    {
+      "camera": "2065",
+      "object": "obj:ext-drying-shed-racks-1",
+      "kind": "offset",
+      "value": 39.2,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r13",
+      "note": "improved from release 11's 74.4; 39 cm off at its worst feature (features 23-39 cm; tolerance 10 cm): move that part 39 cm toward 71° (E)"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:door-shed-south-loading",
+      "kind": "offset",
+      "value": 30.8,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (31.2), within 5 cm; 31 cm off at its worst feature (features 19-31 cm; tolerance 10 cm): move that part 31 cm toward 288° (W) and up"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:window-shed-south-attic",
+      "kind": "offset",
+      "value": 17.5,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (18.8), within 5 cm; 17 cm off at its worst feature (features 16-17 cm; tolerance 10 cm): move that part 17 cm toward 288° (W)"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:ext-west-roof-stovepipe-1",
+      "kind": "offset",
+      "value": 44.7,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r13",
+      "note": "listed in release 11 (44.7), within 5 cm; 45 cm off (tolerance 10 cm): move it 45 cm toward 351° (N)"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:ext-south-exhaust-cowl-and-light-1 piece 1",
+      "kind": "offset",
+      "value": 12.1,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r13",
+      "note": "listed in release 11 (12.6), within 5 cm; piece 1 of 2: 12 cm off (tolerance 10 cm): move it 12 cm toward 66° (NE)"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:ext-south-exhaust-cowl-and-light-1 piece 2",
+      "kind": "offset",
+      "value": 11.1,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r13",
+      "note": "listed in release 11 (11.1), within 5 cm; piece 2 of 2: 11 cm off (tolerance 10 cm): move it 11 cm toward 66° (NE)"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:ext-wsw-window-shutter-1",
+      "kind": "offset",
+      "value": 31.2,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r13",
+      "note": "improved from release 11's 66.1; 31 cm off at its worst feature (features 22-31 cm; tolerance 10 cm): move that part 31 cm toward 103° (E) and up"
+    },
+    {
+      "camera": "ext-2068",
+      "object": "obj:ext-drying-shed-racks-1",
+      "kind": "offset",
+      "value": 31.3,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r13",
+      "note": "improved from release 11's 52.8; 31 cm off at its worst feature (features 26-31 cm; tolerance 10 cm): move that part 31 cm toward 106° (E)"
+    },
+    {
+      "camera": "st-2040-deck-e",
+      "object": "obj:railing-stage-c7-c0",
+      "kind": "offset",
+      "value": 23,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "R12 REGRESSION: worse than release 11's 15.1 (now 23): 6fc20559 moved two posts of every stage railing segment 18.6 cm along the rail (post feet at 170 and 480 cm along it on 1f7a99c9, 188.6 and 461.5 on 6fc20559; 1f7a99c9 had already re-built the segments, 192->240 vertices); 23 cm off at its worst feature (features 5-23 cm; tolerance 11 cm): move that part 23 cm toward 19° (N) and down"
+    },
+    {
+      "camera": "st-2040-deck-e",
+      "object": "obj:railing-stage-c6-c7",
+      "kind": "offset",
+      "value": 16.6,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "improved from release 11's 21.7; 17 cm off at its worst feature (features 5-17 cm; tolerance 11 cm): move that part 17 cm toward 84° (E)"
+    },
+    {
+      "camera": "st-2040-deck-e",
+      "object": "stage-gate-se",
+      "kind": "offset",
+      "value": 65.6,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (68.4), within 5 cm; 66 cm off at its worst feature (features 14-66 cm; tolerance 11 cm): move that part 66 cm toward 106° (E) and up"
+    },
+    {
+      "camera": "st-2040-deck-e",
+      "object": "obj:weeg-bracket-flat-7-2",
+      "kind": "offset",
+      "value": 14.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (14.4), within 5 cm; 14 cm off at its worst feature (features 3-14 cm; tolerance 11 cm): move that part 14 cm toward 67° (NE) and down"
+    },
+    {
+      "camera": "st-2040-deck-e",
+      "object": "obj:stage-winding-rope-1",
+      "kind": "offset",
+      "value": 28.8,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r13",
+      "note": "listed in release 11 (28.8), within 5 cm; 29 cm off (tolerance 11 cm): move it 29 cm toward 173° (S)"
+    },
+    {
+      "camera": "st-2040-tail",
+      "object": "obj:window-flat-0",
+      "kind": "offset",
+      "value": 15.5,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (15.5), within 5 cm; 16 cm off at its worst feature (features 5-16 cm; tolerance 10 cm): move that part 16 cm toward 106° (E) and down"
+    },
+    {
+      "camera": "st-2040-tail",
+      "object": "obj:window-thatch-flat-0",
+      "kind": "offset",
+      "value": 17,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (21.2), within 5 cm; 17 cm off at its worst feature (features 8-17 cm; tolerance 10 cm): move that part 17 cm toward 320° (NW) and down"
+    },
+    {
+      "camera": "st-2041-brake",
+      "object": "obj:window-thatch-flat-0",
+      "kind": "offset",
+      "value": 27.6,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (32.3), within 5 cm; 28 cm off at its worst feature (features 9-28 cm; tolerance 10 cm): move that part 28 cm toward 142° (SE) and up"
+    },
+    {
+      "camera": "st-2041-brake",
+      "object": "obj:window-thatch-flat-7",
+      "kind": "offset",
+      "value": 15.8,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (16.5), within 5 cm; 16 cm off at its worst feature (features 12-16 cm; tolerance 10 cm): move that part 16 cm toward 315° (NW)"
+    },
+    {
+      "camera": "st-2045-wheel",
+      "object": "obj:railing-stage-c7-c0",
+      "kind": "offset",
+      "value": 44.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "R12 REGRESSION: worse than release 11's 36.3 (now 44.4): 6fc20559 moved two posts of every stage railing segment 18.6 cm along the rail (post feet at 170 and 480 cm along it on 1f7a99c9, 188.6 and 461.5 on 6fc20559; 1f7a99c9 had already re-built the segments, 192->240 vertices); 44 cm off at its worst feature (features 23-44 cm; tolerance 10 cm): move that part 44 cm toward 39° (NE)"
+    },
+    {
+      "camera": "st-2045-wheel",
+      "object": "obj:stage-weeg-red-eye-plate-0",
+      "kind": "offset",
+      "value": 12.5,
+      "class": "model-error",
+      "owner": "audit-g",
+      "release": "r13",
+      "note": "listed in release 11 (13.1), within 5 cm; 12 cm off (tolerance 10 cm): move it 12 cm toward 246° (SW)"
+    },
+    {
+      "camera": "st-2046-thatch",
+      "object": "obj:railing-stage-c7-c0",
+      "kind": "offset",
+      "value": 48.3,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "R12 REGRESSION: worse than release 11's 37.7 (now 48.3): 6fc20559 moved two posts of every stage railing segment 18.6 cm along the rail (post feet at 170 and 480 cm along it on 1f7a99c9, 188.6 and 461.5 on 6fc20559; 1f7a99c9 had already re-built the segments, 192->240 vertices); 48 cm off at its worst feature (features 21-48 cm; tolerance 12 cm): move that part 48 cm toward 196° (S) and up"
+    },
+    {
+      "camera": "st-2046-thatch",
+      "object": "obj:window-flat-0",
+      "kind": "offset",
+      "value": 32.8,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (33.6), within 5 cm; 33 cm off at its worst feature (features 16-33 cm; tolerance 12 cm): move that part 33 cm toward 219° (SW) and down"
+    },
+    {
+      "camera": "st-2052-door-f2",
+      "object": "obj:window-flat-3",
+      "kind": "offset",
+      "value": 21,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "improved from release 11's 26.6; 21 cm off at its worst feature (features 6-21 cm; tolerance 10 cm): move that part 21 cm toward 193° (S) and up"
+    },
+    {
+      "camera": "st-2052-door-f2",
+      "object": "stage-gate",
+      "kind": "offset",
+      "value": 18.4,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (18.4), within 5 cm; 18 cm off (tolerance 10 cm): move it 18 cm toward 173° (S)"
+    },
+    {
+      "camera": "st-2052-door-f2",
+      "object": "obj:railing-stage-c4-c5",
+      "kind": "offset",
+      "value": 32.2,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "improved from release 11's 58.7; 32 cm off at its worst feature (features 17-32 cm; tolerance 10 cm): move that part 32 cm toward 55° (NE)"
+    },
+    {
+      "camera": "st-2052-door-f2",
+      "object": "obj:sign-stage-door-danger",
+      "kind": "offset",
+      "value": 30.1,
+      "class": "model-error",
+      "owner": "model",
+      "release": "r13",
+      "note": "listed in release 11 (29.4), within 5 cm; 30 cm off at its worst feature (features 28-30 cm; tolerance 10 cm): move that part 30 cm toward 341° (N)"
+    }
+  ]
+}

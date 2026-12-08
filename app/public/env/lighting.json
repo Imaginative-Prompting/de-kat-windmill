@@ -1,0 +1,221 @@
+{
+  "project": "De Kat (Zaanse Schans) \u2014 WP-15 Lighting & Sky HDRIs",
+  "default_preset": "overcast_30nov",
+  "footage_sky_reference": {
+    "source_file": "IMG_2065.jpeg",
+    "upper_sky": {
+      "crop_norm": [
+        0.6,
+        0.04,
+        0.95,
+        0.22
+      ],
+      "srgb_hex": "#c0d0e6",
+      "srgb_255": [
+        192,
+        208,
+        230
+      ],
+      "std_srgb": [
+        0.0121,
+        0.0134,
+        0.0121
+      ]
+    },
+    "horizon_sky": {
+      "crop_norm": [
+        0.62,
+        0.35,
+        0.96,
+        0.48
+      ],
+      "srgb_hex": "#b3c1d4",
+      "srgb_255": [
+        179,
+        193,
+        212
+      ],
+      "std_srgb": [
+        0.0049,
+        0.0056,
+        0.0067
+      ]
+    },
+    "note": "Very low vertical contrast (nearly uniform cool pale grey overcast canopy).",
+    "method": "the sky against the white paint in the same frame (a phone white-balances each shot, one gain on everything): the gates in assets/env/sky-target.json, (A) lit white paint B/R and (B) sky B/R over paint B/R in the cleanly exposed frames (the review, 5 Dec 2026). IMG_2065's absolute sample (source_file, upper_sky, horizon_sky) is kept as measured, no longer a target. The dome, the air and the lights' hues are derived from the HDR with no gain (app/tools/sky-stops.mjs).",
+    "decided": "the review, 5 Dec 2026: \"the sky gate's targets are DECIDED (the material library's audit, sky-vs-white-paint-audit.jpg): (A) lit WHITE PAINT B/R 1.00 \u00b10.03 in our render at the views (2051-f195 handrail, 2042-f93, the white stile at 2052-t25) ... (B) the visible sky B/R \u00f7 white-paint B/R = 1.14 \u00b10.04, measured as in his CLEANLY EXPOSED frames (2065, 2041-brake, 2051-cap, 2042-f93; exclude highlight-lifted shots). the bake balances the HDR for (A); your dome stops come from the balanced file, with the horizon blend tuned for (B); haze/fog follow the horizon.\"",
+    "gates": {
+      "paint": {
+        "views": [
+          "2051-f195",
+          "2042-f93",
+          "2052-t25"
+        ],
+        "BR": 1,
+        "tol": 0.03,
+        "how": "each view's lit white paint (ext-mill-paint/rail-white at or above its median luma), median sRGB"
+      },
+      "sky_over_paint": {
+        "views": [
+          "2065",
+          "st-2041-brake",
+          "st-2051-cap",
+          "2042-f93"
+        ],
+        "BR": 1.14,
+        "tol": 0.04,
+        "GR": 1.054,
+        "how": "median over the views of (sky B/R)/(lit paint B/R); GR is the clean frames' median, reported, not gated"
+      }
+    },
+    "source": "assets/env/sky-target.json",
+    "derived": {
+      "by": "app/tools/sky-stops.mjs",
+      "at": "2026-12-07T22:46:55Z",
+      "hdr_sha256": "fc423f09548f04122506cdec1edf457f695354885d0ed8a944cd441166e1f1bb",
+      "horizon": "#d2dcec",
+      "air": "#dce6f5"
+    }
+  },
+  "presets": [
+    {
+      "id": "overcast_30nov",
+      "label": "30 Nov 2026 Overcast (Zaanse Schans)",
+      "source": {
+        "provider": "Poly Haven",
+        "asset_id": "kloofendal_misty_morning_puresky",
+        "url": "https://polyhaven.com/a/kloofendal_misty_morning_puresky",
+        "license": "CC0 1.0 Universal",
+        "authors": [
+          "Greg Zaal"
+        ],
+        "files": {
+          "blender_2k_exr": "assets/env/hdri/overcast_30nov_2k.exr",
+          "web_1k_hdr": "app/public/env/hdri/overcast_30nov_1k.hdr",
+          "web_1k_hdr_bytes": 702293
+        }
+      },
+      "blender": {
+        "hdri_path": "assets/env/hdri/overcast_30nov_2k.exr",
+        "strength": 1.15,
+        "rotation_z_deg": 25.0,
+        "tint_rgb": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "exposure": 0.0,
+        "sun_enabled": false
+      },
+      "threejs": {
+        "hdri_url": "/env/hdri/overcast_30nov_1k.hdr",
+        "environmentIntensity": 1.0,
+        "backgroundIntensity": 1.05,
+        "backgroundBlurriness": 0.04,
+        "environmentRotationY_rad": 0.436,
+        "toneMapping": "Neutral",
+        "toneMappingExposure": 0.92,
+        "fog": {
+          "color": "#dce6f5",
+          "near": 160,
+          "far": 950
+        },
+        "aerial": {
+          "density_per_m": 0.0013,
+          "start_m": 25,
+          "color": "#dce6f5",
+          "note": "Calibrated to 30 Nov overcast Zaanse Schans mist across IMG_2058 (~44 m) and IMG_2065 (~72 m) sails/sky ratios with horizon sky #b3c1d4; start_m=25 m leaves all interior rooms (3-10 m) and near reeds untouched."
+        },
+        "sun": {
+          "enabled": true,
+          "color": "#dee5ef",
+          "intensity": 0.35,
+          "position": [
+            -60,
+            85,
+            70
+          ],
+          "castShadow": true,
+          "shadowSoftness": "soft",
+          "note": "Very soft diffuse overcast sky key for gentle grounding shadow"
+        },
+        "hemisphere": {
+          "skyColor": "#cbd5e3",
+          "groundColor": "#3e4238",
+          "intensity": 0.25
+        }
+      },
+      "notes": "Soft, featureless cool-grey overcast sky with minimal shadow contrast matching the 30 Nov 2026 11:47-12:22 CET capture."
+    },
+    {
+      "id": "clearer_day",
+      "label": "Clearer Dutch Day (Partly Cloudy)",
+      "source": {
+        "provider": "Poly Haven",
+        "asset_id": "kloofendal_48d_partly_cloudy_puresky",
+        "url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+        "license": "CC0 1.0 Universal",
+        "authors": [
+          "Greg Zaal",
+          "Jarod Guest"
+        ],
+        "files": {
+          "blender_2k_exr": "assets/env/hdri/clearer_day_2k.exr",
+          "web_1k_hdr": "app/public/env/hdri/clearer_day_1k.hdr",
+          "web_1k_hdr_bytes": 1435119
+        }
+      },
+      "blender": {
+        "hdri_path": "assets/env/hdri/clearer_day_2k.exr",
+        "strength": 1.05,
+        "rotation_z_deg": 220.0,
+        "tint_rgb": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "exposure": -0.35,
+        "sun_enabled": false
+      },
+      "threejs": {
+        "hdri_url": "/env/hdri/clearer_day_1k.hdr",
+        "environmentIntensity": 0.9,
+        "backgroundIntensity": 0.95,
+        "backgroundBlurriness": 0.0,
+        "environmentRotationY_rad": 2.531,
+        "toneMapping": "Neutral",
+        "toneMappingExposure": 0.85,
+        "fog": {
+          "color": "#c9d6e4",
+          "near": 280,
+          "far": 1600
+        },
+        "aerial": {
+          "density_per_m": 0.00035,
+          "start_m": 60,
+          "color": "#c9d6e4",
+          "note": "Subtle clearer-day distance haze matching the brighter horizon sky; zero lift below 60 m."
+        },
+        "sun": {
+          "enabled": true,
+          "color": "#fff4e0",
+          "intensity": 2.1,
+          "position": [
+            85,
+            95,
+            110
+          ],
+          "castShadow": true,
+          "shadowSoftness": "crisp",
+          "note": "Sun from SSE at ~38 deg elevation (Dutch bright day) aligned with HDRI sun lobe"
+        },
+        "hemisphere": {
+          "skyColor": "#9cc2e8",
+          "groundColor": "#4c523c",
+          "intensity": 0.18
+        }
+      },
+      "notes": "Bright partly cloudy Dutch day with gentle cumulus clouds, blue zenith, and crisp-but-natural sunlight for showcasing mill relief and Zaan reflections."
+    }
+  ]
+}

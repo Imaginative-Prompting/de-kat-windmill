@@ -1,0 +1,31 @@
+{
+ "about": "Object gate map for blender/measured/stage-door.json (tools/interior/object_gate.py): per row, our obj nodes. The gate samples the measured box's faces every 2 cm and needs the 90th-percentile distance to our nodes' surfaces <= tol_cm (default 5; a row's own tol_cm applies when no tol is given here). faces_skip: faces of the measured box that are not measurements ('+/-along|across|up'). joined false: contact is judged by the build's connectivity gate instead. skip: not gated, with the reason.",
+ "rows": {
+  "E02": {"objs": ["obj:landing-stage-door"], "faces_skip": ["-up", "+along"], "why_skip": "underside not seen; the row's west end (+along, 0.7 m from the measured east edge) is a nominal cut: the boards run on to the wall"},
+  "E15": {"objs": ["obj:landing-stage-door"]},
+  "E03": {"objs": ["obj:guardrail-stage-door"]},
+  "E04": {"objs": ["obj:guardrail-stage-door"]},
+  "E05": {"objs": ["obj:guardrail-stage-door"]},
+  "E06": {"objs": ["obj:guardrail-stage-door"]},
+  "E07": {"objs": ["obj:guardrail-stage-door"]},
+  "E08": {"objs": ["obj:guardrail-stage-door"]},
+  "E18": {"objs": ["obj:guardrail-stage-door"]},
+  "E11": {"objs": ["obj:guardrail-stage-door"], "faces_skip": ["-up"], "why_skip": "the boards' stepped lower edges differ; the box's flat bottom is not a face"},
+  "E09": {"objs": ["obj:beam-stage-door"]},
+  "E14": {"objs": ["obj:beam-stage-door"]},
+  "E16": {"objs": ["obj:beam-stage-door"]},
+  "E10": {"objs": ["obj:sign-stage-door-danger"], "joined": false},
+  "E12": {"objs": ["obj:handrail-stage-door"]},
+  "E13": {"objs": ["obj:stair-1-2-stage-door"], "faces_skip": ["-up"], "why_skip": "the stringer's lower edge is cut by the treads in the frames"},
+  "E17": {"objs": ["obj:stair-1-2-stage-door"]},
+  "H12": {"objs": ["obj:lantern-drive-2"], "joined": false},
+  "X01": {"objs": ["obj:stair-1-2-east"]},
+  "X05": {"objs": ["obj:stair-1-2-east"]},
+  "X02": {"objs": ["obj:landing-flat-6"]},
+  "X03": {"objs": ["obj:ladder-roped-east"]},
+  "X06": {"objs": ["obj:ladder-roped-east"]},
+  "S03": {"objs": ["obj:sign-no-exit-east"]},
+  "S04": {"objs": ["obj:guardrail-stair-0-1-up"]},
+  "S05": {"objs": ["obj:guardrail-stair-0-1-up"]}
+ }
+}

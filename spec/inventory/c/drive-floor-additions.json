@@ -1,0 +1,558 @@
+{
+  "floor": "drive-floor",
+  "pass": "c",
+  "auditor": "audit-c",
+  "date": "2026-12-01",
+  "compared_against": "spec/inventory/drive-floor.json (45 items, b0d172c)",
+  "search_method": {
+    "clips_audited": [
+      {
+        "clip": "IMG_2037.mov",
+        "total_frames": 562,
+        "frames_inspected": 562,
+        "how": "All 562 frames decoded on CPU (nice -n 10) into local/audit-c/2037/frames/, rendered into 23 sequential 5x5 contact sheets (every frame 0..561 inspected), plus 4 native 4K frames, 2 crops, and 2 gridded 4K frames."
+      },
+      {
+        "clip": "IMG_2052.mov (t\u224825-92s, drive floor)",
+        "total_frames": 1486,
+        "frames_inspected": 1486,
+        "how": "All 1,486 drive-floor proxies (frames 556..2041) in local/track/2052/frames/ rendered into 60 sequential 5x5 contact sheets (every frame inspected), plus 16 sharpest native 4K frames (verified MAD < 1.0 against track proxies), 10 targeted 4K crops, and 4 gridded 4K frames."
+      }
+    ],
+    "summary": {
+      "total_video_frames_inspected": 2048,
+      "additions_found": 8,
+      "merged_items_flagged_wrong_or_duplicate": 4
+    }
+  },
+  "items": [
+    {
+      "id": "c-df-sign-se-fire-hose-icon-and-valve",
+      "kind": "sign",
+      "description": "Small red-and-white fire-hose-reel pictogram plaque mounted on the dark SE octagon wall directly above the red hose reel, with the white vertical water supply pipe and shutoff valve running into the hose reel.",
+      "relative_position": "On wall-df-octagon-se-safety immediately right (south) of prop-df-extinguisher-2 and directly above the low-mounted red fire hose reel.",
+      "size": "plaque approx 0.14 m x 0.14 m; vertical pipe ~0.9 m (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "frame": 249,
+          "pts": 4984,
+          "time_s": 8.3067,
+          "where": "lower-right on dark SE wall between SE red cylinder post and SE stair fence",
+          "end_frame": 315,
+          "end_pts": 6305,
+          "end_time_s": 10.5083
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1263,
+          "pts": 34101,
+          "time_s": 56.835,
+          "where": "center-left background on dark SE wall directly above red hose reel",
+          "end_frame": 1335,
+          "end_pts": 36045,
+          "end_time_s": 60.075
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 8.3067,
+          "frame": 249,
+          "pts": 4984,
+          "pixels": [
+            [
+              3420,
+              1540
+            ],
+            [
+              3490,
+              1550
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        },
+        {
+          "clip": "IMG_2052",
+          "time_s": 56.835,
+          "frame": 1263,
+          "pts": 34101,
+          "pixels": [
+            [
+              590,
+              730
+            ],
+            [
+              645,
+              735
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "c-df-prop-ne-post-electrical-box",
+      "kind": "prop",
+      "description": "Vertical grey/dark wooden-or-metal electrical junction box/housing mounted low against the East octagon corner post immediately left of df-stair-east-to-floor2 and right of the 9-barrel stack.",
+      "relative_position": "At the foot of the East timber post directly between the rightmost NE pigment barrel (dark-topped) and the left stringer of df-stair-east-to-floor2.",
+      "size": "approx 0.22 m wide x 0.65 m tall x 0.18 m deep (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 1354,
+          "pts": 36558,
+          "time_s": 60.93,
+          "where": "lower-right immediately right of rightmost pigment barrel and left of east stair",
+          "end_frame": 1380,
+          "end_pts": 37260,
+          "end_time_s": 62.1
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1367,
+          "pts": 36909,
+          "time_s": 61.515,
+          "where": "razor-sharp 4K view at foot of post right of rightmost barrel"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 61.515,
+          "frame": 1367,
+          "pts": 36909,
+          "pixels": [
+            [
+              3200,
+              1745
+            ],
+            [
+              3370,
+              1765
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "c-df-prop-ne-clog-wall-bracket",
+      "kind": "prop",
+      "description": "Small white rectangular wall-mounted holder/bracket beneath the hanging yellow clogs on the NE octagon wall.",
+      "relative_position": "Mounted on wall-df-octagon-ne-gallery immediately below the right hanging yellow clog (df-prop-ne-clogs-dustpan-brooms).",
+      "size": "approx 0.10 m wide x 0.14 m tall (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 1365,
+          "pts": 36855,
+          "time_s": 61.425,
+          "where": "right-center directly underneath hanging yellow clogs",
+          "end_frame": 1379,
+          "end_pts": 37233,
+          "end_time_s": 62.055
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1367,
+          "pts": 36909,
+          "time_s": 61.515,
+          "where": "razor-sharp 4K view directly below right yellow clog"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 61.515,
+          "frame": 1367,
+          "pts": 36909,
+          "pixels": [
+            [
+              2965,
+              910
+            ],
+            [
+              3045,
+              910
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "c-df-prop-north-hatch-under-bag-and-sticks",
+      "kind": "prop",
+      "description": "Dark cloth bag/bundle and leaning wooden rails/sticks tucked on the floor directly beside df-prop-north-trash-barrel inside the corner beneath the North DOWN stair guardrail.",
+      "relative_position": "On floor-1 immediately west/south of df-prop-north-trash-barrel inside the railing corner at the foot of the North wall.",
+      "size": "bundle approx 0.40 m x 0.30 m; leaning sticks ~0.9 m long (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 1112,
+          "pts": 30024,
+          "time_s": 50.04,
+          "where": "lower-left behind DOWN stair guardrail beside trash barrel",
+          "end_frame": 1125,
+          "end_pts": 30375,
+          "end_time_s": 50.625
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1118,
+          "pts": 30186,
+          "time_s": 50.31,
+          "where": "sharp 4K view of dark bundle and leaning wooden sticks beside trash barrel"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 50.31,
+          "frame": 1118,
+          "pts": 30186,
+          "pixels": [
+            [
+              680,
+              1835
+            ],
+            [
+              1000,
+              1720
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "c-df-prop-south-corner-leaning-poles-and-frame",
+      "kind": "prop",
+      "description": "Pair of long light-colored wooden poles/boards leaning vertically against the South/SW octagon wall behind the yellow-wrapped spindle and south picket fence, beside a small wooden frame/workbench.",
+      "relative_position": "Against the South/SW perimeter wall directly behind the south picket fence and immediately west/right of the yellow-wrapped spindle.",
+      "size": "poles approx 2.0 m tall; frame approx 0.9 m wide (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 1955,
+          "pts": 52785,
+          "time_s": 87.975,
+          "where": "top-center behind yellow-wrapped spindle and south picket fence",
+          "end_frame": 2041,
+          "end_pts": 55107,
+          "end_time_s": 91.845
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1972,
+          "pts": 53244,
+          "time_s": 88.74,
+          "where": "sharp 4K view at top-center behind yellow-wrapped spindle"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "time_s": 88.74,
+          "frame": 1972,
+          "pts": 53244,
+          "pixels": [
+            [
+              1370,
+              390
+            ],
+            [
+              1690,
+              360
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "c-df-prop-se-wall-coiled-hose-rope",
+      "kind": "prop",
+      "description": "Coiled white hemp rope hung low on the SE timber post/wall immediately below prop-df-extinguisher-2 and beside the red fire hose reel.",
+      "relative_position": "Hanging at ~0.7 m height on the SE corner post directly below prop-df-extinguisher-2 and adjacent to df-prop-se-corner-barrel.",
+      "size": "approx 0.25 m coil (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "frame": 249,
+          "pts": 4984,
+          "time_s": 8.3067,
+          "where": "lower-right on SE post directly below red cylinder",
+          "end_frame": 315,
+          "end_pts": 6305,
+          "end_time_s": 10.5083
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1972,
+          "pts": 53244,
+          "time_s": 88.74,
+          "where": "left edge behind picket fence beside red hose reel"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "time_s": 8.3067,
+          "frame": 249,
+          "pts": 4984,
+          "pixels": [
+            [
+              3040,
+              1660
+            ],
+            [
+              3120,
+              1720
+            ]
+          ],
+          "image_size": [
+            3840,
+            2160
+          ]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "c-df-prop-floor2-gallery-light-chest-sacks",
+      "kind": "prop",
+      "description": "Warm overhead light illuminating the open floor-2 mezzanine gallery above the NE/E octagon wall, with a light wooden chest/box and white sacks/rolls visible resting on the floor-2 framing.",
+      "relative_position": "On the floor-2 mezzanine level directly above wall-df-octagon-ne-gallery and df-stair-east-to-floor2.",
+      "size": "chest approx 1.0 m wide; sacks approx 0.5 m diameter (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 685,
+          "pts": 18495,
+          "time_s": 30.825,
+          "where": "top-left warm-lit floor-2 gallery with light wooden chest behind north stone wheel",
+          "end_frame": 855,
+          "end_pts": 23085,
+          "end_time_s": 38.475
+        },
+        {
+          "clip": "IMG_2037",
+          "frame": 249,
+          "pts": 4984,
+          "time_s": 8.3067,
+          "where": "left midground white sacks/rolls resting on floor-2 joists behind upright shaft",
+          "end_frame": 315,
+          "end_pts": 6305,
+          "end_time_s": 10.5083
+        }
+      ],
+      "plan_points": [],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "c-df-prop-floor2-se-window-wall-box",
+      "kind": "prop",
+      "description": "Small white rectangular wall-mounted electrical/sensor box immediately right of the upper 3x3 daylight window at floor-2 level.",
+      "relative_position": "Mounted on the upper interior octagon wall directly to the right of the 3x3 daylight window seen across from the stage-door landing.",
+      "size": "approx 0.14 m wide x 0.20 m tall (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 640,
+          "pts": 17280,
+          "time_s": 28.8,
+          "where": "upper-right directly right of 3x3 daylight window",
+          "end_frame": 755,
+          "end_pts": 20385,
+          "end_time_s": 33.975
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 685,
+          "pts": 18495,
+          "time_s": 30.825,
+          "where": "sharp 4K view immediately right of upper 3x3 window"
+        }
+      ],
+      "plan_points": [],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    }
+  ],
+  "wrong_or_duplicate_items": [
+    {
+      "merged_id": "prop-df-extinguisher-2",
+      "verdict": "MISIDENTIFIED (hanging red fire bucket or red-sleeved cylinder with wire bail, no nozzle/hose/label) & DUPLICATED in df-prop-fire-extinguishers-and-hose-reel",
+      "reason": "Native 4K frame IMG_2037 f0249 shows the red cylinder hanging on the SE post has a curved thin wire bail handle suspended from a wall hook, a smooth red exterior with no pressure gauge, no black hose, no green trigger, and no printed label (unlike the real NE extinguisher in IMG_2052 f1367). It is either a hanging red cylindrical fire bucket or a red fabric dust cover over an extinguisher. It is also duplicated inside item 29 (df-prop-fire-extinguishers-and-hose-reel).",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "frame": 249,
+          "pts": 4984,
+          "time_s": 8.3067,
+          "where": "right midground on SE post clearly showing curved top bail handle and smooth red body"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1367,
+          "pts": 36909,
+          "time_s": 61.515,
+          "where": "comparison: real NE fire extinguisher showing green trigger, black hose, and white label"
+        }
+      ]
+    },
+    {
+      "merged_id": "df-fence-up-stair-well",
+      "verdict": "WRONG SIGN ATTRIBUTION (NO sign is on east stair, not UP-stair well fence)",
+      "reason": "Description claims 'with a white NO ... (NO EXIT/ENTRY) sign mounted on its east/north side'. Native 4K frames IMG_2052 f1118 and f1263 prove the white-and-black 'NO' sign is mounted directly across the foot of df-stair-east-to-floor2 (as correctly described in sign-df-no-entry, item 31), NOT on the SE UP-stair well picket fence.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 1118,
+          "pts": 30186,
+          "time_s": 50.31,
+          "where": "center background showing 'NO' board blocking the foot of east stair"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1263,
+          "pts": 34101,
+          "time_s": 56.835,
+          "where": "far left showing 'NO' board mounted across the bottom of east stair"
+        }
+      ]
+    },
+    {
+      "merged_id": "prop-df-broom",
+      "verdict": "PARTIAL MISIDENTIFICATION & DUPLICATE of df-prop-ne-clogs-dustpan-brooms",
+      "reason": "Native 4K crop IMG_2052 f1367 shows the vertical silver-shafted tool hanging on the East post left of the short-handled natural-bristle hand brush has a horizontal black top grip and yellow/brass bottom fitting (a metal-shafted squeegee/pump/scraper rather than a wooden floor broom). Also duplicated inside item 18 (df-prop-ne-clogs-dustpan-brooms), alongside item 19 (prop-df-dustpan).",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 1367,
+          "pts": 36909,
+          "time_s": 61.515,
+          "where": "far right post beside east stair showing metal-shafted tool with black top grip + separate short hand brush"
+        }
+      ]
+    },
+    {
+      "merged_id": "df-board-krommenie-and-notices",
+      "verdict": "BUNDLED DUPLICATE OVERLAP (with multiple Pass A items across drive-floor.json)",
+      "reason": "Reconciliation left several Pass B composite items alongside the individual Pass A items they already contain: (1) df-board-krommenie-and-notices overlaps sign-df-notice, board-df-extinguisher-photo, and board-df-zaan-panorama; (2) df-prop-ne-clogs-dustpan-brooms overlaps prop-df-dustpan and prop-df-broom; (3) df-prop-fire-extinguishers-and-hose-reel overlaps prop-df-extinguisher-1, prop-df-extinguisher-2, and prop-df-wall-rope; (4) df-sign-exit-lights-and-arrows overlaps sign-df-exit-light-se and sign-df-no-entry; (5) df-stair-down-well-and-rail overlaps stair-0-1-down-hatch and sign-df-exit-backwards-board; (6) df-lamp-hanging-lanterns overlaps lamp-df-lantern-2; (7) df-window-perimeter-windows overlaps window-df-ne-flat, window-df-se-small, and window-df-west-upper; (8) df-stair-nw-stage-door overlaps guardrail-stage-door-landing and sign-stage-door-danger (also item 32 says '2-rail' while item 33 and f0640 show 3 horizontal rails).",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 640,
+          "pts": 17280,
+          "time_s": 28.8,
+          "where": "shows 3 horizontal rails on stage-door landing guardrail"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1367,
+          "pts": 36909,
+          "time_s": 61.515,
+          "where": "shows NE gallery items counted both individually and in composites"
+        }
+      ]
+    }
+  ],
+  "open_dispute_frames": [
+    {
+      "dispute": "yellow_wrap_spindle (noted only; not decided here per brief)",
+      "frames_bearing_on_dispute": [
+        {
+          "clip": "IMG_2037",
+          "frame": 10,
+          "pts": 200,
+          "time_s": 0.3333,
+          "where": "standing SW of camshaft looking N/NE toward EXIT & KROMMENIE: yellow-wrapped spindle is in right foreground"
+        },
+        {
+          "clip": "IMG_2037",
+          "frame": 249,
+          "pts": 4984,
+          "time_s": 8.3067,
+          "where": "looking E/SE past cam wheel toward SE red bucket, SE EXIT light, and east stair: yellow-wrapped spindle sits squarely between cam wheel and SE wall"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 853,
+          "pts": 23031,
+          "time_s": 38.385,
+          "where": "from stage-door landing looking across foreground stone wheel and upright shaft: yellow wrap is visible on the FAR spindle beside east stair"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1118,
+          "pts": 30186,
+          "time_s": 50.31,
+          "where": "from foot of NW stage-door stair: two-tier GREY-wrapped spindle is in immediate foreground beside North EXIT/KROMMENIE"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1263,
+          "pts": 34101,
+          "time_s": 56.835,
+          "where": "looking SE past upright shaft: GREY wrap on foreground right spindle, YELLOW wrap on far left spindle right in front of SE EXIT light & red hose reel"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1972,
+          "pts": 53244,
+          "time_s": 88.74,
+          "where": "looking SE across spoorbalk: YELLOW wrap directly in front of SE EXIT light and red hose reel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "project": "De Kat (Zaanse Schans) \u2014 WP-15 Modelled Low-Poly Horizon Backdrop",
+  "license": "Original procedural geometry (CC0 1.0 Universal); positions from OSM (ODbL derived coords) & geographic records",
+  "no_photo_textures": true,
+  "coordinate_frame": "Blender Z-up, +Y = true north, +X = east, origin = De Kat octagon centre at ground floor (z=0), water_z=-0.36 m, polder_z=-0.80 m",
+  "blender_file": "blender/props/backdrop.blend",
+  "glb": "app/public/env/backdrop/zaanse_schans_backdrop.glb",
+  "glb_url": "/env/backdrop/zaanse_schans_backdrop.glb",
+  "parts_tris": {
+    "backdrop_terrain_and_zaan": 700,
+    "backdrop_neighbouring_mills": 566,
+    "backdrop_far_bank_and_polder_horizon": 1876
+  },
+  "total_tris": 3142,
+  "neighbouring_mills": [
+    {
+      "name": "De Zoeker",
+      "kind": "zoeker",
+      "x": -18.5,
+      "y": 113.1,
+      "shed_yaw": -1.1868238913561442,
+      "sail_roll": 0.42,
+      "source": "OSM way 837624418"
+    },
+    {
+      "name": "Het Jonge Schaap",
+      "kind": "stage",
+      "x": -46.0,
+      "y": 173.0,
+      "shed_yaw": -1.2566370614359172,
+      "sail_roll": 0.85,
+      "source": "Zaanse Schans geographic coords"
+    },
+    {
+      "name": "De Bonte Hen",
+      "kind": "stage",
+      "x": -169.0,
+      "y": 373.0,
+      "shed_yaw": -1.3089969389957472,
+      "sail_roll": 0.25,
+      "source": "Zaanse Schans geographic coords"
+    },
+    {
+      "name": "De Gekroonde Poelenburg",
+      "kind": "paltrok",
+      "x": -15.3,
+      "y": -87.1,
+      "shed_yaw": -1.2217304763960306,
+      "sail_roll": 0.65,
+      "source": "OSM way 285317878"
+    },
+    {
+      "name": "De Huisman",
+      "kind": "spice_small",
+      "x": -29.0,
+      "y": -189.0,
+      "shed_yaw": -1.4311699866353502,
+      "sail_roll": 0.18,
+      "source": "Zaanse Schans geographic coords"
+    }
+  ],
+  "glb_kb": 204.2
+}

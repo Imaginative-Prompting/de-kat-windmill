@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#1c1d1f" />
+    <title>De Kat, working</title>
+    <script type="module" src="/src/opening/start.mjs"></script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg stroke='%23E69F00' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M16 16 6 6M16 16 26 6M16 16 6 26M16 16 26 26'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='3' fill='%23E69F00'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div id="stage">
+      <canvas id="view" aria-label="The mill"></canvas>
+      <div id="hotspots" aria-label="Other views"></div>
+    </div>
+    <div id="fade" aria-hidden="true"></div>
+    <!-- A track (or the free camera) whose maps are still on their way: over the current view until they're in (release 8). -->
+    <div id="switch-load" role="status" aria-live="polite" hidden>
+      <div class="load-box">
+        <p class="load-line" id="switch-line"></p>
+        <div class="load-bar"><div id="switch-fill"></div></div>
+      </div>
+    </div>
+    <div id="loading" role="status" aria-live="polite">
+      <div class="load-box">
+        <p class="load-title">De Kat</p>
+        <p class="load-line" id="load-line">Loading the mill…</p>
+        <div class="load-bar"><div id="load-fill"></div></div>
+        <p class="load-error" id="load-error" hidden></p>
+        <button class="wide" id="load-retry" hidden>Try again</button>
+      </div>
+    </div>
+
+    <div id="hud">
+      <div id="clash-glow-l" class="clash-glow left" aria-hidden="true"></div>
+      <div id="clash-glow-r" class="clash-glow right" aria-hidden="true"></div>
+      <header class="top">
+        <button id="track-btn" class="chip track-chip" aria-haspopup="dialog" aria-controls="list">
+          <span class="sec" id="track-sec"></span>
+          <span class="name" id="track-name"></span>
+          <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
+        </button>
+        <div class="right">
+          <button id="overview-btn" class="chip icon" aria-pressed="false" aria-label="Whole-mill overview">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" /><ellipse cx="10" cy="10" rx="3.4" ry="7.5" /><path d="M2.8 10h14.4M4.4 6.2h11.2M4.4 13.8h11.2" /></svg>
+          </button>
+          <button id="explode-btn" class="chip icon" aria-pressed="false" aria-label="Exploded view">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.2 16 5l-6 2.8L4 5z" /><path d="M4 10l6 2.8L16 10M4 15l6 2.8L16 15" /></svg>
+          </button>
+          <button id="info-btn" class="chip icon" aria-label="About this view">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" /><path d="M10 9v5M10 6.2v.1" /></svg>
+          </button>
+          <button id="mill-btn" class="chip" aria-haspopup="dialog" aria-controls="panel"><span id="rpm">0.0</span><small>rpm</small></button>
+          <button id="settings-btn" class="chip icon" aria-label="Settings" aria-haspopup="dialog" aria-controls="panel">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h9M15 6h2M3 14h2M8 14h9" /><circle cx="13.5" cy="6" r="1.8" /><circle cx="6.5" cy="14" r="1.8" /></svg>
+          </button>
+          <button id="sound-btn" class="chip icon" aria-pressed="false" aria-label="Sound on: tap to mute the mill" hidden>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 8v4h2.8L10 15V5L6.3 8z" /><path class="snd-on" d="M12.8 7.6a3.4 3.4 0 0 1 0 4.8M14.9 5.5a6.4 6.4 0 0 1 0 9" /><path class="snd-off" d="M13 8l4.5 4.5M17.5 8 13 12.5" /></svg>
+          </button>
+        </div>
+        <!-- Why the sails are still (release 13, src/ui/why.ts): after a few seconds at 0 rpm, the reason, and with too
+             little wind one tap to the morning it was filmed. Under the whole top row (the track chip runs two lines on a phone). -->
+        <div id="why" class="why" role="status" hidden><p id="why-text"></p><button id="why-btn" class="why-btn" hidden></button></div>
+      </header>
+
+      <div id="time-badge" class="time-badge" role="status" hidden></div>
+      <button id="feed-btn" class="chip feed-btn" aria-expanded="false" aria-controls="feed" hidden>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13.5 3.5 9 8M8 6.5l3.5 3.5-4.2 4.2a2.5 2.5 0 0 1-3.5-3.5z" /><path d="M14.5 2.5l3 3" /></svg><span>Feed</span>
+      </button>
+      <button id="recenter-btn" class="chip recenter-btn" aria-label="Re-center view" hidden>
+        <svg id="recenter-needle" viewBox="0 0 20 20" aria-hidden="true"><polygon points="10,2 14,17 10,13.5 6,17" fill="currentColor" stroke="none" /></svg>
+        <span id="recenter-label">Re-center view</span>
+      </button>
+      <footer class="bottom">
+        <button id="prev" class="chip icon" aria-label="Previous view"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M7.5 3 4.5 6 7.5 9" /></svg></button>
+        <div id="rail" role="slider" aria-label="Along this view's track" aria-valuemin="0" aria-valuemax="100" tabindex="0">
+          <div class="line"><div class="fill" id="rail-fill"></div><div class="knob" id="rail-knob"></div></div>
+        </div>
+        <button id="next" class="chip icon" aria-label="Next view"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 3 7.5 6 4.5 9" /></svg></button>
+        <button id="free-btn" class="chip free-toggle" aria-label="Free camera">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5v15M2.5 10h15M10 2.5 7.5 5M10 2.5 12.5 5M10 17.5 7.5 15M10 17.5 12.5 15M2.5 10 5 7.5M2.5 10 5 12.5M17.5 10 15 7.5M17.5 10 15 12.5" /></svg>
+          <span id="free-btn-label">Free</span>
+        </button>
+      </footer>
+      <div id="back-track-bar" class="back-track-bar" hidden>
+        <button id="back-track-btn" class="chip back-track-btn" aria-label="Back to nearest track">
+          <span class="back-icon" aria-hidden="true">↩</span>
+          <span id="back-track-label">Back to track</span>
+          <small id="back-track-name"></small>
+        </button>
+      </div>
+      <div id="explode-bar" class="explode-bar" hidden>
+        <button id="explode-play" type="button" class="chip icon" aria-label="Play">
+          <svg class="i-play" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 4.5 15 10l-8.5 5.5z" /></svg>
+          <svg class="i-pause" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5v10M13 5v10" /></svg>
+        </button>
+        <div class="explode-slider"><input id="explode-range" type="range" min="0" max="1000" step="1" value="0" aria-label="How far the mill is opened" /></div>
+        <button id="explode-free" type="button" class="chip free-toggle" aria-pressed="false" aria-label="Free camera">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5v15M2.5 10h15M10 2.5 7.5 5M10 2.5 12.5 5M10 17.5 7.5 15M10 17.5 12.5 15M2.5 10 5 7.5M2.5 10 5 12.5M17.5 10 15 7.5M17.5 10 15 12.5" /></svg>
+          <span id="explode-free-label">Free</span>
+        </button>
+        <button id="explode-close" type="button" class="chip icon" aria-label="Close the exploded view">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" /></svg>
+        </button>
+      </div>
+      <div id="overview-bar" class="overview-bar" hidden>
+        <div id="overview-shell" class="seg overview-seg" role="radiogroup" aria-label="Building shell">
+          <button type="button" data-shell="ghost" aria-checked="true">Ghost</button>
+          <button type="button" data-shell="cutaway" aria-checked="false">Cutaway</button>
+          <button type="button" data-shell="solid" aria-checked="false">Solid</button>
+        </div>
+        <button id="overview-list-btn" type="button" class="chip overview-list-btn" aria-haspopup="dialog" aria-controls="list">
+          <span id="overview-list-label">All tracks</span>
+        </button>
+      </div>
+      <div id="alt-rocker" class="alt-rocker" aria-label="Camera height" hidden>
+        <button id="alt-up" type="button" class="alt-btn" aria-label="Move up"><span aria-hidden="true">▲</span><small id="alt-up-label">UP</small></button>
+        <button id="alt-down" type="button" class="alt-btn" aria-label="Move down"><small id="alt-down-label">DOWN</small><span aria-hidden="true">▼</span></button>
+      </div>
+      <div id="caption" class="caption" role="note" hidden></div>
+      <div id="hint" role="status"></div>
+      <div id="stick" hidden>
+        <span class="tick n" aria-hidden="true"></span>
+        <span class="tick s" aria-hidden="true"></span>
+        <span class="tick w" aria-hidden="true"></span>
+        <span class="tick e" aria-hidden="true"></span>
+        <div class="nub"></div>
+      </div>
+    </div>
+
+    <section id="feed" class="sheet feed" role="dialog" aria-label="Feed the mill" hidden>
+      <div class="feed-head"><h2 data-feed="title"></h2><span class="feed-status" data-feed="status"></span><button type="button" class="chip feed-more" data-feed-more aria-expanded="false"></button><button class="close chip icon" data-feed-close aria-label="Close"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3 3 9" /></svg></button></div>
+      <div class="feed-mode" data-feed="mode"></div>
+      <div class="feed-materials" data-feed="materials" role="radiogroup" aria-label="Material"></div>
+      <div class="feed-actions" data-feed="actions"></div>
+      <div class="feed-foot"><div class="seg feed-speed" data-feed="speed" role="radiogroup" aria-label="Time"></div><button type="button" class="act" data-feed="watch"></button></div>
+      <p class="feed-message" data-feed="message" aria-live="polite"></p>
+      <div class="feed-details" data-feed="details">
+        <div class="feed-card" data-feed="card"></div>
+        <p class="feed-line" data-feed="bed"></p>
+        <p class="feed-line" data-feed="bag"></p>
+      </div>
+    </section>
+
+    <section id="overview-card" class="sheet right overview-card" role="dialog" aria-label="Selected track" hidden>
+      <div class="sheet-head overview-card-head">
+        <div class="overview-card-title">
+          <span id="ov-dot" class="ov-dot" aria-hidden="true"></span>
+          <div>
+            <span id="ov-sec" class="ov-sec"></span>
+            <h2 id="ov-name"></h2>
+          </div>
+        </div>
+        <button id="ov-close" type="button" class="close chip icon" aria-label="Close">
+          <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3 3 9" /></svg>
+        </button>
+      </div>
+      <p id="ov-blurb" class="ov-blurb"></p>
+      <div class="ov-actions">
+        <button id="ov-fly" type="button" class="act primary">Fly here →</button>
+        <button id="ov-all" type="button" class="act">All tracks</button>
+      </div>
+    </section>
+
+    <section id="list" class="sheet left" role="dialog" aria-label="Views" hidden>
+      <div class="sheet-head"><h2>Views</h2><button class="close chip icon" data-close aria-label="Close"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3 3 9" /></svg></button></div>
+      <div id="list-body"></div>
+    </section>
+
+    <section id="part-card" class="sheet right card" role="dialog" aria-label="Part" hidden>
+      <div class="card-drag" data-card-drag>
+        <div class="grabber-wrap" data-grabber aria-hidden="true"><div class="grabber"></div></div>
+        <div class="sheet-head card-head">
+          <div class="card-titles">
+            <h2 class="card-title"></h2>
+            <p class="card-sub"></p>
+          </div>
+          <button class="close chip icon card-close" data-close aria-label="Close"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3 3 9" /></svg></button>
+        </div>
+        <div class="card-live-row" hidden><span class="card-live-dot" aria-hidden="true"></span><span class="card-live"></span></div>
+      </div>
+      <div class="card-scroll">
+        <div class="card-body"></div>
+      </div>
+      <div class="card-fade" aria-hidden="true"></div>
+    </section>
+
+    <section id="panel" class="sheet right" role="dialog" aria-label="Settings" hidden>
+      <div class="sheet-head"><h2>The mill</h2><button class="close chip icon" data-close aria-label="Close"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3 3 9" /></svg></button></div>
+      <div class="group" id="wind-group" hidden>
+        <label class="row"><span id="wind-label">Wind</span><output id="wind-out"></output></label>
+        <div class="seg" role="radiogroup" aria-label="Wind" id="wind-seg">
+          <button role="radio" data-wind="live">Live</button>
+          <button role="radio" data-wind="filmed">Filmed, 30 Nov</button>
+          <button role="radio" data-wind="set">Your own</button>
+        </div>
+        <div id="wind-set" hidden>
+          <label class="row"><span id="wind-speed-label">Speed at 10 m</span><output id="wind-speed-out"></output></label>
+          <input id="wind-speed-in" type="range" min="0" max="20" step="0.1" value="5" aria-label="Wind speed at 10 m, m/s" />
+          <label class="row"><span id="wind-from-label">From</span><output id="wind-from-out"></output></label>
+          <input id="wind-from-in" type="range" min="0" max="355" step="5" value="225" aria-label="Wind direction, degrees from north" />
+        </div>
+      </div>
+      <p class="note sim-note" id="sim-note" hidden></p>
+      <div class="group" id="sky-group">
+        <label class="row"><span id="sky-label">Sky</span></label>
+        <div class="seg wrap" role="radiogroup" aria-label="Sky" id="sky-seg">
+          <button role="radio" data-sky="filmed">Filmed, 30 Nov</button>
+          <button role="radio" data-sky="live">Live</button>
+          <button role="radio" data-sky="clear">Clear</button>
+          <button role="radio" data-sky="cloudy">Cloudy</button>
+          <button role="radio" data-sky="rain">Rain</button>
+          <button role="radio" data-sky="fog">Fog</button>
+          <button role="radio" data-sky="storm">Storm</button>
+        </div>
+        <label class="row"><span id="time-label">Time at the mill</span><output id="time-out"></output></label>
+        <input id="time-in" type="range" min="0" max="1435" step="5" value="740" aria-label="Time of day at the mill" />
+        <div class="seg wrap" id="time-seg">
+          <button data-time="sunrise">Sunrise</button>
+          <button data-time="noon">Noon</button>
+          <button data-time="golden">Golden hour</button>
+          <button data-time="night">Night</button>
+        </div>
+      </div>
+      <div class="group" id="mill-manual">
+        <label class="row"><span>Sails</span><output id="rpm-out"></output></label>
+        <input id="rpm-in" type="range" min="0" max="15" step="0.1" value="6" aria-label="Sail speed, rpm" />
+        <p class="note">Turns a minute: 5–6.5 on the morning it was filmed.</p>
+        <label class="row"><span>Cap faces</span><output id="heading-out"></output></label>
+        <input id="heading-in" type="range" min="0" max="359" step="1" value="90" aria-label="Cap heading, degrees" />
+        <p class="note">Turning the cap drags the upright shaft round with it.</p>
+      </div>
+      <div class="sheet-head sub"><h2>Controls</h2></div>
+      <div class="group">
+        <div class="seg" role="radiogroup" aria-label="Language">
+          <button role="radio" data-lang="en">English</button>
+          <button role="radio" data-lang="nl">Nederlands</button>
+        </div>
+        <p class="note">Drag anywhere to look 360°; scrub the rail or use two fingers to ride the track. Tap Free to roam anywhere.</p>
+        <div class="seg" role="radiogroup" aria-label="Touch controls" data-dev hidden>
+          <button role="radio" data-scheme="A">A</button>
+          <button role="radio" data-scheme="B">B</button>
+        </div>
+        <p class="note" id="scheme-note" data-dev hidden></p>
+        <label class="row toggle"><span>Free camera</span><input id="free-in" type="checkbox" /></label>
+        <label class="row toggle"><span>Hotspots</span><input id="hot-in" type="checkbox" checked /></label>
+        <label class="row toggle" id="grey-row" data-dev hidden><span>Grey model</span><input id="grey-in" type="checkbox" /></label>
+        <button id="clean-btn" class="wide">Clean view <small>(tap the view to bring this back)</small></button>
+      </div>
+      <!-- The surroundings' data (render/city.ts): listed while the city is shown, as its licences ask. -->
+      <div id="map-credit" hidden>
+        <div class="sheet-head sub"><h2>Sources</h2></div>
+        <div class="group">
+          <p class="note">The surroundings: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · © <a href="https://docs.3dbag.nl/en/copyright" target="_blank" rel="noopener">3DBAG by tudelft3d and 3DGI</a></p>
+        </div>
+      </div>
+      <p class="note dim" id="model-note" data-dev hidden></p>
+    </section>
+  </body>
+</html>

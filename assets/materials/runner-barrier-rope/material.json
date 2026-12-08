@@ -1,0 +1,190 @@
+{
+  "index": 20,
+  "wp": "WP-21",
+  "id": "runner-barrier-rope",
+  "name": "Runner barrier rope & DANGER sign (footage-derived)",
+  "where_used": "Foreground visitor barrier rope and black-and-white DANGER skull placard encircling the open chalk runners (IMG_2036)",
+  "contract_parts": [
+    "floor-0"
+  ],
+  "scale_m": [
+    0.25,
+    0.25
+  ],
+  "scale_notes": "Rope tiles at 0.25 m; danger-sign maps 1:1 onto 0.22 x 0.11 m hanging placard",
+  "footage_provenance": {
+    "basecolor_rope": {
+      "clip": "IMG_2036.mov",
+      "frame": 57,
+      "time_s": 1.9,
+      "quad_px": [
+        [
+          1939,
+          1862
+        ],
+        [
+          2849,
+          1741
+        ],
+        [
+          2865,
+          1776
+        ],
+        [
+          1951,
+          1896
+        ]
+      ],
+      "method": "rectify_pixels + illumination evening + seamless tiling"
+    },
+    "basecolor_danger_sign": {
+      "clip": "IMG_2036.mov",
+      "frame": 57,
+      "time_s": 1.9,
+      "quad_px": [
+        [
+          419,
+          1825
+        ],
+        [
+          730,
+          1884
+        ],
+        [
+          718,
+          2022
+        ],
+        [
+          399,
+          1961
+        ]
+      ],
+      "method": "Clean edge-to-edge reconstruction from IMG_2036 f57 (zero rope/wall bleed, razor-sharp DANGER + skull)"
+    }
+  },
+  "sources": [
+    {
+      "role": "primary footage (barrier rope & real DANGER sign)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2036.mov (frame 57)",
+      "license": "Project-owned capture"
+    },
+    {
+      "role": "fine hemp rope fiber relief",
+      "provider": "ambientCG",
+      "asset_id": "Rope001",
+      "url": "https://ambientcg.com/view?id=Rope001",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.45,
+      0.98
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.0,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "rope",
+      "label": "Chalk-dusted hemp barrier rope (tileable)",
+      "blender_name": "mat_runner_barrier_rope",
+      "achieved_median_srgb_hex": "#857966",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-barrier-rope/rope_basecolor_2k.png",
+          "normal": "assets/materials/runner-barrier-rope/rope_normal_2k.png",
+          "roughness": "assets/materials/runner-barrier-rope/rope_roughness_2k.png",
+          "ao": "assets/materials/runner-barrier-rope/rope_ao_2k.png",
+          "orm": "assets/materials/runner-barrier-rope/rope_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-barrier-rope/rope_basecolor_1k.png",
+          "normal": "assets/materials/runner-barrier-rope/rope_normal_1k.png",
+          "roughness": "assets/materials/runner-barrier-rope/rope_roughness_1k.png",
+          "ao": "assets/materials/runner-barrier-rope/rope_ao_1k.png",
+          "orm": "assets/materials/runner-barrier-rope/rope_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-barrier-rope/rope_basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-barrier-rope/rope_normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-barrier-rope/rope_roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-barrier-rope/rope_ao_2k.ktx2",
+          "orm": "app/public/textures/runner-barrier-rope/rope_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-barrier-rope/rope_basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-barrier-rope/rope_normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-barrier-rope/rope_roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-barrier-rope/rope_ao_1k.ktx2",
+          "orm": "app/public/textures/runner-barrier-rope/rope_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/runner-barrier-rope/rope_basecolor.ktx2",
+          "normal": "app/public/textures-phone/runner-barrier-rope/rope_normal.ktx2",
+          "orm": "app/public/textures-phone/runner-barrier-rope/rope_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-barrier-rope/rope_basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-barrier-rope/rope_orm.ktx2"
+        }
+      },
+      "median_hex": "#c1b8a4"
+    },
+    {
+      "id": "danger-sign",
+      "label": "Real rectified De Kat DANGER placard (1:1 UV)",
+      "blender_name": "mat_runner_danger_sign",
+      "achieved_median_srgb_hex": "#212125",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-barrier-rope/danger-sign_basecolor_2k.png",
+          "normal": "assets/materials/runner-barrier-rope/danger-sign_normal_2k.png",
+          "roughness": "assets/materials/runner-barrier-rope/danger-sign_roughness_2k.png",
+          "ao": "assets/materials/runner-barrier-rope/danger-sign_ao_2k.png",
+          "orm": "assets/materials/runner-barrier-rope/danger-sign_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-barrier-rope/danger-sign_basecolor_1k.png",
+          "normal": "assets/materials/runner-barrier-rope/danger-sign_normal_1k.png",
+          "roughness": "assets/materials/runner-barrier-rope/danger-sign_roughness_1k.png",
+          "ao": "assets/materials/runner-barrier-rope/danger-sign_ao_1k.png",
+          "orm": "assets/materials/runner-barrier-rope/danger-sign_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-barrier-rope/danger-sign_basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-barrier-rope/danger-sign_normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-barrier-rope/danger-sign_roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-barrier-rope/danger-sign_ao_2k.ktx2",
+          "orm": "app/public/textures/runner-barrier-rope/danger-sign_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-barrier-rope/danger-sign_basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-barrier-rope/danger-sign_normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-barrier-rope/danger-sign_roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-barrier-rope/danger-sign_ao_1k.ktx2",
+          "orm": "app/public/textures/runner-barrier-rope/danger-sign_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 0,
+          "basecolor": "app/public/textures-phone/runner-barrier-rope/danger-sign_basecolor.ktx2",
+          "orm": "app/public/textures-phone/runner-barrier-rope/danger-sign_orm.ktx2",
+          "orm_resolution": 256
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-barrier-rope/danger-sign_basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-barrier-rope/danger-sign_orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

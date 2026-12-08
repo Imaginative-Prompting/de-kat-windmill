@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#162d30"><title>Simulation lab · De Kat</title></head>
+<body>
+<header><div class="mast"><a href="./">De Kat</a><span>Zaanse Schans</span></div>
+<div class="title"><h1>Simulation lab</h1><button id="pause" disabled>Pause</button></div>
+<div class="status"><span id="source">Connecting to wind…</span><time id="clock">0:00</time></div></header>
+<nav aria-label="Lab views"><a href="#readings">Readings</a><a href="#controls">Mill controls</a><a href="#material">Material</a></nav>
+<main>
+<section id="readings" aria-label="Live readings"><div class="section-head"><h2>Live readings</h2><small>Last 60 s</small></div><div id="charts"></div><p class="note">Fine output counts particles at or below 75 µm from both beds, averaged over the available trace.</p></section>
+<section id="controls" hidden><h2>Mill controls</h2>
+<fieldset><legend>Wind</legend><label for="weather">Source</label><select id="weather"><option value="live">Live Zaandam</option><option value="replay-2026-11-30">30 November 2026 · morning replay</option><option value="manual">Sliders</option></select>
+<div id="sliders" hidden><label for="speed">Wind at 10 m <output id="speed-out"></output></label><input id="speed" type="range" min="0" max="22" step=".1" value="7"><label for="bearing">Wind from <output id="bearing-out"></output></label><input id="bearing" type="range" min="0" max="359" value="90"></div><p id="weather-detail" class="note"></p></fieldset>
+<fieldset><legend>Cap &amp; brake</legend><label for="heading">Wind the cap to <output id="heading-out"></output></label><input id="heading" type="range" min="0" max="359" value="90"><p class="note" id="actual-heading"></p><button id="brake">Apply brake</button></fieldset>
+<fieldset><legend>Sailcloth</legend><p id="access" class="note"></p><div id="cloth"></div><button id="next-sail">Bring next sail down</button></fieldset>
+<fieldset><legend>Machinery</legend><label class="check"><input id="north" type="checkbox"> Open chalk pair</label><label class="check"><input id="south" type="checkbox"> Red Room pair</label><label class="check"><input id="chop" type="checkbox"> Chopping tub</label></fieldset>
+</section>
+<section id="material" hidden><h2>Material</h2><fieldset><legend>Feed the mill</legend><label for="feed-target">Material &amp; destination</label><select id="feed-target"><option value="n">Champagne chalk · open bed</option><option value="s">Red ochre · Red Room bed</option><option value="tub">Logwood · chopping tub</option></select>
+<div class="action-row"><label for="mass">Shovel mass (kg)<input id="mass" type="number" min=".01" max="100" step="any" inputmode="decimal" value="3"></label><button id="feed">Add feed</button></div><p id="charge" class="note"></p></fieldset>
+<fieldset><legend>Inspect the bed</legend><label for="bed">Runner pair</label><select id="bed"><option value="n">Open chalk pair</option><option value="s">Red Room pair</option></select>
+<div class="specimen"><span id="swatch"></span><div><strong id="sample-name">Champagne chalk</strong><small id="colour"></small></div></div>
+<div class="section-head"><h3>Particle size</h3><small>Mass passing (%)</small></div><canvas id="sizes" role="img" aria-label="Cumulative particle size distribution, logarithmic diameter in micrometres"></canvas><span class="axis">Particle diameter (µm, log scale)</span><p id="passing" class="note"></p><button id="sieve">Sieve at 75 µm</button></fieldset></section>
+<p id="notice" role="status"></p>
+</main><script type="module" src="./src/lab/main.ts"></script></body></html>

@@ -1,0 +1,13 @@
+{
+  "schema": "windmill-bake-index-v1",
+  "areas": {
+    "whole-mill": {
+      "anchor": "anchor:stage-floor",
+      "manifest": "bake/whole-mill/manifest.json",
+      "calibration": "physical-unified",
+      "phone_1k_bytes": 2910848,
+      "desktop_2k_bytes": 9749103,
+      "probes_bytes": 188905
+    }
+  }
+}

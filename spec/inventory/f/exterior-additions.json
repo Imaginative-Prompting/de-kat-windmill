@@ -1,0 +1,237 @@
+{
+  "floor": "exterior",
+  "pass": "e",
+  "auditor": "audit-f",
+  "date": "2026-12-01",
+  "compared_against": "spec/inventory/exterior.json (37 items, commit 6baac37)",
+  "proof_sheets": [
+    "review/audit-f/exterior-pass-d-verification-proof.jpg",
+    "review/audit-f/exterior-pass-e-additions-proof.jpg"
+  ],
+  "search_method": {
+    "clips_audited": [
+      {
+        "clip": "IMG_2058.jpeg",
+        "total_frames": 1,
+        "frames_inspected": 1,
+        "how": "Native 4032x3024 EXIF-transposed still inspected in full plus 6 1:1 native zone tiles and 2x brightened crops across the entire east facade (all 4 narrow high vent windows, entrance door, shutters, skylight, pin pedestals, east yard), north gable, outhouse, NW quay, and rear cap/tail."
+      },
+      {
+        "clip": "IMG_2062.jpeg",
+        "total_frames": 1,
+        "frames_inspected": 1,
+        "how": "Native 3024x4032 EXIF-transposed portrait still inspected in full plus 1:1 and 2x brightened crops across the north gable (all 4 windows, stoop, tile stacks, NW downspout), NW quay millstones, north gable of the chalk drying shed, and rear cap/tail."
+      },
+      {
+        "clip": "IMG_2065.jpeg",
+        "total_frames": 1,
+        "frames_inspected": 1,
+        "how": "Native 4032x3024 EXIF-transposed still inspected in full plus 6 1:1 native tiles and 2x brightened crops across the chalk drying shed interior/doors/flaps/spit, WSW wall & 5 vent slits & SW downspout & stovepipe, south gable upper/lower, hoist crane, dock, bollards, SE corner lantern/fence/flagpole, and front cap/sails."
+      },
+      {
+        "clip": "IMG_2068.jpeg",
+        "total_frames": 1,
+        "frames_inspected": 1,
+        "how": "Native 4032x3024 EXIF-transposed still inspected in full plus 1:1 and 2x brightened crops across the cap beard ('Aº / 1781 · 1960'), gilded rosette, WSW wall under 'DE KAT.' signboard, west/south drying shed, south gable, and sails."
+      },
+      {
+        "clip": "IMG_2066.mov",
+        "total_frames": 151,
+        "frames_inspected": 151,
+        "how": "All 151 frames decoded at 1080p (CPU nice -n 10) with exact ffprobe presentation ordinals and PTS, rendered into 6 labeled 5x6 contact sheets and visually inspected end-to-end, plus 3 native 4K frames (f0006, f0058, f0078) examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2043.mov",
+        "total_frames": 153,
+        "frames_inspected": 153,
+        "how": "All 153 frames decoded at 1080p (CPU nice -n 10) with exact ffprobe ordinals and PTS, rendered into 6 labeled 5x6 contact sheets and visually inspected end-to-end (north-facing view from stage over Zaan/Kalverringdijk toward neighbouring mills)."
+      },
+      {
+        "clip": "IMG_2044.mov",
+        "total_frames": 138,
+        "frames_inspected": 138,
+        "how": "All 138 frames decoded at 1080p (CPU nice -n 10) with exact ffprobe ordinals and PTS, rendered into 5 labeled 5x6 contact sheets and visually inspected end-to-end (zoomed view of neighbouring oil mill De Zoeker north of De Kat)."
+      },
+      {
+        "clip": "IMG_2052.mov (all exterior-facing frames f0000-f0680 + indoor tail check f0681-f2041)",
+        "total_frames": 2042,
+        "frames_inspected": 681,
+        "how": "Every frame of the entire exterior/stage stretch f0000-f0680 (681 frames, CPU nice -n 10, exact ordinals/PTS from local/track/2052/frames.json) rendered into 23 labeled 5x6 contact sheets and visually inspected in full, plus every-20th-frame verification sheet of f0681-f2041 confirming 100% indoor stair/drive-floor footage after f0680, plus 3 native 4K frames (f0085, f0092, f0203) examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2040.mov (f0174, f0190, f0195) & IMG_2045.mov (f0183)",
+        "total_frames": 4,
+        "frames_inspected": 4,
+        "how": "Targeted native 4K frames extracted by exact presentation ordinal to verify Pass D's east-yard furniture and north outhouse handrail additions at 1:1 resolution."
+      }
+    ],
+    "summary": "All 4 native exterior stills (IMG_2058, 2062, 2065, 2068), every frame of IMG_2066 (151), IMG_2043 (153), IMG_2044 (138), and the entire exterior-facing stretch of IMG_2052 (f0000-f0680, 681 frames, plus tail check f0681-f2041) inspected with fresh eyes across 1:1 and 2x brightened native crops. Confirmed ALL 3 Pass D exterior additions. Found 2 genuine new exterior omissions missing from the 37-item merged list (the chalk drying shed's prominent interior 3-bay x 5-tier wooden slatted drying racks packed edge-to-edge with rows of white chalk loaves + 3 bottom drop-down weather flaps and 2 side-hinged doors; and a FOURTH thick circular retired stone millstone drum resting directly beneath the north gable wall of the chalk drying shed in IMG_2062.jpeg, distinct from the 3 NW quay stones), plus 2 stale post-Pass-D merge texts (wall-ext-shed-north still says '3 windows'; prop-ext-south-quay still says 'wrapping under the chalk drying shed') and 1 door/flap hinge refinement on ext-wall-drying-shed."
+  },
+  "items": [
+    {
+      "id": "f-ext-prop-drying-shed-racks-and-chalk-loaves",
+      "kind": "prop",
+      "description": "Interior 3-bay x 5-tier light-wood slatted drying racks (4 elevated horizontal shelves plus bottom floor deck, framed with corner diagonal timber braces and 3 vertical/angled bay tie rods/cords) filling the entire open south elevation of the chalk drying shed (ext-wall-drying-shed), packed densely edge-to-edge with rows of bright-white raw chalk cakes/loaves (krijtbroden) drying in the open air — one of the most prominent visual features on the SW waterside elevation, omitted from exterior.json.",
+      "relative_position": "Fills the full width and height of the open south-facing bay inside ext-wall-drying-shed, immediately behind its 2 outward-swung side-hinged black wooden doors and 3 horizontal bottom-hinged drop-down weather flaps.",
+      "size": "approx 2.6 m wide x 1.5 m tall x 1.2 m deep across 3 equal bays (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2065.jpeg",
+          "frame": 0,
+          "pts": null,
+          "time_s": null,
+          "where": "lower-left 1:1/2x crop clearly shows all 3 vertical bays x 5 tiers of wooden slatted shelves densely packed with white chalk loaves, corner timber braces, 3 vertical bay cords/rods, 3 bottom-hinged black drop-down flaps, and 2 outward-swung side-hinged black doors"
+        },
+        {
+          "clip": "IMG_2068.jpeg",
+          "frame": 0,
+          "pts": null,
+          "time_s": null,
+          "where": "lower-center-right SW angle confirms 3-bay x 5-tier white chalk loaves, outward-swung side-hinged door with diagonal stay, and bottom flaps"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 58,
+          "pts": 1160,
+          "time_s": 1.933333,
+          "where": "lower-left sharp zoomed-in 4K frame confirming white chalk loaves on multi-tier drying racks"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 78,
+          "pts": 1560,
+          "time_s": 2.6,
+          "where": "lower-left 4K frame showing top tiers of white chalk loaves inside drying shed"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2065.jpeg",
+          "frame": 0,
+          "pts": null,
+          "time_s": null,
+          "pixels": [
+            [960, 2210],
+            [1305, 2210],
+            [1305, 2390],
+            [960, 2390]
+          ],
+          "image_size": [4032, 3024]
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 58,
+          "pts": 1160,
+          "time_s": 1.933333,
+          "pixels": [
+            [940, 1790],
+            [1235, 1790],
+            [1235, 1955],
+            [940, 1955]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "f-ext-prop-drying-shed-north-fourth-millstone",
+      "kind": "prop",
+      "description": "FOURTH retired circular stone millstone drum (thick weathered dark-grey circular runner stone lying flat on the grass) tucked directly beneath the north horizontal-clapboard gable wall of the chalk drying shed (ext-wall-drying-shed), centered between its north brick masonry pier footings — separate from all three NW grass-quay millstones in prop-ext-yard-millstones / c-ext-prop-nw-quay-third-millstone-and-marker (the broken flush 3/4-circle stone visible in the foreground NW tip turf right in front of it, the tilted intact hubbed stone beside the NW stage post, and the post-base drum beneath the NW corner stage post).",
+      "relative_position": "Lying flat on the grassy bank directly beneath the center of the north gable wall of ext-wall-drying-shed, between its east and west north-side brick foundation piers, south-west of the NW quay millstones.",
+      "size": "approx 1.3-1.4 m diameter x 0.25-0.30 m thick (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2062.jpeg",
+          "frame": 0,
+          "pts": null,
+          "time_s": null,
+          "where": "lower-center-right 2x brightened crop (x=1565..1695, y=3715..3755) clearly shows the thick flat circular stone millstone drum resting directly beneath the north clapboard wall of the chalk drying shed between its brick piers, with all 3 other NW quay stones visible separately to its left and in the foreground NW tip turf"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2062.jpeg",
+          "frame": 0,
+          "pts": null,
+          "time_s": null,
+          "pixels": [
+            [1565, 3715],
+            [1695, 3715],
+            [1695, 3755],
+            [1565, 3755]
+          ],
+          "image_size": [3024, 4032]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    }
+  ],
+  "pass_d_verification": {
+    "additions_checked": [
+      {
+        "id": "d-ext-prop-east-yard-benches-and-picnic-table",
+        "verdict": "CONFIRMED",
+        "evidence": [
+          {"clip": "IMG_2040", "frame": 190, "pts": 3800, "time_s": 6.333333, "where": "overhead view from stage confirming both long dark wooden lawn benches flanking the timber entrance footbridge, brick path, and NE wooden picnic table with two red-and-white circular stickers"},
+          {"clip": "IMG_2040", "frame": 174, "pts": 3480, "time_s": 5.8, "where": "overhead NE view confirming north bench, brick L-path, and NE picnic table sticker"}
+        ],
+        "notes": "100% confirmed at native 4K."
+      },
+      {
+        "id": "d-ext-prop-west-corner-downspouts-sw-and-nw",
+        "verdict": "CONFIRMED",
+        "evidence": [
+          {"clip": "IMG_2065.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "1:1 crop confirms diagonally-angled Zaans-green square boxed SW downspout elbowing directly out of west eaves gutter across WSW vent slit 5"},
+          {"clip": "IMG_2066", "frame": 78, "pts": 1560, "time_s": 2.6, "where": "1:1 4K frame confirms angled SW downspout"},
+          {"clip": "IMG_2062.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "1:1 crop confirms vertical Zaans-green square boxed NW downspout descending the NW shed corner"}
+        ],
+        "notes": "100% confirmed at native resolution — including Pass D's critical correction that the angled green SW corner member is a rainwater downspout rather than a stage strut."
+      },
+      {
+        "id": "d-ext-prop-north-wall-under-eave-tile-stacks-and-stoop",
+        "verdict": "CONFIRMED",
+        "evidence": [
+          {"clip": "IMG_2062.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "1:1 crop confirms stacked terracotta clay roof tiles tucked beneath the north gable wall sill under the two middle windows, plus dark-timber doorstep stoop outside door-ext-shed-north"},
+          {"clip": "IMG_2045", "frame": 183, "pts": 3660, "time_s": 6.1, "where": "1:1 bottom-right 4K crop confirms the short double-rail white horizontal wooden step handrail tucked between the black north picket fence and the terracotta-roofed outhouse"}
+        ],
+        "notes": "100% confirmed at native resolution."
+      }
+    ]
+  },
+  "wrong_or_duplicate_items": [
+    {
+      "merged_id": "wall-ext-shed-north",
+      "verdict": "STALE_TEXT_AFTER_PASS_D_MERGE",
+      "reason": "Description still reads 'containing 3 windows and a white-trimmed glazed north door' even though window-ext-shed-north-pair was updated in commit 6baac37 to FOUR (4) north gable windows (3 right of door in IMG_2062.jpeg + 1 left of door in IMG_2058.jpeg). Update to 'containing 4 windows'.",
+      "evidence": [
+        {"clip": "IMG_2062.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "3 dark-framed 3x3 windows right of north door"},
+        {"clip": "IMG_2058.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "4th matching 3x3 window left of north door"}
+      ]
+    },
+    {
+      "merged_id": "prop-ext-south-quay",
+      "verdict": "STALE_TEXT_AFTER_PASS_D_MERGE",
+      "reason": "Description still reads 'extending along the entire south shed wall and wrapping under the chalk drying shed', contradicting ext-wall-drying-shed (which was corrected in commit 6baac37 to state that the drying shed stands on brick masonry pier footings on a separate timber-revetted grassy spit connected to prop-ext-south-quay by a short 2-step wooden boardwalk bridge). Remove 'and wrapping under the chalk drying shed'.",
+      "evidence": [
+        {"clip": "IMG_2065.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "clearly shows south timber dock ending west of the hoist crane and linking to the drying shed's grassy spit via a 2-step wooden boardwalk bridge"}
+      ]
+    },
+    {
+      "merged_id": "ext-wall-drying-shed",
+      "verdict": "MINOR_DESCRIPTION_REFINEMENT",
+      "reason": "2x native crops of IMG_2065.jpeg, IMG_2068.jpeg, and IMG_2062.jpeg refine the door/shutter and north-gable details: the south front opening is enclosed by TWO tall side-hinged outward-swinging black wooden doors (west door braced open with a diagonal stay against the west grass bank; east door swung wide open) plus THREE narrow bottom-hinged black wooden drop-down weather flaps along the lower sill (the west wall itself is solid black vertical planks, not a separate west weather flap), and the upper half of the north gable wall beneath the gable triangle is slatted/vented open for cross-ventilation.",
+      "evidence": [
+        {"clip": "IMG_2065.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "2x crop shows 2 side-hinged outward-swinging doors and 3 bottom-hinged drop-down flaps along the south front sill"},
+        {"clip": "IMG_2068.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "2x SW crop confirms solid black west wall behind the swung-open SW door and diagonal stay"},
+        {"clip": "IMG_2062.jpeg", "frame": 0, "pts": null, "time_s": null, "where": "2x north crop shows slatted open upper ventilation band beneath the north gable triangle"}
+      ]
+    }
+  ]
+}

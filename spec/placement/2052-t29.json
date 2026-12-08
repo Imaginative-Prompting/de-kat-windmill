@@ -1,0 +1,253 @@
+{
+  "camera": "2052-t29",
+  "controls": [
+    {
+      "on": "part:spindle-n",
+      "his": [
+        1090,
+        800
+      ],
+      "model_xyz": [
+        -0.7264,
+        1.6626,
+        7.866
+      ],
+      "note": "Taken from part:spindle-n geometry axis (visible in the frame; hidden in model behind part:floor-2 due to the ~1.75 m stage-vs-floor-2 elevation step tracked for Release 11)",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:spindle-n",
+      "his": [
+        1120,
+        1005
+      ],
+      "model_xyz": [
+        -0.7264,
+        1.6626,
+        7.5
+      ],
+      "note": "Taken from part:spindle-n geometry axis (visible in the frame; hidden in model behind part:floor-2 due to the ~1.75 m stage-vs-floor-2 elevation step tracked for Release 11)",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:upright-shaft",
+      "his": [
+        1915,
+        755
+      ],
+      "model_xyz": [
+        9.388708203933447e-9,
+        1.3761151471997672e-8,
+        7.866000590438324
+      ],
+      "note": "Taken from part:upright-shaft geometry axis (visible in the frame; hidden in model only by extra:obj:stair-1-2-stage-door)",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:spindle-s",
+      "his": [
+        2420,
+        800
+      ],
+      "model_xyz": [
+        0.7264,
+        -1.6626,
+        7.5
+      ],
+      "note": "Taken from part:spindle-s geometry axis (visible in the frame; hidden in model only by extra:obj:stair-1-2-stage-door)",
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:sign-stage-door-danger",
+      "features": [
+        {
+          "his": [
+            296,
+            624
+          ],
+          "model_xyz": [
+            -2.4491272641392947,
+            1.6790142157632753,
+            8.389999904632568
+          ],
+          "note": "top-left of DANGER sign"
+        },
+        {
+          "his": [
+            420,
+            620
+          ],
+          "model_xyz": [
+            -2.5467270685618044,
+            1.4165141430457844,
+            8.389999904632568
+          ],
+          "note": "top-right of DANGER sign"
+        },
+        {
+          "his": [
+            420,
+            900
+          ],
+          "model_xyz": [
+            -2.5467270685618044,
+            1.4165141430457844,
+            8.109999904632568
+          ],
+          "note": "bottom-right of DANGER sign"
+        },
+        {
+          "his": [
+            280,
+            900
+          ],
+          "model_xyz": [
+            -2.4491272641392947,
+            1.6790142157632753,
+            8.109999904632568
+          ],
+          "note": "bottom-left of DANGER sign"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:lantern-drive-2",
+      "features": [
+        {
+          "his": [
+            2460,
+            898
+          ],
+          "model_xyz": [
+            -1.918,
+            -1.458,
+            7.412
+          ],
+          "note": "lantern body top-left corner"
+        },
+        {
+          "his": [
+            2580,
+            902
+          ],
+          "model_xyz": [
+            -2.102,
+            -1.642,
+            7.412
+          ],
+          "note": "lantern body top-right corner"
+        },
+        {
+          "his": [
+            2558,
+            1084
+          ],
+          "model_xyz": [
+            -2.0975,
+            -1.6375,
+            7.132
+          ],
+          "note": "lantern body bottom-right corner"
+        },
+        {
+          "his": [
+            2448,
+            1072
+          ],
+          "model_xyz": [
+            -1.9225,
+            -1.4625,
+            7.132
+          ],
+          "note": "lantern body bottom-left corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "stair-0-1",
+      "reason": "hidden below foreground stairwell opening in 2052-t29"
+    },
+    {
+      "id": "red-room",
+      "reason": "far below on floor-0, blocked by foreground railing and floor-1 deck"
+    },
+    {
+      "id": "runner-plaque",
+      "reason": "far below on floor-0, blocked by foreground railing"
+    },
+    {
+      "id": "obj:spindle-wrap-n-1",
+      "reason": "occluded behind foreground timber guardrail in 2052-t29"
+    },
+    {
+      "id": "obj:drive-fence-1",
+      "reason": "occluded behind foreground timber guardrail in 2052-t29"
+    },
+    {
+      "id": "obj:drive-fence-2",
+      "reason": "occluded behind foreground timber guardrail in 2052-t29"
+    },
+    {
+      "id": "obj:drive-fence-3",
+      "reason": "occluded behind foreground timber guardrail in 2052-t29"
+    },
+    {
+      "id": "obj:spindle-wrap-s-1",
+      "reason": "partially behind timber beam in 2052-t29 (measured at 1.7 cm in 2037)"
+    },
+    {
+      "id": "obj:guardrail-stair-0-1-down",
+      "reason": "far below on floor-1, occluded behind foreground timber stair cheek and guardrail in 2052-t29 (measured in df-2052-fence-nw)"
+    },
+    {
+      "id": "obj:stair-1-2-flat-4",
+      "reason": "occluded behind foreground right stage-door frame jamb (part:weeg / door-flat-2) and solid diagonal timber stair-well brace at far right edge of 2052-t29 (verified in outlines.png)",
+      "modelShows": "Model shows 3.6% of the opposite floor-1-to-floor-2 stair past the right doorway edge; in the source frame that region is occluded by the foreground doorway jamb and diagonal stairwell brace."
+    },
+    {
+      "id": "obj:guardrail-stage-door",
+      "reason": "foreground floor-2 stairwell guardrail wraps immediately around the camera; its base on floor-2 lies below the bottom edge of the frame (y > 2160) so no floor-2 contact is in view",
+      "modelShows": "Guardrail upper frame and rails holding sign-stage-door-danger (1.3 cm ok) are genuinely in view across the left/foreground of 2052-t29 while its floor-2 base sits below the bottom frame edge."
+    },
+    {
+      "id": "obj:wall-gf-east-partition",
+      "reason": "ground-floor partition far below on floor-0, completely occluded behind the foreground floor-2 timber stairwell wall paneling and floor-1 deck in 2052-t29"
+    },
+    {
+      "id": "ladder-2-3",
+      "reason": "Upper floor-2-to-floor-3 ladder visible in model render only because 2052-t29's certified stage-track pose sits above floor-2 (1.75 m stage-vs-floor-2 Z-step); the photo looks into the drive-wheel floor below."
+    },
+    {
+      "id": "drive-coverage-props-1",
+      "reason": "Floor-2 barrels/chest shown in model render only because 2052-t29's certified stage-track pose sits at z=8.37 m above floor-2 (1.75 m stage-vs-floor-2 Z-step); the photo looks into the drive-wheel floor below.",
+      "modelShows": "Real floor-2 props rendered in 2052-t29 because the certified stage-track camera sits above floor-2 (z=8.37 m) across the known ~1.75 m stage-vs-floor-2 elevation step in the model; camera is flagged re-solve (175 cm) while elevation is investigated."
+    },
+    {
+      "id": "door-flat-4",
+      "reason": "Opposite floor-2 stage door shown in model render only because 2052-t29's certified stage-track pose sits at z=8.37 m above floor-2 (1.75 m stage-vs-floor-2 Z-step); the photo looks into the drive-wheel floor below.",
+      "modelShows": "Real opposite stage door on floor-2 rendered in 2052-t29 because the certified stage-track camera sits above floor-2 (z=8.37 m) across the known ~1.75 m stage-vs-floor-2 elevation step in the model; camera is flagged re-solve (175 cm)."
+    },
+    {
+      "id": "obj:stair-0-1-down",
+      "reason": "ground-to-drive floor stair far below on floor-0/floor-1, occluded behind the foreground stairwell railing and treads in 2052-t29"
+    },
+    {
+      "id": "obj:drive-south-green-barrel-1",
+      "reason": "interior drive-floor barrel in lower-right stairwell shadow, occluded behind foreground timber stair rails and dark shadow in 2052-t29"
+    },
+    {
+      "id": "obj:sign-drive-panorama",
+      "reason": "far interior drive-floor wall sign occluded behind foreground upper timber beams and dark interior shadow in 2052-t29 (measured in 2037)"
+    },
+    {
+      "id": "obj:window-flat-0",
+      "reason": "opposite interior wall window sliver peeking past rafters in model (0.1%); occluded behind foreground overhead floor-2 joist beam in 2052-t29"
+    }
+  ]
+}

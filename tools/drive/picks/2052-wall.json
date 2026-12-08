@@ -1,0 +1,58 @@
+{
+  "about": "Pixel picks on native IMG_2052 frames (COLMAP pixel coordinates) for the wall-hung items on the drive floor. 'wall': a flat (NNE/ENE/SSE) or a corner post (E-post). 'inset': how far the picked surface stands in front of the board face (or the post's inside face), m. 'frame2'/'picks2': the same corners in a second, far-apart view; those corners are triangulated instead. measure_wall.py turns these into raw v4 points in blender/measured/drive-floor.json.",
+  "items": {
+    "drive-cabinet-1": {
+      "wall": "ENE", "frame": 1367, "inset": 0.09,
+      "inset_why": "recon's dense points on the wooden door frame (left, top) sit 7-9 cm off the boards; points behind the glass read the case's back",
+      "picks": {"tl": [1561, 466], "tr": [1933, 464], "br": [1950, 1062], "bl": [1601, 1084]}
+    },
+    "drive-clog-1": {
+      "wall": "ENE", "frame": 1367, "inset": 0.06,
+      "inset_why": "mid-depth of a hanging clog; dense points on the left clog 2-8 cm off the boards",
+      "picks": {
+        "peg": [2946, 712],
+        "a_top": [2900, 727], "a_left": [2872, 832], "a_right": [2975, 845], "a_bottom": [2945, 911],
+        "a_hole_top": [2907, 738], "a_hole_bottom": [2945, 794],
+        "b_heel": [2934, 740], "b_instep": [3025, 761], "b_toe": [3083, 835], "b_sole": [3027, 861], "b_heel_low": [2966, 815],
+        "tag_tl": [2987, 850], "tag_br": [3032, 908]
+      }
+    },
+    "drive-dustpan-1": {
+      "wall": "ENE", "frame": 1367, "inset": 0.025,
+      "inset_why": "dense points on the blade 1-4 cm off the boards",
+      "picks": {"handle_top": [3148, 906], "collar": [3158, 1018], "tl": [3103, 1027], "tr": [3205, 1017], "br": [3166, 1128], "bl": [3098, 1110]}
+    },
+    "drive-broom-1": {
+      "wall": "E-post", "frame": 1367, "inset": 0.03,
+      "inset_why": "a hand brush and a grease-gun barrel are about 6 cm deep and hang against the post",
+      "picks": {
+        "gun_hook": [3353, 708], "gun_rod_bottom": [3346, 806], "gun_tube_top": [3351, 878], "gun_tube_bottom": [3363, 1171],
+        "gun_nozzle_start": [3362, 1192], "gun_nozzle_end": [3325, 1228], "gun_tag_top": [3364, 1230], "gun_tag_bottom": [3370, 1262],
+        "brush_loop": [3449, 886], "brush_neck": [3445, 985], "brush_left": [3403, 1102], "brush_right": [3469, 1112],
+        "brush_bottom": [3440, 1180], "brush_bristle_bottom": [3424, 1212],
+        "lash_left": [3283, 830], "lash_right": [3345, 862]
+      }
+    },
+    "drive-wall-label-1": {
+      "wall": "ENE", "frame": 1383, "inset": 0.11,
+      "inset_why": "pinned on the beam under the panorama board; dense points on that beam 1-11 cm off the boards, its front face at the high end",
+      "picks": {"tl": [2897, 663], "tr": [3062, 655], "br": [3055, 745], "bl": [2897, 757]}
+    },
+    "drive-wall-a4-1": {
+      "wall": "NNE", "frame": 1383, "inset": 0.07,
+      "inset_why": "pinned over the diagonal brace under KROMMENIE and hanging tilted (5 cm off the boards at the top, 13 at the bottom right): triangulated with f1066",
+      "picks": {"tl": [773, 993], "tr": [1029, 956], "br": [1080, 1219], "bl": [830, 1291]},
+      "frame2": 1066, "picks2": {"tl": [919, 1214], "tr": [978, 1190], "br": [1024, 1287], "bl": [959, 1322]}
+    },
+    "drive-exit-arrow-1": {
+      "wall": "NNE", "frame": 1118, "inset": 0.055,
+      "inset_why": "flat on the diagonal brace left of KROMMENIE: its tip triangulates 7 cm off the boards (f1383, f1066, f1393) and its right corner 4 cm",
+      "picks": {"tail_l": [452, 847], "notch": [481, 873], "tail_r": [496, 836], "neck": [511, 1043], "head_l": [498, 1052], "head_r": [542, 1058], "tip": [527, 1123]}
+    },
+    "sign-drive-notice": {
+      "wall": "ESE", "frame": 1301, "inset": 0.012,
+      "inset_why": "one A4 sheet on the boards near the SE corner, a ladder step crossing its middle",
+      "picks": {"tl": [155, 800], "tr": [258, 802], "br": [263, 932], "bl": [160, 935]}
+    }
+  }
+}

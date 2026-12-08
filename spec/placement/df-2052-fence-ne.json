@@ -1,0 +1,348 @@
+{
+  "camera": "df-2052-fence-ne",
+  "controls": [
+    {
+      "on": "part:base",
+      "his": [
+        240,
+        780
+      ],
+      "model_xyz": [
+        3.1236,
+        -2.6742,
+        6.3209
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:base",
+      "his": [
+        300,
+        1080
+      ],
+      "model_xyz": [
+        3.1927,
+        -2.5176,
+        5.6095
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:base",
+      "his": [
+        850,
+        400
+      ],
+      "model_xyz": [
+        1.7891,
+        -3.4373,
+        7.0138
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:base",
+      "his": [
+        2420,
+        340
+      ],
+      "model_xyz": [
+        -2.7437,
+        -3.04,
+        6.757
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:floor-1",
+      "his": [
+        490,
+        1980
+      ],
+      "model_xyz": [
+        1.1975,
+        0.5742,
+        5.29
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:drive-fence-2",
+      "features": [
+        {
+          "his": [
+            235,
+            1150
+          ],
+          "model_xyz": [
+            1.0957002513384515,
+            0.5058997150533833,
+            6.154999357859293
+          ],
+          "note": "NE horseshoe front-left corner post top"
+        },
+        {
+          "his": [
+            555,
+            1960
+          ],
+          "model_xyz": [
+            1.1004002614456314,
+            0.5549997140858924,
+            5.3428993578592925
+          ],
+          "note": "NE horseshoe front-left corner post base"
+        },
+        {
+          "his": [
+            1765,
+            1145
+          ],
+          "model_xyz": [
+            -0.19109962307312034,
+            1.1159999799397071,
+            6.153899357859293
+          ],
+          "note": "NE horseshoe front-right corner post top"
+        },
+        {
+          "his": [
+            1780,
+            2095
+          ],
+          "model_xyz": [
+            -0.19109962307312034,
+            1.1159999799397071,
+            5.339999357859293
+          ],
+          "note": "NE horseshoe front-right corner post floor-1 base"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:spindle-wrap-n-1",
+      "features": [
+        {
+          "his": [
+            2740,
+            620
+          ],
+          "model_xyz": [
+            -0.5997,
+            1.42,
+            6.37
+          ],
+          "note": "upper collar left edge"
+        },
+        {
+          "his": [
+            3150,
+            720
+          ],
+          "model_xyz": [
+            -0.9012,
+            1.4347,
+            6.2373
+          ],
+          "note": "upper collar front center"
+        },
+        {
+          "his": [
+            3650,
+            660
+          ],
+          "model_xyz": [
+            -0.5839,
+            1.8864,
+            6.37
+          ],
+          "note": "upper collar right edge"
+        },
+        {
+          "his": [
+            2775,
+            1130
+          ],
+          "model_xyz": [
+            -0.4327,
+            1.6614,
+            6.2633
+          ],
+          "note": "left silhouette at waist strap"
+        },
+        {
+          "his": [
+            2620,
+            1480
+          ],
+          "model_xyz": [
+            -0.4288,
+            1.6944,
+            6.1803
+          ],
+          "note": "lower-left corner above fence"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:spindle-wrap-s-1",
+      "on": "part:spindle-s",
+      "contacts": [
+        [
+          1230,
+          650
+        ],
+        [
+          1255,
+          760
+        ],
+        [
+          1280,
+          860
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-extinguisher-1",
+      "on": "part:base",
+      "contacts": [
+        [
+          495,
+          620
+        ],
+        [
+          520,
+          710
+        ],
+        [
+          545,
+          790
+        ]
+      ]
+    },
+    {
+      "id": "obj:sign-drive-exit-light",
+      "on": "part:base",
+      "contacts": [
+        [
+          980,
+          480
+        ],
+        [
+          1030,
+          495
+        ],
+        [
+          1080,
+          505
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-fire-alarm-cee",
+      "on": "part:base",
+      "contacts": [
+        [
+          630,
+          725
+        ],
+        [
+          670,
+          725
+        ],
+        [
+          675,
+          820
+        ],
+        [
+          645,
+          820
+        ]
+      ]
+    },
+    {
+      "id": "obj:lantern-drive-2",
+      "features": [
+        {
+          "his": [
+            2326,
+            78
+          ],
+          "model_xyz": [
+            -1.9225,
+            -1.6375,
+            7.167
+          ],
+          "note": "lantern glass bottom-left corner"
+        },
+        {
+          "his": [
+            2372,
+            64
+          ],
+          "model_xyz": [
+            -1.9225,
+            -1.4625,
+            7.167
+          ],
+          "note": "lantern glass bottom-front corner"
+        },
+        {
+          "his": [
+            2448,
+            66
+          ],
+          "model_xyz": [
+            -2.0975,
+            -1.4625,
+            7.167
+          ],
+          "note": "lantern glass bottom-right corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:stair-1-2-flat-4",
+      "reason": "floor-1 base occluded behind foreground picket fence obj:drive-fence-2 and back fence obj:drive-fence-1 in df-2052-fence-ne"
+    },
+    {
+      "id": "obj:drive-barrel-10",
+      "reason": "occluded behind picket fence on far left in df-2052-fence-ne"
+    },
+    {
+      "id": "obj:drive-hose-reel-1",
+      "reason": "occluded behind picket fence and visitor bag on far left in df-2052-fence-ne"
+    },
+    {
+      "id": "obj:sign-drive-notice",
+      "reason": "clipped at far-left edge behind stair rail in df-2052-fence-ne"
+    },
+    {
+      "id": "obj:drive-fence-1",
+      "reason": "distant back SE fence run behind east fence in df-2052-fence-ne (measured in df-2052-wrap-s)"
+    },
+    {
+      "id": "red-room",
+      "reason": "far below on floor-0, occluded behind foreground drive-fence-2 slats and floor-1 planking in df-2052-fence-ne"
+    },
+    {
+      "id": "obj:drive-coverage-props-1",
+      "reason": "distant SW wall props behind foreground cam-wheel and structural post in dark shadow in df-2052-fence-ne"
+    },
+    {
+      "id": "obj:drive-south-green-barrel-1",
+      "reason": "completely occluded behind foreground cam-wheel rim and spokes in df-2052-fence-ne"
+    },
+    {
+      "id": "door-flat-4",
+      "reason": "Dark doorway opening at top edge (y=0..262) obscured behind foreground stair-1-2 rungs and gear shadow in HIS; measured on st-2052-door-f2."
+    }
+  ]
+}

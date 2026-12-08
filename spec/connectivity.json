@@ -1,0 +1,1484 @@
+{
+  "about": "Intended-support declarations for blender/check_mesh.py Test 5 (Release 12 connectivity gate). Every mesh part/obj must declare what it rests on, hangs from, mounts to, or spans between (and where), so contact with an unintended surface does not pass. Undeclared parts fall back to any-contact and are flagged in undeclared_parts.",
+  "default_max_mm": 10.0,
+  "anchors": [
+    "part:ground",
+    "part:water"
+  ],
+  "rules": {
+    "part:ground": {
+      "kind": "anchor"
+    },
+    "part:water": {
+      "kind": "anchor"
+    },
+    "part:quay": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground",
+        "part:water"
+      ]
+    },
+    "part:dock": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground",
+        "part:water",
+        "part:quay"
+      ]
+    },
+    "part:floor-0": {
+      "kind": "rests_on",
+      "supports": [
+        "part:quay",
+        "part:ground"
+      ]
+    },
+    "part:shed": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground",
+        "part:quay",
+        "part:floor-0",
+        "part:base"
+      ]
+    },
+    "part:base": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0",
+        "part:shed"
+      ]
+    },
+    "part:weeg": {
+      "kind": "rests_on",
+      "supports": [
+        "part:base",
+        "part:stage"
+      ]
+    },
+    "part:stage": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground",
+        "part:shed",
+        "part:base",
+        "part:weeg"
+      ]
+    },
+    "part:thatch": {
+      "kind": "rests_on",
+      "supports": [
+        "part:weeg",
+        "part:stage"
+      ]
+    },
+    "part:curb": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:thatch"
+      ],
+      "note": "Octagonal top curb ring mounted radially on octagon thatch ring."
+    },
+    "part:floor-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base"
+      ]
+    },
+    "part:floor-2": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:weeg",
+        "part:thatch"
+      ]
+    },
+    "part:floor-3": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:thatch"
+      ]
+    },
+    "part:red-room": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0",
+        "part:base"
+      ]
+    },
+    "part:drying-shed": {
+      "kind": "rests_on",
+      "supports": [
+        "part:quay",
+        "part:ground"
+      ]
+    },
+    "part:crane": {
+      "kind": "rests_on",
+      "supports": [
+        "part:dock"
+      ]
+    },
+    "part:reeds-north": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground",
+        "part:water",
+        "part:quay"
+      ]
+    },
+    "part:reeds-south": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground",
+        "part:water",
+        "part:quay"
+      ]
+    },
+    "part:spoorbalk": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base",
+        "part:floor-1"
+      ]
+    },
+    "part:bed-n": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0"
+      ]
+    },
+    "part:bed-s": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0"
+      ]
+    },
+    "part:tub": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0"
+      ]
+    },
+    "part:stamperpotten": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0"
+      ]
+    },
+    "part:kapperij-frame": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0",
+        "part:floor-1"
+      ],
+      "note": "Heavy timber chopping frame resting on ground floor with upper camshaft pillow-block bearing seated on floor-1."
+    },
+    "part:runner-barrier": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0"
+      ]
+    },
+    "part:runner-plaque": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:red-room",
+        "part:base"
+      ]
+    },
+    "part:runner-lamps": {
+      "kind": "hangs_from",
+      "supports": [
+        "part:floor-1",
+        "part:base",
+        "part:shed"
+      ]
+    },
+    "part:ladder-2-3": {
+      "kind": "endpoints",
+      "low_supports": [
+        "part:floor-2"
+      ],
+      "high_supports": [
+        "part:floor-3"
+      ]
+    },
+    "part:ladder-3-cap": {
+      "kind": "endpoints",
+      "low_supports": [
+        "part:floor-3"
+      ],
+      "high_supports": [
+        "part:curb",
+        "part:cap-frame",
+        "part:thatch"
+      ]
+    },
+    "obj:stair-0-1-down-rails": {
+      "kind": "mounted_on",
+      "supports": [
+        "obj:stair-0-1-down",
+        "obj:guardrail-stair-0-1-down"
+      ]
+    },
+    "obj:stair-0-1-down": {
+      "kind": "endpoints",
+      "low_supports": [
+        "part:floor-0"
+      ],
+      "high_supports": [
+        "part:floor-1"
+      ]
+    },
+    "obj:stair-0-1-up": {
+      "kind": "endpoints",
+      "low_supports": [
+        "part:floor-0"
+      ],
+      "high_supports": [
+        "part:floor-1"
+      ]
+    },
+    "obj:stair-1-2-east": {
+      "kind": "endpoints",
+      "low_supports": [
+        "part:floor-1"
+      ],
+      "high_supports": [
+        "obj:landing-flat-6"
+      ],
+      "note": "Release 13: the east lower flight (X01, X05), feet on floor 1, tops against the flat-6 landing beam (X02)."
+    },
+    "obj:handrail-stair-1-2-east": {
+      "kind": "mounted_on",
+      "supports": [
+        "obj:stair-1-2-east",
+        "obj:landing-flat-6",
+        "obj:ladder-roped-east",
+        "part:floor-1"
+      ],
+      "note": "Release 13: its two rails, their posts and struts, the post on the landing and the guard bar to the roped ladder."
+    },
+    "obj:ladder-roped-east": {
+      "kind": "endpoints",
+      "low_supports": [
+        "part:floor-1"
+      ],
+      "high_supports": [
+        "part:floor-2"
+      ],
+      "note": "Release 13 (X03, X06): the roped ladder from the drive floor up through the floor-2 hatch, leaning on its edge."
+    },
+    "obj:door-flat-2": {
+      "kind": "mounted_on",
+      "supports": [
+        "obj:door-flat-2-frame"
+      ],
+      "note": "Release 13 (E01): the visitor's stage door hangs on the two pintles of its own frame."
+    },
+    "obj:sign-no-exit-east": {
+      "kind": "mounted_on",
+      "supports": [
+        "obj:ladder-roped-east"
+      ],
+      "note": "Release 13 (S03): the NO EXIT board, hung by two cords from the ladder (cords estimated)."
+    },
+    "obj:guardrail-stair-0-1-up": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:floor-1",
+        "obj:ladder-roped-east"
+      ],
+      "note": "Release 13 (S04, S05): the two-board barrier beside the roped ladder, its post on floor 1."
+    },
+    "obj:landing-flat-6": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:floor-1",
+        "part:base",
+        "part:weeg"
+      ],
+      "note": "Release 13: X02 beam (west end on a post to floor 1, east end at the flat-6 wall) and the deck south of it."
+    },
+    "obj:stair-1-2-stage-door": {
+      "kind": "endpoints",
+      "low_supports": [
+        "part:floor-1"
+      ],
+      "high_supports": [
+        "obj:landing-stage-door"
+      ],
+      "note": "Release 13: the stair drops north from the stage-door landing's header (E13)."
+    },
+    "obj:landing-stage-door": {
+      "kind": "mounted_on",
+      "supports": [
+        "obj:guardrail-stage-door",
+        "part:base",
+        "part:stage"
+      ],
+      "note": "Release 13 (E02): the landing inside the flat-2 door, on the guard posts and against the wall."
+    },
+    "obj:beam-stage-door": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:floor-2",
+        "part:weeg",
+        "obj:guardrail-stage-door"
+      ],
+      "note": "Release 13 (E09, E14, E16): the girder over the stair head on seat blocks at the weeg's corner posts (estimated), the beam under floor 2, the long brace to the south corner post and the block under the beam."
+    },
+    "obj:handrail-stage-door": {
+      "kind": "endpoints",
+      "low_supports": [
+        "part:floor-1"
+      ],
+      "high_supports": [
+        "obj:guardrail-stage-door"
+      ],
+      "note": "Release 13 (E12): the pole rests on the middle plank and runs down to the drive floor."
+    },
+    "obj:stair-1-2-flat-4": {
+      "kind": "endpoints",
+      "low_supports": [
+        "part:floor-1"
+      ],
+      "high_supports": [
+        "part:floor-2",
+        "part:weeg",
+        "part:stage"
+      ]
+    },
+    "part:cap-frame": {
+      "kind": "joint",
+      "supports": [
+        "part:curb"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Cap rotates on 24 greased neuten blocks on part:curb."
+    },
+    "part:cap": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:cap-frame",
+        "part:curb"
+      ]
+    },
+    "part:tail": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:cap-frame",
+        "part:cap"
+      ]
+    },
+    "part:winding-wheel": {
+      "kind": "joint",
+      "supports": [
+        "part:tail"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Spins on axle journal through staartbalk bore."
+    },
+    "part:brake-blocks": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:cap-frame",
+        "part:cap"
+      ]
+    },
+    "part:brake-lever": {
+      "kind": "joint",
+      "supports": [
+        "part:cap-frame",
+        "part:brake-blocks"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Pivots +-4 deg on vangbalk hinge; vangtouw rope attaches at vangstok tip collar and hangs free below."
+    },
+    "part:windshaft": {
+      "kind": "joint",
+      "supports": [
+        "part:cap-frame"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Rotates inside bored neck & tail bearings in cap-frame."
+    },
+    "part:brake-wheel": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:windshaft"
+      ]
+    },
+    "part:sail-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:windshaft"
+      ]
+    },
+    "part:sail-2": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:windshaft"
+      ]
+    },
+    "part:sail-3": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:windshaft"
+      ]
+    },
+    "part:sail-4": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:windshaft"
+      ]
+    },
+    "cloth:vol": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:sail-1",
+        "part:sail-2",
+        "part:sail-3",
+        "part:sail-4"
+      ]
+    },
+    "part:upright-shaft": {
+      "kind": "joint",
+      "supports": [
+        "part:cap-frame",
+        "part:spoorbalk"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Rotates in top spruit bearing & lower spoorbalk foot bearing."
+    },
+    "part:wallower": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:upright-shaft"
+      ]
+    },
+    "part:lantern": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:upright-shaft"
+      ]
+    },
+    "part:lower-wallower": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:upright-shaft"
+      ]
+    },
+    "part:spindle-n": {
+      "kind": "joint",
+      "supports": [
+        "part:bed-n",
+        "part:floor-1",
+        "part:floor-2"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Rotates in bed-n step bearing & floor-2 bush."
+    },
+    "part:spindle-s": {
+      "kind": "joint",
+      "supports": [
+        "part:bed-s",
+        "part:floor-1",
+        "part:floor-2"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Rotates in bed-s step bearing & floor-2 bush."
+    },
+    "part:stone-wheel-n": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:spindle-n"
+      ]
+    },
+    "part:stone-wheel-s": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:spindle-s"
+      ]
+    },
+    "part:runner-frame-n": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:spindle-n"
+      ]
+    },
+    "part:runner-frame-s": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:spindle-s"
+      ]
+    },
+    "part:runner-n-1": {
+      "kind": "joint",
+      "supports": [
+        "part:runner-frame-n",
+        "part:bed-n"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Rolls on bed-n around runner-frame-n axle."
+    },
+    "part:runner-n-2": {
+      "kind": "joint",
+      "supports": [
+        "part:runner-frame-n",
+        "part:bed-n"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Rolls on bed-n around runner-frame-n axle."
+    },
+    "part:runner-s-1": {
+      "kind": "joint",
+      "supports": [
+        "part:runner-frame-s",
+        "part:bed-s"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Rolls on bed-s around runner-frame-s axle."
+    },
+    "part:runner-s-2": {
+      "kind": "joint",
+      "supports": [
+        "part:runner-frame-s",
+        "part:bed-s"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Rolls on bed-s around runner-frame-s axle."
+    },
+    "part:sweeps-n": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:runner-frame-n"
+      ]
+    },
+    "part:sweeps-s": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:runner-frame-s"
+      ]
+    },
+    "part:camshaft": {
+      "kind": "joint",
+      "supports": [
+        "part:kapperij-frame",
+        "part:floor-1"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Rotates in kapperij-frame / floor-1 journal bearings."
+    },
+    "part:cam-wheel": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:camshaft"
+      ]
+    },
+    "part:chisel-1": {
+      "kind": "joint",
+      "supports": [
+        "part:kapperij-frame",
+        "part:camshaft",
+        "part:tub"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Slides vertically inside kapperij-frame guide mortise."
+    },
+    "part:chisel-2": {
+      "kind": "joint",
+      "supports": [
+        "part:kapperij-frame",
+        "part:camshaft",
+        "part:tub"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Slides vertically inside kapperij-frame guide mortise."
+    },
+    "part:chisel-3": {
+      "kind": "joint",
+      "supports": [
+        "part:kapperij-frame",
+        "part:camshaft",
+        "part:tub"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Slides vertically inside kapperij-frame guide mortise."
+    },
+    "part:chisel-4": {
+      "kind": "joint",
+      "supports": [
+        "part:kapperij-frame",
+        "part:camshaft",
+        "part:tub"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Slides vertically inside kapperij-frame guide mortise."
+    },
+    "part:pestle-1": {
+      "kind": "joint",
+      "supports": [
+        "part:stamperpotten",
+        "part:kapperij-frame"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Slides vertically in kapperij-frame over stamperpotten."
+    },
+    "part:pestle-2": {
+      "kind": "joint",
+      "supports": [
+        "part:stamperpotten",
+        "part:kapperij-frame"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Slides vertically in kapperij-frame over stamperpotten."
+    },
+    "part:tub-ratchet": {
+      "kind": "joint",
+      "supports": [
+        "part:tub",
+        "part:kapperij-frame",
+        "part:floor-0"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Pawl/ratchet indexing chopping tub."
+    },
+    "part:wervelbalk-n": {
+      "kind": "joint",
+      "supports": [
+        "part:floor-2",
+        "part:spindle-n"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Swinging clutch beam on floor-2 engaging spindle-n."
+    },
+    "part:wervelbalk-s": {
+      "kind": "joint",
+      "supports": [
+        "part:floor-2",
+        "part:spindle-s"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Swinging clutch beam on floor-2 engaging spindle-s."
+    },
+    "part:stage-gate": {
+      "kind": "joint",
+      "supports": [
+        "part:weeg",
+        "part:stage",
+        "obj:stage-gate-bracket"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Hinged safety gate pivoting on flat-2/3 corner pintle."
+    },
+    "part:stage-gate-se": {
+      "kind": "joint",
+      "supports": [
+        "part:weeg",
+        "part:stage",
+        "obj:stage-se-gate-red-bracket-1"
+      ],
+      "joint_max_mm": 15.0,
+      "note": "Hinged SE safety gate pivoting on flat-5/6 corner pintle."
+    },
+    "obj:cap-rear-hoist-ring-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:cap",
+        "part:cap-frame"
+      ]
+    },
+    "obj:stage-tail-anchor-rope-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:tail"
+      ]
+    },
+    "obj:stage-winding-rope-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:stage"
+      ]
+    },
+    "obj:stage-sw-black-cord-coil-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:stage"
+      ]
+    },
+    "obj:stage-sw-deck-long-pole-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:stage"
+      ]
+    },
+    "obj:stage-sw-inner-hemp-coil-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:stage"
+      ]
+    },
+    "obj:stage-deck-krui-ogen-ring-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:stage"
+      ]
+    },
+    "obj:stage-deck-lightning-cable-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:stage",
+        "part:weeg",
+        "part:thatch"
+      ]
+    },
+    "obj:stage-gate-bracket": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:weeg"
+      ]
+    },
+    "obj:stage-se-gate-red-bracket-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:weeg"
+      ]
+    },
+    "obj:sign-stage-dekat": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:stage",
+        "part:weeg"
+      ]
+    },
+    "obj:sign-dekat": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed",
+        "part:base"
+      ]
+    },
+    "obj:sign-stage-door-danger": {
+      "kind": "mounted_on",
+      "supports": [
+        "obj:beam-stage-door",
+        "obj:guardrail-stage-door"
+      ]
+    },
+    "obj:guardrail-stage-door": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:floor-1",
+        "part:floor-2",
+        "obj:beam-stage-door",
+        "obj:landing-stage-door"
+      ],
+      "note": "Release 13 (E03-E08, E11): guard posts from floor 1 to the E09 beam / floor 2, planks, return, boarding."
+    },
+    "obj:guardrail-stair-0-1-down": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-1"
+      ]
+    },
+    "obj:hatch-thatch-flat-6": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:thatch"
+      ]
+    },
+    "obj:lantern-drive-1": {
+      "kind": "hangs_from",
+      "supports": [
+        "part:floor-2"
+      ]
+    },
+    "obj:lantern-drive-2": {
+      "kind": "hangs_from",
+      "supports": [
+        "obj:beam-stage-door"
+      ]
+    },
+    "obj:aframe-open": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground"
+      ]
+    },
+    "obj:ext-drying-shed-millstone-4": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground",
+        "part:quay",
+        "part:drying-shed"
+      ]
+    },
+    "obj:ext-drying-shed-racks-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:drying-shed",
+        "part:quay"
+      ]
+    },
+    "obj:ext-east-entry-boards-and-kiosk-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground",
+        "part:shed"
+      ]
+    },
+    "obj:ext-east-flagpole-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground"
+      ]
+    },
+    "obj:ext-east-gutter-and-downspouts-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed",
+        "part:ground"
+      ]
+    },
+    "obj:ext-east-wall-lanterns-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed"
+      ]
+    },
+    "obj:ext-east-yard-benches-and-table-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground"
+      ]
+    },
+    "obj:ext-east-yard-fence-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground"
+      ]
+    },
+    "obj:ext-north-door-picket-fence-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground",
+        "part:shed"
+      ]
+    },
+    "obj:ext-north-outhouse-and-bench-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground",
+        "part:shed"
+      ]
+    },
+    "obj:ext-north-tiles-and-stoop-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground",
+        "part:shed"
+      ]
+    },
+    "obj:ext-nw-third-millstone-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground"
+      ]
+    },
+    "obj:ext-south-exhaust-cowl-and-light-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed"
+      ]
+    },
+    "obj:ext-south-gable-finial-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed"
+      ]
+    },
+    "obj:ext-south-quay-bollards-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:quay",
+        "part:dock",
+        "part:ground"
+      ]
+    },
+    "obj:ext-south-ridge-lightning-wire-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed",
+        "obj:ext-south-gable-finial-1"
+      ]
+    },
+    "obj:ext-west-downspouts-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed",
+        "part:quay",
+        "part:ground",
+        "obj:ext-east-gutter-and-downspouts-1"
+      ]
+    },
+    "obj:ext-west-roof-stovepipe-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed"
+      ]
+    },
+    "obj:ext-wsw-window-shutter-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed",
+        "obj:window-shed-wsw-2"
+      ]
+    },
+    "obj:ext-yard-millstones-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:ground"
+      ]
+    },
+    "obj:drive-broom-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base",
+        "part:weeg"
+      ],
+      "note": "Grease gun and hand brush hung on drive-floor octagon wall."
+    },
+    "obj:drive-cabinet-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base"
+      ],
+      "note": "Wall-hung pigment-jar display cabinet on drive-floor octagon wall."
+    },
+    "obj:drive-camshaft-shelf-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:kapperij-frame",
+        "part:base"
+      ],
+      "note": "Shelf mounted on kapperij-frame / drive-floor wall beside camshaft."
+    },
+    "obj:drive-clog-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base",
+        "part:weeg"
+      ],
+      "note": "Decorative wooden clog hung on drive-floor octagon wall."
+    },
+    "obj:drive-corner-stair-fence": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-1",
+        "part:base"
+      ]
+    },
+    "obj:drive-dustpan-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base"
+      ],
+      "note": "Scoop/dustpan hung on drive-floor octagon wall."
+    },
+    "obj:drive-extinguisher-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base",
+        "part:floor-1"
+      ]
+    },
+    "obj:drive-extinguisher-2": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base",
+        "part:floor-1"
+      ]
+    },
+    "obj:drive-extinguisher-photo-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base",
+        "obj:drive-cabinet-1"
+      ]
+    },
+    "obj:drive-fire-alarm-cee": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:weeg",
+        "part:base"
+      ]
+    },
+    "obj:drive-hose-reel-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base"
+      ]
+    },
+    "obj:drive-north-trash-barrel-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-1"
+      ]
+    },
+    "obj:drive-nw-hanging-shelf-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base",
+        "part:weeg"
+      ]
+    },
+    "obj:drive-se-wall-notice-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base"
+      ]
+    },
+    "obj:drive-nw-barrel-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-1"
+      ]
+    },
+    "obj:drive-south-green-barrel-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-1"
+      ]
+    },
+    "obj:drive-wall-rope-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base",
+        "obj:ladder-roped-east"
+      ]
+    },
+    "obj:sign-drive-exit-board": {
+      "kind": "mounted_on",
+      "supports": [
+        "obj:guardrail-stair-0-1-down",
+        "part:base",
+        "part:floor-1"
+      ]
+    },
+    "obj:sign-drive-exit-light": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base"
+      ]
+    },
+    "obj:sign-drive-exit-light-n": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base"
+      ]
+    },
+    "obj:sign-drive-krommenie": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base",
+        "part:weeg"
+      ]
+    },
+    "obj:drive-exit-arrow-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base",
+        "part:weeg"
+      ]
+    },
+    "obj:drive-hose-pipe-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "obj:drive-hose-reel-1",
+        "part:base",
+        "part:weeg"
+      ]
+    },
+    "obj:drive-sw-ropes-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base",
+        "part:weeg"
+      ]
+    },
+    "obj:drive-wall-a4-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base"
+      ]
+    },
+    "obj:drive-wall-label-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base"
+      ]
+    },
+    "obj:sign-drive-notice": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base",
+        "part:weeg"
+      ]
+    },
+    "obj:sign-drive-panorama": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base",
+        "part:weeg"
+      ]
+    },
+    "obj:spindle-wrap-n-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:spindle-n"
+      ],
+      "note": "Canvas hood round the north spindle, turning with it."
+    },
+    "obj:spindle-wrap-s-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:spindle-s"
+      ],
+      "note": "Canvas hood round the south spindle, turning with it."
+    },
+    "obj:bench-gf-ne-tv-wall": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0"
+      ]
+    },
+    "obj:board-gf-south-gallery": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed",
+        "obj:wall-gf-south-partition",
+        "obj:cabinet-gf-south-3bay-lit"
+      ]
+    },
+    "obj:cabinet-gf-south-3bay-lit": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed",
+        "obj:wall-gf-south-partition",
+        "part:floor-0"
+      ],
+      "note": "Wall-mounted 3-bay lit display cabinet on GF south partition/shed wall."
+    },
+    "obj:cabinet-gf-south-plinth-shelf": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0"
+      ]
+    },
+    "obj:cabinet-gf-sw-red-apothecary": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0"
+      ]
+    },
+    "obj:cap-model-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0",
+        "part:red-room"
+      ]
+    },
+    "obj:display-case-gf-south-windmill-model": {
+      "kind": "mounted_on",
+      "supports": [
+        "obj:cabinet-gf-south-3bay-lit",
+        "obj:wall-gf-south-partition",
+        "part:shed",
+        "part:floor-0"
+      ],
+      "note": "Glass display case seated on GF south display cabinet / counter."
+    },
+    "obj:display-gf-south-3bay-art": {
+      "kind": "mounted_on",
+      "supports": [
+        "obj:cabinet-gf-south-3bay-lit",
+        "part:shed"
+      ]
+    },
+    "obj:display-gf-south-windmill-miniature": {
+      "kind": "rests_on",
+      "supports": [
+        "obj:display-case-gf-south-windmill-model",
+        "part:shed"
+      ]
+    },
+    "obj:display-gf-sw-apothecary-art": {
+      "kind": "mounted_on",
+      "supports": [
+        "obj:cabinet-gf-sw-red-apothecary",
+        "part:shed"
+      ]
+    },
+    "obj:fence-gf-ne-picket": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0"
+      ]
+    },
+    "obj:prop-gf-barrels-redroom-sw-pair": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0"
+      ]
+    },
+    "obj:prop-gf-ceiling-lamps": {
+      "kind": "hangs_from",
+      "supports": [
+        "part:floor-1",
+        "part:shed"
+      ]
+    },
+    "obj:prop-gf-giant-spare-cogwheel": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0",
+        "part:shed"
+      ]
+    },
+    "obj:prop-gf-ne-tv-garland-and-boards": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base",
+        "part:floor-0",
+        "part:shed",
+        "obj:wall-gf-east-partition",
+        "obj:wall-gf-east-alcove",
+        "obj:bench-gf-ne-tv-wall"
+      ]
+    },
+    "obj:prop-gf-north-ne-cabinets-and-signs": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0",
+        "part:shed",
+        "part:red-room"
+      ]
+    },
+    "obj:prop-gf-redroom-east-accents": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:red-room",
+        "part:floor-0"
+      ]
+    },
+    "obj:prop-gf-redroom-east-displays": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:red-room",
+        "part:floor-0"
+      ]
+    },
+    "obj:prop-gf-redroom-roof-wheel": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:red-room"
+      ],
+      "note": "Display gear wheel mounted on Red Room roof/wall."
+    },
+    "obj:prop-gf-south-accent-props": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed",
+        "obj:wall-gf-south-partition",
+        "obj:wall-gf-east-partition",
+        "part:floor-0"
+      ]
+    },
+    "obj:prop-gf-south-floor-props": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0"
+      ]
+    },
+    "obj:kapperij-rope-1": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:kapperij-frame"
+      ],
+      "note": "Braided hemp hoist rope draped over kapperij-frame left cheek-post peg."
+    },
+    "obj:prop-gf-sw-and-kap-details": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed",
+        "part:floor-0",
+        "part:kapperij-frame",
+        "part:base",
+        "obj:cabinet-gf-sw-red-apothecary"
+      ]
+    },
+    "obj:prop-gf-west-sw-bench-and-casks": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0"
+      ]
+    },
+    "obj:runner-handcart-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0"
+      ]
+    },
+    "obj:runner-rear-fence-1": {
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0"
+      ]
+    },
+    "obj:lantern-gf-kapperij-red": {
+      "kind": "hangs_from",
+      "supports": [
+        "part:floor-1"
+      ]
+    },
+    "obj:runner-wall-notice-left": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:base",
+        "part:red-room"
+      ]
+    },
+    "obj:sign-gf-south-exit-light": {
+      "kind": "mounted_on",
+      "supports": [
+        "obj:wall-gf-south-partition",
+        "part:shed"
+      ]
+    },
+    "obj:sign-ground-verfwaren": {
+      "kind": "mounted_on",
+      "supports": [
+        "part:red-room"
+      ]
+    }
+  },
+  "prefix_rules": [
+    {
+      "prefix": "obj:railing-stage-",
+      "kind": "rests_on",
+      "supports": [
+        "part:stage"
+      ]
+    },
+    {
+      "prefix": "obj:stage-weeg-red-eye-plate-",
+      "kind": "mounted_on",
+      "supports": [
+        "part:weeg"
+      ]
+    },
+    {
+      "prefix": "obj:weeg-bracket-flat-",
+      "kind": "mounted_on",
+      "supports": [
+        "part:weeg"
+      ]
+    },
+    {
+      "prefix": "obj:door-flat-",
+      "kind": "mounted_on",
+      "supports": [
+        "part:weeg",
+        "part:thatch",
+        "part:stage"
+      ]
+    },
+    {
+      "prefix": "obj:window-flat-",
+      "kind": "mounted_on",
+      "supports": [
+        "part:weeg"
+      ]
+    },
+    {
+      "prefix": "obj:window-thatch-flat-",
+      "kind": "mounted_on",
+      "supports": [
+        "part:thatch"
+      ]
+    },
+    {
+      "prefix": "obj:door-shed-",
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed",
+        "part:ground",
+        "part:dock"
+      ]
+    },
+    {
+      "prefix": "obj:window-shed-",
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed"
+      ]
+    },
+    {
+      "prefix": "obj:window-gf-",
+      "kind": "mounted_on",
+      "supports": [
+        "part:shed"
+      ]
+    },
+    {
+      "prefix": "obj:door-gf-",
+      "kind": "mounted_on",
+      "supports": [
+        "obj:wall-gf-east-partition",
+        "obj:wall-gf-east-alcove",
+        "obj:wall-gf-south-partition",
+        "part:shed"
+      ]
+    },
+    {
+      "prefix": "obj:wall-gf-",
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0"
+      ]
+    },
+    {
+      "prefix": "obj:drive-barrel-",
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-1",
+        "obj:drive-barrel-1",
+        "obj:drive-barrel-2",
+        "obj:drive-barrel-3",
+        "obj:drive-barrel-4",
+        "obj:drive-barrel-5",
+        "obj:drive-barrel-6"
+      ],
+      "note": "Lower barrels rest on floor-1; stacked upper barrels rest on lower barrels."
+    },
+    {
+      "prefix": "obj:drive-fence-",
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-1"
+      ]
+    },
+    {
+      "prefix": "obj:kapperij-",
+      "kind": "rests_on",
+      "supports": [
+        "part:floor-0",
+        "part:shed",
+        "part:kapperij-frame",
+        "part:tub"
+      ]
+    }
+  ]
+}

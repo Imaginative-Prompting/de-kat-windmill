@@ -1,0 +1,269 @@
+{
+ "segment": "2",
+ "fit": [
+  "au-2052-fence-nw",
+  "au-2052-barrels",
+  "au-2052-cam-w",
+  "au-2052-wrap-s"
+ ],
+ "holdout": "au-2052-fence-ne",
+ "image_size": [
+  3840,
+  2160
+ ],
+ "source": "Reviewed camera orientations from local/bake/cameras_audit_2052.json. Ground control pixels on the asymmetric gear train from the independent coverage solve. The barrels camera constrains orientation and position on the return view.",
+ "gear_points": {
+  "1122": [
+   [
+    "north spindle",
+    [
+     -0.72638,
+     1.66262,
+     4.78
+    ],
+    [
+     1710,
+     1220
+    ]
+   ],
+   [
+    "north spindle",
+    [
+     -0.72638,
+     1.66262,
+     4.42
+    ],
+    [
+     1740,
+     1520
+    ]
+   ],
+   [
+    "north spindle",
+    [
+     -0.72638,
+     1.66262,
+     4.08
+    ],
+    [
+     1760,
+     1780
+    ]
+   ],
+   [
+    "lower wallower axis",
+    [
+     0,
+     0,
+     5.1172
+    ],
+    [
+     2520,
+     880
+    ]
+   ],
+   [
+    "upright shaft",
+    [
+     0,
+     0,
+     4.4
+    ],
+    [
+     2480,
+     1340
+    ]
+   ]
+  ],
+  "1528": [
+   [
+    "wallower axis",
+    [
+     0,
+     0,
+     5.2572
+    ],
+    [
+     1050,
+     380
+    ]
+   ],
+   [
+    "upright shaft",
+    [
+     0,
+     0,
+     4.55
+    ],
+    [
+     1340,
+     1280
+    ]
+   ],
+   [
+    "upright shaft",
+    [
+     0,
+     0,
+     3.95
+    ],
+    [
+     1500,
+     1850
+    ]
+   ],
+   [
+    "cam wheel hub",
+    [
+     -0.429,
+     -0.187,
+     4.07
+    ],
+    [
+     1940,
+     1460
+    ]
+   ]
+  ],
+  "1972": [
+   [
+    "upright shaft",
+    [
+     0,
+     0,
+     4.5
+    ],
+    [
+     2250,
+     580
+    ]
+   ],
+   [
+    "upright shaft",
+    [
+     0,
+     0,
+     4.05
+    ],
+    [
+     2260,
+     1280
+    ]
+   ],
+   [
+    "upright shaft",
+    [
+     0,
+     0,
+     3.75
+    ],
+    [
+     2270,
+     1440
+    ]
+   ],
+   [
+    "south spindle",
+    [
+     0.72638,
+     -1.66262,
+     4.72
+    ],
+    [
+     1030,
+     320
+    ]
+   ],
+   [
+    "south spindle",
+    [
+     0.72638,
+     -1.66262,
+     4.35
+    ],
+    [
+     1130,
+     620
+    ]
+   ],
+   [
+    "south spindle",
+    [
+     0.72638,
+     -1.66262,
+     3.7
+    ],
+    [
+     1260,
+     1080
+    ]
+   ]
+  ]
+ },
+ "plumb_frames": [
+  1078,
+  1092,
+  1158,
+  1175,
+  1197,
+  1221,
+  1240,
+  1280,
+  1303,
+  1350,
+  1400,
+  1411,
+  1479,
+  1507,
+  1547,
+  1590,
+  1630,
+  1665,
+  1707,
+  1728,
+  1812,
+  1855,
+  1887,
+  1924,
+  1954,
+  2011,
+  2033
+ ],
+ "epipolar_pairs": [
+  [
+   "au-2052-fence-nw",
+   "au-2052-barrels"
+  ],
+  [
+   "au-2052-cam-w",
+   "au-2052-wrap-s"
+  ],
+  [
+   "au-2052-fence-ne",
+   "au-2052-wrap-s"
+  ],
+  [
+   "au-2052-fence-ne",
+   "au-2052-cam-w"
+  ]
+ ],
+ "orientation_sigma_deg": 3,
+ "gear_sigma_px": 20,
+ "gravity_sigma_deg": 1.5,
+ "position_sigma_m": 0.12,
+ "modeled_shaft_foot_z": 4.7,
+ "holdout_photo_tilt_deg": -2.1,
+ "comparison": {
+  "prior_release": "74fb317",
+  "prior_holdout_position_cm": 30.37282118624732,
+  "prior_holdout_orientation_deg": 10.20527930930891,
+  "prior_holdout_shaft_tilt_deg": -10.06,
+  "four_fixed_anchor_trial": {
+   "holdout_position_cm": 32.4,
+   "holdout_orientation_deg": 11.84,
+   "holdout_shaft_tilt_deg": -11.9,
+   "accepted": false,
+   "reason": "Exact orientations from four independent single-frame model fits worsened the withheld orientation and produced bad sparse points."
+  }
+ }
+}

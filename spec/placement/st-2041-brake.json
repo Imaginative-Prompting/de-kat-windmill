@@ -1,0 +1,189 @@
+{
+  "camera": "st-2041-brake",
+  "note": "Re-solved on 100% static part:thatch geometry (left/right silhouettes + static z=16.05 m curb lip across corners c7, c0, c1, f=15.582 mm). The 6 static part:thatch controls sit on those same contours (7.4 cm median = fit residual); independent validation is held-out obj:window-thatch-flat-7 (73 cm S -> 29.3 cm NE on dc7c2420, now agreeing with 2058's 23.7 cm N) and obj:window-thatch-flat-0 (awaiting Step 5 s=0.63 pack).",
+  "controls": [
+    {
+      "on": "part:thatch",
+      "his": [
+        408,
+        555
+      ],
+      "model_xyz": [
+        2.9181,
+        0.1071,
+        14.2002
+      ],
+      "read_on": "6fc20559b682c280",
+      "note": "Static left thatch silhouette corner c7 at z=14.20 m"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        745,
+        445
+      ],
+      "model_xyz": [
+        2.6982,
+        0.099,
+        16.0459
+      ],
+      "read_on": "6fc20559b682c280",
+      "note": "Static upper-left thatch-to-curb corner c7 at z=16.05 m"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        1240,
+        540
+      ],
+      "model_xyz": [
+        1.8379,
+        1.9779,
+        16.0459
+      ],
+      "read_on": "6fc20559b682c280",
+      "note": "Static center-top thatch-to-curb corner c0 at z=16.05 m"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        1558,
+        845
+      ],
+      "model_xyz": [
+        -0.099,
+        2.6982,
+        16.0459
+      ],
+      "read_on": "6fc20559b682c280",
+      "note": "Static upper-right thatch-to-curb corner c1 at z=16.05 m"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        1565,
+        1420
+      ],
+      "model_xyz": [
+        -0.118,
+        3.2179,
+        12.3999
+      ],
+      "read_on": "6fc20559b682c280",
+      "note": "Static right thatch silhouette corner c1 at z=12.40 m"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        1618,
+        2005
+      ],
+      "model_xyz": [
+        -0.1385,
+        3.7775,
+        10.6001
+      ],
+      "read_on": "6fc20559b682c280",
+      "note": "Static lower-right thatch silhouette corner c1 at z=10.60 m"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:window-thatch-flat-0",
+      "features": [
+        {
+          "his": [
+            1325,
+            1750
+          ],
+          "model_xyz": [
+            1.1419,
+            3.2655,
+            10.7279
+          ],
+          "note": "top-left outer frame corner"
+        },
+        {
+          "his": [
+            1422,
+            1795
+          ],
+          "model_xyz": [
+            0.5887,
+            3.528,
+            10.7451
+          ],
+          "note": "top-right outer frame corner"
+        },
+        {
+          "his": [
+            1392,
+            2055
+          ],
+          "model_xyz": [
+            0.6549,
+            3.7813,
+            9.9419
+          ],
+          "note": "bottom-right outer frame corner"
+        },
+        {
+          "his": [
+            1308,
+            2025
+          ],
+          "model_xyz": [
+            1.2081,
+            3.5188,
+            9.9246
+          ],
+          "note": "bottom-left outer frame corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:window-thatch-flat-7",
+      "features": [
+        {
+          "his": [
+            735,
+            634
+          ],
+          "model_xyz": [
+            2.6177,
+            0.9877,
+            13.9868
+          ],
+          "note": "top-left outer frame corner (red trim)"
+        },
+        {
+          "his": [
+            505,
+            768
+          ],
+          "model_xyz": [
+            2.7628,
+            1.0611,
+            12.9315
+          ],
+          "note": "bottom-left outer frame corner (red trim)"
+        },
+        {
+          "his": [
+            646,
+            792
+          ],
+          "model_xyz": [
+            2.4585,
+            1.5927,
+            12.9229
+          ],
+          "note": "bottom-right outer sill corner (red trim)"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": []
+}

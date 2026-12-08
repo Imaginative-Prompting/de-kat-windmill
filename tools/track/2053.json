@@ -1,0 +1,151 @@
+{
+  "clip": "2053",
+  "expected_frames": 1877,
+  "threads": 14,
+  "feature_width": 1600,
+  "max_features": 2600,
+  "initial_focal_source": "local/probe-solve/IMG_2053/summary.json",
+  "sequential_passes": [
+    {
+      "overlap": 20,
+      "quadratic": true
+    },
+    {
+      "overlap": 21,
+      "quadratic": false
+    }
+  ],
+  "bridge_schedule": "2053-bridge-pairs.json",
+  "learned_batches": [
+    {
+      "start": 0,
+      "stop": 353,
+      "match_keypoints": 1200,
+      "pairs_per_ticket": 80
+    },
+    {
+      "start": 353,
+      "stop": 810,
+      "match_keypoints": 640,
+      "pairs_per_ticket": 80
+    }
+  ],
+  "first_bridge_count": 651,
+  "flow_spans": [
+    [
+      135,
+      154
+    ],
+    [
+      247,
+      276
+    ],
+    [
+      497,
+      551
+    ],
+    [
+      632,
+      651
+    ],
+    [
+      735,
+      752
+    ],
+    [
+      770,
+      789
+    ],
+    [
+      947,
+      979
+    ],
+    [
+      1027,
+      1049
+    ],
+    [
+      1106,
+      1139
+    ],
+    [
+      1409,
+      1444
+    ],
+    [
+      1680,
+      1704
+    ]
+  ],
+  "revisits": "2053-revisits.json",
+  "cuts": [
+    263,
+    779,
+    965,
+    1122
+  ],
+  "raft_range": [
+    952,
+    974
+  ],
+  "raft_weights": "~/.cache/torch/hub/checkpoints/raft_large_C_T_SKHT_V2-ff5fadd5.pth",
+  "whip": "2053-whip.json",
+  "yaw_bin_deg": 15,
+  "pitch_bin_deg": 15,
+  "cell_m": 1.5,
+  "turns": [
+    {
+      "first": 620,
+      "last": 639,
+      "targets": [
+        626,
+        627,
+        628,
+        629
+      ]
+    },
+    {
+      "first": 771,
+      "last": 788,
+      "targets": [
+        777,
+        778,
+        779,
+        780
+      ]
+    },
+    {
+      "first": 1027,
+      "last": 1045,
+      "targets": [
+        1034,
+        1035,
+        1036,
+        1037
+      ]
+    }
+  ],
+  "bundle_stage": "three-visits",
+  "unreliable_ranges": [
+    {
+      "first": 0,
+      "last": 282,
+      "reason": "Opening walk and north window visit. At f189 the settled north spindle misses by about 85 cm. The north rim also misses through f248. The window leaves view near f265; f283 is the first independently checked open-chalk pose. The location of the drift onset within this interval is unresolved."
+    },
+    {
+      "first": 626,
+      "last": 632,
+      "reason": "Runner turn. Image-supported resection retains a 0.47 m discontinuity between frames 629 and 630."
+    },
+    {
+      "first": 777,
+      "last": 783,
+      "reason": "Person occludes the pass at the stair. Image-supported resection retains a 0.51 m discontinuity between frames 780 and 781."
+    },
+    {
+      "first": 1702,
+      "last": 1876,
+      "reason": "SW dead-end revisit after the last cross-visit check at f1701. The cabinet wall measured at f1744 and f1806 duplicates the f1057 wall with a 1.24 m separation along the wall normal."
+    }
+  ]
+}

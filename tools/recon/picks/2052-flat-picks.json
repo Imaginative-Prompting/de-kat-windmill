@@ -1,0 +1,12 @@
+{
+ "about": "Flat boards picked in the IMG_2052 frames (full undistorted frames, 1919 x 1078) for flat_check.py solve: depth cannot see a board slid along its wall. 'views' = the same centre in several frames; 'corners' / 'top' = outline in one sharp frame, put on a plane through the stereo points inside it. Picked 7 Dec.",
+ "points": {
+  "obj:sign-stage-door-danger": {"move": "stair", "views": [[554, 458.5, 177.9], [584, 546.3, 241.4], [615, 399.1, 326.9]], "note": "centre of the round board"},
+  "obj:sign-drive-krommenie": {"move": "drive", "frame": 1367, "corners": [[110.0, 322.7], [536.0, 352.7], [544.0, 555.3], [145.3, 606.7]], "views": [[1369, 393.3, 451.3], [1118, 343.6, 474.3]], "note": "blue board"},
+  "obj:drive-extinguisher-photo-1": {"move": "drive", "frame": 1367, "corners": [[602.5, 413.0], [781.5, 413.0], [787.0, 540.5], [615.0, 556.5]], "check_frame": 1118, "note": "framed photo of the paint workshop, under the extinguisher pictogram"},
+  "obj:sign-drive-panorama": {"move": "drive", "frame": 1367, "corners": [[1054.7, 268.0], [1424.3, 263.3], [1422.3, 461.3], [1063.3, 490.0]], "splat_depth": "local/recon/splat/2052-v4-median/out/renders/depth-f001367.npz", "anchor": [[1367, 1063.3, 490.0], [1118, 632.4, 476.0]], "note": "framed panorama print behind glass: plane direction from the splat, position from its bottom-left corner seen from both sides of the floor"},
+  "obj:sign-drive-exit-board": {"move": "drive", "frame": 1400, "top": [[332.5, 187.5], [830.6, 145.0]], "region": [[345, 200], [820, 165], [850, 560], [520, 620]], "check_frame": 1408, "note": "EXIT board: top corners (rope frame); the bottom is hidden by the stair rail"},
+  "obj:sign-drive-exit-light": {"move": "drive", "views": [[1860, 467.6, 196.6], [1263, 506.4, 243.1], [1131, 1463.6, 413.5]], "note": "lit green face (south)"},
+  "obj:sign-drive-exit-light-n": {"move": "drive", "views": [[1073, 380.2, 656.8], [1118, 203.0, 540.0]], "note": "lit green face (north); short baseline, about 6 cm in depth"}
+ }
+}

@@ -1,0 +1,321 @@
+{
+  "floor": "stage",
+  "pass": "f",
+  "auditor": "audit-f",
+  "date": "2026-12-01",
+  "compared_against": "spec/inventory/stage.json (28 items, Pass E merged at commit 6c52228)",
+  "proof_sheets": [
+    "review/audit-f/stage-pass-e-verification-proof.jpg",
+    "review/audit-f/stage-pass-f-additions-proof.jpg"
+  ],
+  "search_method": {
+    "clips_audited": [
+      {
+        "clip": "IMG_2038.MOV",
+        "total_frames": 151,
+        "frames_inspected": 151,
+        "how": "All 151 frames decoded on CPU (nice -n 10) with exact ffprobe presentation ordinals, PTS, and Laplacian sharpness into 6 labeled 5x6 contact sheets and visually inspected in full, plus 4 native 4K (3840x2160) frames (f0004, f0050, f0104, f0150) examined at 1:1 and 2x crop."
+      },
+      {
+        "clip": "IMG_2039.MOV",
+        "total_frames": 508,
+        "frames_inspected": 508,
+        "how": "All 508 portrait frames decoded on CPU (nice -n 10) into 17 labeled 6x5 contact sheets and visually inspected in full, plus 9 native 4K portrait (2160x3840) frames (f0020, f0070, f0126, f0189, f0295, f0320, f0366, f0437, f0507) examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2040.MOV",
+        "total_frames": 259,
+        "frames_inspected": 259,
+        "how": "All 259 frames decoded on CPU (nice -n 10) into 9 labeled 5x6 contact sheets and visually inspected in full, plus 8 native 4K frames (f0042, f0049, f0098, f0136, f0221, f0240, f0255, f0257) examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2041.MOV",
+        "total_frames": 160,
+        "frames_inspected": 160,
+        "how": "All 160 frames decoded on CPU (nice -n 10) into 6 labeled 5x6 contact sheets and visually inspected in full, plus 6 native 4K frames (f0004, f0030, f0050, f0090, f0102, f0159) examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2042.MOV",
+        "total_frames": 99,
+        "frames_inspected": 99,
+        "how": "All 99 frames decoded on CPU (nice -n 10) into 4 labeled 5x6 contact sheets and visually inspected in full, plus 3 native 4K frames (f0008, f0056, f0097) examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2043.MOV",
+        "total_frames": 153,
+        "frames_inspected": 153,
+        "how": "All 153 frames decoded on CPU (nice -n 10) into 6 labeled 5x6 contact sheets and visually inspected in full, plus native 4K f0066 checked (NE outer railing overlooking Zaan/De Zoeker; no omitted stage fixtures)."
+      },
+      {
+        "clip": "IMG_2044.MOV",
+        "total_frames": 138,
+        "frames_inspected": 138,
+        "how": "All 138 frames decoded on CPU (nice -n 10) into 5 labeled 5x6 contact sheets and visually inspected in full (telephoto across Zaan at neighboring mill De Zoeker; zero De Kat stage geometry)."
+      },
+      {
+        "clip": "IMG_2045.MOV",
+        "total_frames": 199,
+        "frames_inspected": 199,
+        "how": "All 199 frames decoded on CPU (nice -n 10) into 7 labeled 5x6 contact sheets and visually inspected in full, plus 7 native 4K frames (f0000, f0014, f0070, f0132, f0142, f0175, f0183) examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2046.MOV",
+        "total_frames": 178,
+        "frames_inspected": 178,
+        "how": "All 178 frames decoded on CPU (nice -n 10) into 6 labeled 5x6 contact sheets and visually inspected in full, plus 5 native 4K frames (f0014, f0038, f0070, f0174, f0176) examined at 1:1 and 2x crop."
+      },
+      {
+        "clip": "IMG_2051.MOV",
+        "total_frames": 340,
+        "frames_inspected": 340,
+        "how": "All 340 frames decoded on CPU (nice -n 10) into 12 labeled 5x6 contact sheets and visually inspected in full, plus 4 native 4K frames (f0171, f0203, f0242, f0276) examined at 1:1 and 2x crop."
+      },
+      {
+        "clip": "IMG_2052.MOV",
+        "total_frames": 2042,
+        "frames_inspected": 611,
+        "frame_range": "f0000-f0610 (t = 0.000-27.450 s; complete stage traversal through NW Flat 2 stage door entry)",
+        "how": "All 611 stage frames decoded on CPU (nice -n 10) into 21 labeled 5x6 contact sheets and visually inspected in full, plus 9 native 4K frames (f0025, f0163, f0193, f0229, f0255, f0284, f0313, f0550, f0594) examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2058.jpeg, IMG_2062.jpeg, IMG_2065.jpeg, IMG_2068.jpeg + IMG_2066.MOV (exterior cross-check for full 360-degree octagon thatch/weeg verification)",
+        "total_frames": 155,
+        "frames_inspected": 22,
+        "how": "All 4 EXIF-transposed native exterior stills (4032x3024 / 3024x4032) plus 18 native 4K frames of IMG_2066.MOV (f0000-f0150, including f0040, f0050, f0080, f0100, f0110) examined at 1:1, 2x, 3x, and 4x crop with exact regular-octagon facet projection math to verify all 8 weeg and thatch facets."
+      }
+    ],
+    "summary": "Inspected all 2,796 stage video frames across all 11 briefed stage clips (99 labeled contact sheets), plus 56 native 4K stage frames, 4 EXIF-transposed native exterior stills, and 18 native 4K cross-check frames from IMG_2066.MOV covering SE/S/SW thatch facets not angled in the on-stage clips. Independently confirmed Pass E's 5th thatch window (e-st-window-thatch-flat4-mid) and all Pass E refinements at 1:1 native resolution. Found TWO genuine unrecorded architectural openings on SE Flat 6 (above the open SE stage door st-door-se-closed) that were missed by Passes A-E because the on-stage clips stand directly beneath Flat 6 facing W/SW and IMG_2068.jpeg only reaches Flat 5: (1) f-st-window-thatch-flat6-mid — the SIXTH recessed green-framed mid-height thatch window, centered at mid-height on SE Flat 6 (completing a clean 4-fold mid-height pattern across ALL FOUR even flats 0, 2, 4, and 6, while odd flats 3 and 7 carry upper-loft windows and opposite odd flats 1 and 5 are blank reed thatch); and (2) f-st-prop-thatch-flat6-upper-hatch — a tall narrow vertical dark-green painted recessed timber opening/hatch with horizontal bottom sill centered on upper SE Flat 6 directly flush beneath the dark-green cap-collar skirt (kruiring), confirmed simultaneously with f-st-window-thatch-flat6-mid in IMG_2066.MOV f0040/f0050/f0100/f0110 and independently in native still IMG_2065.jpeg. Ruled out 8 4K look-alike candidates at 1:1/2x native resolution and flagged 1 stale Pass A plan_points citation in st-door-se-closed plus 2 minor detail notes."
+  },
+  "pass_e_verification": {
+    "status": "all_confirmed_with_extension_on_flat6",
+    "items_checked": [
+      {
+        "id": "e-st-window-thatch-flat4-mid",
+        "verdict": "CONFIRMED",
+        "evidence_checked": "IMG_2068.jpeg (native 4032x3024), IMG_2065.jpeg (native 4032x3024), IMG_2066.MOV f0080/f0110 (4K), plus overlap proofs IMG_2052 f0193 (pts 5211, t=8.685 s) and IMG_2051 f0242 (pts 4840, t=8.067 s).",
+        "notes": "Confirmed at 1:1 native resolution: recessed 2x3 light-green casement window in bright-green angled reveals centered at mid-height on SW Flat 4 directly above closed SW door d-st-door-sw-flat4-closed, with Flat 3 upper-loft window simultaneously visible to upper-left. Pass E's alternating even-mid / odd-upper pattern is confirmed AND now completed by Pass F's finding on SE Flat 6 (f-st-window-thatch-flat6-mid), giving SIX standard recessed 2x3 thatch windows: ALL FOUR even flats at mid-height (Flats 0, 2, 4, 6), TWO opposite odd flats at upper-loft (Flats 3, 7), and TWO opposite odd flats blank (Flats 1, 5)."
+      },
+      {
+        "id": "window-stage-thatch-openings",
+        "verdict": "CONFIRMED_PASS_E_CORRECTION_EXTENDED_TO_6",
+        "evidence_checked": "IMG_2052 f0193, IMG_2051 f0242, IMG_2046 f0070, IMG_2041 f0050, IMG_2040 f0049, IMG_2058.jpeg, IMG_2062.jpeg, IMG_2065.jpeg, IMG_2068.jpeg, IMG_2066 f0080/f0110.",
+        "notes": "Pass E's flat-reassignment of the IMG_2051 f0242 / IMG_2052 f0193 pair to Flat 2 (mid-height) + Flat 3 (upper-loft) and confirmation of Flat 1 blank are 100% verified. Description should now be updated from 'FIVE (5)' to 'SIX (6)' to include SE Flat 6 mid-height (f-st-window-thatch-flat6-mid) and note Flat 5 blank opposite Flat 1."
+      },
+      {
+        "id": "st-machine-tail-and-winding-wheel",
+        "verdict": "CONFIRMED",
+        "evidence_checked": "IMG_2046 f0014 (pts 280, t=0.467 s), IMG_2045 f0000 (pts 0, t=0.000 s), IMG_2040 f0049 (pts 980, t=1.633 s).",
+        "notes": "All Pass E tail-pole refinements confirmed at 1:1 4K: rusted forged-iron U-shackle + metal teardrop thimble joining vertical brake rope to thick braided natural-hemp lower pull-rope knotted around upper white cross-cleat, small dark-green/black iron pulley block (katrol) on underside directly below upper red through-pin, and thin metallic conductor wire in black standoff clamps down the white-chamfered underside."
+      },
+      {
+        "id": "st-door-nw-flat2",
+        "verdict": "CONFIRMED",
+        "evidence_checked": "IMG_2052 f0594 (pts 16038, t=26.730 s), IMG_2052 f0550 (pts 14850, t=24.750 s), IMG_2046 f0176 (pts 3520, t=5.867 s).",
+        "notes": "Pass E's curved dark-green timber thatch dormer cheek with bright-red outer trim right of the white right doorframe jamb is confirmed at 1:1 4K."
+      },
+      {
+        "id": "st-machine-cap-sails-and-brake-lever",
+        "verdict": "CONFIRMED",
+        "evidence_checked": "IMG_2052 f0229 (pts 6183), f0255 (pts 6885), f0284 (pts 7668), f0313 (pts 8451), IMG_2038 f0004/f0050/f0104.",
+        "notes": "Pass E's sail refinements (white serif rear numerals 1-4, stacked 1-4 white dot tallies, white circular disc with central peg, outer trailing lattice tip galvanized eye-loop) are all confirmed at 1:1 4K. Minor note: IMG_2038 f0004/f0050/f0104 and IMG_2052 f0313 show each rear black windboard carries TWO matching stacked dot-tally groups along the board (one inboard and one outboard of the white numeral/disc)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "f-st-window-thatch-flat6-mid",
+      "kind": "window",
+      "description": "SIXTH photographed recessed green-framed mid-height thatch window set in the tapered reed-thatched octagon body, centered at mid-height on SE Flat 6 directly above the open SE stage door (st-door-se-closed) and immediately clockwise/right of the weathered pale-grey Flat 5/6 hip ridge. Omitted from window-stage-thatch-openings (which counts 5 windows: Flats 0, 2, 4 mid-height and Flats 3, 7 upper-loft) because all on-stage clips stand directly beneath Flat 6 facing W/SW and IMG_2068.jpeg only views Flats 3-5 before Flat 6 curves out of sight. Clearly visible in oblique profile in IMG_2066.MOV f0040, f0050, f0080, f0100, and f0110 simultaneously with e-st-window-thatch-flat4-mid on SW Flat 4 across blank S/SW Flat 5 (exact regular-octagon azimuth projection at camera azimuth 206.9 deg places Flat 4 center at x=490, Flat 5 corners at [699, 1144] matching the blank broad facet and pale-grey Flat 5/6 ridge at x=1144, and Flat 6 corners at [1144, 1355] directly containing this window). Completes De Kat's symmetric 6-window thatch pattern: ALL FOUR even flats carry a mid-height recessed 2x3 thatch window (Flats 0, 2, 4, 6), TWO opposite odd flats carry an upper-loft 2x3 thatch window (Flats 3, 7), and TWO opposite odd flats are blank reed thatch (Flats 1, 5).",
+      "relative_position": "Centered at mid-height (3rd-floor/luizolder tier, matching Flats 0, 2, and 4 mid-height thatch windows) in the tapered SE reed thatch facet of Flat 6, directly vertically above the open SE Flat 6 stage door (st-door-se-closed) and below f-st-prop-thatch-flat6-upper-hatch.",
+      "size": "approx 0.60 m wide x 0.72 m tall (matching Flats 0, 2, and 4 mid-height 2x3 thatch windows)",
+      "evidence": [
+        {
+          "clip": "IMG_2066",
+          "frame": 80,
+          "pts": 1600,
+          "time_s": 2.666667,
+          "where": "lower-right oblique edge of the tapered reed thatch body on SE Flat 6 just above the green lower thatch netting, simultaneously showing e-st-window-thatch-flat4-mid on SW Flat 4 across blank S/SW Flat 5"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 110,
+          "pts": 2200,
+          "time_s": 3.666667,
+          "where": "lower-right oblique edge of the reed thatch body on SE Flat 6, simultaneously showing BOTH this mid-height window and f-st-prop-thatch-flat6-upper-hatch directly above it on Flat 6, plus e-st-window-thatch-flat4-mid on Flat 4"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 100,
+          "pts": 2000,
+          "time_s": 3.333333,
+          "where": "lower-right oblique SE Flat 6 thatch facet clearly resolving the recessed dark top reveal, vertical green casement/reveal frame, and angled green sill"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 50,
+          "pts": 1000,
+          "time_s": 1.666667,
+          "where": "lower-right SE Flat 6 thatch facet visible unobscured below the rotating sail"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2066",
+          "frame": 80,
+          "pts": 1600,
+          "time_s": 2.666667,
+          "image_size": [3840, 2160],
+          "pixels": [
+            [1986, 1188],
+            [2012, 1188],
+            [2030, 1264],
+            [2004, 1264]
+          ],
+          "note": "Four corners (TL, TR, BR, BL) of recessed green-framed mid-height thatch window on SE Flat 6 in 4K native frame IMG_2066 f0080."
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 110,
+          "pts": 2200,
+          "time_s": 3.666667,
+          "image_size": [3840, 2160],
+          "pixels": [
+            [1992, 1264],
+            [2016, 1264],
+            [2036, 1340],
+            [2012, 1340]
+          ],
+          "note": "Four corners (TL, TR, BR, BL) of recessed green-framed mid-height thatch window on SE Flat 6 in 4K native frame IMG_2066 f0110 (simultaneously showing f-st-prop-thatch-flat6-upper-hatch above it)."
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Not present in current mill.glb or spec/inventory/stage.json (window-stage-thatch-openings currently stops at 5 windows and omits SE Flat 6)."
+      }
+    },
+    {
+      "id": "f-st-prop-thatch-flat6-upper-hatch",
+      "kind": "window",
+      "description": "Tall narrow vertical dark-green painted recessed timber opening / upper cap-loft hatch or shuttered slot centered on upper SE Flat 6 directly flush beneath the dark-green horizontal cap-collar trim skirt (kruiring), immediately right of the weathered pale-grey Flat 5/6 hip ridge and directly vertically above f-st-window-thatch-flat6-mid. Unlike the standard 2x3 upper-loft casement windows on Flats 3 and 7 (which sit ~1.5 window-heights below the cap collar in light-green frames with red trim), this tall dark-green vertical framed panel/recess abuts the underside of the green cap-collar ring at its top, extends ~1.6-1.8 m straight down the upper reed thatch (~2.2x taller than a standard thatch window), and terminates in a crisp horizontal dark-green sill above a recessed dark shadow slot. Confirmed independently across two separate captures (native 4032x3024 still IMG_2065.jpeg and 4K clip IMG_2066.MOV f0040, f0050, f0100, f0110; obscured by the descending sail in IMG_2068.jpeg) and proven to sit dead-center on SE Flat 6 by regular-octagon facet projection (predicted Flat 6 corners at y=550 in f0110: [1043, 1210], center 1127; feature spans [1092, 1168]).",
+      "relative_position": "Centered on the upper reed thatch of SE Flat 6 immediately beneath and touching the dark-green horizontal cap-collar trim skirt (kruiring), directly vertically above f-st-window-thatch-flat6-mid and st-door-se-closed.",
+      "size": "approx 0.45 m wide x 1.65 m tall",
+      "evidence": [
+        {
+          "clip": "IMG_2065.jpeg",
+          "frame": 0,
+          "pts": 0,
+          "time_s": 0.0,
+          "where": "upper-right oblique SE Flat 6 reed thatch directly beneath the green cap-collar skirt and right of the descending sail, showing full vertical dark-green framed recess and crisp horizontal bottom sill"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 110,
+          "pts": 2200,
+          "time_s": 3.666667,
+          "where": "upper-right SE Flat 6 reed thatch directly beneath the green cap-collar skirt and right of the weathered pale-grey Flat 5/6 hip ridge, simultaneously showing f-st-window-thatch-flat6-mid directly below it on Flat 6"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 100,
+          "pts": 2000,
+          "time_s": 3.333333,
+          "where": "upper-right SE Flat 6 reed thatch unobscured beneath the horizontal right sail"
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 50,
+          "pts": 1000,
+          "time_s": 1.666667,
+          "where": "upper-right SE Flat 6 reed thatch unobscured directly below the green cap-collar ring"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2065.jpeg",
+          "frame": 0,
+          "pts": 0,
+          "time_s": 0.0,
+          "image_size": [4032, 3024],
+          "pixels": [
+            [1850, 1236],
+            [1872, 1236],
+            [1890, 1356],
+            [1868, 1356]
+          ],
+          "note": "Four corners (TL, TR, BR, BL) of the tall vertical dark-green recessed timber opening/hatch beneath the green cap-collar skirt on SE Flat 6 in EXIF-transposed native still IMG_2065.jpeg."
+        },
+        {
+          "clip": "IMG_2066",
+          "frame": 110,
+          "pts": 2200,
+          "time_s": 3.666667,
+          "image_size": [3840, 2160],
+          "pixels": [
+            [1890, 874],
+            [1914, 874],
+            [1934, 1026],
+            [1910, 1026]
+          ],
+          "note": "Four corners (TL, TR, BR, BL) of the tall vertical dark-green recessed timber opening/hatch beneath the green cap-collar skirt on SE Flat 6 in 4K native frame IMG_2066 f0110."
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Not present in current mill.glb or spec/inventory/stage.json."
+      }
+    }
+  ],
+  "existing_item_corrections_and_refinements": [
+    {
+      "id": "window-stage-thatch-openings",
+      "type": "count_and_pattern_update",
+      "detail": "Update count from FIVE (5) to SIX (6) standard recessed 2x3 thatch windows once f-st-window-thatch-flat6-mid is merged: ALL FOUR even flats carry mid-height windows (Flats 0, 2, 4, 6), TWO opposite odd flats carry upper-loft windows (Flats 3, 7), and TWO opposite odd flats are confirmed blank reed thatch (Flat 1 in IMG_2046 f0070 / IMG_2062.jpeg; Flat 5 in IMG_2066 f0080/f0110 and IMG_2068.jpeg). Separately note the tall dark-green vertical upper cap-collar hatch/slot on SE Flat 6 (f-st-prop-thatch-flat6-upper-hatch)."
+    },
+    {
+      "id": "st-door-se-closed",
+      "type": "stale_plan_points_and_minor_refinement",
+      "detail": "Remove stale Pass A plan_points entry citing IMG_2046 f0158 (pts 3160, t=5.267 s, pixels [[2450, 1980], [2840, 2000]]) — IMG_2046 f0158 films Flat 1 and the open dark-green exterior of the NW Flat 2 door (st-door-nw-flat2), NOT the SE Flat 6 door. Minor visual refinement: IMG_2038 f0004 (pts 80, t=0.133 s) at 2x 4K confirms st-door-se-closed also has a white wall-mounted wooden doorstop catch behind the open blue-grey leaf (matching st-door-nw-flat2)."
+    },
+    {
+      "id": "st-machine-cap-sails-and-brake-lever",
+      "type": "minor_detail_refinement",
+      "detail": "IMG_2038 f0004/f0050/f0104 and IMG_2052 f0313 at 1:1 4K show each rear black windboard carries TWO matching stacked white dot-tally groups along the board (one inboard and one outboard of the white serif numeral and circular white disc)."
+    }
+  ],
+  "ruled_out_4k_candidates": [
+    {
+      "candidate": "Apparent diagonal metal link chain across upper-right winding-wheel spokes (IMG_2045 f0000, pts 0, t=0.000 s)",
+      "resolution": "Ruled out at 1:1 4K: braided natural-hemp lower brake pull-rope hanging through the rusted forged-iron U-shackle/thimble behind the spokes (already in st-machine-tail-and-winding-wheel) plus thin tan wheel-locking cord (already in c-st-prop-tail-anchor-hemp-rope-and-shackle)."
+    },
+    {
+      "candidate": "Apparent reddish/orange deck clamp beside west stage gate (IMG_2052 f0163, pts 4401, t=7.335 s)",
+      "resolution": "Ruled out at 1:1 4K: reddish-brown timber joist/plank edge plus recessed black forged-iron krui-oog anchor staple seen through the floorboard gap (already in prop-stage-deck and c-st-prop-deck-krui-ogen-ring)."
+    },
+    {
+      "candidate": "Dark-green rectangular timber structures projecting outside E/NE outer railing (IMG_2045 f0175/f0183, pts 3500/3660, t=5.833/6.100 s)",
+      "resolution": "Ruled out at 1:1 4K: ground-level riverside green-capped timber jetty piling and waterfront fence far below the stage at Zaan water level (exterior/grounds context, not attached to stage)."
+    },
+    {
+      "candidate": "Curved dark horn-like silhouettes behind upper sail stocks (IMG_2039 f0320, pts 6400, t=10.667 s; IMG_2051 f0276, pts 5520, t=9.200 s)",
+      "resolution": "Ruled out at 1:1 4K: edge-on foreshortened profile of the upper rotating sail stock, lattice, and windboard (already in st-machine-cap-sails-and-brake-lever)."
+    },
+    {
+      "candidate": "Circular white-and-red 'DANGER WALK DOWN STAIRS BACKWARDS' warning plaque visible inside open NW Flat 2 doorway (IMG_2052 f0550/f0594, pts 14850/16038, t=24.750/26.730 s)",
+      "resolution": "Cross-floor duplicate: already cataloged in spec/inventory/drive-floor.json as sign-stage-door-danger."
+    },
+    {
+      "candidate": "Two dark oval holes at ~1/3 height on Flat 0/1 and Flat 1/2 reed thatch hip ridges (IMG_2046 f0070, pts 1400, t=2.333 s)",
+      "resolution": "Ruled out at 2x 4K: irregular bird/weathering cavities in the reed thatch, not constructed vents or hardware."
+    },
+    {
+      "candidate": "Tiny gold/yellow square inside top-left pane of Flat 3 weeg window (IMG_2051 f0203, pts 4060, t=6.767 s)",
+      "resolution": "Ruled out at 2x 4K: tiny (~4 cm) interior glass decal/reflection inside drive-floor glazing, not an exterior stage fixture."
+    },
+    {
+      "candidate": "Corner Flat 6/7 red eye-plate check (IMG_2040 f0221/f0255, pts 4420/5100, t=7.367/8.500 s)",
+      "resolution": "Verified absent at 1:1 4K: pale-mint clapboard corner beside open SE Flat 6 door has no red eye-plate (confirming De Kat has exactly 5 weeg red eye-plates plus 2 red gate brackets, all already cataloged)."
+    }
+  ]
+}

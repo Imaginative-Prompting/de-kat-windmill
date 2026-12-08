@@ -1,0 +1,174 @@
+{
+  "camera": "df-2052-cam-w",
+  "controls": [
+    {
+      "on": "part:floor-1",
+      "his": [
+        780,
+        1760
+      ],
+      "model_xyz": [
+        0.7937,
+        -0.5773,
+        5.29
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:base",
+      "his": [
+        2580,
+        240
+      ],
+      "model_xyz": [
+        -3.0011,
+        -2.7417,
+        6.373
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:floor-1",
+      "his": [
+        3200,
+        1780
+      ],
+      "model_xyz": [
+        -1.6902,
+        0.3493,
+        5.29
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:drive-hose-reel-1",
+      "on": "part:base",
+      "contacts": [
+        [
+          350,
+          970
+        ],
+        [
+          420,
+          995
+        ],
+        [
+          490,
+          1020
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-fence-2",
+      "features": [
+        {
+          "his": [
+            870,
+            1655
+          ],
+          "model_xyz": [
+            0.8089999619355197,
+            -0.9000002259297135,
+            5.294999357859293
+          ],
+          "note": "corner post front floor-1 base"
+        },
+        {
+          "his": [
+            630,
+            1945
+          ],
+          "model_xyz": [
+            0.897600051068082,
+            -0.4670002441679333,
+            5.324999357859293
+          ],
+          "note": "mid-run picket bottom"
+        },
+        {
+          "his": [
+            525,
+            2080
+          ],
+          "model_xyz": [
+            0.9325000844979392,
+            -0.3046002513520627,
+            5.324999357859293
+          ],
+          "note": "near-run picket bottom"
+        },
+        {
+          "his": [
+            230,
+            1300
+          ],
+          "model_xyz": [
+            0.8802000343531535,
+            -0.5482002405861615,
+            6.124999357859293
+          ],
+          "note": "upper picket top edge"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:stair-1-2-stage-door",
+      "reason": "in shadowed upper background behind lantern in df-2052-cam-w"
+    },
+    {
+      "id": "obj:spindle-wrap-s-1",
+      "reason": "occluded behind lantern pinion on upper left in df-2052-cam-w",
+      "modelShows": "model shows spindle-wrap-s-1 in the gap left of the vertical shaft, whereas in HIS the wider foreground white cam wheel and shaft occlude it (measured in df-2052-wrap-s and df-2052-fence-ne)"
+    },
+    {
+      "id": "obj:spindle-wrap-n-1",
+      "reason": "barely grazed at extreme lower-right corner in df-2052-cam-w"
+    },
+    {
+      "id": "obj:drive-fence-3",
+      "reason": "out of frame / behind cam wheel on right in df-2052-cam-w (measured in df-2052-fence-nw)",
+      "modelShows": "model shows drive-fence-3 on the far right past the cam wheel, whereas in HIS the foreground dark vertical drive timber structure occludes the far right (measured in df-2052-fence-nw)"
+    },
+    {
+      "id": "obj:sign-drive-exit-light",
+      "reason": "clipped at extreme upper-left frame edge in df-2052-cam-w"
+    },
+    {
+      "id": "obj:drive-corner-stair-fence",
+      "reason": "floor-1 feet occluded behind foreground pit picket fence obj:drive-fence-1 in df-2052-cam-w (measured in df-2052-wrap-s)"
+    },
+    {
+      "id": "obj:stair-1-2-flat-4",
+      "reason": "only a tiny upper-stringer sliver at extreme top-left behind obj:drive-fence-1; floor-1 feet clipped/occluded in df-2052-cam-w"
+    },
+    {
+      "id": "obj:drive-camshaft-shelf-1",
+      "reason": "small shelf on far drive-floor wall occluded behind foreground cam-wheel rim and diagonal timber brace in df-2052-cam-w"
+    },
+    {
+      "id": "obj:board-gf-south-gallery",
+      "reason": "ground-floor board far below floor-1 pit opening, occluded behind floor-1 planking and cam-wheel in df-2052-cam-w"
+    },
+    {
+      "id": "red-room",
+      "reason": "ground-floor red-room lies below floor-1 pit opening, occluded behind cam-wheel and floor-1 planking in df-2052-cam-w"
+    },
+    {
+      "id": "obj:drive-coverage-props-1",
+      "reason": "multi-zone drive-floor composite (8.7x7.6 m); 0.23% background snippets occluded behind foreground cam-wheel and drive beams in df-2052-cam-w"
+    },
+    {
+      "id": "obj:lantern-drive-2",
+      "reason": "real lantern-drive-2 hangs ~30 cm higher near the ceiling (verified at y=0..80 in df-2052-fence-ne vs APP y=0..185), placing it out-of-frame above top edge (y<0) in df-2052-cam-w"
+    },
+    {
+      "id": "obj:drive-fence-1",
+      "reason": "0.08% sliver completely occluded behind foreground upright-shaft and drive-fence-2 in df-2052-cam-w (measured in df-2052-wrap-s)"
+    }
+  ]
+}

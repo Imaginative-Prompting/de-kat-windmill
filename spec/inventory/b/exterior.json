@@ -1,0 +1,721 @@
+{
+  "floor": "exterior",
+  "pass": "b",
+  "auditor": "audit-b",
+  "date": "2026-12-01",
+  "clips_audited": [
+    {
+      "file": "IMG_2058.jpeg",
+      "resolution": [
+        4032,
+        3024
+      ],
+      "sampling": "full native photo + gridded native photo (NE/land side)"
+    },
+    {
+      "file": "IMG_2062.jpeg",
+      "resolution": [
+        4032,
+        3024
+      ],
+      "sampling": "full native photo (N/NE behind Dutch flagpole)"
+    },
+    {
+      "file": "IMG_2065.jpeg",
+      "resolution": [
+        4032,
+        3024
+      ],
+      "sampling": "full native photo + gridded native photo (S/water side)"
+    },
+    {
+      "file": "IMG_2066.mov",
+      "duration_s": 5.03,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (10 frames inspected, S/water side zooming in)"
+    },
+    {
+      "file": "IMG_2068.jpeg",
+      "resolution": [
+        4032,
+        3024
+      ],
+      "sampling": "full native photo + gridded native photo (SW from jetty)"
+    },
+    {
+      "file": "IMG_2052.mov",
+      "duration_s": 91.89,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (t=2.0-5.5s looking straight down onto NW grass point and millstones)"
+    },
+    {
+      "file": "IMG_2043.mov",
+      "duration_s": 5.1,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (10 frames inspected, Zaan river & neighbouring mills)"
+    },
+    {
+      "file": "IMG_2044.mov",
+      "duration_s": 4.6,
+      "resolution": [
+        3840,
+        2160
+      ],
+      "sampling": "2 fps (9 frames inspected, neighbouring mill De Zoeker)"
+    }
+  ],
+  "boundary": [
+    {
+      "side": "west and south (River Zaan quay and south timber dock)",
+      "description": "Timber-revetted grassy peninsula along the Zaan (NW/W quay point with old millstones, drying shed on SW water edge, timber dock along the south shed facade).",
+      "beyond": "River Zaan and neighbouring Zaanse Schans mills (De Zoeker to the north, Het Jonge Schaap to the south, village skyline across the Zaan)",
+      "wall": "ext-wall-quay-and-dock"
+    },
+    {
+      "side": "east (Kalverringdijk footpath, bridge, and entrance yard)",
+      "description": "Black-tarred horizontal-plank east shed facade with visitor entrance door, shuttered windows, fenced walkway, and Dutch flagpole facing the dyke.",
+      "beyond": "Kalverringdijk footpath, ditch/bridge, reeds, and polder meadows (not entered in detail beyond dyke photo vantage)",
+      "wall": "ext-wall-shed-east-facade"
+    }
+  ],
+  "items": [
+    {
+      "id": "ext-wall-shed-main",
+      "kind": "wall",
+      "description": "Black-tarred horizontal-plank rectangular main mill shed under a terracotta clay-tile pitched roof with bright-green fascia/verge boards (extending under the stage on the north side to a full north gable) and small skylight tile on the east roof slope.",
+      "evidence": [
+        {
+          "clip": "IMG_2058.jpeg",
+          "times_s": [],
+          "frame_region": "lower center-left (east and north facades)"
+        },
+        {
+          "clip": "IMG_2062.jpeg",
+          "times_s": [],
+          "frame_region": "lower right (north gable)"
+        },
+        {
+          "clip": "IMG_2065.jpeg",
+          "times_s": [],
+          "frame_region": "lower center (south gable and WSW roof/wall)"
+        },
+        {
+          "clip": "IMG_2066.mov",
+          "times_s": [
+            0.0,
+            1.5,
+            3.0,
+            4.5
+          ],
+          "frame_region": "lower center (south gable)"
+        },
+        {
+          "clip": "IMG_2068.jpeg",
+          "times_s": [],
+          "frame_region": "lower right (WSW and south facades)"
+        }
+      ],
+      "relative_position": "Forms the rectangular ground-level base beneath and extending south-southeast from the octagonal mill tower.",
+      "size": "approx 15.25 m x 21.3 m footprint, ridge 8.35 m (3D BAG/AHN record)",
+      "model": {
+        "status": "present",
+        "node": "part:shed",
+        "note": "Present; small white skylight hatch on the east roof slope (IMG_2058) is missing."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2058.jpeg",
+          "time_s": 0.0,
+          "frame": 0,
+          "pixels": [
+            [
+              1660,
+              2760
+            ],
+            [
+              2880,
+              2780
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "labels": [
+            "shed_ne_corner_base",
+            "shed_nw_corner_base"
+          ]
+        },
+        {
+          "clip": "IMG_2065.jpeg",
+          "time_s": 0.0,
+          "frame": 0,
+          "pixels": [
+            [
+              1510,
+              2360
+            ],
+            [
+              2880,
+              2340
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "labels": [
+            "shed_sw_corner_base",
+            "shed_se_corner_base"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ext-wall-drying-shed",
+      "kind": "wall",
+      "description": "Open-sided black timber drying shed with terracotta-tiled gable roof and green trim standing on the SW water's edge, packed with multi-tier white chalk drying racks.",
+      "evidence": [
+        {
+          "clip": "IMG_2065.jpeg",
+          "times_s": [],
+          "frame_region": "lower-left beside main shed"
+        },
+        {
+          "clip": "IMG_2066.mov",
+          "times_s": [
+            0.0,
+            1.5,
+            3.0,
+            4.5
+          ],
+          "frame_region": "lower-left"
+        },
+        {
+          "clip": "IMG_2068.jpeg",
+          "times_s": [],
+          "frame_region": "center-right foreground behind jetty visitors"
+        }
+      ],
+      "relative_position": "Free-standing immediately west/southwest of the south end of the main shed, overhanging the Zaan bank.",
+      "size": "approx 6.4 m x 8.3 m footprint, ~4.1 m ridge height (3D BAG/measured)",
+      "model": {
+        "status": "present",
+        "node": "part:drying-shed",
+        "note": "Present with white chalk racks."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2065.jpeg",
+          "time_s": 0.0,
+          "frame": 0,
+          "pixels": [
+            [
+              905,
+              2400
+            ],
+            [
+              1310,
+              2380
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "labels": [
+            "drying_shed_sw_post_base",
+            "drying_shed_se_post_base"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ext-wall-stage-and-struts",
+      "kind": "wall",
+      "description": "Octagonal timber stage deck supported by tall green vertical posts and diagonal raking struts standing on the shed roof, north quay, and WSW wall, with white 'DE KAT' sign board mounted between WSW stage posts.",
+      "evidence": [
+        {
+          "clip": "IMG_2058.jpeg",
+          "times_s": [],
+          "frame_region": "center horizontal deck and green struts"
+        },
+        {
+          "clip": "IMG_2062.jpeg",
+          "times_s": [],
+          "frame_region": "right/bottom green struts"
+        },
+        {
+          "clip": "IMG_2065.jpeg",
+          "times_s": [],
+          "frame_region": "center-left above drying shed"
+        },
+        {
+          "clip": "IMG_2068.jpeg",
+          "times_s": [],
+          "frame_region": "center-right showing 'DE KAT' board between WSW stage posts"
+        }
+      ],
+      "relative_position": "Rings the octagonal mill tower at z=7.10 m, braced down to the shed roof and ground/quay.",
+      "size": "stage deck 7.10 m high, ~16.8 m outer octagon width (record)",
+      "model": {
+        "status": "present",
+        "node": "part:stage",
+        "note": "Present with obj:sign-stage-dekat."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2058.jpeg",
+          "time_s": 0.0,
+          "frame": 0,
+          "pixels": [
+            [
+              2930,
+              2810
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "labels": [
+            "nw_stage_post_foot_on_quay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ext-machine-cap-beard-and-sails",
+      "kind": "machine",
+      "description": "Thatched rotating mill cap with ornate painted front beard ('baard' showing dates '1781 - 1960', white scrollwork, and gilded rosette beneath the windshaft hub), 4 brown-clothed counter-clockwise sails with numbered black windboards, and rear green tail frame with 12-spoke red-rimmed winding wheel.",
+      "evidence": [
+        {
+          "clip": "IMG_2058.jpeg",
+          "times_s": [],
+          "frame_region": "upper center (rear cap, tail, winding wheel, sails)"
+        },
+        {
+          "clip": "IMG_2062.jpeg",
+          "times_s": [],
+          "frame_region": "center-left (rear cap, tail, winding wheel, sails)"
+        },
+        {
+          "clip": "IMG_2065.jpeg",
+          "times_s": [],
+          "frame_region": "upper center (front cap, sails)"
+        },
+        {
+          "clip": "IMG_2066.mov",
+          "times_s": [
+            0.0,
+            1.5,
+            3.0,
+            4.5
+          ],
+          "frame_region": "upper center (rotating sails)"
+        },
+        {
+          "clip": "IMG_2068.jpeg",
+          "times_s": [],
+          "frame_region": "upper right (close-up of front cap ornate beard '1781 - 1960' and gilded centerpiece)"
+        }
+      ],
+      "relative_position": "Atop the octagonal thatched tower (z=16-19.4 m), with 21.76 m sail span.",
+      "size": "span 21.76 m (record)",
+      "model": {
+        "status": "present",
+        "node": "part:cap",
+        "note": "Present with part:sails, part:tail, part:winding-wheel; front ornate cap beard ('baard' with dates '1781 - 1960' and scrollwork in IMG_2068) is missing from part:cap."
+      }
+    },
+    {
+      "id": "ext-machine-south-hoist-crane",
+      "kind": "machine",
+      "description": "White-and-green painted timber waterfront hoist crane with spoked green winch wheel and horizontal beam inscribed 'DE KAT', standing on the south timber dock.",
+      "evidence": [
+        {
+          "clip": "IMG_2065.jpeg",
+          "times_s": [],
+          "frame_region": "lower center on south dock left of loading doors"
+        },
+        {
+          "clip": "IMG_2066.mov",
+          "times_s": [
+            0.0,
+            1.5,
+            3.0,
+            4.5
+          ],
+          "frame_region": "lower center"
+        },
+        {
+          "clip": "IMG_2068.jpeg",
+          "times_s": [],
+          "frame_region": "far lower-right"
+        }
+      ],
+      "relative_position": "Mounted on the south timber dock immediately left (west) of the south double loading doors.",
+      "size": "approx 3.8 m tall x 3.5 m span (measured)",
+      "model": {
+        "status": "present",
+        "node": "part:crane",
+        "note": "Present with obj:sign-dekat and part:dock."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2065.jpeg",
+          "time_s": 0.0,
+          "frame": 0,
+          "pixels": [
+            [
+              1845,
+              2360
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "labels": [
+            "crane_post_foot_on_dock"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ext-door-shed-exterior-doors",
+      "kind": "door",
+      "description": "Five exterior shed doors: (1) east visitor entrance door with white trim and flanking green/red-square shutters (plus white arched A-frame sign beside it); (2) north gable half-glazed green door with green/red-square shutter; (3) south gable double green loading door with upper multi-pane transom; (4) south-east green door; (5) WSW green door under stage.",
+      "evidence": [
+        {
+          "clip": "IMG_2058.jpeg",
+          "times_s": [],
+          "frame_region": "lower-left east entry (x=900-1100) and center north gable door (x=2000-2160)"
+        },
+        {
+          "clip": "IMG_2062.jpeg",
+          "times_s": [],
+          "frame_region": "bottom-right north gable door"
+        },
+        {
+          "clip": "IMG_2065.jpeg",
+          "times_s": [],
+          "frame_region": "south loading door (x=2010-2170) and SE door (x=2710-2810)"
+        },
+        {
+          "clip": "IMG_2068.jpeg",
+          "times_s": [],
+          "frame_region": "south loading door and WSW facade"
+        }
+      ],
+      "relative_position": "Distributed around the east, north, south, and WSW exterior shed walls.",
+      "size": "doors ~1.0-1.8 m wide x 2.1-2.4 m tall (measured)",
+      "model": {
+        "status": "present",
+        "node": "obj:door-shed-south-loading",
+        "note": "All 5 exterior shed doors present (obj:door-shed-east-entry, north, south-loading, south-east, wsw) plus obj:aframe-open."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2065.jpeg",
+          "time_s": 0.0,
+          "frame": 0,
+          "pixels": [
+            [
+              2015,
+              2360
+            ],
+            [
+              2165,
+              2360
+            ],
+            [
+              2715,
+              2350
+            ],
+            [
+              2805,
+              2350
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "labels": [
+            "south_loading_door_left_foot",
+            "south_loading_door_right_foot",
+            "south_east_door_left_foot",
+            "south_east_door_right_foot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ext-window-shed-exterior-windows",
+      "kind": "window",
+      "description": "Exterior shed windows: east shuttered window + small louver vents; north gable windows (4 multi-pane windows across ground floor); south gable white-framed attic window, red-and-green shuttered window right of loading door, and small green square window; WSW facade 4 narrow vertical slit/vent windows beside drying shed plus 2 double multi-pane windows under stage.",
+      "evidence": [
+        {
+          "clip": "IMG_2058.jpeg",
+          "times_s": [],
+          "frame_region": "east and north shed facades"
+        },
+        {
+          "clip": "IMG_2062.jpeg",
+          "times_s": [],
+          "frame_region": "north gable"
+        },
+        {
+          "clip": "IMG_2065.jpeg",
+          "times_s": [],
+          "frame_region": "south gable and WSW 4 narrow vertical vents beside drying shed"
+        },
+        {
+          "clip": "IMG_2068.jpeg",
+          "times_s": [],
+          "frame_region": "WSW double windows under stage and south gable"
+        }
+      ],
+      "relative_position": "Set into the black horizontal-plank shed walls on all four sides.",
+      "size": "shuttered/gable windows ~0.8-1.0 m sq; WSW south-end vents ~0.20 m x 0.65 m each (estimated)",
+      "model": {
+        "status": "misplaced",
+        "node": "obj:window-shed-wsw-1",
+        "note": "Most exterior windows exist, but the WSW south-end wall beside the drying shed has 4 narrow dark vertical vents in IMG_2065 (x=1380-1530) whereas the model puts 3 wider white-framed windows (obj:window-shed-wsw-1..3)."
+      }
+    },
+    {
+      "id": "ext-prop-south-gable-finial-cross",
+      "kind": "prop",
+      "description": "Tall green-painted wooden gable finial mast with horizontal crossbar / weathervane mounted at the peak of the south shed gable.",
+      "evidence": [
+        {
+          "clip": "IMG_2065.jpeg",
+          "times_s": [],
+          "frame_region": "center directly atop south gable peak (x=2100, y=1440-1630)"
+        },
+        {
+          "clip": "IMG_2066.mov",
+          "times_s": [
+            0.0,
+            1.5,
+            3.0,
+            4.5
+          ],
+          "frame_region": "atop south gable peak"
+        },
+        {
+          "clip": "IMG_2068.jpeg",
+          "times_s": [],
+          "frame_region": "far right atop south gable peak"
+        },
+        {
+          "clip": "IMG_2040.mov",
+          "times_s": [
+            7.5,
+            8.0
+          ],
+          "frame_region": "upper-center silhouette above shed ridge seen from stage"
+        }
+      ],
+      "relative_position": "Rises vertically from the very apex of the south shed gable ridge.",
+      "size": "approx 1.8-2.0 m tall with ~1.0 m horizontal crossbar (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing (2065/app.png shows only a barely visible thin grey line or nothing at the south gable peak)."
+      }
+    },
+    {
+      "id": "ext-prop-east-flagpole-dutch-flag",
+      "kind": "prop",
+      "description": "Tall flagpole flying the Dutch red-white-blue tricolor flag in the east/SE dyke yard beside the entrance walkway.",
+      "evidence": [
+        {
+          "clip": "IMG_2058.jpeg",
+          "times_s": [],
+          "frame_region": "far left foreground (x=200, y=2000-2750)"
+        },
+        {
+          "clip": "IMG_2062.jpeg",
+          "times_s": [],
+          "frame_region": "foreground flagpole with large Dutch flag (neighbouring dyke pole)"
+        },
+        {
+          "clip": "IMG_2065.jpeg",
+          "times_s": [],
+          "frame_region": "right of south-east shed corner (x=2950, y=2000-2300)"
+        },
+        {
+          "clip": "IMG_2066.mov",
+          "times_s": [
+            0.0,
+            1.5,
+            3.0,
+            4.5
+          ],
+          "frame_region": "right of SE shed corner"
+        },
+        {
+          "clip": "IMG_2040.mov",
+          "times_s": [
+            5.5,
+            6.0
+          ],
+          "frame_region": "upper right on east dyke seen from stage"
+        },
+        {
+          "clip": "IMG_2045.mov",
+          "times_s": [
+            5.0,
+            5.5
+          ],
+          "frame_region": "left/upper-right seen from stage"
+        }
+      ],
+      "relative_position": "Standing in the yard immediately east/southeast of the east shed wall near the Kalverringdijk entrance.",
+      "size": "approx 7-8 m tall pole (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Missing from exterior yard."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2058.jpeg",
+          "time_s": 0.0,
+          "frame": 0,
+          "pixels": [
+            [
+              200,
+              2760
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "labels": [
+            "flagpole_base_approx"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ext-prop-nw-quay-millstones-bench-box",
+      "kind": "prop",
+      "description": "Exterior props on the NW/north grassy quay point: two old circular millstones lying flat on the grass (one whole with iron hub, one notched/broken), a low wooden outdoor bench, a dark wooden shed/utility cabinet with sloped green-trimmed roof in front of the north gable, and a small green square bollard/box at the NE bank edge.",
+      "evidence": [
+        {
+          "clip": "IMG_2052.mov",
+          "times_s": [
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5
+          ],
+          "frame_region": "overhead view looking straight down from NW stage railing onto the two millstones and green post"
+        },
+        {
+          "clip": "IMG_2058.jpeg",
+          "times_s": [],
+          "frame_region": "lower center-right: dark utility box (x=2260, y=2680), bench (x=2560, y=2820), millstone on NW grass point (x=3100, y=2790)"
+        },
+        {
+          "clip": "IMG_2045.mov",
+          "times_s": [
+            5.5,
+            6.0
+          ],
+          "frame_region": "lower-right green square bollard/box at bank edge"
+        }
+      ],
+      "relative_position": "Millstones lie flat on the grassy NW quay point beneath the NW stage overhang; wooden bench and dark sloped-roof utility box sit in front of the north gable right of the north door.",
+      "size": "millstones ~1.4 m diam; utility box ~0.9 m wide x 1.6 m tall; bench ~1.5 m long (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "All missing from the NW/N quay point (empty flat green grass in 2058/app.png)."
+      },
+      "plan_points": [
+        {
+          "clip": "IMG_2058.jpeg",
+          "time_s": 0.0,
+          "frame": 0,
+          "pixels": [
+            [
+              2280,
+              2860
+            ],
+            [
+              2560,
+              2860
+            ],
+            [
+              3110,
+              2795
+            ]
+          ],
+          "image_size": [
+            4032,
+            3024
+          ],
+          "labels": [
+            "north_utility_box_base",
+            "north_bench_base",
+            "nw_millstone_center"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ext-fence-east-yard-and-signpost",
+      "kind": "fence",
+      "description": "Dark-green iron/wooden railings along the east entrance walkway/bridge and a tall white-topped signpost/information post on the east edge of the yard, plus reed beds along north and south water edges.",
+      "evidence": [
+        {
+          "clip": "IMG_2058.jpeg",
+          "times_s": [],
+          "frame_region": "far lower-left (x=0-900, y=2500-2850)"
+        },
+        {
+          "clip": "IMG_2065.jpeg",
+          "times_s": [],
+          "frame_region": "right edge beyond SE corner (x=2900-3250, y=2200-2300)"
+        }
+      ],
+      "relative_position": "Borders the visitor approach from the Kalverringdijk to the east entrance door.",
+      "size": "railing ~1.0 m high, signpost ~2.2 m tall (estimated)",
+      "model": {
+        "status": "missing",
+        "node": null,
+        "note": "Walkway railing and signpost are missing (reeds are present as part:reeds-north and part:reeds-south)."
+      }
+    }
+  ],
+  "methodology": {
+    "watched_at_fps": 2.0,
+    "sheet_command": "ffmpeg -i <clip>.mov -vf 'fps=2:start_time=0,scale=1280:720:force_original_aspect_ratio=decrease' -q:v 3 f_%04d.jpg; tiled 2x3 (6 frames/sheet at 1280x720 each)",
+    "sheet_timing_note": "ffmpeg fps=2 defaults to round=near sampling near (k+0.5)/2 s, so nominal tile t=k*0.5 s can sit ~0.2-0.25 s earlier than the actual VFR frame PTS (e.g. IMG_2053 nominal t=0.5s -> frame 12 / ~0.7s).",
+    "plan_points_method": "Selected clearest unblurred frames showing floor contacts and wall/door/cabinet corners; extracted native 4K (3840x2160) frames via `ffmpeg -ss <t> -i <clip>.mov -frames:v 1`, overlaid a 100px/200px native-pixel coordinate grid, and read pixel coordinates directly; verified 4K sign/door crops at 1:1 native pixels.",
+    "what_was_hard": [
+      "Handheld whip pans and dim interior light in IMG_2053 and IMG_2052 caused motion blur in many 2-fps tiles, requiring frame-by-frame inspection across adjacent tiles and native 4K single-frame extraction for sharp corners.",
+      "Variable frame rate (~17 fps in IMG_2053, ~22 fps in IMG_2052) makes nominal timestamps drift from exact presentation ordinals; indexing every frame by zero-based presentation ordinal (from ffprobe / tracker frames.json) is essential.",
+      "Glass reflections in the Red Room East viewing window (IMG_2053 t=10.5-11.5s) show the exterior scrollwork window and EXIT sign behind the camera and must be distinguished from real Red Room interior features.",
+      "Visitors standing in front of wall bases, doors, and stair feet occluded several floor contacts in single frames, requiring cross-referencing multiple angles along the walkthrough."
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "index": 37,
+  "wp": "WP-21d",
+  "id": "env-zaan-water",
+  "name": "The Zaan river water (IMG_2065 & IMG_2042)",
+  "where_used": "The Zaan river surface (part:water): opaque murky peat-olive water with anisotropic wind-driven capillary ripples reflecting the 30 Nov overcast sky",
+  "scale_m": [
+    3.5,
+    3.5
+  ],
+  "sources": [
+    {
+      "provider": "Imaginative Prompting photos and footage, 30 Nov 2026",
+      "asset_id": "IMG_2065.jpeg & IMG_2042.mov",
+      "license": "Project Footage",
+      "url": "local/material-refs/wp21b_ext/IMG_2065.jpeg"
+    }
+  ],
+  "footage_provenance": {
+    "absorption_dark_reflection": {
+      "file": "IMG_2065.jpeg",
+      "sampled_hex": "#1f1e15"
+    },
+    "open_sky_reflection": {
+      "file": "IMG_2065.jpeg",
+      "sampled_hex": "#969fae"
+    },
+    "wind_ripple_reference": {
+      "clip": "IMG_2042.mov",
+      "time_s": 3.0,
+      "sampled_hex": "#a1a3a4"
+    }
+  },
+  "pbr": {
+    "metallic": 0.0,
+    "roughness_range": [
+      0.06,
+      0.16
+    ],
+    "ior": 1.333,
+    "normal_convention": "OpenGL",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "The Zaan murky peat-olive water with wind capillary ripples",
+      "blender_name": "mat_env_zaan_water",
+      "achieved_median_srgb_hex": "#212215",
+      "frame_swatch_hex": "#1f1e15",
+      "frame_swatch_note": "IMG_2065 dark Zaan absorption (sky refl #969fae)",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/env-zaan-water/basecolor_2k.png",
+          "normal": "assets/materials/env-zaan-water/normal_2k.png",
+          "roughness": "assets/materials/env-zaan-water/roughness_2k.png",
+          "ao": "assets/materials/env-zaan-water/ao_2k.png",
+          "orm": "assets/materials/env-zaan-water/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/env-zaan-water/basecolor_1k.png",
+          "normal": "assets/materials/env-zaan-water/normal_1k.png",
+          "roughness": "assets/materials/env-zaan-water/roughness_1k.png",
+          "ao": "assets/materials/env-zaan-water/ao_1k.png",
+          "orm": "assets/materials/env-zaan-water/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/env-zaan-water/basecolor_2k.ktx2",
+          "normal": "app/public/textures/env-zaan-water/normal_2k.ktx2",
+          "roughness": "app/public/textures/env-zaan-water/roughness_2k.ktx2",
+          "ao": "app/public/textures/env-zaan-water/ao_2k.ktx2",
+          "orm": "app/public/textures/env-zaan-water/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/env-zaan-water/basecolor_1k.ktx2",
+          "normal": "app/public/textures/env-zaan-water/normal_1k.ktx2",
+          "roughness": "app/public/textures/env-zaan-water/roughness_1k.ktx2",
+          "ao": "app/public/textures/env-zaan-water/ao_1k.ktx2",
+          "orm": "app/public/textures/env-zaan-water/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/env-zaan-water/basecolor.ktx2",
+          "normal": "app/public/textures-phone/env-zaan-water/normal.ktx2",
+          "orm": "app/public/textures-phone/env-zaan-water/orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/env-zaan-water/basecolor.ktx2",
+          "orm": "app/public/textures-preview/env-zaan-water/orm.ktx2"
+        }
+      }
+    }
+  ]
+}

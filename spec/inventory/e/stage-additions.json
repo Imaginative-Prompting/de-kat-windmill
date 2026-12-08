@@ -1,0 +1,306 @@
+{
+  "floor": "stage",
+  "pass": "e",
+  "auditor": "audit-e",
+  "date": "2026-12-01",
+  "compared_against": "spec/inventory/stage.json (27 rows, Pass D merged at commit 4dd88d0)",
+  "proof_sheets": [
+    "review/audit-e/stage-pass-d-verification-proof.jpg",
+    "review/audit-e/stage-additions-and-errors-proof.jpg"
+  ],
+  "search_method": {
+    "clips_audited": [
+      {
+        "clip": "IMG_2038.mov",
+        "total_frames": 151,
+        "frames_inspected": 151,
+        "how": "All 151 frames decoded at 1080p on CPU (nice -n 10) with exact ffprobe presentation ordinals, PTS, and Laplacian sharpness, rendered into 6 labeled 5x6 contact sheets and visually inspected in full, plus 2 native 4K (3840x2160) frames extracted and examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2039.mov",
+        "total_frames": 508,
+        "frames_inspected": 508,
+        "how": "All 508 portrait frames decoded at 1080p on CPU with exact ffprobe PTS, rendered into 17 labeled contact sheets and visually inspected in full, plus 3 native 4K portrait (2160x3840, unscaled) frames extracted and examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2040.mov",
+        "total_frames": 259,
+        "frames_inspected": 259,
+        "how": "All 259 frames decoded at 1080p on CPU with exact ffprobe PTS, rendered into 9 labeled contact sheets and visually inspected in full, plus 4 native 4K (3840x2160) frames extracted and examined at 1:1 and 2x crop."
+      },
+      {
+        "clip": "IMG_2041.mov",
+        "total_frames": 160,
+        "frames_inspected": 160,
+        "how": "All 160 frames decoded at 1080p on CPU with exact ffprobe PTS, rendered into 6 labeled contact sheets and visually inspected in full, plus 4 native 4K (3840x2160) frames extracted and examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2042.mov",
+        "total_frames": 99,
+        "frames_inspected": 99,
+        "how": "All 99 frames decoded at 1080p on CPU with exact ffprobe PTS, rendered into 4 labeled contact sheets and visually inspected in full, plus 3 native 4K (3840x2160) frames extracted and examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2043.mov",
+        "total_frames": 153,
+        "frames_inspected": 153,
+        "how": "All 153 frames decoded at 1080p on CPU with exact ffprobe PTS, rendered into 6 labeled contact sheets and visually inspected in full."
+      },
+      {
+        "clip": "IMG_2044.mov",
+        "total_frames": 138,
+        "frames_inspected": 138,
+        "how": "All 138 frames decoded at 1080p on CPU with exact ffprobe PTS, rendered into 5 labeled contact sheets and visually inspected in full (telephoto across Zaan river at neighboring mill De Zoeker; zero De Kat stage structure in frame)."
+      },
+      {
+        "clip": "IMG_2045.mov",
+        "total_frames": 199,
+        "frames_inspected": 199,
+        "how": "All 199 frames decoded at 1080p on CPU with exact ffprobe PTS, rendered into 7 labeled contact sheets and visually inspected in full, plus 4 native 4K (3840x2160) frames extracted and examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2046.mov",
+        "total_frames": 178,
+        "frames_inspected": 178,
+        "how": "All 178 frames decoded at 1080p on CPU with exact ffprobe PTS, rendered into 6 labeled contact sheets and visually inspected in full, plus 4 native 4K (3840x2160) frames extracted and examined at 1:1 and 2x crop."
+      },
+      {
+        "clip": "IMG_2051.mov",
+        "total_frames": 340,
+        "frames_inspected": 340,
+        "how": "All 340 frames decoded at 1080p on CPU with exact ffprobe PTS, rendered into 12 labeled contact sheets and visually inspected in full, plus 7 native 4K (3840x2160) frames extracted and examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2052.mov",
+        "total_frames": 2042,
+        "frames_inspected": 611,
+        "frame_range": "f0000-f0610 (t = 0.000-27.450 s; complete stage traversal through NW Flat 2 stage door entry)",
+        "how": "All 611 stage-segment frames decoded at 1080p on CPU with exact ffprobe PTS, rendered into 21 labeled contact sheets and visually inspected in full, plus 9 native 4K (3840x2160) frames extracted and examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2058.jpeg, IMG_2062.jpeg, IMG_2065.jpeg, IMG_2068.jpeg (exterior stills cross-checked for full 360-degree thatch/weeg octagon verification)",
+        "total_frames": 4,
+        "frames_inspected": 4,
+        "how": "All 4 EXIF-transposed native exterior stills (4032x3024 and 3024x4032) examined at 1:1 and 3x crop across all visible stage weeg flats, doors, thatch windows, and cap structure (cross-checked against spec/inventory/exterior.json to prevent cross-floor duplication)."
+      }
+    ],
+    "summary": "All 2,796 stage video frames across all 11 stage clips (99 labeled 5x6 contact sheets) plus 40 native 4K video frames and 4 EXIF-transposed native exterior stills inspected with fresh eyes. Confirmed ALL 4/4 Pass D stage additions (d-st-*) at 1:1 native resolution. Found 1 genuine architectural omission with pixel plan_points: e-st-window-thatch-flat4-mid (the 5th photographed recessed 2x3 thatch window, centered at mid-height on SW Flat 4 directly above Pass D's closed SW Flat 4 stage door d-st-door-sw-flat4-closed — proven distinct from all 4 previously counted windows via overlapping simultaneous pairs in IMG_2068.jpeg, IMG_2052 f0193, IMG_2058.jpeg, and IMG_2062.jpeg). Also identified a major flat-assignment error in window-stage-thatch-openings (the pair seen in IMG_2051 f0242 / IMG_2052 f0193 are Flat 2 mid-height above the open NW door and Flat 3 upper-loft above window-flat-3 — shifted by one flat from the current 'Flat 3/SW' and 'Flat 4' labels — proving an alternating even-flat mid-height [Flats 0, 2, 4] and odd-flat upper-loft [Flats 3, 7] pattern with Flat 1 blank), residual stale post-Pass-C/D text across 4 rows + boundary[3], and 3 native-4K visual refinements (numbered sail windboards 1-4 with 1-4 white dot tallies and brown canvas rigging; NW Flat 2 red-trimmed dormer cheek; tail-pole brake-rope shackle/thimble, small iron sheave block, and underside conductor wire). Cross-checked exterior.json to exclude exterior-only items (cap front beard, under-stage struts, north outhouse, NW quay millstones)."
+  },
+  "items": [
+    {
+      "id": "e-st-window-thatch-flat4-mid",
+      "kind": "window",
+      "description": "FIFTH photographed recessed 2x3 (6-pane) light-green casement window set in bright-green angled timber reveals (with bright-red outer trim edge) in the tapered reed-thatched octagon body, centered at mid-height on SW Flat 4 directly above the closed dark-green SW stage door (d-st-door-sw-flat4-closed). Omitted from window-stage-thatch-openings, which currently counts only 4 thatch windows and misassigns the NW/W pair seen in IMG_2051 f0242 and IMG_2052 f0193. Overlapping simultaneous photographs prove FIVE distinct recessed 2x3 thatch windows on an alternating even/odd pattern: Mid-height tier on EVEN flats — Flat 0 (N/NE behind winding wheel; IMG_2041 f0050, IMG_2058.jpeg), Flat 2 (NW directly above open NW Flat 2 door; IMG_2052 f0193, IMG_2062.jpeg), and Flat 4 (SW directly above closed SW Flat 4 door; THIS ITEM, IMG_2068.jpeg, IMG_2065.jpeg); Upper-loft tier on ODD flats — Flat 3 (W/SW above window-flat-3, visible simultaneously left-above this window in IMG_2068.jpeg and right-above Flat 2 mid-height in IMG_2052 f0193) and Flat 7 (E/NE above the Flat 7 wall brackets, visible simultaneously with Flat 0 mid-height in IMG_2058.jpeg). Flat 1 is confirmed blank reed thatch in IMG_2046 f0070 and IMG_2062.jpeg.",
+      "relative_position": "Centered at mid-height (3rd-floor/luizolder tier, matching Flat 0 and Flat 2 mid-height windows) in the tapered SW reed thatch facet of Flat 4, directly vertically above d-st-door-sw-flat4-closed and clockwise/south-east of the upper-loft thatch window on Flat 3.",
+      "size": "approx 0.60 m wide x 0.72 m tall (matching the Flat 0 and Flat 2 mid-height 2x3 thatch windows)",
+      "evidence": [
+        {
+          "clip": "IMG_2068.jpeg",
+          "frame": 0,
+          "pts": 0,
+          "time_s": 0.0,
+          "where": "center of the tapered SW reed thatch body directly above closed SW Flat 4 stage door (d-st-door-sw-flat4-closed), simultaneously showing the Flat 3 upper-loft thatch window to its upper-left above window-flat-3"
+        },
+        {
+          "clip": "IMG_2065.jpeg",
+          "frame": 0,
+          "pts": 0,
+          "time_s": 0.0,
+          "where": "center-left of the tapered SW reed thatch body directly above closed SW Flat 4 stage door (d-st-door-sw-flat4-closed), with the edge of the Flat 3 upper-loft window at far left"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 193,
+          "pts": 5211,
+          "time_s": 8.685,
+          "where": "overlap proof frame establishing that the mid-height window left of the Flat 2/3 hip ridge is Flat 2 (above open NW door) and the upper-loft window right of the hip ridge is Flat 3 (above window-flat-3), proving Flat 4 mid-height in IMG_2068.jpeg is a distinct 5th window"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2068.jpeg",
+          "frame": 0,
+          "pts": 0,
+          "time_s": 0.0,
+          "pixels": [
+            [2662, 1362],
+            [2700, 1362],
+            [2700, 1435],
+            [2662, 1435]
+          ],
+          "image_size": [4032, 3024]
+        },
+        {
+          "clip": "IMG_2065.jpeg",
+          "frame": 0,
+          "pts": 0,
+          "time_s": 0.0,
+          "pixels": [
+            [1568, 1525],
+            [1605, 1525],
+            [1600, 1598],
+            [1562, 1598]
+          ],
+          "image_size": [4032, 3024]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    }
+  ],
+  "pass_d_verification": {
+    "checked_source": "spec/inventory/d/stage-additions.json (4 additions, merged into spec/inventory/stage.json at commit 4dd88d0)",
+    "results": [
+      {
+        "id": "d-st-door-sw-flat4-closed",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4032x3024 EXIF-transposed IMG_2068.jpeg and IMG_2065.jpeg confirm the closed dark Zaans-green outward-swinging 3rd stage door centered on SW Flat 4 with crisp white doorframe, right-side white-tipped handle, symmetrical curved dark-green dormer cheeks with bright-red outer trim, and dark catenary rope from the Flat 3/4 red eye-plate to the door handle. IMG_2068.jpeg simultaneously shows open Flat 2 (far left), closed Flat 4 (center), and open Flat 6 (far right), proving all 3 stage doors exist."
+      },
+      {
+        "id": "d-st-prop-sw-deck-long-pole",
+        "verdict": "CONFIRMED",
+        "notes": "Native portrait 2160x3840 IMG_2039 f0012 (pts=240, t=0.400s) and f0450 (pts=9000, t=15.000s) confirm the long straight dark cylindrical pole lying flat on the outermost SW stage deck plank directly inside the outer railing curb, with its far (west) end running underneath the coiled thin black cord and twin bright metallic coupling sleeves of st-prop-west-deck-rope-coil."
+      },
+      {
+        "id": "d-st-prop-weeg-red-eye-plates-flat70-and-flat45",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2040 f0128 (pts=2560, t=4.267s) confirms the bright-red rectangular wall eye-plate at the Flat 7/0 corner (immediately left/east of window-flat-0), and IMG_2068.jpeg + IMG_2065.jpeg confirm the matching bright-red wall plate at the Flat 4/5 corner (between closed Flat 4 door and Flat 5 weeg window) plus the catenary cord from the Flat 3/4 plate to the Flat 4 door handle. (The 8th corner at Flat 6/7 is obscured behind the open SE Flat 6 door leaf in IMG_2040 f0240.)"
+      },
+      {
+        "id": "d-st-prop-cap-rear-hoist-ring",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2040 f0049 (pts=980, t=1.633s), IMG_2041 f0090 (pts=1800, t=3.000s), and IMG_2045 f0072 (pts=1440, t=2.400s) all confirm the dark-green projecting timber bracket carrying a white-rimmed circular iron eye-ring centered directly beneath the rear thatched cap ridge peak above the top of the tail pole and between c-st-window-cap-rear-openings."
+      }
+    ]
+  },
+  "wrong_or_duplicate_items": [
+    {
+      "merged_id": "window-stage-thatch-openings",
+      "verdict": "WRONG_COUNT_AND_FLAT_ASSIGNMENTS",
+      "reason": "Currently claims 'Four recessed 2x3 (6-pane) ... at mid-height (Flat 0, Flat 3/SW) and upper loft tiers (Flat 4, Flat 7)'. Native 4K + exterior-still simultaneous overlap proves FIVE (5) recessed 2x3 thatch windows are photographed, and the NW/W pair was shifted by one flat: in IMG_2052 f0193 (and IMG_2051 f0242, IMG_2062.jpeg), the mid-height window sits LEFT of the pale Flat 2/3 hip ridge directly above open NW Flat 2 door (so it is FLAT 2, not 'Flat 3/SW'), and the upper-loft window sits RIGHT of that hip ridge directly above window-flat-3 (so it is FLAT 3, not 'Flat 4'). Furthermore, IMG_2068.jpeg simultaneously shows that Flat 3 upper-loft window ([2490, 1185]) together with the uninventoried 5th window at mid-height on FLAT 4 directly above closed SW Flat 4 door (added as e-st-window-thatch-flat4-mid). Corrected map of all 5 photographed thatch windows: Mid-height (even flats) = Flat 0, Flat 2, Flat 4; Upper-loft (odd flats) = Flat 3, Flat 7 (Flat 1 confirmed solid blank thatch in IMG_2046 f0070 and IMG_2062.jpeg).",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 193,
+          "pts": 5211,
+          "time_s": 8.685,
+          "where": "shows Flat 2 mid-height window (left of pale Flat 2/3 hip ridge) simultaneously with Flat 3 upper-loft window (right of hip ridge directly above window-flat-3)"
+        },
+        {
+          "clip": "IMG_2068.jpeg",
+          "frame": 0,
+          "pts": 0,
+          "time_s": 0.0,
+          "where": "shows Flat 3 upper-loft window (upper-left, [2490, 1185]) simultaneously with Flat 4 mid-height window (center, [2680, 1395] directly above d-st-door-sw-flat4-closed)"
+        },
+        {
+          "clip": "IMG_2062.jpeg",
+          "frame": 0,
+          "pts": 0,
+          "time_s": 0.0,
+          "where": "shows Flat 2 mid-height window directly above open NW Flat 2 door and confirms Flat 1 (center) is blank reed thatch"
+        },
+        {
+          "clip": "IMG_2058.jpeg",
+          "frame": 0,
+          "pts": 0,
+          "time_s": 0.0,
+          "where": "shows Flat 7 upper-loft window (left-center) simultaneously with Flat 0 mid-height window (center-right directly behind winding wheel)"
+        }
+      ]
+    },
+    {
+      "merged_id": "st-machine-cap-sails-and-brake-lever",
+      "verdict": "DESCRIPTION_REFINEMENT",
+      "reason": "Currently describes the sails only as 'four rotating timber-latticed sails'. Native 4K IMG_2052 f0255/f0284/f0313/f0229, IMG_2039 f0012, and IMG_2068.jpeg show distinctive visual details needed for faithful modeling: (1) dark reddish-brown canvas sailcloths (zeilen) set across the timber lattices with three taut diagonal tan reefing/clew ropes tied to the outer lattice bars; (2) black leading-edge windboards (windborden) featuring a bold white longitudinal leading-edge trim strip on their front face (IMG_2068.jpeg) and, on their rear face, crisp white painted serif sail numerals '1', '2', '3', '4' paired with matching stacked white dot tallies (1, 2, 3, and 4 white dots respectively) and a circular white latch/reefing disc with central peg; and (3) a small galvanized metal eye-loop at each outer trailing lattice tip.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 255,
+          "pts": 6885,
+          "time_s": 11.475,
+          "where": "Sail 1 rear windboard with white numeral '1', 1 white dot, circular white disc, reddish-brown canvas with 3 tan ropes, and trailing tip metal eye-loop"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 284,
+          "pts": 7668,
+          "time_s": 12.78,
+          "where": "Sail 2 rear windboard with white numeral '2', 2 stacked white dots, circular white disc, reddish-brown canvas with 3 tan ropes, and trailing tip metal eye-loop"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 313,
+          "pts": 8451,
+          "time_s": 14.085,
+          "where": "Sail 3 rear windboard with white numeral '3', 3 stacked white dots, circular white disc, reddish-brown canvas with 3 tan ropes, and trailing tip metal eye-loop"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 229,
+          "pts": 6183,
+          "time_s": 10.305,
+          "where": "Sail 4 rear windboard with white numeral '4', 4 stacked white dots, circular white disc, reddish-brown canvas with 3 tan ropes, and trailing tip metal eye-loop"
+        }
+      ]
+    },
+    {
+      "merged_id": "st-door-nw-flat2",
+      "verdict": "DESCRIPTION_REFINEMENT",
+      "reason": "Native 4K IMG_2052 f0594 (pts=16038, t=26.730s) shows a prominent curved dark-green timber thatch dormer cheek edged with bright-red painted outer trim flanking the white right doorframe jamb beneath the reed overhang — matching the symmetrical red-trimmed dormer cheeks already recorded on d-st-door-sw-flat4-closed.",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 594,
+          "pts": 16038,
+          "time_s": 26.73,
+          "where": "right jamb of open NW Flat 2 doorway showing curved dark-green dormer cheek with bright-red outer trim edge"
+        }
+      ]
+    },
+    {
+      "merged_id": "st-machine-tail-and-winding-wheel",
+      "verdict": "DESCRIPTION_REFINEMENT",
+      "reason": "Native 4K IMG_2046 f0014/f0038, IMG_2045 f0008, and IMG_2040 f0049 show three crisp mechanical details on the tail pole (staartbalk): (1) the vertical brake rope (vangtouw) from the vangstok terminates in a rusted forged-iron U-shackle joined to a metal teardrop thimble on a thick braided natural-hemp lower pull-rope knotted around the upper white cross-cleat; (2) a small dark-green/black iron pulley/sheave block (katrol) mounted on the underside of the tail pole directly below the upper red through-pin; and (3) a thin metallic conductor/guide wire held in black standoff clamps running down the white-chamfered underside of the upper tail pole from beneath the rear cap beam.",
+      "evidence": [
+        {
+          "clip": "IMG_2046",
+          "frame": 14,
+          "pts": 280,
+          "time_s": 0.466667,
+          "where": "left side close-up of upper tail-pole white cross-cleat, spliced brake-rope shackle/thimble, braided lower pull-rope, red through-pin, and small dark iron sheave/pulley block underneath"
+        },
+        {
+          "clip": "IMG_2040",
+          "frame": 49,
+          "pts": 980,
+          "time_s": 1.633333,
+          "where": "upper tail-pole underside showing metallic wire in black standoff clamps exiting beneath the rear cap beam"
+        }
+      ]
+    },
+    {
+      "merged_id": "post_pass_d_stale_text_cleanup",
+      "verdict": "STALE_MERGE_TEXT_AFTER_PASS_C_AND_D",
+      "reason": "Residual pre-Pass-C/D text remains in spec/inventory/stage.json across five places: (1) st-fence-stage-gate-se.relative_position still says 'south of the closed light-blue stage door' (SE Flat 6 door st-door-se-closed is OPEN ~148 deg showing its light blue-grey interior and bright-red horizontal bar latch; IMG_2040 f0240, IMG_2068.jpeg); (2) boundary[3] (st-fence-stage-gate-se) still says 'next to door-flat-4' (the SE gate is next to Flat 6 st-door-se-closed, whereas Flat 4 is the closed SW door d-st-door-sw-flat4-closed); (3) st-door-se-closed.review still says 'Pass A and the model place the second door on flat 4. Pass B assigns it to flat 6. The overlay from the model build is pending.' (Pass D + Pass E proved BOTH Flat 4 closed door and Flat 6 open door exist simultaneously alongside Flat 2 open door — three stage doors total); (4) st-prop-weeg-brackets-and-red-recess.relative_position and .size still say 'red recess' even though its description was corrected to 'FLUSH bright-red painted rectangular mounting plate (NOT a recessed socket)'; (5) prop-stage-deck-cleat-chain.relative_position and .size still say 'chaining the tail pole' and 'chain span ~5.5 m' even though its description was corrected to 'braided grey/white tail-winding rope (kruireep) ... NOT galvanized steel chain'.",
+      "evidence": [
+        {
+          "clip": "IMG_2040",
+          "frame": 240,
+          "pts": 4800,
+          "time_s": 8.0,
+          "where": "shows open SE Flat 6 door (blue-grey interior + red bar latch) beside SE gate and taut braided grey/white rope with galvanized teardrop thimble (not chain)"
+        },
+        {
+          "clip": "IMG_2068.jpeg",
+          "frame": 0,
+          "pts": 0,
+          "time_s": 0.0,
+          "where": "simultaneously confirms open NW Flat 2 door, closed SW Flat 4 door, and open SE Flat 6 door"
+        }
+      ]
+    }
+  ]
+}

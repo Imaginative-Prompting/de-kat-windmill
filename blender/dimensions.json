@@ -1,0 +1,1972 @@
+{
+  "about": "Every dimension the grey mill of De Kat uses. Owned by the model build. blender/build_mill.py reads only this file; docs/dimensions.md is generated from it (blender/dims_to_md.py). Each entry: value, unit, source, method, confidence (record = a published record; measured = taken from open data or photos with a scale; estimated = reasoned, with the reasoning in method).",
+  "frame": {
+    "units": "metres",
+    "axes": "Blender Z-up, +Y = true north, +X = east (glTF export: +Y up, Blender -Y -> glTF +Z)",
+    "origin": "centre of the octagon (the cap's turning axis) at ground-floor level",
+    "sources": {
+      "records": "docs/research.md (Molendatabase 06908, the association folder, the operator) and spec/drive.json",
+      "ahn": "AHN DSM/DTM 0.5 m (PDOK WCS dsm_05m/dtm_05m, AHN5 2023), local/sources/ahn/",
+      "3dbag": "3D BAG pand 0479100000002702 (mill + shed) and 0479100000050438 (drying shed), LoD2.2, AHN5, local/sources/3dbag/",
+      "osm": "OpenStreetMap ways around 52.4750 N 4.8178 E (Overpass, 30 Nov 2026), local/sources/osm/",
+      "footage": "the footage, data/capture-2026-11-30/ (contact sheets local/frames/)",
+      "commons": "Wikimedia Commons Category:De Kat, Zaandam, local/sources/commons/ (part close-ups: local/parts_sheet.jpg)"
+    }
+  },
+  "dims": {
+    "site.origin_rd": {
+      "value": [
+        116312.2,
+        498741.13
+      ],
+      "unit": "m (RD New, EPSG:28992)",
+      "source": "ahn + footage",
+      "confidence": "measured",
+      "method": "Shifted -0.80 m E, -0.37 m N (-0.88 m WSW along mill axis 24.6 deg) from previous AHN 9-19 m DSM radial-symmetry centroid [116313.0, 498741.5], which was biased ENE by the asymmetric sails and tailpole. Shifting the RD origin moves all 3D BAG/AHN surroundings (shed, drying shed, quay, bank, terrain, dyke) +0.88 m ENE relative to the octagon at (0,0), bringing WSW outer shed wall from u=-6.00 to -5.12 m (inner -5.01 m). Independently proved to <=1 cm across four sources: opposite exterior elevations IMG_2058 (N) & IMG_2065 (S) (review/model/origin_rd_shed_offset_proof.png), zero-SfM floorboard ruler on IMG_2053 f001139/f001125 (4.80+-0.14 m vs 5.01 m; review/model/floorboard_ruler_proof.png), and IMG_2053 single-frame shell check (5.01 m chalk-to-WSW, 5.65 m chalk-to-N).",
+      "previous_value": [
+        116313.0,
+        498741.5
+      ]
+    },
+    "site.ground_nap": {
+      "value": -0.04,
+      "unit": "m NAP",
+      "source": "3dbag",
+      "confidence": "measured",
+      "method": "3D BAG b3_h_maaiveld of the mill's pand. Model z = 0 is this level."
+    },
+    "site.grid_convergence_deg": {
+      "value": -0.45,
+      "unit": "deg",
+      "source": "derived",
+      "confidence": "estimated",
+      "method": "RD grid north vs true north at 4.818 E is about (4.818 - 5.387) * sin(52.475) = -0.45 deg. Ignored: the model uses RD axes as east/north."
+    },
+    "site.water_z": {
+      "value": -0.53,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Release-11 Datum A (review/track-2052/vertical-stack.json): Zaan water surface on the capture day locked across 4 exterior clips (2058 -0.50 m, 2065 -0.54 m, ext-2068 -0.52 m, IMG_2066 -0.54 m) at -0.53 +- 0.05 m below the 0.00 m exterior grass quay (+0.02 m NAP), with south dock deck top at +0.35 +- 0.05 m (+0.88 m above water).",
+      "previous_value": -0.36
+    },
+    "site.bank_line": {
+      "value": [
+        [
+          -3.2,
+          -60.0
+        ],
+        [
+          -3.45,
+          -23.63
+        ],
+        [
+          -4.95,
+          -19.63
+        ],
+        [
+          -6.95,
+          -15.63
+        ],
+        [
+          -8.95,
+          -11.63
+        ],
+        [
+          -10.95,
+          -7.63
+        ],
+        [
+          -12.45,
+          -3.63
+        ],
+        [
+          -13.95,
+          0.37
+        ],
+        [
+          -12.95,
+          4.37
+        ],
+        [
+          -3.95,
+          8.37
+        ],
+        [
+          -3.45,
+          12.37
+        ],
+        [
+          -3.45,
+          24.37
+        ],
+        [
+          -3.2,
+          60.0
+        ]
+      ],
+      "unit": "m (x, y)",
+      "source": "ahn",
+      "confidence": "measured",
+      "method": "Water's edge west of the mill: per 4 m row, the east-most no-data (water) cell of the AHN DSM. The ends at +-60 m are extended straight. The Zaan is WEST of the mill. Superseded in the build by site.land_polygon (the whole outline); kept as a key."
+    },
+    "site.ground_half_extent": {
+      "value": 60.0,
+      "unit": "m",
+      "source": "design",
+      "confidence": "estimated",
+      "method": "How far the ground plane reaches from the mill (a stage, not a survey)."
+    },
+    "site.dyke_crest_z": {
+      "value": 0.2,
+      "unit": "m",
+      "source": "ahn",
+      "confidence": "measured",
+      "method": "AHN DSM: the Kalverringdijk's crown is 0.1-0.2 m above the yard level (barely a dyke here)."
+    },
+    "site.dyke_x": {
+      "value": 22.8,
+      "unit": "m",
+      "source": "ahn",
+      "confidence": "measured",
+      "method": "AHN DSM profiles across the Kalverringdijk every 8 m from y = -56 to +56: the road's crown (0.1-0.2 m) runs at x = 20-24 m east of the octagon; the Zaan's water reaches its west foot (~18 m) south and north of the mill."
+    },
+    "shed.footprint": {
+      "value": [
+        [
+          7.65,
+          7.82
+        ],
+        [
+          16.19,
+          -11.7
+        ],
+        [
+          10.99,
+          -13.97
+        ],
+        [
+          7.99,
+          -15.28
+        ],
+        [
+          2.22,
+          -17.81
+        ],
+        [
+          -2.52,
+          -6.97
+        ],
+        [
+          -4.41,
+          -2.66
+        ],
+        [
+          -5.12,
+          -1.03
+        ],
+        [
+          -6.5,
+          2.12
+        ],
+        [
+          -2.96,
+          3.55
+        ],
+        [
+          0.57,
+          4.97
+        ],
+        [
+          5.55,
+          6.98
+        ]
+      ],
+      "unit": "m (x, y)",
+      "source": "3dbag + footage",
+      "confidence": "measured",
+      "method": "Ground face of official 3D BAG LoD2.2 pand 0479100000002702 relative to site.origin_rd [116312.2, 498741.13], with the NW corner extended 70 cm north along the WSW wall from official 3D BAG [-6.223, 1.485] (s=-3.849, 25 cm shorter than the east wall because NW sits at r=6.39 m underneath the 8.25 m stage deck overhang, occluded from aerial BGT/3D BAG survey) to [-6.50, 2.12] (s=-4.55 at fixed o_w=-5.106 locked by 2,108 2053 cloud points), matching two orthogonal octagon-only exterior views: 2058 (NNE, 3.8 cm ctrl) and ext-2068 (WSW, 3.0 cm ctrl)."
+    },
+    "shed.long_axis_bearing_deg": {
+      "value": 156.4,
+      "unit": "deg from north",
+      "source": "3dbag",
+      "confidence": "measured",
+      "method": "Bearing of the footprint's long sides (21.3 m)."
+    },
+    "shed.ridge_z": {
+      "value": 8.35,
+      "unit": "m",
+      "source": "ahn + 3dbag",
+      "confidence": "measured",
+      "method": "AHN DSM along the shed's long axis 10-16 m SSE of the octagon: 8.1-8.4 m; 3D BAG b3_h_nok 8.37 m."
+    },
+    "shed.ridge_offset": {
+      "value": 1.2,
+      "unit": "m (perpendicular to the long axis, + = ENE)",
+      "source": "3dbag + footage",
+      "confidence": "measured",
+      "method": "Matches 3D BAG south gable vertex shed[3] (o=+0.32 m ENE of axis) and the south gable peak in camera-matched IMG_2065 and IMG_2068."
+    },
+    "shed.eaves_wsw_z": {
+      "value": 3.5,
+      "unit": "m",
+      "source": "ahn + 3dbag",
+      "confidence": "measured",
+      "method": "WSW roof plane (3D BAG azimuth 247 deg, 37.5 deg pitch) extended to the WSW wall 6.0 m from the axis."
+    },
+    "shed.eaves_ene_z": {
+      "value": 2.5,
+      "unit": "m",
+      "source": "ahn + 3dbag",
+      "confidence": "measured",
+      "method": "ENE roof plane (azimuth 65-67 deg, 28-37 deg) at the ENE wall 9.3 m from the axis; 3D BAG min roof height 2.43 m."
+    },
+    "shed.main_roof_start": {
+      "value": 9.0,
+      "unit": "m along the long axis (SSE) from the octagon centre",
+      "source": "ahn",
+      "confidence": "measured",
+      "method": "North of this the DSM shows the stage deck at 7.2 m over the shed; the ridge at 8.35 m starts here and runs to the south gable."
+    },
+    "shed.under_stage_roof_z": {
+      "value": 6.85,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "IMG_2058 shows the pitched shed roof continuing north under the stage to a full north gable peaking just below the 7.10 m stage deck (~6.85 m)."
+    },
+    "drying_shed.footprint": {
+      "value": [
+        [
+          -5.69,
+          -15.99
+        ],
+        [
+          -4.09,
+          -15.24
+        ],
+        [
+          -2.54,
+          -14.5
+        ],
+        [
+          0.6,
+          -21.13
+        ],
+        [
+          -0.96,
+          -21.86
+        ],
+        [
+          -2.56,
+          -22.62
+        ]
+      ],
+      "unit": "m (x, y)",
+      "source": "3dbag",
+      "confidence": "measured",
+      "method": "Ground face of 3D BAG pand 0479100000050438 (3.5 x 7.3 m), the drying shed on the water south-west of the mill (IMG_2065)."
+    },
+    "drying_shed.eaves_z": {
+      "value": 2.8,
+      "unit": "m",
+      "source": "3dbag",
+      "confidence": "measured",
+      "method": "3D BAG b3_h_dak_min 2.78 m."
+    },
+    "drying_shed.ridge_z": {
+      "value": 4.04,
+      "unit": "m",
+      "source": "3dbag",
+      "confidence": "measured",
+      "method": "3D BAG b3_h_nok 4.04 m."
+    },
+    "dock.centre": {
+      "value": [
+        5.6,
+        -18.83
+      ],
+      "unit": "m (x, y)",
+      "source": "footage + commons",
+      "confidence": "measured",
+      "method": "The real unloading wharf and crane stand along the south gable front of the shed (IMG_2065, IMG_2068, Commons kraan, RCE 1960 20364417), between the south door and the drying shed."
+    },
+    "dock.size": {
+      "value": [
+        2.6,
+        10.0
+      ],
+      "unit": "m (out from the bank, along the bank)",
+      "source": "footage + commons",
+      "confidence": "measured",
+      "method": "Timber wharf along the south gable of the shed (IMG_2065 and RCE 20364417): ~2.6 m deep out from the south wall, ~10 m wide across the gable."
+    },
+    "dock.crane_height": {
+      "value": 3.0,
+      "unit": "m",
+      "source": "footage + commons",
+      "confidence": "measured",
+      "method": "Green-and-white jib crane on the south wharf (IMG_2065 4-point features + ext-2068, R11): jib top ~3.0 m above the +0.35 m wharf deck (~3.30 m world), cleanly below the south wall light in ext-2068."
+    },
+    "octagon.rotation_deg": {
+      "value": 24.6,
+      "unit": "deg (CCW from +X)",
+      "source": "3dbag",
+      "confidence": "estimated",
+      "method": "The base's north flat (the footprint's north wall) runs at 24.5 deg from east, so the flats face 24.6 + k*45 deg."
+    },
+    "octagon.base_flat_r": {
+      "value": 3.94,
+      "unit": "m (axis to flat)",
+      "source": "3dbag",
+      "confidence": "measured",
+      "method": "The footprint's north wall is one straight line 3.94 m from the octagon centre (3D BAG vertices (-3.38, 2.78), (0, 4.32), (4.9, 6.56) are collinear, running at 24.5 deg): taken as the base octagon's north flat. The centre is good to about 0.3 m (refit on the thatch band alone: same centre within 0.3 m). GROUND FLOOR ONLY since 7 Dec 2026: from floor-1 up (and flats 2-4 above the WSW shed roof) the walls are the leaning shell, octagon.board_face."
+    },
+    "octagon.centre_xy": {
+      "value": [
+        0.0,
+        0.0
+      ],
+      "unit": "m (x, y of the leaning octagon's centre)",
+      "source": "IMG_2052 + stills (recon's shell fit)",
+      "confidence": "measured",
+      "method": "One leaning octagon fitted to every wall patch of both walks (review/recon/walls/walls.md, 7 Dec 2026): a free centre reads (0.019, 0.007) +- 0.021 m from the upright shaft, so the shell stands on the upright."
+    },
+    "octagon.board_face": {
+      "value": {
+        "z": 6.2,
+        "flat_r": 4.143,
+        "in_per_m": 0.0324
+      },
+      "unit": "m (flat distance of the wall boards' INSIDE face = flat_r - in_per_m * (height - z))",
+      "source": "IMG_2052 + stills (recon's shell fit)",
+      "confidence": "measured",
+      "method": "review/recon/walls/shell.json (7 Dec 2026): 4.136 +- 0.017 m at z 6.2 with a free centre, 4.143 on the upright; the faces lean in 3.17 +- 0.48 cm/m. Flat normals stay at octagon.rotation_deg + 45 k (walk headings put on map north, +2.65 deg). Single patches scatter +- 4 cm."
+    },
+    "octagon.board_thickness": {
+      "value": 0.024,
+      "unit": "m",
+      "source": "IMG_2052 + stills (recon's shell fit)",
+      "confidence": "estimated",
+      "method": "Inside face to outside face of the wall boards (outer readings against inner ones, 4.0 +- 2.3 cm; the 2.4 cm board of recon's shell.json)."
+    },
+    "octagon.post_line": {
+      "value": {
+        "z": 6.2,
+        "corner_r": 4.278,
+        "in_per_m": 0.0351
+      },
+      "unit": "m (corner radius of the corner-post centres = corner_r - in_per_m * (height - z))",
+      "source": "IMG_2052 (recon's post fit)",
+      "confidence": "measured",
+      "method": "review/recon/walls/shell.json (7 Dec 2026): post centres 4.26 +- 0.027 m at z 6.2 free, 4.278 on the upright; the posts lean in 3.5 +- 0.4 cm/m."
+    },
+    "octagon.post_section": {
+      "value": [
+        0.36,
+        0.325
+      ],
+      "unit": "m [across the corner, in depth]",
+      "source": "IMG_2052 (recon's posts.py)",
+      "confidence": "measured",
+      "method": "local/recon/2052-door-drive/posts/posts.json (7 Dec 2026): the north-east, east and south-east posts read 0.356 m wide (+- 1 cm); depth 0.316 m (+- 10 cm)."
+    },
+    "octagon.post_face_offset": {
+      "value": {
+        "NE": 0.056,
+        "E": 0.002,
+        "SE": -0.052
+      },
+      "unit": "m (that corner post's inside face beyond the post line's, outwards)",
+      "source": "IMG_2052 (recon's posts.py)",
+      "confidence": "measured",
+      "method": "Inside faces measured post by post (posts.json, re-read with truemetres 5ec8f73): 4.171 (NE), 4.118 (E) and 4.063 (SE) m from the axis at z 6.18, against 4.116 m for the line."
+    },
+    "octagon.base_top_z": {
+      "value": 7.1,
+      "unit": "m",
+      "source": "records",
+      "confidence": "record",
+      "method": "The timber base (onderbouw) rises to the stage."
+    },
+    "octagon.stage_z": {
+      "value": 7.1,
+      "unit": "m",
+      "source": "Molendatabase (stellinghoogte 7.10 m)",
+      "confidence": "record",
+      "method": "Record. AHN shows the deck surface at 7.16-7.24 m above ground, which agrees within 0.1 m."
+    },
+    "octagon.weeg_top_z": {
+      "value": 8.195,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "The boarded mint weeg above the 7.10 m stage deck: 16 cm tarred plinth (7.10..7.264 m), 4 clapboards at ~22.5 cm pitch (seams near 7.50, 7.71 and 7.96 m), up to the eave roll's inner edge. 7 Dec 2026: the eave's lower edge measured at 8.23 +- 0.04 m in true metres (blender/measured/body-profile.json), so the wall closes at 8.195 m behind the roll (was 8.17 m, read on the pre-gate cameras)."
+    },
+    "octagon.weeg_corner_r": {
+      "value": 4.487,
+      "unit": "m (corner radius of the clapboards' lower edges at the stage deck)",
+      "source": "derived (octagon.board_face + board_thickness + 8 mm lip)",
+      "confidence": "measured",
+      "method": "KEPT KEY (stage props, deck planks and tools read it). Derived from the leaning shell at z 7.10 m: flat 4.143 - 0.0324 x 0.9 + 0.024 + 0.008 = 4.146 m, corner 4.487 m (build_mill.py verifies it). The wall leans in above: take the face at a height from mill/shell.py, not from this key.",
+      "previous_value": 4.26
+    },
+    "octagon.thatch_profile": {
+      "value": [
+        [
+          8.195,
+          4.9
+        ],
+        [
+          9.2,
+          4.36
+        ],
+        [
+          9.7,
+          4.12
+        ],
+        [
+          10.4,
+          3.78
+        ],
+        [
+          11.1,
+          3.46
+        ],
+        [
+          11.8,
+          3.26
+        ],
+        [
+          12.6,
+          3.12
+        ],
+        [
+          13.6,
+          2.98
+        ],
+        [
+          14.5,
+          2.82
+        ],
+        [
+          16.05,
+          2.7
+        ]
+      ],
+      "unit": "m ([z, corner radius] of the thatch's outer surface)",
+      "source": "IMG_2052 stage walk (blender/measured/body-profile.json)",
+      "confidence": "measured",
+      "method": "7 Dec 2026, true metres: the south-west corner's silhouette against the sky in the upward stage frames, the dense faces of the two west flats and the eave edge (flat 4.49 +- 0.04 m at 8.23 m); median residual 0.6 cm, p90 2.2 cm. Converted from raw v4 as points (the upright stands 5.5 cm east of v4's origin, which adds ~4 cm to a south-west corner radius). Above 14.31 m nothing is measured: runs to 2.70 m at the curb (16.05 m). The 9.2 m point keeps the netted eave band's height.",
+      "previous_value": [
+        [
+          8.17,
+          4.7
+        ],
+        [
+          9.2,
+          4.45
+        ],
+        [
+          10.6,
+          3.78
+        ],
+        [
+          12.4,
+          3.22
+        ],
+        [
+          14.2,
+          2.92
+        ],
+        [
+          16.05,
+          2.7
+        ]
+      ]
+    },
+    "floors.rel_stage": {
+      "value": {
+        "floor-1": -1.88,
+        "floor-2": 1.6,
+        "floor-3": 5.1
+      },
+      "unit": "m (top of planks relative to octagon.stage_z)",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Final Release-11 Datum A (review/track-2052/vertical-stack.json; stage 7.10 m independently confirmed by non-octagon 3D BAG + AHN exterior solves: ext-2068 7.14 +- 0.02 m, 2065 6.90 +- 0.12 m). Closure residual: raw interior sum 0.40 (ext->fl0) + 4.62 (fl0->fl1, 21 equal rises on stair-0-1-down) + 1.75 (fl1->stage) = 6.77 +- 0.14 m vs stage 7.10 +- 0.07 m -> +0.33 +- 0.16 m (2.09 sigma), split by inverse-variance WLS keeping stage=7.10 m locked: ext->fl0 +0.10 m (floor-0 = +0.50 m), fl0->fl1 +0.17 m (incl. 2053 -1.7% scale +0.08 m -> floor-1 = 5.29 m, hatch slab 25 cm to 5.04 m, main beams 38 cm to 4.91 m; direct 4K IMG_2052 section 0.39 +- 0.03 m -> moerbalk soffit 4.90 +- 0.03 m), fl1->stage +0.06 m (-1.81 m below stage). Upper floors: floor-2 = stage + 1.60 m (8.70 m, beams 8.34 m), floor-3 = stage + 5.10 m (12.20 m, confirmed by cap-anchored c-bovenwiel 12.03 +- 0.15 m & thatch windows 3/7). Estimated floor-4 removed in Release 11: Commons cap-anchored c-vangbalk at z=14.10 m looks straight up unobstructed to the curb, so the tower is open from floor-3 (12.20 m) to the cap. Stage-relative so any future octagon.stage_z shift carries the interior stack automatically. 7 Dec 2026: floor-1 moved to stage - 1.88 m (5.22 +- 0.03 m): recon measured it twice independently in true metres, the joined drive walk at 5.225 and the stage walk alone at 5.19 (review/recon/drop/floor1-true.png)."
+    },
+    "floors.z": {
+      "value": {
+        "floor-0": 0.76,
+        "floor-1": 5.22,
+        "floor-2": 8.7,
+        "floor-3": 12.2,
+        "cap-floor": 16.05
+      },
+      "unit": "m (top of the planks)",
+      "source": "footage + records",
+      "confidence": "measured",
+      "method": "KEPT KEY (readers use it). Release-11 Datum A (exterior grass yard = 0.00 m): floor-0 = +0.76 m (R13, recon 7 Dec: the same window in still IMG_2068 and walk 2, +-0.04 m; walk 1's cam wheel seen by walk 2 agrees, +-0.11; review/recon/ground/floor0.png); floor-1..3 are derived from octagon.stage_z (7.10 m) + floors.rel_stage (-1.88, +1.60, +5.10 -> 5.22, 8.70, 12.20); floor-4 removed (open from floor-3 to cap per c-vangbalk at 14.10 m); cap-floor = cap.curb_z (16.05 m, locked). build_mill.py verifies exact consistency against octagon.stage_z + floors.rel_stage.",
+      "previous_value": {
+        "floor-0": 0.0,
+        "floor-1": 3.7,
+        "floor-2": 7.1,
+        "floor-3": 10.5,
+        "floor-4": 13.4,
+        "cap-floor": 16.05
+      }
+    },
+    "floors.thickness": {
+      "value": 0.08,
+      "unit": "m",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "Planks on joists."
+    },
+    "floors.beam_section": {
+      "value": [
+        0.28,
+        0.32
+      ],
+      "unit": "m (width, height)",
+      "source": "commons",
+      "confidence": "estimated",
+      "method": "Commons 'onderbouw gebint' / 'achtkantstijl': main beams about a hand-span and a half."
+    },
+    "cap.curb_z": {
+      "value": 16.05,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Measured from the red-and-white curb ring (kruivloer) in three camera-matched photos: IMG_2058 (v=1030 -> 16.10 m), IMG_2068 (v=995 -> 16.15 m), IMG_2065 (v=1215 -> 16.15 m), minus ~0.10 m ring height; +-0.10 m."
+    },
+    "cap.top_z": {
+      "value": 19.35,
+      "unit": "m",
+      "source": "ahn + footage",
+      "confidence": "measured",
+      "method": "Front cap gable peak above the poll end: AHN DSM 19.3-19.4 m and camera-matched IMG_2068 (v=710 -> 19.35 m). The ridge slopes gently down toward the rear (about 18.80 m at the tail end, IMG_2058 and RCE 20365656)."
+    },
+    "cap.radius": {
+      "value": 3.05,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Cap eaves half-width measured across IMG_2068 (470 px at 76.1 px/m -> 6.18 m wide, 3.09 m half-width) and IMG_2058 (~3.0 m); boat-shaped Zaanse hull narrows smoothly to the ridge."
+    },
+    "cap.eaves_z": {
+      "value": 16.55,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Measured from the cap thatch eaves in camera-matched IMG_2058 (v=980 -> 16.60 m), IMG_2068 (v=955 -> 16.65 m) and IMG_2065; +-0.10 m."
+    },
+    "cap.ridge_half_length": {
+      "value": 1.85,
+      "unit": "m",
+      "source": "footage + commons",
+      "confidence": "measured",
+      "method": "Cap ridge runs from front gable (+1.9 m) to rounded rear slope (-1.7 m), measured from IMG_2065 and RCE 1960 skeleton (20365656)."
+    },
+    "cap.rest_yaw_deg": {
+      "value": 0.0,
+      "unit": "deg",
+      "source": "docs/contract.md",
+      "confidence": "record",
+      "method": "Contract convention: at yaw 0 the sails face +X (east). Note: the Zaan is west of the mill, not east."
+    },
+    "windshaft.tilt_deg": {
+      "value": 13.0,
+      "unit": "deg",
+      "source": "footage + commons",
+      "confidence": "measured",
+      "method": "3-camera optimization of the sail plane across IMG_2058, IMG_2065, and IMG_2068 gives a clean minimum at 13.0 deg (RMS 20.0 px vs 21.4 at 12 deg, 29.1 at 10 deg, 20.9 at 14 deg), consistent with bare poll end in RCE 1960 photo 20365656; leaves 0.53 m tip clearance above the 7.10 m stage."
+    },
+    "windshaft.z_at_axis": {
+      "value": 17.28,
+      "unit": "m",
+      "source": "footage + records",
+      "confidence": "measured",
+      "method": "Calibrated against poll end center in IMG_2068 (v=818 -> z_hub ~18.24 m at hub_x=4.2 m, tilt=12 deg) and IMG_2065; keeps brake wheel top (19.03 m) inside the 19.35 m cap peak and wallower (16.02 m) right at the 16.05 m curb."
+    },
+    "windshaft.hub_x": {
+      "value": 4.2,
+      "unit": "m (horizontal, from the axis to the stocks)",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "3-camera optimization of hub and sail tips across IMG_2058, IMG_2065, and IMG_2068 minimizes residual at hub_x = 4.20 m (z_hub = 18.25 m at tilt 13 deg, z_at_axis 17.28 m)."
+    },
+    "windshaft.rear_x": {
+      "value": -2.55,
+      "unit": "m (horizontal)",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "The tail bearing (pentegel, Commons photo) sits on the cap's rear beam just inside the cap."
+    },
+    "windshaft.diameter": {
+      "value": 0.42,
+      "unit": "m",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "Cast-iron windshaft (Kon. Ned. Grofsmederij 1909): neck about 0.4 m, poll end larger."
+    },
+    "windshaft.poll_end": {
+      "value": [
+        0.85,
+        1.05
+      ],
+      "unit": "m (diameter, length)",
+      "source": "commons + footage",
+      "confidence": "estimated",
+      "method": "The cast-iron poll end (askop) carrying both stocks, IMG_2051."
+    },
+    "sails.span": {
+      "value": 21.8,
+      "unit": "m",
+      "source": "Molendatabase (2024 stocks, Vaags 640/641)",
+      "confidence": "record",
+      "method": "Record: 21.80 m (2024); the 2012 stocks were 21.76 m."
+    },
+    "sails.stock_gap": {
+      "value": 0.5,
+      "unit": "m (along the shaft, between the two stocks)",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "Inner and outer stocks cross through the poll end one behind the other."
+    },
+    "sails.stock_section_hub": {
+      "value": [
+        0.36,
+        0.42
+      ],
+      "unit": "m",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "Steel stocks, box section at the poll end."
+    },
+    "sails.stock_section_tip": {
+      "value": [
+        0.16,
+        0.2
+      ],
+      "unit": "m",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "Tapered to the tip."
+    },
+    "sails.lattice_start_r": {
+      "value": 2.0,
+      "unit": "m from the hub",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Innermost sail bar measured from hub center on IMG_2068 (151 px on TR, 158 px on TL at ~77 px/m -> 2.00 m); +-0.08 m."
+    },
+    "sails.lattice_end_r": {
+      "value": 10.75,
+      "unit": "m from the hub",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Outermost sail bar measured on IMG_2068, ~0.15 m short of the 10.90 m stock tip."
+    },
+    "sails.leading_width": {
+      "value": 0.36,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Measured perpendicular to the stock on face-on IMG_2068 (measure_2068_sails, ~27 px at 76.1 px/m -> 0.36 m, including white windbord trim); +-0.04 m."
+    },
+    "sails.trailing_width": {
+      "value": 1.7,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Measured perpendicular to the stock on face-on IMG_2068 (~130 px at 76.1 px/m -> 1.70 m; total chord 2.06 m); +-0.06 m."
+    },
+    "sails.bar_pitch": {
+      "value": 0.35,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Counted 26 cross-bars (heklatten, 25 bays) along the 8.75 m lattice (2.00 to 10.75 m) on full-res 4K frames of IMG_2051 (sail #2 and top sail) and IMG_2039 (sail #3/#4): 8.75 / 25 = 0.35 m."
+    },
+    "sails.twist_deg": {
+      "value": [
+        22.0,
+        3.0
+      ],
+      "unit": "deg (at lattice start, at tip)",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Measured edge-on weathering (zeeg) of the upper sail in 4K frame IMG_2039 (t=9.5 s): inner bars angled ~22 deg to the rotation plane, flattening to ~2-3 deg at the outer tip; +-2 deg."
+    },
+    "gears.pitch_cap": {
+      "value": 0.14,
+      "unit": "m (cog pitch on the pitch circle)",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "Brake wheel 65 + wallower 32 (record counts). 0.14 m gives a 2.90 m brake wheel, the largest that fits the measured cap with the shaft height above."
+    },
+    "gears.pitch_stone": {
+      "value": 0.12,
+      "unit": "m",
+      "source": "commons",
+      "confidence": "estimated",
+      "method": "Constrained by the base: both 80-cog stone wheels and the 15-stave lantern must fit inside the base octagon (3.94 m to the flats). 0.12 m gives 3.06 m stone wheels whose cogs reach 3.38 m from the axis and a 0.57 m lantern (0.89 m over its discs), consistent with Commons 'schijfloop onderbonkelaar steenwielen'."
+    },
+    "gears.pitch_kap": {
+      "value": 0.135,
+      "unit": "m",
+      "source": "IMG_2052 certified drive-floor track (6ffa5b3)",
+      "confidence": "measured",
+      "method": "Lower wallower 21 + cam wheel 47 (record). Certified IMG_2052 drive-floor measurements (review/track-2052/drive-floor-measurements.json): 0.135 m closes the 21:47 mesh at Rlw=0.451 m, Rcw=1.010 m (R_tip=1.052 m vs measured 1.05 +- 0.03 m)."
+    },
+    "gears.cog_thickness_frac": {
+      "value": [
+        0.44,
+        0.24
+      ],
+      "unit": "fraction of pitch (root, tip)",
+      "source": "commons",
+      "confidence": "estimated",
+      "method": "Wooden cogs taper to their tips (IMG_2056, Commons close-ups)."
+    },
+    "gears.cog_height_frac": {
+      "value": 0.62,
+      "unit": "fraction of pitch (radial working length, centred on the pitch circle)",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "About 0.3 pitch each side of the pitch circle."
+    },
+    "brake_wheel.face_width": {
+      "value": 0.2,
+      "unit": "m (cog breadth across the rim)",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "Wooden face cogs (kammen) on the rear face."
+    },
+    "brake_wheel.rim": {
+      "value": [
+        0.3,
+        0.24
+      ],
+      "unit": "m (radial depth, axial thickness)",
+      "source": "commons",
+      "confidence": "estimated",
+      "method": "Commons 'bovenwiel bovenbonkelaar': a deep built-up rim (velg)."
+    },
+    "brake_wheel.arms": {
+      "value": 4,
+      "unit": "count (2 pairs crossing)",
+      "source": "commons",
+      "confidence": "measured",
+      "method": "Commons 'bovenwiel bovenbonkelaar (1)': two pairs of arms (kruisarmen) through the shaft."
+    },
+    "brake.blocks": {
+      "value": 3,
+      "unit": "count",
+      "source": "Molendatabase (stutvang, 3 vangstukken)",
+      "confidence": "record",
+      "method": "Record."
+    },
+    "brake.block_section": {
+      "value": [
+        0.5,
+        0.2
+      ],
+      "unit": "m (width, thickness)",
+      "source": "operator (willow hoop 50 x 20 cm, ~4 m)",
+      "confidence": "record",
+      "method": "Record 50 x 20 cm; the ~4 m length is split over the 3 blocks round the upper half of the rim."
+    },
+    "wallower.disc": {
+      "value": [
+        0.22,
+        0.18
+      ],
+      "unit": "m (rim depth inside the cogs, thickness)",
+      "source": "commons",
+      "confidence": "estimated",
+      "method": "Commons 'bovenwiel bovenbonkelaar'."
+    },
+    "upright_shaft.section": {
+      "value": 0.44,
+      "unit": "m (across flats, octagonal)",
+      "source": "commons",
+      "confidence": "estimated",
+      "method": "Commons 'schijfloop onderbonkelaar steenwielen': an eight-sided oak shaft about a hand-span and a half."
+    },
+    "upright_shaft.foot_above_floor": {
+      "value": 0.27,
+      "unit": "m (iron step bearing above floor-1 top)",
+      "source": "IMG_2052 certified drive-floor track (6ffa5b3)",
+      "confidence": "estimated",
+      "method": "Certified IMG_2052 f1972 (review/track-2052/drive-floor-measurements.json): iron step bearing sits 0.20 +- 0.03 m above floor-1 top on the spoorbalk crossbeam. 7 Dec 2026: floor-1 dropped 7 cm and the drive stays at its heights (the review, 11:3x) until the whole drive group is re-measured, so the bearing now stands 0.27 m above the floor.",
+      "previous_value": 0.2
+    },
+    "upright_shaft.foot_z": {
+      "value": 5.49,
+      "unit": "m",
+      "source": "derived",
+      "confidence": "measured",
+      "method": "KEPT KEY (readers use it). Derived: floor-1 (5.22 m) + upright_shaft.foot_above_floor (0.27 m); build_mill.py verifies exact match.",
+      "previous_value": 3.9
+    },
+    "lantern.above_floor": {
+      "value": 2.21,
+      "unit": "m (mid-height of the staves above floor-1 top)",
+      "source": "IMG_2037 + IMG_2052 + Commons",
+      "confidence": "estimated",
+      "method": "Measured from IMG_2037 perspective fit and confirmed on IMG_2052 connected/0 (vertical-stack.json): places stone-wheel-n top rim at 7.55 m (+0.45 m above stage deck 7.10 m) and stone-wheel-s top at 7.71 m, clearing lower-wallower by +26 cm. 7 Dec 2026: floor-1 dropped 7 cm and the drive stays at its heights (the review, 11:3x) until the whole drive group is re-measured: +0.07 m above the floor.",
+      "previous_value": 2.14
+    },
+    "lantern.z": {
+      "value": 7.43,
+      "unit": "m (mid-height of the staves)",
+      "source": "derived",
+      "confidence": "measured",
+      "method": "KEPT KEY (readers use it). Derived: floor-1 (5.22 m) + lantern.above_floor (2.21 m); build_mill.py verifies exact match.",
+      "previous_value": 5.84
+    },
+    "lantern.stave": {
+      "value": [
+        0.065,
+        0.44
+      ],
+      "unit": "m (diameter, length between discs)",
+      "source": "IMG_2037 + Commons",
+      "confidence": "measured",
+      "method": "15 iron staves (record) between iron-hooped wooden discs; stave span measured on IMG_2037."
+    },
+    "lantern.disc": {
+      "value": [
+        0.14,
+        0.1
+      ],
+      "unit": "m (overhang outside the staves, thickness)",
+      "source": "IMG_2037 + Commons",
+      "confidence": "measured",
+      "method": "Iron-hooped lantern disc overhang (outer r ~0.43 m) and thickness measured on IMG_2037."
+    },
+    "stone_wheel.face_width": {
+      "value": 0.16,
+      "unit": "m (cog depth, vertical)",
+      "source": "IMG_2037 + Commons",
+      "confidence": "measured",
+      "method": "Measured on IMG_2037; both staggered stone wheels mesh cleanly inside the 0.44 m lantern staves with 6 cm disc clearance."
+    },
+    "stone_wheel.rim": {
+      "value": [
+        0.3,
+        0.2
+      ],
+      "unit": "m (radial depth, thickness)",
+      "source": "IMG_2037 + Commons",
+      "confidence": "measured",
+      "method": "Radial rim depth and thickness measured from IMG_2037 and Commons 'De Kat, Zaandam inside.jpg'."
+    },
+    "stone_wheel.z_offset": {
+      "value": {
+        "n": -0.08,
+        "s": 0.08
+      },
+      "unit": "m (vertical offset of each stone wheel relative to lantern.z)",
+      "source": "IMG_2037 + Commons",
+      "confidence": "measured",
+      "method": "Settled by evidence (docs/handedness-fix.md, IMG_2037 & Commons 'De Kat, Zaandam inside.jpg'): south stone wheel (Red Room pair, yellow+grey spindle wrap) meshes in the upper half of the lantern staves (5.92 m, +0.08 m) and north stone wheel (open chalk pair) in the lower half (5.76 m, -0.08 m)."
+    },
+    "stone_wheel.arms": {
+      "value": 4,
+      "unit": "count",
+      "source": "commons",
+      "confidence": "measured",
+      "method": "Commons 'schijfloop onderbonkelaar steenwielen (1)': two pairs of crossing arms."
+    },
+    "spindles.bearing_deg": {
+      "value": {
+        "n": 336.4,
+        "s": 156.4
+      },
+      "unit": "deg from north (direction from the upright shaft to each spindle)",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "The two stone wheels mesh on opposite sides of the lantern (Commons). Laid along the shed's long axis; which pair is north or south is open."
+    },
+    "spindles.z_range": {
+      "value": [
+        0.77,
+        9.11
+      ],
+      "unit": "m",
+      "source": "Molendatabase (steenspil 7.5 m, 2018)",
+      "confidence": "measured",
+      "method": "Wood shaft length 7.50 m (record) from bed stone top (1.56 m) to wervelbalk bearing on floor-2 (8.70 m -> 1.56 + 7.50 = 9.06 m). Model spindle mesh spans [floor-0 + 0.01, floor-2 + 0.41] = [0.77, 9.11] m through the bed pedestal eye and floor-2 wervelbalk yoke.",
+      "previous_value": [
+        0.01,
+        7.51
+      ]
+    },
+    "spindles.section": {
+      "value": 0.37,
+      "unit": "m (square)",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "IMG_2052 v4 cameras (which read 0.973 of true): dense stereo of the north spindle's faces above its hood (face pairs 0.360 / 0.368) and a silhouette fit of the south hood's top hem, tight on the timber (0.354) -> 0.374 north / 0.364 south, +-0.01. The north is chamfered below its clamp (~8 cm per face; build_mill.py).",
+      "previous_value": 0.3
+    },
+    "beds.diameter": {
+      "value": 2.46,
+      "unit": "m",
+      "source": "Molendatabase (south bed renewed 2018: hardstone, 246 cm, 67 cm, 9 t)",
+      "confidence": "record",
+      "method": "Record for the south bed; the north bed is assumed the same."
+    },
+    "beds.thickness": {
+      "value": 0.67,
+      "unit": "m",
+      "source": "Molendatabase",
+      "confidence": "record",
+      "method": "Record."
+    },
+    "beds.above_floor": {
+      "value": 0.8,
+      "unit": "m (bed surface above floor-0 planks)",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Pinhole measurement on 4K frame IMG_2036 (t=2.0 s) scaled by the 2.46 m bed diameter (302 px/m) and cross-checked against adult visitor (~1.8 m) beside the bed: cylindrical pedestal puts bed surface 0.80 +- 0.05 m above floor-0."
+    },
+    "beds.top_z": {
+      "value": 1.56,
+      "unit": "m",
+      "source": "derived",
+      "confidence": "measured",
+      "method": "KEPT KEY (readers use it). Derived: floor-0 (0.76 m) + beds.above_floor (0.80 m); build_mill.py verifies exact match.",
+      "previous_value": 0.8
+    },
+    "beds.curb": {
+      "value": [
+        0.14,
+        0.16
+      ],
+      "unit": "m (thickness, height above the bed)",
+      "source": "footage + commons",
+      "confidence": "measured",
+      "method": "Measured on IMG_2036: chalk-dusted wooden rim stands ~0.16 m above the bed surface (~0.96 m above ground floor, waist height beside visitor)."
+    },
+    "runners.s": {
+      "value": {
+        "diameter": 1.8,
+        "width": 0.45,
+        "track_radii": [
+          0.52,
+          0.78
+        ]
+      },
+      "unit": "m",
+      "source": "footage + records",
+      "confidence": "measured",
+      "method": "Open chalk pair (pairs.room = open, SOUTH under spindle-s, docs/ground-floor-swap.md). Measured on IMG_2036 against the 2.46 m bed stone (~1.75-1.85 m diameter) and reconciled with De Kat's own ground-floor plaque in IMG_2036 (\"These stones, each weighing 3000 kg, are used to grind chalk\"; folder's 5-7 t is the pair combined). Granite at 2.7 t/m3: 1.80 m x 0.45 m = 3,090 kg each."
+    },
+    "runners.n": {
+      "value": {
+        "diameter": 1.6,
+        "width": 0.38,
+        "track_radii": [
+          0.48,
+          0.72
+        ]
+      },
+      "unit": "m",
+      "source": "footage + records",
+      "confidence": "estimated",
+      "method": "Red Room pigment pair (pairs.room = red-room, NORTH under spindle-n, docs/ground-floor-swap.md): De Kat's ground-floor plaque (IMG_2036) calls them \"the small pair of stones in an enclosed space\". Scaled down from the measured 1.80 m chalk pair (~2,060 kg each)."
+    },
+    "runner_frame.height": {
+      "value": 0.45,
+      "unit": "m (frame beams above the runners' axle)",
+      "source": "commons",
+      "confidence": "estimated",
+      "method": "Commons 'kantstenen steenoor': the eye and frame round the spindle."
+    },
+    "sweeps.count": {
+      "value": 2,
+      "unit": "count per pair",
+      "source": "commons",
+      "confidence": "estimated",
+      "method": "Commons 'kantstenen strijkers' (1)-(6): an inner and an outer sweep trailing each pair."
+    },
+    "lower_wallower.disc": {
+      "value": [
+        0.24,
+        0.18
+      ],
+      "unit": "m (rim depth, thickness)",
+      "source": "IMG_2037 + Commons",
+      "confidence": "measured",
+      "method": "Broad iron-banded lower wallower disc radial depth and thickness measured on IMG_2037."
+    },
+    "camshaft.bearing_deg": {
+      "value": 246.4,
+      "unit": "deg from north (direction the camshaft runs out from the upright shaft)",
+      "source": "footage + commons",
+      "confidence": "measured",
+      "method": "Republished IMG_2052 drive-floor track with settled octagon-wall yaw refinement (+2.92 deg CCW, d122ab2): camshaft measures 245.2 +- 1.5 deg, within 1.2 deg of the nominal 246.4 deg perpendicular to the runner-stone/shed axis (held at 246.4 deg)."
+    },
+    "camshaft.length": {
+      "value": [
+        0.36,
+        3.65
+      ],
+      "unit": "m (radial start, end from the upright axis)",
+      "source": "IMG_2052 certified drive-floor track (6ffa5b3)",
+      "confidence": "measured",
+      "method": "Starts outside the octagonal upright shaft (foot at z = 3.90 m) and runs to the west wall bearing inside the base wall."
+    },
+    "camshaft.diameter": {
+      "value": 0.5,
+      "unit": "m",
+      "source": "commons",
+      "confidence": "estimated",
+      "method": "Commons 'wentelas': a thick round oak shaft with iron hoops."
+    },
+    "cam_wheel.rim": {
+      "value": [
+        0.17,
+        0.2
+      ],
+      "unit": "m (radial depth, thickness)",
+      "source": "IMG_2052 certified drive-floor track (d122ab2)",
+      "confidence": "measured",
+      "method": "Republished IMG_2052 drive-floor measurements (d122ab2, review/track-2052/drive-floor-measurements.json): R_rim_inner = 0.78 m, R_tip = 1.05 m, east cog face s = 0.511 m, mid s = 0.610 m, west rim face s = 0.709 m."
+    },
+    "kapperij.chisels": {
+      "value": 4,
+      "unit": "count",
+      "source": "commons",
+      "confidence": "measured",
+      "method": "Commons 'Molen De Kat, kapperij': four chisel blades over the tub. (Open question; the research asked for a count.)"
+    },
+    "kapperij.cams_per_rev": {
+      "value": 2,
+      "unit": "lifts per camshaft turn, per chisel",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "Typical for stampers driven by a wentelas; to count from Commons 'wentelas stampers (1)'."
+    },
+    "kapperij.lift": {
+      "value": 0.4,
+      "unit": "m",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "Chisel drop height; to measure."
+    },
+    "kapperij.chisel_radial": {
+      "value": [
+        2.71,
+        2.93,
+        3.15,
+        3.37
+      ],
+      "unit": "m (along the camshaft from the upright axis)",
+      "source": "commons + footage",
+      "confidence": "measured",
+      "method": "Measured from dead-on frontal Commons 'Molen De Kat, kapperij.jpg' (0.22 m pitch, 0.66 m span) and refined against certified IMG_2053 frames f1226/f1485/f1629 + 2053/points.ply: centred at r = 3.04 m inside the 1.02 m tub."
+    },
+    "kapperij.stamper_section": {
+      "value": [
+        0.13,
+        0.17
+      ],
+      "unit": "m",
+      "source": "commons",
+      "confidence": "measured",
+      "method": "Measured from Commons 'Molen De Kat, kapperij.jpg' (stem width 108/184.7 = 0.585 of chisel pitch -> 0.13 m) and 'wentelas.jpg'."
+    },
+    "kapperij.stamper_offset": {
+      "value": 0.78,
+      "unit": "m (sideways from the camshaft axis, on the side where the cams rise)",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Measured on certified IMG_2053 ground-floor tub/kapperij-frame/chisels (d0488b8, 2.5 cm tub PASS) expressed in the 246.4 deg camshaft frame (d122ab2); stays +95 mm clear of cam tip reach r_cam=0.60 m with 15.3 cm radial pickup."
+    },
+    "kapperij.tub": {
+      "value": [
+        1.02,
+        0.58,
+        0.19
+      ],
+      "unit": "m (top rim diameter, stave height, base height above floor)",
+      "source": "commons + footage",
+      "confidence": "measured",
+      "method": "Measured against certified IMG_2053 frames f1226/f1239/f1485/f1521/f1629 and 2053/points.ply (rim top cliff z=0.77-0.78 m, front stave arc s=0.19 m at centre r=3.04, s=0.70 -> 1.02 m outer rim dia, 0.58 m staves above 0.19 m ratchet ring)."
+    },
+    "kapperij.chisel_mass": {
+      "value": 400,
+      "unit": "kg",
+      "source": "operator",
+      "confidence": "record",
+      "method": "Record: each chisel 400 kg."
+    },
+    "stage.outer_corner_r": {
+      "value": 8.25,
+      "unit": "m",
+      "source": "footage + ahn",
+      "confidence": "measured",
+      "method": "Outer corner radius of the octagonal stage: 8.25 m matches the outer stage railing corners in camera-matched IMG_2058 and IMG_2068 (AHN/3D BAG reach 7.1-8.7 m)."
+    },
+    "stage.deck_thickness": {
+      "value": 0.1,
+      "unit": "m",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "Planks on joists (chevron deck, IMG_2058)."
+    },
+    "stage.rail_height": {
+      "value": 0.75,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Release-11 measurement across 3 stage cameras (st-2040-deck-e -17.5 cm, 2051-f195 -11..-18 cm, 2042-f93 -5..-13 cm vs old 0.90 m): white top handrail sits ~0.75 m above the 7.10 m deck (~0.62x the 1.20 m mint weeg wall, level with stage-gate-se top rail).",
+      "previous_value": 0.9
+    },
+    "stage.rail_cant_out": {
+      "value": 0.27,
+      "unit": "m (horizontal flat-normal outward splay from deck-rim post foot to handrail top)",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Release-11 Dutch outward-canted stage railing measured on st-2040-deck-e (+14.4 cm extra outward at near post), 2042-f93 (+12.9 cm), and 2051-f195 (+4..7 cm) relative to R10's 11.4 cm (7.8 deg) splay: ~27 cm flat-normal outward splay over ~0.68 m post rise (~21.6 deg from vertical), placing handrail corners at ~8.397 m radius."
+    },
+    "stage.post_section": {
+      "value": 0.2,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "estimated",
+      "method": "IMG_2058: green posts under the stage."
+    },
+    "stage.door_bearing_deg": {
+      "value": 290.4,
+      "unit": "deg from north",
+      "source": "footage + commons",
+      "confidence": "measured",
+      "method": "WNW Flat 2 (290.4 deg) visitor stage door confirmed from IMG_2052 (t=21-31 s), IMG_2051, IMG_2058 and IMG_2065/2068 (review/bake/r7_stage_door_evidence.png). Second closed stage door sits on SSW Flat 4 (200.4 deg) below the upper thatch window."
+    },
+    "tail.foot": {
+      "value": [
+        -6.22,
+        8.68
+      ],
+      "unit": "m (horizontal x at cap yaw 0, z) of the tail beam's foot at the winding wheel",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Measured on 4K IMG_2058 (rim-ellipse RMS 4.9 px radial vs 100.4 px tangential), IMG_2042 f93, and IMG_2045 with De Kat's true RADIAL winding-wheel axle (-X_cap, wheel disk in tangential-vertical plane at x=-6.80 m): at (-6.22, 8.68) the 2.60 m wheel + 0.165 m white spaken handles clear the 7.10 m stage deck (+11.5 cm) and outer railing (+37 cm across all 360 deg cap yaw)."
+    },
+    "tail.section": {
+      "value": [
+        0.3,
+        0.36
+      ],
+      "unit": "m",
+      "source": "commons",
+      "confidence": "estimated",
+      "method": "Commons 'staartbalk'."
+    },
+    "tail.struts": {
+      "value": 4,
+      "unit": "count",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "IMG_2058: two struts each side from the cap's sides to the tail's foot (plus the tail beam)."
+    },
+    "winding_wheel.diameter": {
+      "value": 2.6,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Measured from the red outer rim in camera-matched IMG_2058 (350 px at 132 px/m -> 2.64 m, rounded to 2.60 m; +-0.08 m)."
+    },
+    "winding_wheel.spokes": {
+      "value": 24,
+      "unit": "count",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Counted directly on 4K IMG_2058.jpeg: 24 radial spokes every 15 deg (12 alternating spokes carry white-painted protruding handle tips, spaken, every 30 deg; 7 visible in the upper 180 deg above the stage rail)."
+    },
+    "red_room.walls": {
+      "value": [
+        3.38,
+        3.1,
+        2.8
+      ],
+      "unit": "m (x size, y size, height) around the n pair's bed",
+      "source": "operator + footage",
+      "confidence": "measured",
+      "method": "Timber-boarded interior room enclosing the north ochre pair (docs/ground-floor-swap.md), measured by overlay on Layout-B frames (gf-2053-runners-ne, gf-2053-rr-corridor, gf-2053-verfwaren, 2036-f57, rr_t11.5, gf-2053-kap-fence/machine): SSE wall at -1.58 m from spindle-n, closing north to Flat 1 (+1.80 m), ENE wall at -1.64 m (outer corner locked on runners-ne & 2036-f57), WSW wall at +1.46 m (locked behind stamperpotten)."
+    },
+    "octagon.frame_top_corner_r": {
+      "value": 2.45,
+      "unit": "m (corner radius of the timber octagon at the curb)",
+      "source": "footage + commons",
+      "confidence": "estimated",
+      "method": "Corner radius of the timber octagon posts at the curb (16.05 m), ~0.25 m inside the measured 2.70 m thatch outer corner; RCE 1960 rebuild photos (20365656/20369713) confirm slender upper frame with curved lathing skirt at the bottom."
+    },
+    "camshaft.axis_above_floor": {
+      "value": 0.35,
+      "unit": "m (camshaft axis above the drive floor)",
+      "source": "IMG_2052 certified drive-floor track (6ffa5b3)",
+      "confidence": "estimated",
+      "method": "Certified IMG_2052 drive-floor track (review/track-2052/drive-floor-measurements.json): camshaft axis z = 3.98 +- 0.03 m (0.28 m above floor-1 at 3.70 m). 7 Dec 2026: floor-1 dropped 7 cm and the drive stays at its heights (the review, 11:3x) until the whole drive group is re-measured: +0.07 m above the floor.",
+      "previous_value": 0.28
+    },
+    "lower_wallower.cog_breadth": {
+      "value": 0.1,
+      "unit": "m (radial breadth of its face cogs = the cam wheel's cog width)",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "A small face wheel (21 cogs, 0.94 m) meshing with a big spur wheel only clears with narrow cogs: wider cogs drift out of step across their breadth (found by blender/check_mesh.py)."
+    },
+    "gears.kap_cog_thickness_frac": {
+      "value": [
+        0.4,
+        0.2
+      ],
+      "unit": "fraction of pitch (root, tip)",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "Slightly slimmer cogs for the face-wheel pair, for the same reason."
+    },
+    "pairs.room": {
+      "value": {
+        "n": "red-room",
+        "s": "open"
+      },
+      "unit": "which pair is where",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Settled by evidence (docs/ground-floor-swap.md, review/engine/ns-check/verdict.jpg): the OPEN chalk pair is SOUTH under spindle-s (156.4 deg, 1.80 m stones, 2018 renewed hardstone bed); the RED ROOM is NORTH under spindle-n (336.4 deg, 1.60 m ochre stones). Confirmed by free 2D resection on IMG_2053 t54.5 (1-3 deg fit vs 28-29 deg miss) and the two-stair anchor (DOWN stair at N wall beside Red Room's diamond-window door)."
+    },
+    "kapperij.cam_radius": {
+      "value": 0.6,
+      "unit": "m (cam tip from the camshaft axis)",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "Long lifting cams (heffers) on a 0.50 m shaft. With the 0.40 m lift, 0.60 m makes each chisel's lift window (41.8 deg of camshaft turn) shorter than the spacing between the four chisels (45 deg), so the chisels lift one after another."
+    },
+    "kapperij.lift_share": {
+      "value": 0.2323,
+      "unit": "share of each cam period spent lifting",
+      "source": "derived",
+      "confidence": "estimated",
+      "method": "Computed by build_mill.py from the cam geometry: acos(tappet offset / cam radius) / (360 / cams_per_rev) = 41.8 / 180 = 0.232. Written to each chisel's glTF extras (lift_share)."
+    },
+    "lower_wallower.z": {
+      "value": 6.5798,
+      "unit": "m (pitch plane of its downward face cogs)",
+      "source": "derived",
+      "confidence": "measured",
+      "method": "KEPT KEY (readers use it). Derived, not set: floor-1 (5.22) + camshaft.axis_above_floor (0.35) + the cam wheel's pitch radius (47 cogs at gears.pitch_kap 0.135 = 1.0098 m); build_mill.py refuses to run if this value is out of date.",
+      "previous_value": 4.9898
+    },
+    "octagon.thatch_thickness": {
+      "value": 0.35,
+      "unit": "m",
+      "source": "estimated",
+      "confidence": "estimated",
+      "method": "KEPT KEY. Reed thatch near the top of the body. The build no longer uses it: the thatch's inner skin is the straight timber octagon (octagon.weeg_corner_r -> octagon.frame_top_corner_r), so the thatch is thicker at the flared skirt."
+    },
+    "site.land_polygon": {
+      "value": [
+        [
+          6.8,
+          59.37
+        ],
+        [
+          7.8,
+          58.87
+        ],
+        [
+          7.3,
+          58.37
+        ],
+        [
+          7.8,
+          57.37
+        ],
+        [
+          6.8,
+          56.87
+        ],
+        [
+          7.3,
+          55.37
+        ],
+        [
+          6.3,
+          54.87
+        ],
+        [
+          6.3,
+          53.37
+        ],
+        [
+          6.8,
+          53.37
+        ],
+        [
+          6.8,
+          50.87
+        ],
+        [
+          7.8,
+          50.37
+        ],
+        [
+          7.3,
+          48.87
+        ],
+        [
+          7.8,
+          48.87
+        ],
+        [
+          8.3,
+          46.87
+        ],
+        [
+          9.3,
+          46.37
+        ],
+        [
+          9.3,
+          45.37
+        ],
+        [
+          10.3,
+          44.87
+        ],
+        [
+          9.8,
+          43.87
+        ],
+        [
+          11.3,
+          43.87
+        ],
+        [
+          11.3,
+          42.87
+        ],
+        [
+          12.8,
+          43.37
+        ],
+        [
+          13.3,
+          42.37
+        ],
+        [
+          14.8,
+          41.87
+        ],
+        [
+          14.8,
+          40.87
+        ],
+        [
+          16.3,
+          41.37
+        ],
+        [
+          16.3,
+          40.37
+        ],
+        [
+          17.8,
+          39.87
+        ],
+        [
+          18.3,
+          35.87
+        ],
+        [
+          19.3,
+          34.87
+        ],
+        [
+          18.8,
+          33.37
+        ],
+        [
+          18.3,
+          33.37
+        ],
+        [
+          18.3,
+          32.87
+        ],
+        [
+          19.3,
+          32.87
+        ],
+        [
+          19.3,
+          31.87
+        ],
+        [
+          18.3,
+          31.87
+        ],
+        [
+          18.3,
+          31.37
+        ],
+        [
+          19.3,
+          30.87
+        ],
+        [
+          19.3,
+          29.87
+        ],
+        [
+          18.3,
+          29.87
+        ],
+        [
+          18.8,
+          29.37
+        ],
+        [
+          18.8,
+          23.87
+        ],
+        [
+          18.3,
+          23.87
+        ],
+        [
+          18.3,
+          22.87
+        ],
+        [
+          17.3,
+          22.87
+        ],
+        [
+          17.3,
+          21.87
+        ],
+        [
+          14.3,
+          19.37
+        ],
+        [
+          14.3,
+          18.37
+        ],
+        [
+          13.3,
+          18.37
+        ],
+        [
+          12.8,
+          16.87
+        ],
+        [
+          11.3,
+          16.37
+        ],
+        [
+          11.3,
+          15.37
+        ],
+        [
+          10.3,
+          15.37
+        ],
+        [
+          8.8,
+          13.87
+        ],
+        [
+          7.8,
+          14.37
+        ],
+        [
+          6.8,
+          12.87
+        ],
+        [
+          4.3,
+          13.37
+        ],
+        [
+          4.3,
+          12.37
+        ],
+        [
+          2.8,
+          12.37
+        ],
+        [
+          2.3,
+          11.37
+        ],
+        [
+          1.3,
+          11.37
+        ],
+        [
+          1.3,
+          10.87
+        ],
+        [
+          0.3,
+          10.87
+        ],
+        [
+          0.3,
+          10.37
+        ],
+        [
+          -0.7,
+          10.37
+        ],
+        [
+          -0.7,
+          9.87
+        ],
+        [
+          -1.7,
+          9.87
+        ],
+        [
+          -3.7,
+          8.37
+        ],
+        [
+          -6.2,
+          7.87
+        ],
+        [
+          -7.2,
+          6.37
+        ],
+        [
+          -7.7,
+          6.87
+        ],
+        [
+          -9.7,
+          6.37
+        ],
+        [
+          -10.2,
+          5.37
+        ],
+        [
+          -11.7,
+          5.37
+        ],
+        [
+          -11.7,
+          4.87
+        ],
+        [
+          -13.7,
+          4.37
+        ],
+        [
+          -15.2,
+          2.87
+        ],
+        [
+          -14.7,
+          2.87
+        ],
+        [
+          -14.7,
+          1.37
+        ],
+        [
+          -13.7,
+          0.87
+        ],
+        [
+          -12.7,
+          -3.13
+        ],
+        [
+          -12.2,
+          -3.13
+        ],
+        [
+          -12.2,
+          -4.13
+        ],
+        [
+          -10.7,
+          -6.13
+        ],
+        [
+          -10.2,
+          -8.63
+        ],
+        [
+          -9.2,
+          -9.13
+        ],
+        [
+          -9.2,
+          -10.63
+        ],
+        [
+          -7.7,
+          -12.63
+        ],
+        [
+          -7.7,
+          -14.13
+        ],
+        [
+          -6.7,
+          -14.63
+        ],
+        [
+          -6.7,
+          -16.63
+        ],
+        [
+          -5.7,
+          -17.13
+        ],
+        [
+          -5.7,
+          -18.13
+        ],
+        [
+          -4.7,
+          -19.13
+        ],
+        [
+          -4.7,
+          -20.63
+        ],
+        [
+          -3.7,
+          -21.13
+        ],
+        [
+          -3.2,
+          -23.13
+        ],
+        [
+          1.3,
+          -22.13
+        ],
+        [
+          2.8,
+          -20.63
+        ],
+        [
+          4.3,
+          -20.63
+        ],
+        [
+          5.3,
+          -19.63
+        ],
+        [
+          6.8,
+          -20.13
+        ],
+        [
+          6.8,
+          -19.13
+        ],
+        [
+          7.8,
+          -19.13
+        ],
+        [
+          8.8,
+          -18.13
+        ],
+        [
+          10.3,
+          -18.13
+        ],
+        [
+          11.8,
+          -16.63
+        ],
+        [
+          13.8,
+          -16.63
+        ],
+        [
+          13.8,
+          -16.13
+        ],
+        [
+          16.3,
+          -15.63
+        ],
+        [
+          16.3,
+          -15.13
+        ],
+        [
+          17.3,
+          -15.63
+        ],
+        [
+          16.8,
+          -17.13
+        ],
+        [
+          17.8,
+          -17.13
+        ],
+        [
+          17.8,
+          -18.13
+        ],
+        [
+          18.8,
+          -18.13
+        ],
+        [
+          18.8,
+          -25.63
+        ],
+        [
+          19.3,
+          -25.63
+        ],
+        [
+          18.8,
+          -26.13
+        ],
+        [
+          18.8,
+          -29.63
+        ],
+        [
+          19.3,
+          -29.63
+        ],
+        [
+          18.8,
+          -30.13
+        ],
+        [
+          18.8,
+          -31.13
+        ],
+        [
+          19.3,
+          -31.13
+        ],
+        [
+          18.8,
+          -31.63
+        ],
+        [
+          19.3,
+          -32.13
+        ],
+        [
+          19.3,
+          -43.13
+        ],
+        [
+          18.8,
+          -43.13
+        ],
+        [
+          18.8,
+          -44.13
+        ],
+        [
+          19.3,
+          -44.13
+        ],
+        [
+          18.8,
+          -44.63
+        ],
+        [
+          18.8,
+          -49.63
+        ],
+        [
+          19.3,
+          -50.13
+        ],
+        [
+          18.8,
+          -50.13
+        ],
+        [
+          18.8,
+          -51.13
+        ],
+        [
+          19.3,
+          -51.13
+        ],
+        [
+          19.3,
+          -54.13
+        ],
+        [
+          18.3,
+          -55.13
+        ],
+        [
+          17.8,
+          -54.63
+        ],
+        [
+          11.8,
+          -55.13
+        ],
+        [
+          11.8,
+          -56.63
+        ],
+        [
+          12.3,
+          -56.63
+        ],
+        [
+          12.3,
+          -57.63
+        ],
+        [
+          11.3,
+          -57.13
+        ],
+        [
+          11.66,
+          -60.0
+        ],
+        [
+          60.0,
+          -60.0
+        ],
+        [
+          60.0,
+          60.0
+        ],
+        [
+          6.94,
+          60.0
+        ]
+      ],
+      "unit": "m (x, y), the land inside the ground extent",
+      "source": "ahn",
+      "confidence": "measured",
+      "method": "AHN DSM 0.5 m (local/sources/ahn/dsm_05m_wide.tif, RD 116163-116373 x 498621-498821): no-data cells connected to the tile's west edge are the Zaan; the land is the largest remaining piece, traced on the grid and simplified to 0.4 m by blender/site_from_ahn.py. The mill and its yard stand on a spit into the river: the water reaches the dyke (x ~ +18 m) south and north of it."
+    },
+    "site.polder_z": {
+      "value": -0.8,
+      "unit": "m",
+      "source": "ahn",
+      "confidence": "measured",
+      "method": "AHN DSM east of the dyke (x > 26 m): -0.7 to -0.9 m, the polder meadow with its ditches."
+    },
+    "cap.rear_top_z": {
+      "value": 18.45,
+      "unit": "m",
+      "source": "footage + commons",
+      "confidence": "measured",
+      "method": "Rear end of the cap ridge slopes ~0.90 m lower than the front peak (19.35 m), matched directly to IMG_2058 rear wireframe overlay and RCE 1960 rebuild profile (20365656)."
+    },
+    "tail.lange_spruit_span": {
+      "value": 9.6,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Full width of the front cross-beam (lange spruit) protruding from the cap sides: 9.55 m in IMG_2058 (1020 px) and 9.68 m in IMG_2068 (765 px); +-0.15 m."
+    },
+    "tail.korte_spruit_span": {
+      "value": 5.4,
+      "unit": "m",
+      "source": "footage + commons",
+      "confidence": "measured",
+      "method": "Full width of the rear cross-beam (korte spruit) across the tail dormer, measured from IMG_2058 and Commons achterkeuvelens staart kap."
+    },
+    "shed.east_knee_offset": {
+      "value": 6.78,
+      "unit": "m (perpendicular to the long axis, + = ENE)",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Perpendicular offset (+ENE from axis) where the symmetric ~38 deg east roof slope breaks into the gentler east lean-to aisle, measured from IMG_2065 and IMG_2058."
+    },
+    "shed.east_knee_z": {
+      "value": 3.8,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Height of the east roof bell-cast knee at o=+5.90 m, measured from IMG_2065 (u=2620, v=2050) and IMG_2058 north gable."
+    },
+    "winding_wheel.drum_radius": {
+      "value": 0.14,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Radius of the wooden windlass drum (kruias) plus coiled kruireep rope passing through the tail beam, measured from IMG_2042 against the 0.30 m tail beam width (~0.24 m bare drum, ~0.28 m over rope -> 0.14 m effective radius)."
+    },
+    "cap.curb_block_radius": {
+      "value": 2.52,
+      "unit": "m",
+      "source": "footage",
+      "confidence": "measured",
+      "method": "Radial distance from the octagon axis to the centre of the 24 greased oak curb blocks (neuten) under the cap, centred on the curb ring inside the camera-matched 2.70 m octagon top corner radius (octagon.thatch_profile[5])."
+    },
+    "stage.hook_count": {
+      "value": 16,
+      "unit": "count",
+      "source": "footage + commons",
+      "confidence": "estimated",
+      "method": "Iron winding hooks (kruihaken/krammen) recessed in the octagonal stage deck over radial beams (IMG_2042 and Commons kruireep.jpg): 8 corner beams + 8 mid-flat beams = 16 hook positions every 22.5 deg (plus 8 red corner mooring rings on the weeg, Commons weeg.jpg)."
+    },
+    "kapperij.ratchet_teeth": {
+      "value": 32,
+      "unit": "count",
+      "source": "commons + footage",
+      "confidence": "measured",
+      "method": "Counted ~18 sawtooth wooden teeth around the visible ~200 deg front arc of the chopping tub base ring in Commons Molen De Kat, kapperij.jpg and IMG_2053 -> 32 teeth full circle."
+    },
+    "stamperpotten.pots": {
+      "value": 2,
+      "unit": "count",
+      "source": "commons",
+      "confidence": "measured",
+      "method": "Two recessed circular mortar pots with two heavy vertical pestle stampers beside the chopping tub, measured from Commons kantstenen stampers stamperpotten.jpg and wentelas stampers (1).jpg."
+    },
+    "stamperpotten.radial": {
+      "value": [
+        1.8,
+        2.04
+      ],
+      "unit": "m (along the camshaft from the upright axis)",
+      "source": "commons + footage",
+      "confidence": "measured",
+      "method": "Measured on certified IMG_2053 f1226/f1485/f1521/f1671 + 2053/points.ply (r=1.70..2.36 m) and cross-checked on IMG_2052 drive-points.ply pestle stems (r=1.59..2.11 m); clears the east kapperij cheek post at r=2.23 m."
+    },
+    "stamperpotten.bench": {
+      "value": [
+        0.54,
+        0.48,
+        0.78
+      ],
+      "unit": "m (length along camshaft, depth, mortar block top height)",
+      "source": "commons + footage",
+      "confidence": "measured",
+      "method": "Measured on certified IMG_2053 f1226/f1485/f1521/f1671 + 2053/points.ply: timber mortar block (stamperblok, z_top=0.78 m) with two recessed mortar pots under the pestles and front catch trough (bak, s=0.19..0.36 m, z=0.52..0.74 m)."
+    }
+  }
+}

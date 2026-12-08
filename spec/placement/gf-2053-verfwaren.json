@@ -1,0 +1,171 @@
+{
+  "camera": "gf-2053-verfwaren",
+  "controls": [
+    {
+      "on": "part:floor-1",
+      "his": [
+        440,
+        350
+      ],
+      "model_xyz": [
+        1.4366,
+        -2.2921,
+        4.887
+      ],
+      "read_on": "6fc20559b682c280",
+      "note": "west main floor-1 girder soffit edge"
+    },
+    {
+      "on": "part:floor-1",
+      "his": [
+        1390,
+        300
+      ],
+      "model_xyz": [
+        1.2971,
+        -0.9914,
+        4.887
+      ],
+      "read_on": "6fc20559b682c280",
+      "note": "central main floor-1 girder left soffit edge (upper)"
+    },
+    {
+      "on": "part:floor-1",
+      "his": [
+        1410,
+        520
+      ],
+      "model_xyz": [
+        0.9496,
+        -1.1579,
+        4.887
+      ],
+      "read_on": "6fc20559b682c280",
+      "note": "central main floor-1 girder left soffit edge beside stair hatch"
+    },
+    {
+      "on": "part:floor-1",
+      "his": [
+        1580,
+        520
+      ],
+      "model_xyz": [
+        0.9164,
+        -0.9704,
+        4.887
+      ],
+      "read_on": "6fc20559b682c280",
+      "note": "central main floor-1 girder right soffit edge beside pit slot"
+    },
+    {
+      "on": "part:red-room",
+      "his": [
+        2280,
+        1950
+      ],
+      "model_xyz": [
+        -0.7649005612909773,
+        -0.25540286006504886,
+        2.8916996965581725
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:sign-ground-verfwaren",
+      "features": [
+        {
+          "his": [
+            2735,
+            1345
+          ],
+          "model_xyz": [
+            0.6707183388847929,
+            0.1930053385133976,
+            3.17
+          ],
+          "note": "top-left sign corner above ALLE"
+        },
+        {
+          "his": [
+            3260,
+            983
+          ],
+          "model_xyz": [
+            1.2342183095300692,
+            0.37690542846109887,
+            3.1625
+          ],
+          "note": "top edge midpoint above Verfwaren"
+        },
+        {
+          "his": [
+            3585,
+            705
+          ],
+          "model_xyz": [
+            1.5980182882363225,
+            0.510305486532037,
+            3.17
+          ],
+          "note": "top-right sign corner"
+        },
+        {
+          "his": [
+            3020,
+            1945
+          ],
+          "model_xyz": [
+            0.6707183388847929,
+            0.1930053385133976,
+            2.59
+          ],
+          "note": "bottom-left sign corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "extra:obj:prop-gf-redroom-roof-wheel",
+      "on": "ground-displays",
+      "contacts": [],
+      "note": "the model's green spoked wheel (moved 75.6 cm on 1f7a99c9; not in this view on 2502b57a) covers 0.45% of this frame, in front of the white cog; the frame shows the cog's teeth through where its rim would be, and no wheel"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:drive-fence-1",
+      "reason": "glimpse above floor-1 ceiling opening (measured in df-2052-wrap-s)"
+    },
+    {
+      "id": "obj:spindle-wrap-s-1",
+      "reason": "glimpse above floor-1 ceiling opening (measured in df-2052-wrap-s)"
+    },
+    {
+      "id": "stair-1-2-flat-4",
+      "reason": "glimpse above floor-1 ceiling opening occluded behind runner frame and ceiling joists in gf-2053-verfwaren"
+    },
+    {
+      "id": "red-room",
+      "reason": "camera tilts upward +44 deg at ceiling and Verfwaren board; red-room floor-0 contacts lie far below frame (measured in gf-2053-rr-corridor)",
+      "modelShows": "both model and HIS show the upper Red Room wall and ceiling (+44 deg upward tilt), while its floor-0 base lies far below the bottom frame edge (measured in gf-2053-rr-corridor)"
+    },
+    {
+      "id": "obj:prop-gf-ceiling-lamps",
+      "reason": "hanging ceiling lamp at upper-left occluded behind foreground runner-s-1 timber frame in gf-2053-verfwaren"
+    },
+    {
+      "id": "drive-fence-3",
+      "reason": "0.10% sliver on floor-1 peeking through the widened cam-wheel pit slot behind foreground stone-wheel-s; measured in df-2052-fence-nw."
+    },
+    {
+      "id": "obj:sign-drive-exit-board",
+      "reason": "a 0.16% sliver of the board's edge past the floor-1 ceiling joists (it moved 7.7 cm on 1f7a99c9; 0.09% on 2502b57a); the frame is in black shadow there (this camera's controls are 13 cm off)"
+    },
+    {
+      "id": "obj:stair-0-1-down",
+      "reason": "the top corner of the re-built stair (1f7a99c9: 12.2 cm from 2502b57a, where it showed 0.10%) past the floor opening, 0.27%; the frame is in black shadow there (this camera's controls are 13 cm off)"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "frame": 3,
+  "camera": "../../../local/projection/2036/cameras.json",
+  "world_quad_m": [
+    [
+      -0.20664253,
+      0.58404784,
+      1.68540477
+    ],
+    [
+      -0.06096845,
+      0.82316928,
+      1.68540477
+    ],
+    [
+      -0.06096845,
+      0.82316928,
+      1.48540477
+    ],
+    [
+      -0.20664253,
+      0.58404784,
+      1.48540477
+    ]
+  ],
+  "metres_per_pixel": 0.00125,
+  "scale_basis": "Legacy pre-swap runner projection coordinates, checked on native frame 3. The selected surface is the left arm of the red X. Re-register the mesh before applying this patch to a newer geometry revision.",
+  "surface": "Visible left arm of the red X on the north runner. Source lighting retained.",
+  "mode": "patch",
+  "media": "IMG_2036",
+  "pts": 60,
+  "time_s": 0.1,
+  "camera_sha256": "3ecb6b8bc27f3782cadcf4cedda95052d0b0e7fe37f49c7c71e4967cc3a66811",
+  "delight_strength": 0,
+  "white_balance_gain": [
+    1,
+    1,
+    1
+  ],
+  "roughness_range": [
+    0.7,
+    0.94
+  ],
+  "normal_rms": 4,
+  "image_controls": [
+    {
+      "feature": "middle of the red stripe sample in IMG_2036 native frame 3",
+      "xyz_m": [
+        -0.13380549,
+        0.7036085599999999,
+        1.58540477
+      ],
+      "pixel": [
+        1168,
+        728
+      ],
+      "tolerance_px": 8
+    }
+  ]
+}

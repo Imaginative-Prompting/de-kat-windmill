@@ -1,0 +1,121 @@
+{
+  "index": 36,
+  "wp": "WP-21c",
+  "id": "drive-floor-boards",
+  "name": "Drive-floor dusty worn mid-grey floorboards (IMG_2037)",
+  "where_used": "Drive floor (floor-1) wide worn dusty mid-grey-taupe boards running horizontally along U",
+  "scale_m": [
+    2.0,
+    2.0
+  ],
+  "sources": [
+    {
+      "provider": "Imaginative Prompting 4K footage",
+      "asset_id": "IMG_2037.mov (f492 16.41s & f411 13.71s)",
+      "license": "Project Footage",
+      "url": "local/projection/2037/frame-00492.png"
+    },
+    {
+      "provider": "Poly Haven (soft grain blend)",
+      "asset_id": "worn-pine-floor",
+      "license": "CC0 1.0 Universal",
+      "url": "https://polyhaven.com/textures"
+    }
+  ],
+  "footage_provenance": {
+    "top_down_boards": {
+      "clip": "IMG_2037.mov",
+      "frame": 492,
+      "time_s": 16.41,
+      "sharpness": 341.4,
+      "quad_px": [
+        [
+          691,
+          1210
+        ],
+        [
+          1670,
+          1210
+        ],
+        [
+          1766,
+          2106
+        ],
+        [
+          557,
+          2106
+        ]
+      ],
+      "sampled_hex": "#8b857b"
+    },
+    "secondary_boards": {
+      "clip": "IMG_2037.mov",
+      "frame": 411,
+      "time_s": 13.71,
+      "sharpness": 246.9,
+      "sampled_hex": "#999289"
+    }
+  },
+  "pbr": {
+    "metallic": 0.0,
+    "roughness_range": [
+      0.76,
+      0.95
+    ],
+    "normal_convention": "OpenGL",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Dusty worn mid-grey drive-floor boards along U",
+      "blender_name": "mat_drive_floor_boards",
+      "achieved_median_srgb_hex": "#716c65",
+      "frame_swatch_hex": "#746f67",
+      "frame_swatch_note": "IMG_2037 f492/f411 dusty mid-grey drive floor",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/drive-floor-boards/basecolor_2k.png",
+          "normal": "assets/materials/drive-floor-boards/normal_2k.png",
+          "roughness": "assets/materials/drive-floor-boards/roughness_2k.png",
+          "ao": "assets/materials/drive-floor-boards/ao_2k.png",
+          "orm": "assets/materials/drive-floor-boards/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/drive-floor-boards/basecolor_1k.png",
+          "normal": "assets/materials/drive-floor-boards/normal_1k.png",
+          "roughness": "assets/materials/drive-floor-boards/roughness_1k.png",
+          "ao": "assets/materials/drive-floor-boards/ao_1k.png",
+          "orm": "assets/materials/drive-floor-boards/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/drive-floor-boards/basecolor_2k.ktx2",
+          "normal": "app/public/textures/drive-floor-boards/normal_2k.ktx2",
+          "roughness": "app/public/textures/drive-floor-boards/roughness_2k.ktx2",
+          "ao": "app/public/textures/drive-floor-boards/ao_2k.ktx2",
+          "orm": "app/public/textures/drive-floor-boards/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/drive-floor-boards/basecolor_1k.ktx2",
+          "normal": "app/public/textures/drive-floor-boards/normal_1k.ktx2",
+          "roughness": "app/public/textures/drive-floor-boards/roughness_1k.ktx2",
+          "ao": "app/public/textures/drive-floor-boards/ao_1k.ktx2",
+          "orm": "app/public/textures/drive-floor-boards/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/drive-floor-boards/basecolor.ktx2",
+          "normal": "app/public/textures-phone/drive-floor-boards/normal.ktx2",
+          "orm": "app/public/textures-phone/drive-floor-boards/orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/drive-floor-boards/basecolor.ktx2",
+          "orm": "app/public/textures-preview/drive-floor-boards/orm.ktx2"
+        }
+      }
+    }
+  ]
+}

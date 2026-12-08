@@ -1,0 +1,102 @@
+# Grinding at De Kat
+
+Use one `GrindBed(materialId, seed)` for each charged pair. Pass it to `MillSimulation` in `beds: { n: bed }` or `beds: { s: bed }`. Engage the corresponding pair. The caller can shovel with `feed(kg, diameterM?)`, inspect `snapshot(meshM?)`, and send a charge to the riddle with `clear(meshM)`. Each clear returns a new product histogram, its mass and colour. Oversize stays on the bed. The dimension sheet assigns the big open chalk pair to the north and the Red Room to the south. The public exports live in `index.ts`.
+
+## From runner travel to powder
+
+Each of the 24 angular sectors contains ten annular strips between the spindle eye and the bed rim. Each cell stores kilograms at 24 log-spaced representative diameters from 2 µm to 20 mm. A shovel lands near the outside curb in three neighbouring sectors. Its seed selects the position. Both strijkers move material one sector in the direction of travel and discharge it across the union of the runners’ tracks. The estimated pickup is 45% per sweep. The radial distribution after a sweep has uniform depth in the swept area.
+
+At radius `r` under a runner centred at `R`, slip speed is `Ω(r − R)`. For width `b`, runner weight `mg` and uniform pressure across the width, a fully covered strip contributes resisting spindle torque `µmg/b × ∫|r − R| dr`. The integral over one runner is `µmgb/4`. We use the drive’s granite disc dimensions and density and estimate dry traction at 0.32. Multiplying this torque by `1 − exp(−h / 0.002 m)` accounts for incomplete transfer through sparse powder. Depth `h` comes from actual cell area, mass, material density and estimated loose packing of 0.55. Increasing bed depth saturates the available work while adding particles to share it.
+
+The drive reads `resistingTorqueNm(rate, geometry)` and `remainingAngleRad(direction)` to solve each contact interval. Both queries are pure. The accepted `step(dt, actualAngleTravel / dt, geometry)` charges the material with `resisting torque × absolute travel`. Empty cells cost zero. The drive accounts separately for the rolling and empty-pair losses. Each runner leaving a sector applies one stress event per occupied radial strip under its footprint. Shovelling mid-pass banks the contact work, and sieving ends a partial exposure before separating the grain sizes.
+
+For particle diameter `x` in metres and specific event energy `W` in J/kg of covered charge, the broken fraction is `1 − exp[−fMat × max(0, xW − xWmin)]`. The second material parameter is the size-independent product of diameter and threshold specific energy. A strip cut by the edge of a track exposes only its covered fraction. Broken mass goes into smaller bins with cumulative fragment mass proportional to daughter diameter. The finest class collects the whole unresolved tail. Fresh fragments become eligible on the next pass.
+
+The model borrows the single-impact probability law and the distinction between stress energy and event count. Applying them to a dry edge runner is an engineering estimate. The fitted coefficients belong to this contact model. [Vogel & Peukert (2003), “Breakage behaviour of different materials—construction of a mastercurve for the breakage probability”, Powder Technology 129, 101–110, eqs. 13–14](https://doi.org/10.1016/S0032-5910(02)00217-6). [Kwade (2003), “A Stressing Model for the Description and Optimization of Grinding Processes”, Chemical Engineering & Technology 26, 199–205](https://doi.org/10.1002/ceat.200390029). [Kwade’s lecture on event energy and stress number](https://www2.msm.ctw.utwente.nl/sluding/TEACHING/ParticleTechnology2015/2015PT_Comminution_Kwade.pdf).
+
+## Sieve and colour
+
+The riddle passes every representative diameter at or below the chosen opening. Feed sizes round to the nearest log class and clamp to the modelled range. A 75 µm screen falls between the 73.5 and 109.7 µm classes. This discrete sieve gives repeatable cuts and conserves oversize on repeated clears.
+
+The three sRGB stops in `materials.ts` represent coarse dry grains (1 mm and above), pigment-sized grains (75 µm) and over-ground dust (2 µm). Interpolation follows log diameter. A batch or a sieved product gets a mass-weighted linear-light blend. All swatches are estimates. The Bodleian’s experiment describes whole lapis paling as it is pulverised. Purifying lazurite from the rock changes the result. GIA’s size-graded micrographs show the loss of saturation in fine malachite and azurite. Azurite is provided as an optical comparison outside the selectable inventory. [Bodleian Libraries, Exploring ultramarine](https://www.bodleian.ox.ac.uk/about/libraries/our-work/conservation/exploring-ultramarine). [LeCroy, Gems on Canvas, fig. 10](https://www.gia.edu/gems-gemology/fall-2022-gems-on-canvas).
+
+Each entry records the basis for density, hardness, feed size, the two breakage parameters and colour. Values for dry lumps and aggregates include their internal pores. Dyewoods and cochineal have texture descriptions because Mohs scratch hardness describes minerals. [Handbook of Mineralogy, calcite](https://www.handbookofmineralogy.org/pdfs/calcite.pdf). [Lazurite](https://www.handbookofmineralogy.org/pdfs/lazurite.pdf). [Malachite](https://www.handbookofmineralogy.org/pdfs/malachite.pdf).
+
+## Beaufort 5 operating trials
+
+The operator describes the chalk rate as “roughly 80 kg per hour”. [De Kat, The mill](https://www.verfmolendekat.com/en/the-paintmill/the-mill/).
+
+The miller gives a second operating point: “Umber, Sienna, Ochre: beautiful products, all ground fine in our closed mill chamber. 80 kilos an hour.” The account gives one rate for that group. The individual recipes, sieve aperture, wind, feed rate and downtime are unknown. [De Kat, The miller](https://www.verfmolendekat.com/en/the-paintmill/the-miller/).
+
+The four earths share one fitted susceptibility of 0.34 kg/(J m) (0.48 before release 13; chalk's own 0.217, was 0.372: both refitted to these rates by `tools/fit-grind.ts` once the open pair's working drag was refitted with the session's worked charge, which turns the train faster). Each keeps its own feed, density and threshold. Wood and display minerals use estimated fractions of that susceptibility: 0.50 logwood, 0.40 brazilwood, 0.35 lapis and 0.55 malachite. Fired tile is 0.25 and soft cochineal 2.6. These relative effects model the fibre, mineral and ceramic differences described below. With the measured runner dimensions in `e8a5769` and the drive fit in `426889d`, chalk uses 0.372 kg/(J m). The previous fit gave 43.92 kg/h chalk and 45.13 kg/h yellow ochre on these smaller stones. The refit changes the two susceptibilities and retains the relative factors, thresholds and operating conditions. The calibration uses a **75 µm product** at **9 m/s at 10 m**. The wind-driven bench starts already turning at 8.7 sail rpm, with steady east wind. The chalk benchmark uses two opposite full sails and two halves, the open pair engaged and chisels hung. The Red Room trials use the project’s Bft 5 all-machinery configuration, with full cloth, both pairs engaged and the chisels lifting. The open bed turns empty while the southern bed holds the entire 12 kg test charge. Seed 27 distributes six 2 kg shovels. Feed sizes use each material’s dry prepared feed, including pre-chopped wood. Cloth, charge, sieve and handling schedule are operating assumptions. [De Kat, The mill](https://www.verfmolendekat.com/en/the-paintmill/the-mill/). [De Kat, Dyes](https://www.verfmolendekat.com/en/the-paintmill/dyes/).
+
+The throughput experiment sifts once a minute, weighs the product and restores the bed to 12 kg with fresh feed. It measures 60 minutes after a 15-minute warmup. The batch experiment starts independently with 12 kg, and takes no product or fresh feed until 90% passes 75 µm. Its time is resolved to five seconds. A running batch can sell its first fines long before its last coarse grains are ready, so the two metrics describe different ways of working.
+
+| Dry feed | Pair | kg/h at 75 µm | 12 kg to 90% passing (min:s) | Coarse → fine sRGB | Basis for relative time |
+|---|---|---:|---:|---|---|
+| Champagne chalk | S | 79.83 | 19:15 | `#cac1a8` → `#f5f3ea` | Porous chalk establishes the throughput fit. |
+| Yellow ochre | N | 80.93 | 19:05 | `#885821` → `#d9ab54` | Clay nodules crumble around harder goethite. |
+| Red ochre | N | 77.60 | 20:00 | `#6e3023` → `#be6245` | Hematite grains persist in a clay matrix. |
+| Raw umber | N | 79.83 | 19:25 | `#403327` → `#816b50` | Iron and manganese oxides remain after clods split. |
+| Burnt sienna | N | 81.38 | 19:00 | `#693021` → `#c06c48` | Calcined earth resists fracture more than loose ochre. |
+| Tile red | N | 23.77 | 68:30 | `#763828` → `#c98264` | Fired ceramic and quartz survive repeated passes. |
+| Logwood chips | N | 52.94 | 30:10 | `#45282a` → `#8e625b` | The chopper has already reduced fibre length. |
+| Brazilwood chips | N | 42.57 | 37:50 | `#6f3423` → `#b86d4a` | Dense interlocking fibre resists transverse cutting. |
+| Cochineal | N | ≤206.36 | 6:40 | `#443133` → `#934c58` | Soft dried bodies rupture early; fat can smear the real sieve. |
+| Lapis lazuli | N | 30.28 | 53:30 | `#263478` → `#999eba` | Resistant mineral mixture fades to grey-blue when very fine. |
+| Malachite | N | 38.58 | 41:40 | `#1e593f` → `#97c0a2` | Dense massive carbonate pales to mint green as it fines. |
+
+During the measured chalk hour the mean spindle speed was 5.56 rpm. Windshaft input averaged 18.51 kW. The grain bed absorbed 1.062 kW, or 47.91 kJ/kg of product. The drive and bed each recorded 3.825 MJ of grinding work. The Red Room batch spindles averaged 6.71–6.72 rpm. Tile took 3.56 times chalk’s batch duration and cochineal took 0.35 times as long. **The cochineal figure is an upper bound for a clean, freely passing sieve**. The ideal riddle excludes sticking, fat agglomeration, handling delays and cleaning between colours. The eleven rates also exclude drying, pre-chopping and packaging time. The chalk and collective earth throughput observations anchor the two pairs. The six feeds outside those two calibration groups have estimated rates.
+
+Red Room results are sensitive to the rest of the train. In an earlier-geometry 9 m/s run with only the southern pair engaged and the opposed full/half cloth setting, the south spindle averaged over 10 rpm and the predicted cochineal throughput approached 370 kg/h in the preliminary sensitivity run. That unattended light-load configuration gives an implausibly fast production estimate. The table uses both pairs and the working chisels for the Red Room.
+
+From the project root, run `node --test 'app/src/sim/grind/*.test.ts'` and `node app/src/sim/grind/report.ts local/simlab/grind`. Each material gets an SVG showing size distributions and passing mass over time, plus CSVs with all 24 classes sampled every five seconds. `materials.csv` compares the batches, and `chalk-bft5.csv` and `chalk-bft5.json` hold the minute-by-minute chalk balance and summary.
+
+## Kapperij
+
+Create a `ChoppingTub("logwood" | "brazilwood", camSpecs?, initialCounts?)` alongside the mill. Supply the same cam specs used by the drive, and use `mill.snapshot().chisel` as the baseline if attaching to a running mill. Feed block mass and cross-section in metres. After advancing the mill, call `tub.observe(mill.snapshot().chisel)`, then `tub.transferTo(redRoomBed)` when the miller shovels the chips out. The bed must contain the same species. Cumulative per-chisel counts make snapshots repeatable, including several landings between reads. Each new landing contributes `mass × g × release height`. The model’s radius-profile cam computes release height from its geometry. A linear cam uses its configured lift. Each chisel is recorded at 400 kg. The grey model’s 0.40 m stroke is currently labelled **estimated** in the dimension sheet and corresponds to about 1.57 kJ per landing. The drive has already paid for the lift.
+
+The simulation uses cross-section as the size coordinate so it can accept log sections up to 320 mm and transfer dry chips directly into the grinder’s size classes. The estimated cutting model applies 35% of impact work to the largest pieces first. Cutting 20 mm pieces costs 3.2 kJ/kg for logwood and 4.4 kJ/kg for denser brazilwood. Work per kilogram rises with the inverse square root of width as finer cuts create more surface. Of the cut mass, 55% and 25% enter the next two smaller classes, and 12% and 8% become coarse chips and thin slivers. Pieces at or below the chip cut (the class nearest 8 mm) are ready to discharge. These fractions and transfer efficiency are engineering estimates pending measured chip yields. The operator describes chopping imported dyewood and sifting the ground wood. [De Kat, Dyes](https://www.verfmolendekat.com/en/the-paintmill/dyes/).
+
+## Bed visuals
+
+Import the following functions from `app/src/sim/grind/visual.ts`. They read a live bed without advancing it. Pass `pairGeometry.n` for the open pair and `pairGeometry.s` for the Red Room. Set polar angle zero on the first runner’s radius at batch attachment. Angles increase with positive spindle travel.
+
+| Function | Renderer data |
+|---|---|
+| `bedMaps(bed, geometry)` | Two 120 × 30 arrays, 28,800 bytes total per bed. `heightM` is Float32 depth above the bed in metres. `rgba` is packed 8-bit sRGB with alpha 255 on occupied stone and 0 elsewhere. Both use index `y * width + x` for the texel, with four bytes per colour. The x axis wraps around the ring and y increases from eye to rim. Each simulation cell covers 5 × 3 texels. Integrating height over annular area gives the occupied bulk volume. |
+| `coarseChunks(bed, geometry, seed?, budget?)` | One instance list for classes at least 2 mm across. Default 192, maximum 256 per bed. Each instance has a stable ID, size class, diameter, polar location, spin and sRGB colour. Match IDs between samples to add, move or remove lumps as the sweeps redistribute feed. |
+| `runnerDust(bed, geometry, spindleRateRadS)` | One entry at each of the two runner contacts. Pass the signed `mill.snapshot().shafts["spindle-n"].omega` or the south equivalent. Integrate `kgPerSecond` over the sample interval, or use `kgPerPass` once per 15° sector crossing. Position is given by angle and track radius. A stopped runner or a footprint free of fines yields zero emission and a null colour. |
+
+The dust estimate lifts 0.1% of material up to 20 µm in the swept fraction of the cell per pass. Its colour uses only those fines. The renderer treats it as an appearance estimate and the mass ledger continues to count those fines on the bed. All three queries are deterministic for a given state and seed.
+
+### Chopping-tub spray
+
+At the worker's normal strike read, use `tub.observe(next.chisel, true)`. For each entry in its `cuts` array, call `chipSpray(cut, seed?, budget?)` from `visual.ts` and place the resulting chips at the cutting edge of `burst.chiselId` on landing `burst.strike`. Each entry carries just the chips that landing made. Repeated counters, an empty tub and strikes on already shovel-ready chips emit nothing. A cumulative snapshot that spans several chisels gives each chisel's count, so sample at the simulation tick when exact inter-chisel timing matters.
+
+The default budget is eight instances per strike, with a maximum of sixteen. Width is the simulated size class. Length and thickness are estimated at twice and one quarter of the width. Each instance has a size-derived sRGB colour, a yaw in radians and a glTF Y-up velocity in m/s. The launch estimate uses up to 0.01% of cutting work, capped at 2.5 m/s. The sample stays within the new chip mass of each grade. It leaves the chips in the tub for transfer to the Red Room.
+
+## Visitor feed and collection
+
+Create one `FeedController(options?)` from `feed.ts` when the worker session starts. Pass `controller.beds` to the mill and observe its chisel counters on `controller.tub`. Optional constructor fields are `seed`, initial `materials` by pair, `wood`, `camSpecs` and `initialCounts`. Route visitor feed, transfer, raking and collection through the controller so its ledger records each transaction. It keeps the same bed and tub objects when an emptied station changes material.
+
+| Action | Worker call and result |
+|---|---|
+| Select a barrel | `select(material, station?)`. Chalk defaults to north, all other prepared feeds to south. Select `"tub"` for dyewood blocks. `selection.card` comes from `materialContent`, and `copy` exposes the shared `grindCopy` labels and hints. |
+| Shovel | Call `shovel(machinery, aim?)` with the current `{engaged: {n, s}, chopping}`. A level scoop is estimated at two litres loose, giving 1.93 kg of chalk and 0.96 kg of logwood at the bed packing fraction. `aimedCell(pair, angleRad, radiusM)` converts a hit to the addressed ring and sector. Pass its null result through on a miss. Omitting the aim uses the model's seeded curb placement. |
+| Transfer chips | `transferChips(machinery, aim?)` deposits up to one scoop of the prepared chip mixture on the south bed. The external feed ledger counts the original blocks once. |
+| Hand rake | `sweep(pair, sector, direction?)` returns the mass shifted into the adjacent sector's runner tracks. The rake can recover material while the stones are stopped. |
+| Sieve and bag | `collect(pair, meshM?)` defaults to 75 µm. Its result includes the product from this pass, retained mass and the cumulative bag for that material. The bag carries its size histogram, mass-weighted dry sRGB swatch, D50 and D90 in metres, and mass through the selected mesh. D50 and D90 are the first representative diameters containing 50% and 90% of cumulative mass. |
+| Inventory | `inventory(meshM?)` returns independent per-material rows for external feed, material on the bed, material in the tub and the accumulated bag. For every row, `fedKg = bedKg + tubKg + bag.kg`. Returned histograms are copies. |
+
+Actions that refuse return `{accepted: false, reason}`. The reasons are `wrong-station`, `pair-not-engaged`, `chopper-not-engaged`, `batch-in-use`, `outside-bed`, `bed-too-full`, `no-chips-ready` and `invalid-mesh`. The estimated bed limit allows an 8 mm mean working layer over the annulus. Its mass varies with material density. This is a simulation operating assumption. A refusal leaves the charge and bag balance intact.
+
+## Opening inventory on the filmed morning
+
+A new Tour or Miller session opens with 12 kg on each filmed bed. The north bed contains Champagne chalk, and the south bed contains red ochre. Replacing either material with a custom batch starts that batch empty. Opening stock counts as material fed, with zero bagged in the session. Changes of mode preserve the actual beds.
+
+Run `node app/src/sim/grind/generate-worked-beds.ts` from the project root to reproduce `app/src/sim/data/worked-beds.json`. The generator runs the calibrated 30 November wind replay from 11:00 to IMG_2036 at 11:47:35 CET. Across the ten-second clip the open spindle averages 2.154 rpm in the drive model. The footage estimate is about 3.3 rpm. The offline bed model uses the replay's angular travel. The southern bed uses the same gearing in a separate hypothetical working run to prepare its ochre.
+
+The existing throughput bench supplies the 12 kg charge, 75 µm sieve and roughly minute-long handling cycle. The assumed shovel station stays at the curb. Every two spindle turns (55.72 s), the sieve takes the product and the miller replaces its mass with fresh lumps. Each pass uses the runner contact, fracture and sweep model. The stored phase is immediately before sieving, when the runners have returned to their starting positions. Summing absolute mass changes across all 240 cells and 24 size classes gives less than 0.1 mg between successive cycles after 139 cycles of chalk and 209 of ochre. The model yields 164.31 g and 112.04 g respectively at or below 20 µm. These inventories are estimates. The data stores each occupied cell in kg to 0.1 µg and represents an empty strip with an empty array.
+
+A fresh replay Tour starts at an estimated 6 sail rpm from the filmed working range. The miller applies the usual wind, cloth, brake and pickup rules. Miller and explicit cold starts retain their selected rig. The scene emits contact dust only with a coupled spindle in motion and the brake fully clear. The calibrated Bft 5 throughput experiment continues to start from its own six shovels.

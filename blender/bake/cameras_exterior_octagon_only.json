@@ -1,0 +1,114 @@
+{
+  "schema": "windmill-exterior-cameras-v1",
+  "model_commit": "fa06903",
+  "method": "octagon-only-exif (ZERO shed/drying-shed/dock/crane features; all spec/placement controls held out)",
+  "cameras": {
+    "2058": {
+      "key": "2058",
+      "file": "IMG_2058.jpeg",
+      "pos": [
+        20.23377210049207,
+        44.205385749880016,
+        2.075505291361262
+      ],
+      "ypr": [
+        203.6655158122347,
+        11.494717891150735,
+        -0.38389901553200606
+      ],
+      "f_mm": 48.0,
+      "cap_yaw_deg": -103.00300558198218,
+      "sail_roll_deg": -15.129241450179475,
+      "rms_px": 33.06165421911305,
+      "solve_method": "octagon-only-exif",
+      "solved_on": [
+        "stage_c0",
+        "stage_c1",
+        "rail_c0_top",
+        "rail_c1_top",
+        "cap_top",
+        "ww_hub",
+        "tail_cb_r",
+        "tail_cb_l",
+        "tail_ks_r",
+        "tail_ks_l",
+        "tail_top",
+        "tip_1",
+        "tip_3"
+      ]
+    },
+    "2065": {
+      "key": "2065",
+      "file": "IMG_2065.jpeg",
+      "pos": [
+        18.52132614550217,
+        -73.65370806080709,
+        2.2999999999999994
+      ],
+      "ypr": [
+        349.2405121748677,
+        7.0808585652550375,
+        -1.7999999999999925
+      ],
+      "f_mm": 48.0,
+      "cap_yaw_deg": -93.74577515608163,
+      "sail_roll_deg": 30.11424904129129,
+      "rms_px": 26.084844536323573,
+      "solve_method": "octagon-only-exif",
+      "solved_on": [
+        "stage_c4",
+        "rail_c4_top",
+        "stage_c5",
+        "rail_c5_top",
+        "win_thatch_f4",
+        "door_f4_top",
+        "cap_top",
+        "tail_cb_r",
+        "tail_ks_r",
+        "tail_cb_l",
+        "hub",
+        "tip_0",
+        "tip_1",
+        "tip_2",
+        "tip_3"
+      ]
+    },
+    "ext-2068": {
+      "key": "2068",
+      "file": "IMG_2068.jpeg",
+      "pos": [
+        -44.646001017115076,
+        -172.6825517268166,
+        2.3999999999999826
+      ],
+      "ypr": [
+        11.822639156697136,
+        2.235270752521672,
+        1.4999999999999998
+      ],
+      "f_mm": 125.22,
+      "cap_yaw_deg": -101.77430510261856,
+      "sail_roll_deg": 50.51123132128433,
+      "rms_px": 25.7143207185086,
+      "solve_method": "octagon-only-exif",
+      "solved_on": [
+        "rail_c3_top",
+        "stage_c3",
+        "rail_c4_top",
+        "stage_c4",
+        "rail_c5_top",
+        "stage_c5",
+        "win_thatch_f4",
+        "door_f4_top",
+        "cap_top",
+        "tail_cb_l",
+        "tail_cb_r",
+        "hub",
+        "tip_0",
+        "tip_1",
+        "tip_2",
+        "tip_3"
+      ]
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "index": 39,
+  "wp": "WP-21d",
+  "id": "env-quay-timber",
+  "name": "Wet dark quay & dock timber (IMG_2065 & IMG_2058)",
+  "where_used": "Crane dock (part:dock), mooring quay planks, and water-edge timber sheet-piling",
+  "scale_m": [
+    2.0,
+    2.0
+  ],
+  "sources": [
+    {
+      "provider": "Imaginative Prompting photos, 30 Nov 2026",
+      "asset_id": "IMG_2065.jpeg & IMG_2058.jpeg",
+      "license": "Project Footage",
+      "url": "local/material-refs/wp21b_ext/IMG_2065.jpeg"
+    },
+    {
+      "provider": "Poly Haven (grain blend)",
+      "asset_id": "worn-pine-floor",
+      "license": "CC0 1.0 Universal",
+      "url": "https://polyhaven.com/textures"
+    }
+  ],
+  "footage_provenance": {
+    "quay_deck_and_pilings": {
+      "file": "IMG_2065.jpeg",
+      "sampled_lit_hex": "#1d1a1b",
+      "calibrated_albedo_hex": "#242424"
+    }
+  },
+  "pbr": {
+    "metallic": 0.0,
+    "roughness_range": [
+      0.28,
+      0.88
+    ],
+    "normal_convention": "OpenGL",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Wet dark weathered quay planks & pilings with damp algae seams",
+      "blender_name": "mat_env_quay_timber",
+      "achieved_median_srgb_hex": "#242423",
+      "frame_swatch_hex": "#242424",
+      "frame_swatch_note": "IMG_2065/2058 dark wet quay & dock timber",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/env-quay-timber/basecolor_2k.png",
+          "normal": "assets/materials/env-quay-timber/normal_2k.png",
+          "roughness": "assets/materials/env-quay-timber/roughness_2k.png",
+          "ao": "assets/materials/env-quay-timber/ao_2k.png",
+          "orm": "assets/materials/env-quay-timber/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/env-quay-timber/basecolor_1k.png",
+          "normal": "assets/materials/env-quay-timber/normal_1k.png",
+          "roughness": "assets/materials/env-quay-timber/roughness_1k.png",
+          "ao": "assets/materials/env-quay-timber/ao_1k.png",
+          "orm": "assets/materials/env-quay-timber/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/env-quay-timber/basecolor_2k.ktx2",
+          "normal": "app/public/textures/env-quay-timber/normal_2k.ktx2",
+          "roughness": "app/public/textures/env-quay-timber/roughness_2k.ktx2",
+          "ao": "app/public/textures/env-quay-timber/ao_2k.ktx2",
+          "orm": "app/public/textures/env-quay-timber/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/env-quay-timber/basecolor_1k.ktx2",
+          "normal": "app/public/textures/env-quay-timber/normal_1k.ktx2",
+          "roughness": "app/public/textures/env-quay-timber/roughness_1k.ktx2",
+          "ao": "app/public/textures/env-quay-timber/ao_1k.ktx2",
+          "orm": "app/public/textures/env-quay-timber/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/env-quay-timber/basecolor.ktx2",
+          "normal": "app/public/textures-phone/env-quay-timber/normal.ktx2",
+          "orm": "app/public/textures-phone/env-quay-timber/orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/env-quay-timber/basecolor.ktx2",
+          "orm": "app/public/textures-preview/env-quay-timber/orm.ktx2"
+        }
+      }
+    }
+  ]
+}

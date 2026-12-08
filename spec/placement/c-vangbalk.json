@@ -1,0 +1,51 @@
+{
+  "camera": "c-vangbalk",
+  "controls": [
+    {
+      "on": "part:curb",
+      "his": [
+        510,
+        1080
+      ],
+      "model_xyz": [
+        -0.4461,
+        -1.8815,
+        15.7007
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:cap",
+      "his": [
+        760,
+        290
+      ],
+      "model_xyz": [
+        0.5548,
+        -1.1763,
+        16.4637
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:cap",
+      "his": [
+        1100,
+        520
+      ],
+      "model_xyz": [
+        0.1703,
+        -0.8272,
+        15.909
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [],
+  "unseen": [
+    {
+      "id": "ladder-3-cap",
+      "reason": "no cap ladder present at lower-right curb in Rasbak's 2011 photo"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Local capture project",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "id", "mediaRoot", "clips", "photos", "floors", "anchors", "knownDimensions"],
+  "properties": {
+    "$schema": {"type": "string"},
+    "version": {"const": 1},
+    "id": {"$ref": "#/$defs/id"},
+    "mediaRoot": {"$ref": "#/$defs/text"},
+    "inventoryRoot": {"$ref": "#/$defs/text"},
+    "clips": {"type": "array", "items": {"$ref": "#/$defs/clip"}},
+    "photos": {"type": "array", "items": {"$ref": "#/$defs/media"}},
+    "floors": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false, "required": ["id", "label", "media"],
+      "properties": {"id": {"$ref": "#/$defs/id"}, "label": {"$ref": "#/$defs/text"},
+        "media": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}}}
+    }},
+    "anchors": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "floor", "role", "feature", "observations", "source"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "floor": {"$ref": "#/$defs/id"},
+        "role": {"enum": ["bearing", "gravity", "fit", "control"]},
+        "feature": {"$ref": "#/$defs/text"}, "source": {"$ref": "#/$defs/text"},
+        "worldXYZm": {"$ref": "#/$defs/xyz"},
+        "observations": {"type": "array", "minItems": 1, "items": {
+          "type": "object", "additionalProperties": false, "required": ["media"],
+          "properties": {"media": {"$ref": "#/$defs/id"}, "timeS": {"type": "number", "minimum": 0},
+            "frame": {"type":"integer","minimum":0}, "pts":{"type":"integer"},
+            "pixel": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number", "minimum": 0}}}
+        }}
+      }
+    }},
+    "knownDimensions": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false, "required": ["id", "between", "metres", "source"],
+      "properties": {"id": {"$ref": "#/$defs/id"}, "between": {"type": "array", "minItems": 2, "maxItems": 2, "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+        "metres": {"type": "number", "exclusiveMinimum": 0}, "source": {"$ref": "#/$defs/text"}}
+    }}
+  },
+  "$defs": {
+    "text": {"type": "string", "pattern": "\\S"},
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"},
+    "xyz": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "number"}},
+    "media": {
+      "type": "object", "required": ["id", "file"], "additionalProperties": false,
+      "properties": {"id": {"$ref": "#/$defs/id"}, "file": {"$ref": "#/$defs/text"}, "sha256": {"$ref": "#/$defs/digest"}}
+    },
+    "digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "clip": {
+      "type": "object", "required": ["id", "file"], "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "file": {"$ref": "#/$defs/text"}, "sha256": {"$ref": "#/$defs/digest"},
+        "focal": {
+          "type": "object", "additionalProperties": false, "required": ["horizontal36mm", "method", "source"],
+          "properties": {"horizontal36mm": {"type": "number", "exclusiveMinimum": 0},
+            "method": {"enum": ["sfm", "free-landmarks"]}, "source": {"$ref": "#/$defs/text"}}
+        }
+      }
+    }
+  }
+}

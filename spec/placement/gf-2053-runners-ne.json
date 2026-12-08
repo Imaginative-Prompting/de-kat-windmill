@@ -1,0 +1,117 @@
+{
+  "camera": "gf-2053-runners-ne",
+  "controls": [
+    {
+      "on": "part:bed-s",
+      "his": [
+        830,
+        1295
+      ],
+      "model_xyz": [
+        1.104700130579801,
+        -2.971901690618006,
+        1.508002889223518
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-s",
+      "his": [
+        1670,
+        1450
+      ],
+      "model_xyz": [
+        1.9471002505678512,
+        -2.148701813404629,
+        1.439602889223518
+      ],
+      "note": "bed-s rim seen cleanly through the open riser gap between stair-0-1-up treads",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-s",
+      "his": [
+        2625,
+        1245
+      ],
+      "model_xyz": [
+        1.5321004705751156,
+        -0.6393017529150378,
+        1.508002889223518
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-s",
+      "his": [
+        1670,
+        2085
+      ],
+      "model_xyz": [
+        1.8779002553487172,
+        -2.1159018033181693,
+        0.6808028892235181
+      ],
+      "note": "bed-s rim seen cleanly through the open riser gap between stair-0-1-up treads",
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [],
+  "unseen": [
+    {
+      "id": "stair-0-1-up",
+      "reason": "floor-0 feet of foreground stair-0-1-up lie below bottom edge of the frame (measured in gf-2053-runners-se)",
+      "modelShows": "both model and HIS show the upper foreground stair stringers/treads across 30% of the frame, while its floor-0 feet lie below the bottom frame edge (measured in gf-2053-runners-se)"
+    },
+    {
+      "id": "stair-0-1-down",
+      "reason": "floor-0 foot of north stair-0-1-down occluded behind foreground stair-0-1-up stringer and rungs",
+      "modelShows": "the frame shows its treads too: at the right edge, through the gaps between the near stair-0-1-up's treads, beside the lamp (upper gap) and against the dark wall (lower gap), where the model draws them; 6fc20559's re-built stair (1f7a99c9, 624 -> 696 vertices, 12.2 cm from 2502b57a) shows 2.9% here, 1.3% on 2502b57a"
+    },
+    {
+      "id": "sign-ground-verfwaren",
+      "reason": "partially occluded behind foreground stair-0-1-up treads (measured in gf-2053-verfwaren)"
+    },
+    {
+      "id": "runner-lamps #2",
+      "reason": "(2502b57a's runner-lamps #3) hanging lantern behind foreground stair-0-1-up top stringer"
+    },
+    {
+      "id": "runner-lamps #3",
+      "reason": "(2502b57a's runner-lamps #4) hanging lantern on cord behind foreground stair-0-1-up top stringer"
+    },
+    {
+      "id": "obj:runner-handcart-1",
+      "reason": "occluded behind foreground stair-0-1-up rungs (measured at 4.1 cm in 2036-f57)"
+    },
+    {
+      "id": "obj:runner-rear-fence-2",
+      "reason": "occluded behind foreground stair-0-1-up lower treads in gf-2053-runners-ne"
+    },
+    {
+      "id": "red-room",
+      "reason": "floor-0 wall base occluded behind foreground stair-0-1-up tread, sack, and dark wooden bench in gf-2053-runners-ne (measured in gf-2053-rr-corridor)",
+      "modelShows": "both model and HIS show the upper Red Room walls, while its floor-0 wall base is occluded behind foreground stair-0-1-up, sack, and wooden bench (measured in gf-2053-rr-corridor)"
+    },
+    {
+      "id": "obj:prop-gf-redroom-east-accents",
+      "reason": "east red-room floor/wall accents occluded behind foreground stair-0-1-up treads and stringers in gf-2053-runners-ne"
+    },
+    {
+      "id": "obj:prop-gf-redroom-east-displays",
+      "reason": "oblique edge-on display on red-room east wall occluded behind foreground stair-0-1-up treads in gf-2053-runners-ne"
+    },
+    {
+      "id": "obj:prop-gf-sw-and-kap-details",
+      "reason": "multi-zone composite; 0.16% distant background details behind bed-s in gf-2053-runners-ne"
+    },
+    {
+      "id": "runner-barrier",
+      "reason": "release 11 listed every piece in view unseen (#3: barrier post bases occluded behind south chalk bed and foreground stair in gf-2053-runners-ne (measured in 2036-f57); #4: barrier post bases occluded or outside frame edges in gf-2053-runners-ne (measured in 2036-f57); #6: suspended rope segment visible only between foreground stair-0-1 rungs at bottom edge; post feet occluded/out-of-frame in gf-2053-runners-ne; #7: suspended rope segment visible only behind foreground stair-0-1 stringer at bottom edge; post feet occluded/out-of-frame in gf-2053-runners-ne); 6fc20559's outline pass draws the prop whole (its meshes merged, vertices unchanged)"
+    },
+    {
+      "id": "obj:fence-gf-ne-picket",
+      "reason": "pickets show in the model (0.14%) only through the gaps of stair-0-1-down's re-built treads (the fence itself is unchanged since 2502b57a, where it showed 0.04%); the frame has the timber post and frame of the shuttered window there"
+    }
+  ]
+}

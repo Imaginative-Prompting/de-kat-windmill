@@ -1,0 +1,137 @@
+{
+  "index": 41,
+  "wp": "WP-21d",
+  "id": "env-skyline-backdrop",
+  "name": "Zaanse Schans true 360\u00b0 horizon panorama from the frames (IMG_2065/2051/2058/2042)",
+  "where_used": "Distant 360\u00b0 horizon backdrop cylinder showing neighboring mill De Zoeker, Zaanse Schans sheds, misty tree line & far-bank mills",
+  "scale_m": [
+    1.0,
+    1.0
+  ],
+  "sources": [
+    {
+      "provider": "Imaginative Prompting photos and footage, 30 Nov 2026",
+      "asset_id": "IMG_2065.jpeg, IMG_2058.jpeg, IMG_2042.mov",
+      "license": "Project Footage",
+      "url": "local/material-refs/wp21b_ext/IMG_2065.jpeg"
+    }
+  ],
+  "footage_provenance": {
+    "left_de_zoeker_mill": {
+      "file": "IMG_2065.jpeg",
+      "region_norm": [
+        0.0,
+        0.47,
+        0.2,
+        0.79
+      ]
+    },
+    "right_misty_trees_and_bank": {
+      "file": "IMG_2065.jpeg",
+      "region_norm": [
+        0.73,
+        0.47,
+        1.0,
+        0.79
+      ]
+    },
+    "west_zaan_bridge_and_silos": {
+      "file": "IMG_2058.jpeg",
+      "region_norm": [
+        0.71,
+        0.64,
+        1.0,
+        0.92
+      ]
+    },
+    "far_mills_across_zaan": {
+      "clip": "IMG_2042.mov",
+      "time_s": 3.0,
+      "region_norm": [
+        0.74,
+        0.18,
+        1.0,
+        0.5
+      ]
+    },
+    "horizon_mist_sky_hex": "#b1bdc9",
+    "upper_overcast_sky_hex": "#bbc8db",
+    "alpha_fix": "Seamless 360-deg eye-level horizon (removed tilted IMG_2042 water slab & tourists, top sky flood-fill + bottom water mist fade + 112px wrap crossfade).",
+    "release7_360_village_panorama": {
+      "method": "Full 360\u00b0 compass-bearing horizon panorama (u_rep=1.0, az_off=0.0, z=-0.28..60 m, v=0.02..0.96): IMG_2065 (N), IMG_2051 t=5s 4K Zaanse Schans village + wind turbine + red roofs + De Gekroonde Poelenburg (E/SE/S, +90..+194 deg), IMG_2058 Zaandijk bridge (SSW), IMG_2042 far bank (WNW).",
+      "files": [
+        "IMG_2065.jpeg",
+        "IMG_2051.mov (t=5.0s)",
+        "IMG_2058.jpeg",
+        "IMG_2042.mov (f93)"
+      ]
+    },
+    "release13_rows": {
+      "method": "Release 7's crops at the size their lens saw (48 mm photos, 1x video; EXIF), the 2065 treeline filling the rest of the circle: 5 rows of 72 deg (+1 deg each side) in the 2048 px texture, 27.7 px/deg across, 31.6 px/deg up; rows 409 px apart (gutter 14, band 391 = z 0..50 m, gutter 4). library-shader.ts LIB_SKYLINE maps the card's UVs onto the rows.",
+      "script": "tools/materials/build_r13_skyline_rows.py"
+    }
+  },
+  "pbr": {
+    "metallic": 0.0,
+    "roughness_range": [
+      0.95,
+      0.98
+    ],
+    "normal_convention": "OpenGL",
+    "double_sided": true,
+    "alpha_mode": "BLEND"
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Stitched 360\u00b0 Zaanse Schans footage horizon backdrop",
+      "blender_name": "mat_env_skyline_backdrop",
+      "achieved_median_srgb_hex": "#7d8792",
+      "frame_swatch_hex": "#b1bdc9",
+      "frame_swatch_note": "IMG_2065 misty horizon & neighboring mill skyline",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/env-skyline-backdrop/basecolor_2k.png",
+          "normal": "assets/materials/env-skyline-backdrop/normal_2k.png",
+          "roughness": "assets/materials/env-skyline-backdrop/roughness_2k.png",
+          "ao": "assets/materials/env-skyline-backdrop/ao_2k.png",
+          "orm": "assets/materials/env-skyline-backdrop/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/env-skyline-backdrop/basecolor_1k.png",
+          "normal": "assets/materials/env-skyline-backdrop/normal_1k.png",
+          "roughness": "assets/materials/env-skyline-backdrop/roughness_1k.png",
+          "ao": "assets/materials/env-skyline-backdrop/ao_1k.png",
+          "orm": "assets/materials/env-skyline-backdrop/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/env-skyline-backdrop/basecolor_2k.ktx2",
+          "normal": "app/public/textures/env-skyline-backdrop/normal_2k.ktx2",
+          "roughness": "app/public/textures/env-skyline-backdrop/roughness_2k.ktx2",
+          "ao": "app/public/textures/env-skyline-backdrop/ao_2k.ktx2",
+          "orm": "app/public/textures/env-skyline-backdrop/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/env-skyline-backdrop/basecolor_1k.ktx2",
+          "normal": "app/public/textures/env-skyline-backdrop/normal_1k.ktx2",
+          "roughness": "app/public/textures/env-skyline-backdrop/roughness_1k.ktx2",
+          "ao": "app/public/textures/env-skyline-backdrop/ao_1k.ktx2",
+          "orm": "app/public/textures/env-skyline-backdrop/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/env-skyline-backdrop/basecolor.ktx2",
+          "normal": "app/public/textures-phone/env-skyline-backdrop/normal.ktx2",
+          "orm": "app/public/textures-phone/env-skyline-backdrop/orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/env-skyline-backdrop/basecolor.ktx2",
+          "orm": "app/public/textures-preview/env-skyline-backdrop/orm.ktx2"
+        }
+      },
+      "alpha_mode": "BLEND"
+    }
+  ]
+}

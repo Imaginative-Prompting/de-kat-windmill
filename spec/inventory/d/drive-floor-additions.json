@@ -1,0 +1,418 @@
+{
+  "floor": "drive-floor",
+  "pass": "d",
+  "auditor": "audit-d",
+  "date": "2026-12-01",
+  "compared_against": "spec/inventory/drive-floor.json (53 items, 4 disputed, commit 5821670)",
+  "proof_sheets": [
+    "review/audit-d/drive-floor-disputes-proof.jpg",
+    "review/audit-d/drive-floor-additions-and-errors-proof.jpg"
+  ],
+  "search_method": {
+    "clips_audited": [
+      {
+        "clip": "IMG_2037.mov",
+        "total_frames": 562,
+        "frames_inspected": 562,
+        "how": "All 562 frames decoded at 1080p with exact ffprobe PTS and Laplacian sharpness, rendered into 19 labeled contact sheets (30 frames/sheet) and visually inspected in full, plus 9 native 4K (3840x2160) frames extracted by exact presentation ordinal via ffmpeg select=eq(n,k) and examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2052.mov",
+        "total_frames": 2042,
+        "frames_inspected": 1553,
+        "frame_range": "f0489-f2041 (t = 22.00-91.89 s; entire drive-floor traversal t≈25-92 s with 3 s entry margin)",
+        "how": "Every single one of all 1,553 1080p proxy frames in local/track/2052/frames/ covering t=22.00-91.89 s rendered into 52 labeled contact sheets (30 frames/sheet with ordinal, PTS-derived time_s, and Laplacian sharpness) and visually inspected in full, plus 29 native 4K (3840x2160) frames extracted by exact presentation ordinal via ffmpeg select=eq(n,k) and examined across 34 1:1 crops covering all 4 disputes, every wall/corner/floor/ceiling zone, and every candidate addition or error."
+      }
+    ],
+    "summary": "All 2,115 drive-floor video frames (562 in IMG_2037 + 1,553 in IMG_2052 f0489-f2041) inspected with fresh eyes across 71 contact sheets; 38 native 4K frames and 34 1:1 crops examined. Found 6 genuine new additions missing from the 53-item merged inventory (a complete second stage-door staircase, landing & 3-rail guardrail on the South/SE octagon wall; an upright green-banded pigment barrel behind the south picket fence; a pair of heavy coiled hemp ropes on the SW wall; a triangular-framed hanging wall shelf + dark bottle high on the NW wall; a 3D red break-glass manual fire alarm call point + CEE industrial electrical outlet + post junction box on the SE wall; and a red-brown barrel tucked under the NW stage-door stair plus coiled white rope on its right stringer). Delivered conclusive native-4K verdicts on all 4/4 disputed items (Pass C right on all 4/4 — above all, proving across 5 native-4K views that prop-df-extinguisher-2 is an open-topped hanging red cylindrical metal fire bucket with wire bail handle and hollow circular mouth, NOT a pressurized fire extinguisher). Also caught 4 major new errors/false positives in the 53-item merged list (removing false positives c-df-prop-se-wall-coiled-hose-rope and c-df-prop-north-hatch-under-bag-and-sticks, correcting c-df-sign-se-fire-hose-icon-and-valve and c-df-prop-south-corner-leaning-poles-and-frame) plus minor description refinements."
+  },
+  "items": [
+    {
+      "id": "d-df-stair-se-stage-door-and-landing",
+      "kind": "stair",
+      "description": "Complete second steep wooden stage-door staircase rising to a raised timber landing platform protected by a raw-timber 3-rail horizontal safety guardrail on the South/SE interior octagon wall (mirroring df-stair-nw-stage-door on the opposite side of the drive floor). Pass C glimpsed only its lower edge and misread it as 'a small wooden frame/workbench' inside c-df-prop-south-corner-leaning-poles-and-frame.",
+      "relative_position": "Against the South/SE interior octagon wall (opposite df-stair-nw-stage-door), directly behind the south segment of df-fence-machinery-loop and south of the yellow-wrapped df-machine-stone-wheel-s-and-spindle-s, immediately west (right) of d-df-prop-south-green-banded-barrel and east (left) of d-df-prop-sw-wall-coiled-ropes.",
+      "size": "approx 0.75 m wide stair + ~1.1 m x 0.9 m raised landing deck with ~0.95 m tall 3-rail guardrail (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 807,
+          "pts": 21789,
+          "time_s": 36.315,
+          "where": "right-of-center clear view of steep treads, raised wooden landing deck, and 3-rail horizontal guardrail behind south picket fence and lamp-df-lantern-2"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 685,
+          "pts": 18495,
+          "time_s": 30.825,
+          "where": "upper-right view showing landing deck, handrail posts, and leaning wooden poles in front of its lower framing"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1860,
+          "pts": 50220,
+          "time_s": 83.7,
+          "where": "background view behind south picket fence and south spindle confirming stair stringers rising to landing"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "frame": 807,
+          "pts": 21789,
+          "time_s": 36.315,
+          "pixels": [
+            [2445, 395],
+            [2875, 400],
+            [2825, 860],
+            [2300, 1140]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "d-df-prop-south-green-banded-barrel",
+      "kind": "prop",
+      "description": "Upright wooden pigment barrel with a bright green painted upper band and dark iron hoops standing on the drive floor beside the foot of the South/SE stage-door staircase.",
+      "relative_position": "Standing upright on the drive floor directly behind the south segment of df-fence-machinery-loop, immediately east (left) of the foot of d-df-stair-se-stage-door-and-landing and directly across the walkway from the yellow-wrapped df-machine-stone-wheel-s-and-spindle-s.",
+      "size": "approx 0.35 m diameter x 0.55 m tall (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 807,
+          "pts": 21789,
+          "time_s": 36.315,
+          "where": "center-right just below lamp-df-lantern-2, tucked behind the south picket fence immediately left of the south stage-door stair foot"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 685,
+          "pts": 18495,
+          "time_s": 30.825,
+          "where": "lower-right behind south picket fence beside stair foot"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1860,
+          "pts": 50220,
+          "time_s": 83.7,
+          "where": "center background behind south picket fence"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "frame": 807,
+          "pts": 21789,
+          "time_s": 36.315,
+          "pixels": [
+            [2250, 1005],
+            [2335, 1005],
+            [2335, 1145],
+            [2250, 1145]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "d-df-prop-sw-wall-coiled-ropes",
+      "kind": "prop",
+      "description": "Pair of heavy coiled/bundled hemp ropes (one dark-brown coiled bundle on the left and one lighter grey/tan twisted hemp rope bundle with hanging loops on the right) hung side-by-side on the SW interior octagon timber wall/post.",
+      "relative_position": "Hung against the SW interior octagon wall/timber framing immediately west (right) of the raised landing of d-df-stair-se-stage-door-and-landing and south-west of the central gear pit.",
+      "size": "approx 0.45 m combined width x 0.65 m hanging height (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 807,
+          "pts": 21789,
+          "time_s": 36.315,
+          "where": "far-right between foreground vertical timber posts, hanging against the SW octagon wall right of the south stage-door landing"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "frame": 807,
+          "pts": 21789,
+          "time_s": 36.315,
+          "pixels": [
+            [3200, 900],
+            [3515, 900],
+            [3515, 1360],
+            [3200, 1360]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "d-df-prop-nw-wall-hanging-shelf",
+      "kind": "prop",
+      "description": "Triangular-framed wooden hanging wall shelf / balance-pan bracket mounted high on the NW interior octagon wall directly above the diagonal X-brace intersection, holding a small dark cylindrical bottle/jar.",
+      "relative_position": "Mounted high on the NW interior octagon wall between the North DOWN stair hatch (stair-0-1-down-hatch) and df-stair-nw-stage-door, centered directly above the diagonal wind-brace X-intersection.",
+      "size": "approx 0.45 m wide x 0.35 m tall triangular frame (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "frame": 93,
+          "pts": 1861,
+          "time_s": 3.101667,
+          "where": "upper-right on NW octagon wall directly above the diagonal X-brace intersection, showing triangular wood hanger, horizontal shelf plank, and small dark cylindrical jar"
+        },
+        {
+          "clip": "IMG_2037",
+          "frame": 103,
+          "pts": 2062,
+          "time_s": 3.436667,
+          "where": "upper-right on NW octagon wall confirming triangular hanging bracket and shelf"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1450,
+          "pts": 39150,
+          "time_s": 65.25,
+          "where": "upper background on NW wall above X-brace"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1703,
+          "pts": 45981,
+          "time_s": 76.635,
+          "where": "upper background on NW wall above X-brace"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "frame": 93,
+          "pts": 1861,
+          "time_s": 3.101667,
+          "pixels": [
+            [3070, 20],
+            [3540, 20],
+            [3520, 250],
+            [3070, 250]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "d-df-prop-se-fire-alarm-and-electrical",
+      "kind": "prop",
+      "description": "Fire-safety and industrial electrical wall cluster on the SE octagon wall between the red hanging fire bucket (prop-df-extinguisher-2) and the red wall-mounted fire hose reel: (a) a 3D red square manual fire alarm call point (break-glass brandmelder) with white center square (misdescribed by Pass C as a flat fire-hose-reel icon plaque inside c-df-sign-se-fire-hose-icon-and-valve), (b) directly beneath it a wall-mounted grey/white industrial electrical outlet with a red-capped CEE plug/socket and red cable descending behind the diagonal brace, and (c) immediately left on the SE corner post a grey rectangular electrical junction box with vertical white conduit running up the post. (Note: a separate small ceiling electrical junction box also sits on the overhead timber beam directly above lamp-df-lantern-2 in IMG_2052 f0807.)",
+      "relative_position": "Mounted on the dark SE interior octagon wall and adjacent SE upright corner post immediately right (south) of the red hanging fire bucket (prop-df-extinguisher-2) and immediately left of the diagonal timber brace separating it from the red fire hose reel and white water shutoff pipe.",
+      "size": "alarm call point ~0.10 m x 0.10 m; CEE outlet ~0.10 m x 0.16 m; post junction box ~0.09 m x 0.14 m (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "frame": 249,
+          "pts": 4984,
+          "time_s": 8.306667,
+          "where": "lower-right immediately right of the red hanging fire bucket, showing 3D red break-glass fire alarm call point, red-capped CEE electrical socket directly below it, and grey junction box + white vertical conduit on the SE corner post"
+        },
+        {
+          "clip": "IMG_2037",
+          "frame": 300,
+          "pts": 6005,
+          "time_s": 10.008333,
+          "where": "lower-right confirming 3D depth of break-glass box, CEE plug/socket, and post conduit"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1323,
+          "pts": 35721,
+          "time_s": 59.535,
+          "where": "left-center directly right of red fire bucket and left of red hose reel"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1876,
+          "pts": 50652,
+          "time_s": 84.42,
+          "where": "left-center showing break-glass alarm, CEE socket, and hose reel together beneath window-df-se-small"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "frame": 249,
+          "pts": 4984,
+          "time_s": 8.306667,
+          "pixels": [
+            [3210, 1460],
+            [3485, 1460],
+            [3485, 1760],
+            [3210, 1760]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "d-df-prop-under-nw-stage-stair-barrel-and-rope",
+      "kind": "prop",
+      "description": "Reddish-brown cylindrical wooden/metal barrel or drum with a pale upper rim/band tucked on the drive floor directly underneath the treads of df-stair-nw-stage-door (visible through the west picket fence slats), plus a coiled pale-white/cream hemp rope hanging down from the right-hand stringer/railing of df-stair-nw-stage-door.",
+      "relative_position": "Barrel stands on the drive floor directly beneath the lower/mid treads of df-stair-nw-stage-door against the NW/W octagon wall (behind the west segment of df-fence-machinery-loop); coiled white hemp rope hangs from the upper-right stringer/post of df-stair-nw-stage-door.",
+      "size": "barrel approx 0.35 m diameter x 0.50 m tall; hanging rope coil approx 0.15 m wide x 0.45 m hanging drop (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 1928,
+          "pts": 52056,
+          "time_s": 86.76,
+          "where": "right side: reddish-brown cylindrical barrel with pale upper band visible through west picket fence slats underneath df-stair-nw-stage-door; coiled white hemp rope hanging down from upper-right stair stringer at top-right edge"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "frame": 1928,
+          "pts": 52056,
+          "time_s": 86.76,
+          "pixels": [
+            [3410, 955],
+            [3530, 955],
+            [3530, 1180],
+            [3410, 1180]
+          ],
+          "image_size": [3840, 2160]
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1928,
+          "pts": 52056,
+          "time_s": 86.76,
+          "pixels": [
+            [3655, 60],
+            [3840, 60],
+            [3840, 420],
+            [3655, 420]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    }
+  ],
+  "dispute_verdicts": [
+    {
+      "merged_id": "df-fence-up-stair-well",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "FIX_SIGN_ATTRIBUTION",
+      "reasoning": "Native 4K IMG_2052 f1118, f1263, and f1323 prove beyond doubt that the cream rope-bordered 'NO' warning board (sign-df-no-entry) is mounted directly across the foot of df-stair-east-to-floor2 (spanning between its stringers just below prop-df-wall-rope), NOT on the SE UP-stair well picket fence (df-fence-up-stair-well). In f1263 the UP-stair picket fence in the foreground is completely bare while the 'NO' sign stands cleanly separated across the foot of the East floor-2 stair behind it. Remove the sign attribution from df-fence-up-stair-well and keep sign-df-no-entry attached to df-stair-east-to-floor2.",
+      "evidence": [
+        {"clip": "IMG_2052", "frame": 1118, "pts": 30186, "time_s": 50.31, "where": "center shows cream 'NO' board mounted squarely across the foot of df-stair-east-to-floor2"},
+        {"clip": "IMG_2052", "frame": 1263, "pts": 34101, "time_s": 56.835, "where": "left-center shows 'NO' board on East stair foot clearly separated behind bare SE UP-stair picket fence"},
+        {"clip": "IMG_2052", "frame": 1323, "pts": 35721, "time_s": 59.535, "where": "far-left shows 'NO' sign and prop-df-wall-rope anchored to East stair stringer"}
+      ]
+    },
+    {
+      "merged_id": "df-board-krommenie-and-notices",
+      "verdict": "PASS_C_RIGHT_WITH_ADDENDUM",
+      "merged_item_status": "DEDUPLICATE_8_BUNDLED_OVERLAPS_AND_FIX_GUARDRAIL_AND_PHOTO",
+      "reasoning": "Native 4K IMG_2052 f0640 and f1367 confirm Pass C's entire bundled dispute: (1) all 8 composite-vs-individual duplicate pairs in spec/inventory/drive-floor.json (df-board-krommenie-and-notices vs sign-df-notice/board-df-extinguisher-photo; df-prop-ne-clogs-dustpan-brooms vs prop-df-dustpan/prop-df-broom; df-prop-fire-extinguishers-and-hose-reel vs prop-df-extinguisher-1/prop-df-extinguisher-2; df-sign-exit-lights-and-arrows vs sign-df-exit-light-se; df-lamp-hanging-lanterns vs lamp-df-lantern-2; df-stair-down-well-and-rail vs stair-0-1-down-hatch; df-window-perimeter-windows vs individual windows; df-wall-octagon-perimeter vs wall-df-octagon-*) need canonical deduplication; (2) IMG_2052 f0640 proves guardrail-stage-door-landing has THREE horizontal timber rails (fixing df-stair-nw-stage-door's '2-rail' description). Pass D addendum: native 4K IMG_2052 f1367 proves board-df-extinguisher-photo is a COLOR photograph (showing colorful pigment bottles on green shelves with a white caption strip below), NOT a black-and-white historical photograph, and df-cabinet-ne-pigment-jars has a small brass padlock on its upper-left door hasp.",
+      "evidence": [
+        {"clip": "IMG_2052", "frame": 640, "pts": 17280, "time_s": 28.8, "where": "full view of NW stage-door landing guardrail clearly counting 3 horizontal wooden rails"},
+        {"clip": "IMG_2052", "frame": 1367, "pts": 36909, "time_s": 61.515, "where": "razor-sharp NE gallery view showing COLOR photograph on board-df-extinguisher-photo above real FlameStop extinguisher, brass padlock on pigment cabinet, and overlapping composite items"}
+      ]
+    },
+    {
+      "merged_id": "prop-df-broom",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "WRONG_ID_AND_DUPLICATE_RELABEL_GREASE_GUN_AND_HAND_BRUSH",
+      "reasoning": "1:1 native 4K crop of IMG_2052 f1367 proves Pass C is right: the vertical silver-shafted tool hanging on the East upright post immediately left of df-stair-east-to-floor2 is NOT a long-handled wooden floor broom. At 1:1 4K it clearly has a horizontal black top T-grip/handle, a cylindrical silver metal barrel/shaft, a curved metal side spout/lever, and a yellow/brass bottom nozzle — a handheld metal grease gun / oil pump / lubrication wand — hanging beside a separate short-handled natural-bristle hand brush (and right of the yellow clogs and white/metal dustpan). It is also duplicated inside df-prop-ne-clogs-dustpan-brooms along with prop-df-dustpan. Relabel as a hanging metal grease gun / oil pump + small hand brush and deduplicate against df-prop-ne-clogs-dustpan-brooms.",
+      "evidence": [
+        {"clip": "IMG_2052", "frame": 1367, "pts": 36909, "time_s": 61.515, "where": "right-side 1:1 crop shows yellow clogs, metal dustpan, vertical silver metal grease gun/oil pump with black horizontal grip and yellow/brass bottom nozzle, and separate short-handled hand brush"}
+      ]
+    },
+    {
+      "merged_id": "prop-df-extinguisher-2",
+      "verdict": "PASS_C_RIGHT",
+      "merged_item_status": "WRONG_ID_AND_DUPLICATE_RELABEL_RED_FIRE_BUCKET",
+      "reasoning": "CONCLUSIVELY AN OPEN-TOPPED HANGING RED CYLINDRICAL METAL FIRE BUCKET (brandemmer), NOT A FIRE EXTINGUISHER. 1:1 native 4K crops across 5 independent angles (IMG_2037 f0249, f0275, f0300 and IMG_2052 f1323, f1876) look straight down into the HOLLOW OPEN CIRCULAR MOUTH of a tall red-painted cylindrical metal fire bucket with a rolled top rim, two opposite side ear lugs, and a thin arched wire bail handle hooked onto a nail/peg on the SE octagon corner post (with white chalk dust smudged on its lower front). It has ZERO neck valve, squeeze trigger, pressure gauge, discharge hose, or manufacturer label — in stark contrast to the real pressurized 'FlameStop' fire extinguisher on the NE post (prop-df-extinguisher-1 in IMG_2052 f1367). Also duplicated inside df-prop-fire-extinguishers-and-hose-reel. Relabel prop-df-extinguisher-2 as a hanging red metal fire bucket and update df-prop-fire-extinguishers-and-hose-reel accordingly.",
+      "evidence": [
+        {"clip": "IMG_2037", "frame": 249, "pts": 4984, "time_s": 8.306667, "where": "1:1 4K close-up looking directly into hollow open circular mouth, rolled rim, side ear lugs, and curved wire bail handle hanging on SE post"},
+        {"clip": "IMG_2037", "frame": 275, "pts": 5504, "time_s": 9.173333, "where": "1:1 4K close-up confirming open cylindrical bucket top and wire bail handle"},
+        {"clip": "IMG_2037", "frame": 300, "pts": 6005, "time_s": 10.008333, "where": "1:1 4K close-up showing hollow interior shadow inside open rim and zero valve/hose/gauge"},
+        {"clip": "IMG_2052", "frame": 1323, "pts": 35721, "time_s": 59.535, "where": "SE post side view showing open red fire bucket hanging on hook with white chalk smudge and wall rope tied directly below"},
+        {"clip": "IMG_2052", "frame": 1876, "pts": 50652, "time_s": 84.42, "where": "5th native-4K angle confirming open bucket mouth, wire bail, and proximity to red fire hose reel"},
+        {"clip": "IMG_2052", "frame": 1367, "pts": 36909, "time_s": 61.515, "where": "contrast reference: real NE 'FlameStop' pressurized fire extinguisher with brass valve, black hose, and printed white/red label"}
+      ]
+    }
+  ],
+  "wrong_or_duplicate_items": [
+    {
+      "merged_id": "c-df-prop-se-wall-coiled-hose-rope",
+      "verdict": "WRONG (duplicate / misdescription — does not exist as a separate coiled rope)",
+      "reason": "Native 4K IMG_2037 f0249 and IMG_2052 f1323, f1876 prove there is NO separate coiled rope hung beneath prop-df-extinguisher-2. The object Pass C saw is literally the right-hand bow-knot tie-off and ~0.4 m knotted hanging tail of prop-df-wall-rope (Item #28), whose continuous white hemp line spans horizontally across the SE wall from the stringer of df-stair-east-to-floor2 to a nail/hook directly beneath the red fire bucket. Remove c-df-prop-se-wall-coiled-hose-rope.",
+      "evidence": [
+        {"clip": "IMG_2052", "frame": 1323, "pts": 35721, "time_s": 59.535, "where": "continuous white hemp line of prop-df-wall-rope clearly terminates in a bow-knot and short hanging tail directly beneath the red fire bucket"},
+        {"clip": "IMG_2037", "frame": 249, "pts": 4984, "time_s": 8.306667, "where": "1:1 close-up below red fire bucket showing only the knotted tie-off tail of prop-df-wall-rope"},
+        {"clip": "IMG_2052", "frame": 1876, "pts": 50652, "time_s": 84.42, "where": "confirms single rope spanning from East stair to SE post beneath bucket"}
+      ]
+    },
+    {
+      "merged_id": "c-df-prop-north-hatch-under-bag-and-sticks",
+      "verdict": "WRONG (does not exist — misread of trash barrel liner and structural wall laths)",
+      "reason": "Native 4K IMG_2052 f1379 and f1408 prove there is NO separate dark cloth bag/bundle and NO leaning wooden sticks tucked beside df-prop-north-trash-barrel. The 'dark bag' is simply the shiny black plastic garbage bag lining df-prop-north-trash-barrel itself, and the 'leaning wooden rails/sticks' are the structural horizontal/diagonal timber wall laths nailed across the octagon wall planks (continuing behind the KROMMENIE sign) plus the vertical grey timber boards closing the stairwell corner. Remove c-df-prop-north-hatch-under-bag-and-sticks.",
+      "evidence": [
+        {"clip": "IMG_2052", "frame": 1379, "pts": 37233, "time_s": 62.055, "where": "lower-left shows black plastic liner inside df-prop-north-trash-barrel and nailed structural timber wall battens/laths with zero loose sticks"},
+        {"clip": "IMG_2052", "frame": 1408, "pts": 38016, "time_s": 63.36, "where": "clear floor-level view beside df-prop-north-trash-barrel proving bare wooden floor planks with no separate cloth bag or leaning sticks"}
+      ]
+    },
+    {
+      "merged_id": "c-df-sign-se-fire-hose-icon-and-valve",
+      "verdict": "PARTIAL MISIDENTIFICATION (red-and-white square is a 3D manual fire alarm call point above a CEE electrical outlet, not a flat fire-hose-reel pictogram plaque)",
+      "reason": "Native 4K IMG_2037 f0249, f0300 and IMG_2052 f1323 confirm that the white vertical water supply pipe and shutoff valve feeding the red fire hose reel ARE real (mounted to the right of the diagonal timber brace). However, the red-and-white square box mounted to the left of the diagonal brace is NOT a flat fire-hose-reel pictogram sign: at 1:1 native 4K it is a 3D red break-glass manual fire alarm call point (brandmelder) mounted directly above a grey/white industrial electrical outlet with red-capped CEE plug/socket (cataloged with the adjacent SE corner post junction box in d-df-prop-se-fire-alarm-and-electrical). Narrow c-df-sign-se-fire-hose-icon-and-valve to the white water pipe + shutoff valve feeding the hose reel.",
+      "evidence": [
+        {"clip": "IMG_2037", "frame": 249, "pts": 4984, "time_s": 8.306667, "where": "1:1 crop shows 3D red break-glass manual fire alarm call point and red-capped CEE electrical outlet beneath it"},
+        {"clip": "IMG_2052", "frame": 1323, "pts": 35721, "time_s": 59.535, "where": "shows red fire alarm + CEE outlet left of diagonal brace and white water pipe + valve feeding red hose reel right of diagonal brace"}
+      ]
+    },
+    {
+      "merged_id": "c-df-prop-south-corner-leaning-poles-and-frame",
+      "verdict": "PARTIAL MISIDENTIFICATION (claimed 'small wooden frame/workbench' is actually the full second stage-door staircase & raised landing platform)",
+      "reason": "Native 4K IMG_2052 f0685 and f0807 confirm that the leaning light-colored wooden poles/boards against the South/SW wall ARE real, but the 'small wooden frame/workbench' described behind/beside them is in fact the lower framing of a complete second wooden stage-door staircase, raised landing platform, and 3-rail horizontal guardrail (now properly cataloged as d-df-stair-se-stage-door-and-landing). Narrow c-df-prop-south-corner-leaning-poles-and-frame to the leaning poles/boards only.",
+      "evidence": [
+        {"clip": "IMG_2052", "frame": 807, "pts": 21789, "time_s": 36.315, "where": "full view of second wooden stage-door stair, landing deck, and 3-rail guardrail behind south picket fence"},
+        {"clip": "IMG_2052", "frame": 685, "pts": 18495, "time_s": 30.825, "where": "leaning light wooden poles/boards in front of the South/SE stage-door stair framing"}
+      ]
+    },
+    {
+      "merged_id": "board-df-extinguisher-photo",
+      "verdict": "MINOR DESCRIPTION CORRECTIONS (also applies to df-prop-se-corner-barrel and df-cabinet-ne-pigment-jars)",
+      "reason": "Native 4K crops refine three existing items: (1) board-df-extinguisher-photo is a COLOR photograph of pigment bottles/jars on green shelves with a white caption strip below, NOT black-and-white (IMG_2052 f1367); (2) df-prop-se-corner-barrel carries a light-colored round lid with a raised wooden carry handle on top (IMG_2037 f0249); (3) df-cabinet-ne-pigment-jars has a small brass padlock securing its upper-left door hasp (IMG_2052 f1367).",
+      "evidence": [
+        {"clip": "IMG_2052", "frame": 1367, "pts": 36909, "time_s": 61.515, "where": "color photograph on board-df-extinguisher-photo and small brass padlock on upper-left door hasp of df-cabinet-ne-pigment-jars"},
+        {"clip": "IMG_2037", "frame": 249, "pts": 4984, "time_s": 8.306667, "where": "lower-right shows df-prop-se-corner-barrel topped by light round lid with raised wooden carry handle"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "index": 45,
+  "wp": "WP-21f",
+  "id": "cap-brake-blocks",
+  "name": "Cap brake blocks (vangstukken) & brake lever beam (vangbalk)",
+  "where_used": "Friction brake blocks (part:brake-blocks) and heavy oak brake lever (part:brake-lever) inside cap",
+  "contract_parts": [
+    "brake-blocks",
+    "brake-lever"
+  ],
+  "scale_m": [
+    1.4,
+    1.4
+  ],
+  "scale_notes": "Seamless 1.4 x 1.4 m tiles derived from De Kat's vangstukken and vangbalk",
+  "estimation_status": "photo-derived",
+  "footage_provenance": {
+    "source_type": "Wikimedia Commons De Kat cap interior photos (area unfilmed in the 30 Nov capture)",
+    "commons_files": [
+      "File:Molen De Kat, vangstukken.jpg",
+      "File:Molen De Kat, bovenwiel bovenbonkelaar vangbalk.jpg"
+    ],
+    "author": "Rasbak",
+    "license": "CC BY-SA 3.0",
+    "estimation_status": "photo-derived",
+    "release6_commons_2011": {
+      "confidence": "estimated",
+      "note": "Calibrated from 2011 Wikimedia Commons RCE interior photos of Molen De Kat (bovenwiel, bovenbonkelaar, vangbalk, boventafelement, pentegel bovenas); the 30 Nov 2026 capture did not ascend above the stage."
+    }
+  },
+  "provenance_note": "Palette and friction-charred patina derived from flash-neutralized Rasbak Wikimedia Commons photos of De Kat's vangstukken and vangbalk.",
+  "sources": [
+    {
+      "role": "primary photo of De Kat curved willow/elm brake blocks (vangstukken)",
+      "provider": "Wikimedia Commons",
+      "asset_id": "File:Molen De Kat, vangstukken.jpg",
+      "author": "Rasbak",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Molen_De_Kat,_vangstukken.jpg"
+    },
+    {
+      "role": "primary photo of De Kat hand-adzed oak brake lever (vangbalk)",
+      "provider": "Wikimedia Commons",
+      "asset_id": "File:Molen De Kat, bovenwiel bovenbonkelaar vangbalk.jpg",
+      "author": "Rasbak",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Molen_De_Kat,_bovenwiel_bovenbonkelaar_vangbalk.jpg"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.58,
+      0.9
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.1,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "charred-elm",
+      "label": "Friction-darkened willow/elm brake blocks (photo-derived)",
+      "blender_name": "mat_cap_brake_blocks",
+      "estimation_status": "photo-derived",
+      "achieved_median_srgb_hex": "#4e3b2e",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/cap-brake-blocks/charred-elm_basecolor_2k.png",
+          "normal": "assets/materials/cap-brake-blocks/charred-elm_normal_2k.png",
+          "roughness": "assets/materials/cap-brake-blocks/charred-elm_roughness_2k.png",
+          "ao": "assets/materials/cap-brake-blocks/charred-elm_ao_2k.png",
+          "orm": "assets/materials/cap-brake-blocks/charred-elm_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/cap-brake-blocks/charred-elm_basecolor_1k.png",
+          "normal": "assets/materials/cap-brake-blocks/charred-elm_normal_1k.png",
+          "roughness": "assets/materials/cap-brake-blocks/charred-elm_roughness_1k.png",
+          "ao": "assets/materials/cap-brake-blocks/charred-elm_ao_1k.png",
+          "orm": "assets/materials/cap-brake-blocks/charred-elm_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/cap-brake-blocks/charred-elm_basecolor_2k.ktx2",
+          "normal": "app/public/textures/cap-brake-blocks/charred-elm_normal_2k.ktx2",
+          "roughness": "app/public/textures/cap-brake-blocks/charred-elm_roughness_2k.ktx2",
+          "ao": "app/public/textures/cap-brake-blocks/charred-elm_ao_2k.ktx2",
+          "orm": "app/public/textures/cap-brake-blocks/charred-elm_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/cap-brake-blocks/charred-elm_basecolor_1k.ktx2",
+          "normal": "app/public/textures/cap-brake-blocks/charred-elm_normal_1k.ktx2",
+          "roughness": "app/public/textures/cap-brake-blocks/charred-elm_roughness_1k.ktx2",
+          "ao": "app/public/textures/cap-brake-blocks/charred-elm_ao_1k.ktx2",
+          "orm": "app/public/textures/cap-brake-blocks/charred-elm_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/cap-brake-blocks/charred-elm_basecolor.ktx2",
+          "normal": "app/public/textures-phone/cap-brake-blocks/charred-elm_normal.ktx2",
+          "orm": "app/public/textures-phone/cap-brake-blocks/charred-elm_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/cap-brake-blocks/charred-elm_basecolor.ktx2",
+          "orm": "app/public/textures-preview/cap-brake-blocks/charred-elm_orm.ktx2"
+        }
+      },
+      "confidence": "estimated"
+    },
+    {
+      "id": "lever-oak",
+      "label": "Seasoned hand-adzed oak brake lever beam (photo-derived)",
+      "blender_name": "mat_cap_brake_lever",
+      "estimation_status": "photo-derived",
+      "achieved_median_srgb_hex": "#79604d",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/cap-brake-blocks/lever-oak_basecolor_2k.png",
+          "normal": "assets/materials/cap-brake-blocks/lever-oak_normal_2k.png",
+          "roughness": "assets/materials/cap-brake-blocks/lever-oak_roughness_2k.png",
+          "ao": "assets/materials/cap-brake-blocks/lever-oak_ao_2k.png",
+          "orm": "assets/materials/cap-brake-blocks/lever-oak_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/cap-brake-blocks/lever-oak_basecolor_1k.png",
+          "normal": "assets/materials/cap-brake-blocks/lever-oak_normal_1k.png",
+          "roughness": "assets/materials/cap-brake-blocks/lever-oak_roughness_1k.png",
+          "ao": "assets/materials/cap-brake-blocks/lever-oak_ao_1k.png",
+          "orm": "assets/materials/cap-brake-blocks/lever-oak_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/cap-brake-blocks/lever-oak_basecolor_2k.ktx2",
+          "normal": "app/public/textures/cap-brake-blocks/lever-oak_normal_2k.ktx2",
+          "roughness": "app/public/textures/cap-brake-blocks/lever-oak_roughness_2k.ktx2",
+          "ao": "app/public/textures/cap-brake-blocks/lever-oak_ao_2k.ktx2",
+          "orm": "app/public/textures/cap-brake-blocks/lever-oak_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/cap-brake-blocks/lever-oak_basecolor_1k.ktx2",
+          "normal": "app/public/textures/cap-brake-blocks/lever-oak_normal_1k.ktx2",
+          "roughness": "app/public/textures/cap-brake-blocks/lever-oak_roughness_1k.ktx2",
+          "ao": "app/public/textures/cap-brake-blocks/lever-oak_ao_1k.ktx2",
+          "orm": "app/public/textures/cap-brake-blocks/lever-oak_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/cap-brake-blocks/lever-oak_basecolor.ktx2",
+          "normal": "app/public/textures-phone/cap-brake-blocks/lever-oak_normal.ktx2",
+          "orm": "app/public/textures-phone/cap-brake-blocks/lever-oak_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/cap-brake-blocks/lever-oak_basecolor.ktx2",
+          "orm": "app/public/textures-preview/cap-brake-blocks/lever-oak_orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "confidence": "estimated"
+}

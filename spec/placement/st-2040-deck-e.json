@@ -1,0 +1,359 @@
+{
+  "camera": "st-2040-deck-e",
+  "controls": [
+    {
+      "on": "part:stage",
+      "his": [
+        965,
+        1480
+      ],
+      "model_xyz": [
+        7.9881,
+        0.5486,
+        7.1001
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:stage",
+      "his": [
+        1820,
+        1135
+      ],
+      "model_xyz": [
+        5.9141,
+        -5.4813,
+        7.1002
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:weeg",
+      "his": [
+        2495,
+        1385
+      ],
+      "model_xyz": [
+        4.2171,
+        0.2375,
+        7.2113
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        2400,
+        990
+      ],
+      "model_xyz": [
+        4.3881,
+        0.3002,
+        8.2395
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:railing-stage-c7-c0",
+      "features": [
+        {
+          "his": [
+            875,
+            1235
+          ],
+          "model_xyz": [
+            8.4252,
+            0.3473,
+            7.849
+          ],
+          "note": "corner c7 white handrail outer miter"
+        },
+        {
+          "his": [
+            975,
+            1480
+          ],
+          "model_xyz": [
+            8.0554,
+            0.3133,
+            7.1433
+          ],
+          "note": "corner c7 inner foot at deck rim"
+        },
+        {
+          "his": [
+            560,
+            1500
+          ],
+          "model_xyz": [
+            7.5977,
+            1.9618,
+            7.7983
+          ],
+          "note": "near middle post top meeting white handrail"
+        },
+        {
+          "his": [
+            815,
+            1935
+          ],
+          "model_xyz": [
+            7.3317,
+            1.8941,
+            7.1403
+          ],
+          "note": "near middle post inner foot at deck rim"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:railing-stage-c6-c7",
+      "features": [
+        {
+          "his": [
+            875,
+            1235
+          ],
+          "model_xyz": [
+            8.3399,
+            0.3035,
+            7.849
+          ],
+          "note": "corner c7 white handrail outer miter"
+        },
+        {
+          "his": [
+            1810,
+            1020
+          ],
+          "model_xyz": [
+            6.2031,
+            -5.7119,
+            7.849
+          ],
+          "note": "corner c6 white handrail outer miter"
+        },
+        {
+          "his": [
+            1825,
+            1165
+          ],
+          "model_xyz": [
+            5.957,
+            -5.56,
+            7.1047
+          ],
+          "note": "corner c6 post foot at deck rim"
+        },
+        {
+          "his": [
+            1425,
+            1345
+          ],
+          "model_xyz": [
+            7.4507,
+            -1.3521,
+            7.1403
+          ],
+          "note": "first post south of c7 (f=0.75) foot at deck rim"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "stage-gate-se",
+      "features": [
+        {
+          "his": [
+            1790,
+            995
+          ],
+          "model_xyz": [
+            6.02837475443695,
+            -5.20349495717107,
+            7.96
+          ],
+          "note": "gate outer top-left corner at railing"
+        },
+        {
+          "his": [
+            2320,
+            975
+          ],
+          "model_xyz": [
+            3.2248106034697863,
+            -2.9703385315233346,
+            7.96
+          ],
+          "note": "gate inner top-right corner at wall hinge"
+        },
+        {
+          "his": [
+            2320,
+            1165
+          ],
+          "model_xyz": [
+            3.2248106034697863,
+            -2.9703385315233346,
+            7.18
+          ],
+          "note": "gate inner bottom-right corner at wall hinge"
+        },
+        {
+          "his": [
+            1825,
+            1170
+          ],
+          "model_xyz": [
+            6.02837475443695,
+            -5.20349495717107,
+            7.18
+          ],
+          "note": "gate outer bottom-left corner at railing"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:weeg-bracket-flat-7-1",
+      "features": [
+        {
+          "his": [
+            2880,
+            1245
+          ],
+          "model_xyz": [
+            3.8905372010768806,
+            1.5454746403880357,
+            7.899997735023499
+          ],
+          "note": "top outer tip of flat-7-1 bracket"
+        },
+        {
+          "his": [
+            3015,
+            1500
+          ],
+          "model_xyz": [
+            3.6490372009824537,
+            1.4986746408752998,
+            7.539997735023499
+          ],
+          "note": "mid flange shoulder of flat-7-1 bracket"
+        },
+        {
+          "his": [
+            2995,
+            1650
+          ],
+          "model_xyz": [
+            3.646537200993551,
+            1.504174640880344,
+            7.114997735023499
+          ],
+          "note": "bottom outer corner of flat-7-1 bracket"
+        },
+        {
+          "his": [
+            2965,
+            1630
+          ],
+          "model_xyz": [
+            3.782637200946136,
+            1.480674640605741,
+            7.114997735023499
+          ],
+          "note": "bottom inner corner of flat-7-1 bracket"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:weeg-bracket-flat-7-2",
+      "features": [
+        {
+          "his": [
+            3615,
+            1405
+          ],
+          "model_xyz": [
+            3.476499555886595,
+            2.449599625875286,
+            7.899997735023499
+          ],
+          "note": "top outer tip of flat-7-2 bracket"
+        },
+        {
+          "his": [
+            3765,
+            1775
+          ],
+          "model_xyz": [
+            3.2350995305793755,
+            2.402899756692665,
+            7.539997735023499
+          ],
+          "note": "mid flange shoulder of flat-7-2 bracket"
+        },
+        {
+          "his": [
+            3730,
+            1965
+          ],
+          "model_xyz": [
+            3.2325995335056965,
+            2.4082997580474426,
+            7.114997735023499
+          ],
+          "note": "bottom outer corner of flat-7-2 bracket"
+        },
+        {
+          "his": [
+            3660,
+            1930
+          ],
+          "model_xyz": [
+            3.3686995208249537,
+            2.3848996842933268,
+            7.114997735023499
+          ],
+          "note": "bottom inner corner of flat-7-2 bracket"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:stage-winding-rope-1",
+      "on": "stage",
+      "contacts": [
+        [
+          1715,
+          1790
+        ],
+        [
+          1770,
+          1818
+        ],
+        [
+          1920,
+          1852
+        ]
+      ]
+    },
+    {
+      "id": "obj:door-flat-6",
+      "on": "part:weeg",
+      "contacts": [],
+      "stateDiffers": "door-flat-6 is swung wide open outward over the stage deck in the photo vs closed in the static GLB, covering its flat-6 jamb behind corner c7"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:railing-stage-c5-c6",
+      "reason": "Far stage railing beyond corner c6; its deck-contact line is occluded directly behind the closed foreground stage-gate-se frame and wire mesh."
+    }
+  ]
+}

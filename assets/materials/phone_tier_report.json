@@ -1,0 +1,637 @@
+{
+  "layout": "folder",
+  "phone_dir": "app/public/textures-phone",
+  "compression_policy": {
+    "basecolor": "ETC1S (Basis LZ -q 175, sRGB, mipmapped)",
+    "orm": "Packed single map (R=AO, G=Roughness, B=Metallic) \u2014 ETC1S (Basis LZ -q 160, linear, mipmapped)",
+    "normal": "UASTC (-uastc_level 2, 1K hero rdo_l=7.0 / 512 non-hero rdo_l=9.0, rdo_d=65536, Zstd level 18, linear, mipmapped)",
+    "emissive": "ETC1S (Basis LZ -q 160, sRGB, mipmapped)",
+    "dropped_channels": [
+      "separate ao",
+      "separate roughness",
+      "separate metallic",
+      "height/displacement"
+    ]
+  },
+  "resolution_policy": {
+    "hero_1k_materials": [
+      "chalk-bed-curb",
+      "drive-floor-boards",
+      "drive-gear-cogs",
+      "drive-oak-gears",
+      "drive-upright-shaft",
+      "env-skyline-backdrop",
+      "ext-reed-thatch",
+      "ext-stage-deck",
+      "red-room-pigment",
+      "runner-floor-boards",
+      "runner-granite-red",
+      "runner-post-timber"
+    ],
+    "hero_1k_normals": [
+      "cap-brake-wheel:rim-polished",
+      "cap-brake-wheel:wallower-oak",
+      "chalk-bed-curb:bed",
+      "chalk-bed-curb:curb",
+      "drive-gear-cogs:default",
+      "drive-oak-gears:pale-dusted",
+      "drive-oak-gears:warm-rim",
+      "ext-stage-deck:chevron-wet",
+      "red-room-pigment:runner-red",
+      "runner-granite-red:face",
+      "runner-granite-red:face-red",
+      "runner-granite-red:rim"
+    ],
+    "variant_overrides": {
+      "ext-shed-cladding:tarred-boarding": 1024,
+      "ext-shed-cladding:red-pantiles": 1024,
+      "ext-shed-cladding:shed-door": 1024,
+      "ext-shed-cladding:drying-racks": 512,
+      "runner-info-plaque:default": 1024,
+      "runner-barrier-rope:danger-sign": 512,
+      "cap-interior-thatch:default": 1024,
+      "cap-brake-wheel:rim-polished": 1024,
+      "cap-brake-wheel:wallower-oak": 1024,
+      "cap-structural-timber:upper-floor-pine": 1024,
+      "cap-structural-timber:frame-oak": 512,
+      "cap-structural-timber:curb-greased": 512,
+      "cap-brake-blocks:charred-elm": 512,
+      "cap-brake-blocks:lever-oak": 512,
+      "cap-windshaft-iron:default": 512,
+      "chopping-tub:wood-staves": 1024,
+      "chopping-tub:interior-wood": 512,
+      "chopping-tub:iron-ratchet": 512,
+      "kapperij-timber:beam-dark": 1024,
+      "kapperij-timber:floor-stained": 1024,
+      "kapperij-timber:wall-wood": 512
+    },
+    "default_small_distant_res": 512
+  },
+  "totals_mill_glb_currently_worn": {
+    "variant_count": 46,
+    "phone_tier_disk_mb": 18.43,
+    "normals_only_disk_mb": 9.37
+  },
+  "totals_model_worn_plus_surroundings": {
+    "worn_variant_count": 68,
+    "phone_tier_disk_mb": 23.39,
+    "normals_only_disk_mb": 12.41,
+    "phone_tier_plus_runner_projected_disk_mb": 23.62,
+    "phone_tier_ceiling_mb": 40.0,
+    "under_ceiling": true,
+    "resident_gpu_vram_mobile_etc2_astc_mb": 82.67,
+    "resident_gpu_vram_plus_projected_mb": 88.67
+  },
+  "totals_catalog_41_materials_70_variants": {
+    "material_count": 47,
+    "variant_count": 86,
+    "phone_tier_disk_mb": 27.68,
+    "normals_only_disk_mb": 14.66,
+    "phone_tier_plus_runner_projected_disk_mb": 27.91,
+    "phone_tier_ceiling_mb": 40.0,
+    "under_ceiling": true,
+    "desktop_1k_disk_mb": 280.6,
+    "desktop_2k_disk_mb": 1196.79,
+    "savings_vs_desktop_1k_pct": 90.1,
+    "resident_gpu_vram_mobile_etc2_astc_mb": 97.83,
+    "resident_gpu_vram_plus_projected_mb": 103.83,
+    "resident_gpu_vram_rgba8_uncompressed_mb": 610.67,
+    "desktop_1k_resident_gpu_vram_mb": 528.0
+  },
+  "runner_projected_6_blends": {
+    "disk_mb": 0.23,
+    "gpu_mobile_mb": 6.0
+  },
+  "per_material": [
+    {
+      "index": 1,
+      "id": "weathered-oak",
+      "wp": "WP-08",
+      "variants": 2,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 501.8,
+      "gpu_mobile_mb": 1.33
+    },
+    {
+      "index": 2,
+      "id": "worn-pine-floor",
+      "wp": "WP-08",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 236.9,
+      "gpu_mobile_mb": 0.67
+    },
+    {
+      "index": 3,
+      "id": "reed-thatch",
+      "wp": "WP-08",
+      "variants": 2,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 541.8,
+      "gpu_mobile_mb": 1.33
+    },
+    {
+      "index": 4,
+      "id": "cotton-sailcloth",
+      "wp": "WP-08",
+      "variants": 3,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 285.6,
+      "gpu_mobile_mb": 2.0
+    },
+    {
+      "index": 5,
+      "id": "sail-lattice-wood",
+      "wp": "WP-08",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 191.5,
+      "gpu_mobile_mb": 0.67
+    },
+    {
+      "index": 6,
+      "id": "cast-iron",
+      "wp": "WP-08",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 190.8,
+      "gpu_mobile_mb": 0.67
+    },
+    {
+      "index": 7,
+      "id": "wrought-iron",
+      "wp": "WP-08",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 241.7,
+      "gpu_mobile_mb": 0.67
+    },
+    {
+      "index": 8,
+      "id": "granite",
+      "wp": "WP-08",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 244.6,
+      "gpu_mobile_mb": 0.67
+    },
+    {
+      "index": 9,
+      "id": "hardstone-bluestone",
+      "wp": "WP-08",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 213.1,
+      "gpu_mobile_mb": 0.67
+    },
+    {
+      "index": 10,
+      "id": "rope",
+      "wp": "WP-08",
+      "variants": 2,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 466.5,
+      "gpu_mobile_mb": 1.33
+    },
+    {
+      "index": 11,
+      "id": "mill-paint-greens",
+      "wp": "WP-08",
+      "variants": 4,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 806.3,
+      "gpu_mobile_mb": 2.67
+    },
+    {
+      "index": 12,
+      "id": "black-tarred-boarding",
+      "wp": "WP-08",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 164.6,
+      "gpu_mobile_mb": 0.67
+    },
+    {
+      "index": 13,
+      "id": "red-pantiles",
+      "wp": "WP-08",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 284.4,
+      "gpu_mobile_mb": 0.67
+    },
+    {
+      "index": 14,
+      "id": "chalk-dust-overlay",
+      "wp": "WP-08",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 271.9,
+      "gpu_mobile_mb": 0.83
+    },
+    {
+      "index": 15,
+      "id": "pigment-stain-overlay",
+      "wp": "WP-08",
+      "variants": 2,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 572.0,
+      "gpu_mobile_mb": 1.67
+    },
+    {
+      "index": 16,
+      "id": "runner-granite-red",
+      "wp": "WP-21",
+      "variants": 3,
+      "resolutions": [
+        1024
+      ],
+      "disk_kb": 2563.3,
+      "gpu_mobile_mb": 7.0
+    },
+    {
+      "index": 17,
+      "id": "chalk-bed-curb",
+      "wp": "WP-21",
+      "variants": 2,
+      "resolutions": [
+        1024
+      ],
+      "disk_kb": 1899.2,
+      "gpu_mobile_mb": 5.33
+    },
+    {
+      "index": 18,
+      "id": "runner-floor-boards",
+      "wp": "WP-21",
+      "variants": 1,
+      "resolutions": [
+        1024
+      ],
+      "disk_kb": 490.9,
+      "gpu_mobile_mb": 1.67
+    },
+    {
+      "index": 19,
+      "id": "runner-post-timber",
+      "wp": "WP-21",
+      "variants": 1,
+      "resolutions": [
+        1024
+      ],
+      "disk_kb": 528.1,
+      "gpu_mobile_mb": 1.67
+    },
+    {
+      "index": 20,
+      "id": "runner-barrier-rope",
+      "wp": "WP-21",
+      "variants": 2,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 315.8,
+      "gpu_mobile_mb": 1.33
+    },
+    {
+      "index": 21,
+      "id": "runner-info-plaque",
+      "wp": "WP-21",
+      "variants": 1,
+      "resolutions": [
+        1024
+      ],
+      "disk_kb": 136.7,
+      "gpu_mobile_mb": 1.67
+    },
+    {
+      "index": 22,
+      "id": "runner-lamp",
+      "wp": "WP-21",
+      "variants": 2,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 384.8,
+      "gpu_mobile_mb": 1.5
+    },
+    {
+      "index": 23,
+      "id": "red-room-pigment",
+      "wp": "WP-21",
+      "variants": 3,
+      "resolutions": [
+        1024
+      ],
+      "disk_kb": 1591.7,
+      "gpu_mobile_mb": 5.67
+    },
+    {
+      "index": 24,
+      "id": "chopping-tub",
+      "wp": "WP-21",
+      "variants": 3,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 772.3,
+      "gpu_mobile_mb": 2.0
+    },
+    {
+      "index": 25,
+      "id": "kapperij-timber",
+      "wp": "WP-21",
+      "variants": 3,
+      "resolutions": [
+        512,
+        1024
+      ],
+      "disk_kb": 1012.6,
+      "gpu_mobile_mb": 3.0
+    },
+    {
+      "index": 26,
+      "id": "ext-stage-deck",
+      "wp": "WP-21b",
+      "variants": 1,
+      "resolutions": [
+        1024
+      ],
+      "disk_kb": 953.4,
+      "gpu_mobile_mb": 2.67
+    },
+    {
+      "index": 27,
+      "id": "ext-mill-paint",
+      "wp": "WP-21b",
+      "variants": 4,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 917.9,
+      "gpu_mobile_mb": 2.67
+    },
+    {
+      "index": 28,
+      "id": "ext-reed-thatch",
+      "wp": "WP-21b",
+      "variants": 2,
+      "resolutions": [
+        1024
+      ],
+      "disk_kb": 1097.2,
+      "gpu_mobile_mb": 3.33
+    },
+    {
+      "index": 29,
+      "id": "ext-shed-cladding",
+      "wp": "WP-21b",
+      "variants": 4,
+      "resolutions": [
+        512,
+        1024
+      ],
+      "disk_kb": 1740.0,
+      "gpu_mobile_mb": 5.67
+    },
+    {
+      "index": 30,
+      "id": "ext-dekat-sign",
+      "wp": "WP-21b",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 42.3,
+      "gpu_mobile_mb": 0.67
+    },
+    {
+      "index": 31,
+      "id": "ext-sailcloth-brown",
+      "wp": "WP-21b",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 126.4,
+      "gpu_mobile_mb": 0.67
+    },
+    {
+      "index": 32,
+      "id": "drive-oak-gears",
+      "wp": "WP-21c",
+      "variants": 2,
+      "resolutions": [
+        1024
+      ],
+      "disk_kb": 1630.5,
+      "gpu_mobile_mb": 5.33
+    },
+    {
+      "index": 33,
+      "id": "drive-gear-cogs",
+      "wp": "WP-21c",
+      "variants": 1,
+      "resolutions": [
+        1024
+      ],
+      "disk_kb": 772.9,
+      "gpu_mobile_mb": 2.67
+    },
+    {
+      "index": 34,
+      "id": "drive-iron-bands",
+      "wp": "WP-21c",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 248.9,
+      "gpu_mobile_mb": 0.67
+    },
+    {
+      "index": 35,
+      "id": "drive-upright-shaft",
+      "wp": "WP-21c",
+      "variants": 1,
+      "resolutions": [
+        1024
+      ],
+      "disk_kb": 433.9,
+      "gpu_mobile_mb": 1.67
+    },
+    {
+      "index": 36,
+      "id": "drive-floor-boards",
+      "wp": "WP-21c",
+      "variants": 1,
+      "resolutions": [
+        1024
+      ],
+      "disk_kb": 396.0,
+      "gpu_mobile_mb": 1.67
+    },
+    {
+      "index": 37,
+      "id": "env-zaan-water",
+      "wp": "WP-21d",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 190.1,
+      "gpu_mobile_mb": 0.67
+    },
+    {
+      "index": 38,
+      "id": "env-foreground-reeds",
+      "wp": "WP-21d",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 326.1,
+      "gpu_mobile_mb": 0.83
+    },
+    {
+      "index": 39,
+      "id": "env-quay-timber",
+      "wp": "WP-21d",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 234.6,
+      "gpu_mobile_mb": 0.67
+    },
+    {
+      "index": 40,
+      "id": "env-dyke-grass-path",
+      "wp": "WP-21d",
+      "variants": 2,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 489.9,
+      "gpu_mobile_mb": 1.33
+    },
+    {
+      "index": 41,
+      "id": "env-skyline-backdrop",
+      "wp": "WP-21d",
+      "variants": 1,
+      "resolutions": [
+        1024
+      ],
+      "disk_kb": 73.2,
+      "gpu_mobile_mb": 2.33
+    },
+    {
+      "index": 42,
+      "id": "mill-signage",
+      "wp": "WP-21e",
+      "variants": 7,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 250.4,
+      "gpu_mobile_mb": 5.0
+    },
+    {
+      "index": 43,
+      "id": "cap-interior-thatch",
+      "wp": "WP-21f",
+      "variants": 1,
+      "resolutions": [
+        1024
+      ],
+      "disk_kb": 582.9,
+      "gpu_mobile_mb": 1.67
+    },
+    {
+      "index": 44,
+      "id": "cap-brake-wheel",
+      "wp": "WP-21f",
+      "variants": 2,
+      "resolutions": [
+        1024
+      ],
+      "disk_kb": 1389.8,
+      "gpu_mobile_mb": 5.33
+    },
+    {
+      "index": 45,
+      "id": "cap-brake-blocks",
+      "wp": "WP-21f",
+      "variants": 2,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 521.9,
+      "gpu_mobile_mb": 1.33
+    },
+    {
+      "index": 46,
+      "id": "cap-structural-timber",
+      "wp": "WP-21f",
+      "variants": 3,
+      "resolutions": [
+        512,
+        1024
+      ],
+      "disk_kb": 801.5,
+      "gpu_mobile_mb": 3.0
+    },
+    {
+      "index": 47,
+      "id": "cap-windshaft-iron",
+      "wp": "WP-21f",
+      "variants": 1,
+      "resolutions": [
+        512
+      ],
+      "disk_kb": 219.9,
+      "gpu_mobile_mb": 0.67
+    }
+  ],
+  "preview_tier_128px_all_70_variants": {
+    "files_count": 172,
+    "resolution": 128,
+    "codec": "ETC1S with mipmaps (basecolor + packed orm only, no normal)",
+    "downscale": "exact 8x8 BOX area-average mean-preserving",
+    "max_mean_drift_rgb255": 2.934,
+    "total_disk_mb": 0.56,
+    "total_disk_kb": 577.6,
+    "resident_gpu_vram_mobile_mb": 1.86
+  }
+}

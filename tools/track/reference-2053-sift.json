@@ -1,0 +1,62 @@
+{
+  "clip": "IMG_2053",
+  "status": "first SIFT pass; split; no accepted world alignment",
+  "source_frames": 1877,
+  "width": 1920,
+  "height": 1080,
+  "pycolmap": "4.2.1",
+  "initial_focal_px": 836.3228,
+  "initial_focal_source": "first probe model arithmetic mean of fx and fy, full precision from local/probe-solve/IMG_2053/summary.json",
+  "reference_command": "local/venv/bin/python tools/track/solve.py 2053 decode extract match global --overlap 20 --quadratic-overlap",
+  "sequential_overlap": 20,
+  "quadratic_overlap": true,
+  "loop_detection": true,
+  "feature_max_image_size": 1600,
+  "sift_max_num_features": 2600,
+  "vocab_sha256": "921e894b7d81f5cf223df824a02b9932660cddf00a815c93fc7c0bd690fc639e",
+  "registered": 1678,
+  "models": 3,
+  "model_reports": [
+    {
+      "model": 0,
+      "registered": 1381,
+      "points": 66981,
+      "mean_reprojection_px_1080p": 1.0402423824775753,
+      "intrinsics": [
+        835.0133980000707,
+        960.0,
+        540.0,
+        -0.00045049247482428653,
+        -7.058351513241817e-05
+      ]
+    },
+    {
+      "model": 1,
+      "registered": 294,
+      "points": 11917,
+      "mean_reprojection_px_1080p": 0.996551289819882,
+      "intrinsics": [
+        833.1610152878902,
+        960.0,
+        540.0,
+        -0.003113937115741713,
+        -0.00022645284943198296
+      ]
+    },
+    {
+      "model": 2,
+      "registered": 3,
+      "points": 4,
+      "mean_reprojection_px_1080p": 4.431835565789691e-10,
+      "intrinsics": [
+        531.4172309183464,
+        960.0,
+        540.0,
+        -0.07242289390252324,
+        0.20828341703387773
+      ]
+    }
+  ],
+  "world_alignment": null,
+  "anchor_pose_fit_diagnostic": "35\u2013275 cm on largest component using older single-frame cameras; not an accepted alignment"
+}

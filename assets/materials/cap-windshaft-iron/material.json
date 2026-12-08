@@ -1,0 +1,112 @@
+{
+  "index": 47,
+  "wp": "WP-21f",
+  "id": "cap-windshaft-iron",
+  "name": "Cast-iron windshaft (bovenas) barrel & poll-end [ESTIMATED]",
+  "where_used": "Main cast-iron windshaft (part:windshaft) inside cap (cap-orbit & between-cogs tracks)",
+  "contract_parts": [
+    "windshaft"
+  ],
+  "scale_m": [
+    1.2,
+    1.2
+  ],
+  "scale_notes": "Seamless 1.2 x 1.2 m sand-cast foundry iron harmonized with accepted WP-21c drive-iron-bands",
+  "estimation_status": "estimated",
+  "footage_provenance": {
+    "source_type": "ESTIMATED (no direct photo of cast-iron bovenas barrel in the footage or Wikimedia Commons)",
+    "reference_context": "File:Molen De Kat, pentegel bovenas.jpg",
+    "drive_floor_anchor": "IMG_2037.mov (drive-iron-bands)",
+    "estimation_status": "estimated",
+    "release6_commons_2011": {
+      "confidence": "estimated",
+      "note": "Calibrated from 2011 Wikimedia Commons RCE interior photos of Molen De Kat (bovenwiel, bovenbonkelaar, vangbalk, boventafelement, pentegel bovenas); the 30 Nov 2026 capture did not ascend above the stage."
+    }
+  },
+  "provenance_note": "ESTIMATED: neither the footage nor Category:De Kat, Zaandam on Wikimedia Commons directly photographs the cast-iron bovenas barrel (Rasbak's pentegel_bovenas.jpg shows only the stone rear thrust bearing). Surface finish is estimated from traditional 19th-century Dutch foundry cast iron harmonized with IMG_2037 drive-iron-bands.",
+  "sources": [
+    {
+      "role": "contextual reference (De Kat windshaft rear pentegel bearing block; shaft barrel itself ESTIMATED)",
+      "provider": "Wikimedia Commons",
+      "asset_id": "File:Molen De Kat, pentegel bovenas.jpg",
+      "author": "Rasbak",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Molen_De_Kat,_pentegel_bovenas.jpg"
+    },
+    {
+      "role": "drive-floor iron finish consistency anchor",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2037.mov (drive-iron-bands)",
+      "license": "Project-owned capture"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.38,
+      0.76
+    ],
+    "metallic": 0.85,
+    "normal_strength": 1.0,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Sand-cast foundry windshaft iron with greased journal sheen [ESTIMATED]",
+      "blender_name": "mat_cap_windshaft_iron",
+      "estimation_status": "estimated",
+      "achieved_median_srgb_hex": "#3b3533",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/cap-windshaft-iron/basecolor_2k.png",
+          "normal": "assets/materials/cap-windshaft-iron/normal_2k.png",
+          "roughness": "assets/materials/cap-windshaft-iron/roughness_2k.png",
+          "ao": "assets/materials/cap-windshaft-iron/ao_2k.png",
+          "orm": "assets/materials/cap-windshaft-iron/orm_2k.png",
+          "metallic": "assets/materials/cap-windshaft-iron/metallic_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/cap-windshaft-iron/basecolor_1k.png",
+          "normal": "assets/materials/cap-windshaft-iron/normal_1k.png",
+          "roughness": "assets/materials/cap-windshaft-iron/roughness_1k.png",
+          "ao": "assets/materials/cap-windshaft-iron/ao_1k.png",
+          "orm": "assets/materials/cap-windshaft-iron/orm_1k.png",
+          "metallic": "assets/materials/cap-windshaft-iron/metallic_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/cap-windshaft-iron/basecolor_2k.ktx2",
+          "normal": "app/public/textures/cap-windshaft-iron/normal_2k.ktx2",
+          "roughness": "app/public/textures/cap-windshaft-iron/roughness_2k.ktx2",
+          "ao": "app/public/textures/cap-windshaft-iron/ao_2k.ktx2",
+          "orm": "app/public/textures/cap-windshaft-iron/orm_2k.ktx2",
+          "metallic": "app/public/textures/cap-windshaft-iron/metallic_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/cap-windshaft-iron/basecolor_1k.ktx2",
+          "normal": "app/public/textures/cap-windshaft-iron/normal_1k.ktx2",
+          "roughness": "app/public/textures/cap-windshaft-iron/roughness_1k.ktx2",
+          "ao": "app/public/textures/cap-windshaft-iron/ao_1k.ktx2",
+          "orm": "app/public/textures/cap-windshaft-iron/orm_1k.ktx2",
+          "metallic": "app/public/textures/cap-windshaft-iron/metallic_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/cap-windshaft-iron/basecolor.ktx2",
+          "normal": "app/public/textures-phone/cap-windshaft-iron/normal.ktx2",
+          "orm": "app/public/textures-phone/cap-windshaft-iron/orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/cap-windshaft-iron/basecolor.ktx2",
+          "orm": "app/public/textures-preview/cap-windshaft-iron/orm.ktx2"
+        }
+      },
+      "confidence": "estimated"
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "confidence": "estimated"
+}

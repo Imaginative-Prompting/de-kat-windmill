@@ -1,0 +1,200 @@
+{
+  "index": 22,
+  "wp": "WP-21",
+  "id": "runner-lamp",
+  "name": "Interior hanging lamp glass & aged brass (footage-derived)",
+  "where_used": "Warm tungsten hanging lanterns lighting the ground floor and drive floor (IMG_2036 & IMG_2037)",
+  "contract_parts": [
+    "floor-0",
+    "floor-1"
+  ],
+  "scale_m": [
+    0.2,
+    0.28
+  ],
+  "scale_notes": "Glass maps 1:1 onto 0.16 x 0.26 m frosted lantern pane (with emissive bulb hot-spot); aged brass tiles at 0.30 m on frame",
+  "footage_provenance": {
+    "basecolor_and_emissive_glass": {
+      "clip": "IMG_2036.mov",
+      "frame": 57,
+      "time_s": 1.9,
+      "quad_px": [
+        [
+          2792,
+          464
+        ],
+        [
+          2861,
+          464
+        ],
+        [
+          2861,
+          616
+        ],
+        [
+          2792,
+          616
+        ]
+      ],
+      "method": "Sampled frosted tungsten core/edge luminance & colour gradient from hanging lantern"
+    },
+    "basecolor_brass": {
+      "clip": "IMG_2036.mov",
+      "frame": 57,
+      "time_s": 1.9,
+      "quad_px": [
+        [
+          2749,
+          432
+        ],
+        [
+          2784,
+          432
+        ],
+        [
+          2784,
+          626
+        ],
+        [
+          2749,
+          626
+        ]
+      ],
+      "method": "Sampled dark tarnished lantern frame + CC0 Metal041B patina micro-detail"
+    }
+  },
+  "sources": [
+    {
+      "role": "primary footage (warm lantern glow & frame)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2036.mov (frame 57)",
+      "license": "Project-owned capture"
+    },
+    {
+      "role": "fine tarnished metal patina",
+      "provider": "ambientCG",
+      "asset_id": "Metal041B",
+      "url": "https://ambientcg.com/view?id=Metal041B",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.24,
+      0.56
+    ],
+    "metallic": 0.0,
+    "normal_strength": 0.75,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "glass",
+      "label": "Frosted warm-amber lantern glass (emissive)",
+      "blender_name": "mat_runner_lamp_glass",
+      "achieved_median_srgb_hex": "#d7ba7b",
+      "emissive_strength": 3.5,
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-lamp/glass_basecolor_2k.png",
+          "normal": "assets/materials/runner-lamp/glass_normal_2k.png",
+          "roughness": "assets/materials/runner-lamp/glass_roughness_2k.png",
+          "ao": "assets/materials/runner-lamp/glass_ao_2k.png",
+          "orm": "assets/materials/runner-lamp/glass_orm_2k.png",
+          "emissive": "assets/materials/runner-lamp/glass_emissive_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-lamp/glass_basecolor_1k.png",
+          "normal": "assets/materials/runner-lamp/glass_normal_1k.png",
+          "roughness": "assets/materials/runner-lamp/glass_roughness_1k.png",
+          "ao": "assets/materials/runner-lamp/glass_ao_1k.png",
+          "orm": "assets/materials/runner-lamp/glass_orm_1k.png",
+          "emissive": "assets/materials/runner-lamp/glass_emissive_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-lamp/glass_basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-lamp/glass_normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-lamp/glass_roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-lamp/glass_ao_2k.ktx2",
+          "orm": "app/public/textures/runner-lamp/glass_orm_2k.ktx2",
+          "emissive": "app/public/textures/runner-lamp/glass_emissive_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-lamp/glass_basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-lamp/glass_normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-lamp/glass_roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-lamp/glass_ao_1k.ktx2",
+          "orm": "app/public/textures/runner-lamp/glass_orm_1k.ktx2",
+          "emissive": "app/public/textures/runner-lamp/glass_emissive_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/runner-lamp/glass_basecolor.ktx2",
+          "normal": "app/public/textures-phone/runner-lamp/glass_normal.ktx2",
+          "orm": "app/public/textures-phone/runner-lamp/glass_orm.ktx2",
+          "emissive": "app/public/textures-phone/runner-lamp/glass_emissive.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-lamp/glass_basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-lamp/glass_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "brass",
+      "label": "Dark tarnished antique brass lantern frame",
+      "blender_name": "mat_runner_lamp_brass",
+      "achieved_median_srgb_hex": "#644e2e",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-lamp/brass_basecolor_2k.png",
+          "normal": "assets/materials/runner-lamp/brass_normal_2k.png",
+          "roughness": "assets/materials/runner-lamp/brass_roughness_2k.png",
+          "ao": "assets/materials/runner-lamp/brass_ao_2k.png",
+          "orm": "assets/materials/runner-lamp/brass_orm_2k.png",
+          "metallic": "assets/materials/runner-lamp/brass_metallic_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-lamp/brass_basecolor_1k.png",
+          "normal": "assets/materials/runner-lamp/brass_normal_1k.png",
+          "roughness": "assets/materials/runner-lamp/brass_roughness_1k.png",
+          "ao": "assets/materials/runner-lamp/brass_ao_1k.png",
+          "orm": "assets/materials/runner-lamp/brass_orm_1k.png",
+          "metallic": "assets/materials/runner-lamp/brass_metallic_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-lamp/brass_basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-lamp/brass_normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-lamp/brass_roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-lamp/brass_ao_2k.ktx2",
+          "orm": "app/public/textures/runner-lamp/brass_orm_2k.ktx2",
+          "metallic": "app/public/textures/runner-lamp/brass_metallic_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-lamp/brass_basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-lamp/brass_normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-lamp/brass_roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-lamp/brass_ao_1k.ktx2",
+          "orm": "app/public/textures/runner-lamp/brass_orm_1k.ktx2",
+          "metallic": "app/public/textures/runner-lamp/brass_metallic_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/runner-lamp/brass_basecolor.ktx2",
+          "normal": "app/public/textures-phone/runner-lamp/brass_normal.ktx2",
+          "orm": "app/public/textures-phone/runner-lamp/brass_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-lamp/brass_basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-lamp/brass_orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

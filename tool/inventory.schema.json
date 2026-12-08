@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One floor inventory, with source exposures",
+  "type": "object", "required": ["floor", "pass", "items", "boundary"],
+  "properties": {
+    "floor": {"$ref": "#/$defs/text"}, "pass": {"enum": ["a", "b", "reconciled"]},
+    "auditor": {"$ref": "#/$defs/text"},
+    "clips_audited": {"type": "array", "minItems": 1, "items": {
+      "type": "object", "required": ["file", "sampling"],
+      "properties": {"file": {"$ref": "#/$defs/text"}, "sampling": {"$ref": "#/$defs/text"}}
+    }},
+    "items": {"type": "array", "minItems": 1, "items": {
+      "type": "object", "required": ["id", "kind", "description", "evidence", "relative_position", "size", "model"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"}, "kind": {"enum": ["wall","door","window","cabinet","display-case","sign","board","prop","stair","fence","machine","lamp"]},
+        "description": {"$ref": "#/$defs/text"}, "relative_position": {"$ref": "#/$defs/text"}, "size": {"anyOf": [{"$ref": "#/$defs/text"}, {"type": "null"}]},
+        "model": {"type": "object", "required": ["status"], "properties": {"status": {"enum": ["present","missing","misplaced","extra"]}, "node": {"type":["string","null"]}}},
+        "evidence": {"type": "array", "items": {"allOf": [{"$ref": "#/$defs/sighting"},
+          {"type":"object", "required":["frame_region"],"properties":{"frame_region":{"$ref":"#/$defs/text"}}}]}},
+        "plan_points": {"type": "array", "items": {"allOf": [{"$ref": "#/$defs/exposure"},
+          {"type":"object","required":["pixels","image_size"],"properties":{
+            "pixels":{"type":"array","minItems":1,"items":{"type":"array","minItems":2,"maxItems":2,"items":{"type":"number","minimum":0}}},
+            "image_size":{"type":"array","minItems":2,"maxItems":2,"items":{"type":"integer","minimum":1}}
+          }}]}}
+      }
+    }},
+    "boundary":{"type":"array","items":{"type":"object","required":["wall","beyond"],"properties":{"wall":{"$ref":"#/$defs/text"},"beyond":{"$ref":"#/$defs/text"}}}}
+  },
+  "$defs": {
+    "text":{"type":"string","pattern":"\\S"},
+    "sighting":{"type":"object","required":["clip"],"properties":{
+      "clip":{"$ref":"#/$defs/text"}, "frame":{"type":"integer","minimum":0}, "pts":{"type":"integer"},
+      "pts_s":{"type":"number","minimum":0}, "time_s":{"type":"number","minimum":0},
+      "end_s":{"type":"number","minimum":0},
+      "times_s":{"type":"array","items":{"type":"number","minimum":0}}
+    }},
+    "exposure":{"type":"object","required":["clip"],"properties":{
+      "clip":{"$ref":"#/$defs/text"}, "frame":{"type":"integer","minimum":0}, "pts":{"type":"integer"},
+      "pts_s":{"type":"number","minimum":0}, "time_s":{"type":"number","minimum":0}
+    }}
+  }
+}

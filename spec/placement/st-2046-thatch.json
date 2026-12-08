@@ -1,0 +1,248 @@
+{
+  "camera": "st-2046-thatch",
+  "controls": [
+    {
+      "on": "part:weeg",
+      "his": [
+        1422,
+        1632
+      ],
+      "model_xyz": [
+        -0.1452,
+        4.2506,
+        7.2669
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:weeg",
+      "his": [
+        1195,
+        1312
+      ],
+      "model_xyz": [
+        2.9012,
+        3.1081,
+        7.104
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        1426,
+        1134
+      ],
+      "model_xyz": [
+        -0.5952,
+        4.2487,
+        8.2632
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        1050,
+        1015
+      ],
+      "model_xyz": [
+        3.0311,
+        3.2619,
+        8.2251
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        1150,
+        1135
+      ],
+      "model_xyz": [
+        -0.1632,
+        4.4498,
+        8.2251
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:stage-weeg-red-eye-plate-0",
+      "features": [
+        {
+          "his": [
+            1407,
+            1164
+          ],
+          "model_xyz": [
+            -0.2173,
+            4.2588,
+            8.155
+          ],
+          "note": "top-left corner of red eye plate"
+        },
+        {
+          "his": [
+            1578,
+            1176
+          ],
+          "model_xyz": [
+            -0.4082,
+            4.1472,
+            8.155
+          ],
+          "note": "top-right corner of red eye plate"
+        },
+        {
+          "his": [
+            1574,
+            1280
+          ],
+          "model_xyz": [
+            -0.4082,
+            4.1472,
+            7.975
+          ],
+          "note": "bottom-right corner of red eye plate"
+        },
+        {
+          "his": [
+            1402,
+            1272
+          ],
+          "model_xyz": [
+            -0.2173,
+            4.2588,
+            7.975
+          ],
+          "note": "bottom-left corner of red eye plate"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:railing-stage-c7-c0",
+      "features": [
+        {
+          "his": [
+            505,
+            1065
+          ],
+          "model_xyz": [
+            6.4495,
+            4.4695,
+            7.7983
+          ],
+          "note": "left middle post top meeting white handrail"
+        },
+        {
+          "his": [
+            530,
+            1235
+          ],
+          "model_xyz": [
+            6.2245,
+            4.3124,
+            7.1403
+          ],
+          "note": "left middle post inner foot at deck rim"
+        },
+        {
+          "his": [
+            815,
+            1015
+          ],
+          "model_xyz": [
+            7.0386,
+            3.1829,
+            7.7976
+          ],
+          "note": "right middle post top meeting white handrail"
+        },
+        {
+          "his": [
+            830,
+            1160
+          ],
+          "model_xyz": [
+            6.9347,
+            3.1486,
+            7.1408
+          ],
+          "note": "right middle post foot at deck rim"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:window-flat-0",
+      "features": [
+        {
+          "his": [
+            1280,
+            1152
+          ],
+          "model_xyz": [
+            2.018280327217936,
+            3.491866863586719,
+            8.08300198222738
+          ],
+          "note": "far top-left outer frame corner below eave"
+        },
+        {
+          "his": [
+            1318,
+            1155
+          ],
+          "model_xyz": [
+            1.2003802852722059,
+            3.759766735526167,
+            8.08300198222738
+          ],
+          "note": "near top-right outer frame corner below eave"
+        },
+        {
+          "his": [
+            1319,
+            1352
+          ],
+          "model_xyz": [
+            1.1913802845832875,
+            3.764166734117015,
+            7.345001982227379
+          ],
+          "note": "near bottom-right outer sill corner"
+        },
+        {
+          "his": [
+            1286,
+            1306
+          ],
+          "model_xyz": [
+            2.0286803273275367,
+            3.491166865215072,
+            7.379001982227379
+          ],
+          "note": "far bottom-left outer sill corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "stage-gate",
+      "reason": "off-frame to right in st-2046-thatch (visible on flat 2 in st-2052-door-f2 and 2051-f195)"
+    },
+    {
+      "id": "obj:window-thatch-flat-0",
+      "reason": "around corner c1 beyond the thatch silhouette in st-2046-thatch (empty sky in the frame; measured in st-2040-tail and st-2041-brake)"
+    },
+    {
+      "id": "obj:stage-tail-anchor-rope-1",
+      "reason": "Hangs free in mid-air from the rotating tailpole with no stage-deck contact; its upper attachment on part:tail is occluded behind the foreground green tailpole timber and white cleat."
+    }
+  ]
+}

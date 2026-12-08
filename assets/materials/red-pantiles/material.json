@@ -1,0 +1,127 @@
+{
+  "index": 13,
+  "batch": 4,
+  "id": "red-pantiles",
+  "name": "Red pantiles",
+  "where_used": "Main shed gable roof and chalk drying shed roof (Oud-Hollandse dakpannen)",
+  "contract_parts": [
+    "shed-roof",
+    "drying-shed-roof"
+  ],
+  "scale_m": [
+    2.5,
+    2.5
+  ],
+  "scale_notes": "Traditional Dutch S-curve clay pantiles: 2.5 m x 2.5 m tile (~9 columns x 8 courses = ~28 cm x 31 cm tile exposure, matching Poly Haven clay_roof_tiles_02 2500 mm scan)",
+  "sources": [
+    {
+      "role": "primary",
+      "provider": "Poly Haven",
+      "asset_id": "clay_roof_tiles_02",
+      "url": "https://polyhaven.com/a/clay_roof_tiles_02",
+      "license": "CC0 1.0 Universal",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "source_dimensions_mm": [
+        2500,
+        2500
+      ]
+    }
+  ],
+  "colour_references": [
+    {
+      "sample_key": "red_pantiles",
+      "source_file": "IMG_2065.jpeg",
+      "crop_norm": [
+        0.37,
+        0.625,
+        0.43,
+        0.665
+      ],
+      "sampled_srgb_hex": "#48362c",
+      "sampled_linear_rgb": [
+        0.0648,
+        0.0369,
+        0.0252
+      ],
+      "note": "Weathered Dutch red clay pantiles on the south shed roof"
+    }
+  ],
+  "footage_ref_image": "data/capture-2026-11-30/IMG_2065.jpeg",
+  "footage_ref_box": [
+    0.33,
+    0.55,
+    0.52,
+    0.7
+  ],
+  "pbr": {
+    "target_srgb_hex": "#7e4431",
+    "target_note": "Weathered Dutch clay terracotta pantiles from IMG_2065 & IMG_2058 (raw box #48362c included dark eaves shadow; tile bodies are rich weathered terracotta #7e4431 with darker mossy troughs)",
+    "roughness_range": [
+      0.66,
+      0.88
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.2,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "Weathered Dutch red clay pantiles",
+      "blender_name": "mat_red_pantiles",
+      "target_srgb_hex": "#7e4431",
+      "achieved_median_srgb_hex": "#7e4432",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/red-pantiles/basecolor_2k.png",
+          "normal": "assets/materials/red-pantiles/normal_2k.png",
+          "roughness": "assets/materials/red-pantiles/roughness_2k.png",
+          "ao": "assets/materials/red-pantiles/ao_2k.png",
+          "orm": "assets/materials/red-pantiles/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/red-pantiles/basecolor_1k.png",
+          "normal": "assets/materials/red-pantiles/normal_1k.png",
+          "roughness": "assets/materials/red-pantiles/roughness_1k.png",
+          "ao": "assets/materials/red-pantiles/ao_1k.png",
+          "orm": "assets/materials/red-pantiles/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/red-pantiles/basecolor_2k.ktx2",
+          "normal": "app/public/textures/red-pantiles/normal_2k.ktx2",
+          "roughness": "app/public/textures/red-pantiles/roughness_2k.ktx2",
+          "ao": "app/public/textures/red-pantiles/ao_2k.ktx2",
+          "orm": "app/public/textures/red-pantiles/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/red-pantiles/basecolor_1k.ktx2",
+          "normal": "app/public/textures/red-pantiles/normal_1k.ktx2",
+          "roughness": "app/public/textures/red-pantiles/roughness_1k.ktx2",
+          "ao": "app/public/textures/red-pantiles/ao_1k.ktx2",
+          "orm": "app/public/textures/red-pantiles/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/red-pantiles/basecolor.ktx2",
+          "normal": "app/public/textures-phone/red-pantiles/normal.ktx2",
+          "orm": "app/public/textures-phone/red-pantiles/orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/red-pantiles/basecolor.ktx2",
+          "orm": "app/public/textures-preview/red-pantiles/orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "ktx2_encoding": {
+    "tool": "basisu 2.50.0",
+    "desktop_2k": "UASTC LDR 4x4 + Zstandard supercompression, mipmaps, sRGB (basecolor) / linear (normal, roughness, ao, orm, metallic)",
+    "phone_1k": "ETC1S q=160 (opaque basecolor) / UASTC+Zstd (RGBA basecolor & linear PBR/normal maps), mipmaps"
+  }
+}

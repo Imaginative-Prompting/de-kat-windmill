@@ -1,0 +1,137 @@
+{
+  "camera": "2042-f93",
+  "controls": [
+    {
+      "on": "part:weeg",
+      "his": [
+        1356,
+        1226
+      ],
+      "model_xyz": [
+        -0.1462,
+        4.2492,
+        7.104
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        1525,
+        815
+      ],
+      "model_xyz": [
+        -0.1632,
+        4.4498,
+        8.225
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:stage",
+      "his": [
+        2855,
+        1248
+      ],
+      "model_xyz": [
+        -0.3529,
+        8.3947,
+        6.988
+      ],
+      "note": "Outer stage octagon corner c1 from part:stage geometry (clear right of winding wheel in the frame; grazed by part:winding-wheel rim in model)",
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:window-flat-0",
+      "on": "part:weeg",
+      "contacts": [
+        [
+          215,
+          1080
+        ],
+        [
+          810,
+          945
+        ],
+        [
+          855,
+          1410
+        ],
+        [
+          345,
+          1650
+        ]
+      ]
+    },
+    {
+      "id": "obj:railing-stage-c0-c1",
+      "features": [
+        {
+          "his": [
+            2970,
+            1055
+          ],
+          "model_xyz": [
+            -0.3035,
+            8.3399,
+            7.849
+          ],
+          "note": "corner c1 white top rail outer miter"
+        },
+        {
+          "his": [
+            3295,
+            1340
+          ],
+          "model_xyz": [
+            1.4001,
+            7.7209,
+            7.7983
+          ],
+          "note": "middle post top meeting white handrail"
+        },
+        {
+          "his": [
+            3015,
+            1730
+          ],
+          "model_xyz": [
+            1.3521,
+            7.4507,
+            7.1403
+          ],
+          "note": "middle post inner foot at deck rim"
+        },
+        {
+          "his": [
+            3240,
+            1810
+          ],
+          "model_xyz": [
+            1.353,
+            7.6218,
+            7.1391
+          ],
+          "note": "middle post outer brace foot"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:railing-stage-c1-c2",
+      "reason": "Base along the stage deck between its two middle posts (x=1850..2260) is occluded by the green tailpole and two visitors standing on the deck."
+    },
+    {
+      "id": "obj:railing-stage-c2-c3",
+      "reason": "Far stage railing beyond corner c2; base along the stage deck is occluded behind the thatch eave overhang and two visitors standing on the deck."
+    },
+    {
+      "id": "obj:spindle-wrap-n-1",
+      "reason": "interior drive-floor spindle wrap peeking through opened window-flat-0 glass in model (0.1%); interior behind glass is dark/reflective in the outdoor frame"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "floor": "exterior",
+  "pass": "f",
+  "auditor": "audit-e",
+  "date": "2026-12-01",
+  "compared_against": "spec/inventory/exterior.json (39 rows, Pass E merged at commit 1a343cf from audit pass F d03a03e)",
+  "proof_sheets": [
+    "review/audit-e/exterior-pass-f-verification-proof.jpg"
+  ],
+  "search_method": {
+    "clips_audited": [
+      {
+        "clip": "IMG_2058.jpeg",
+        "total_frames": 1,
+        "frames_inspected": 1,
+        "how": "EXIF-transposed native 4032x3024 still sliced into 4 overlapping 1:1 native zone tiles (east facade/entry/yard brightened 1.35x, east roof/stage posts, north gable/outhouse/NW quay brightened 1.25-1.35x) plus a 2x brightened close-up across the entire east wall & iron fence."
+      },
+      {
+        "clip": "IMG_2062.jpeg",
+        "total_frames": 1,
+        "frames_inspected": 1,
+        "how": "EXIF-transposed native 3024x4032 portrait still sliced into 2 overlapping 1:1 brightened native tiles (1.45x north gable/4 windows/stoop/tile stacks/NW downspout/NW quay millstones; 1.55x drying shed north gable & 4th millstone) plus a 2x 1.75x-brightened close-up verifying f-ext-prop-drying-shed-north-fourth-millstone."
+      },
+      {
+        "clip": "IMG_2065.jpeg",
+        "total_frames": 1,
+        "frames_inspected": 1,
+        "how": "EXIF-transposed native 4032x3024 still sliced into 4 overlapping 1:1 brightened native tiles covering the chalk drying shed, WSW wall & 5 vent slits & SW downspout & stovepipe, south gable/crane/dock/bollards/attic window/exhaust cowl/light, SE corner lantern/door/transom/iron fence/flagpole, and west roof/finial rotor, plus a 2x brightened close-up of the drying shed racks & doors."
+      },
+      {
+        "clip": "IMG_2068.jpeg",
+        "total_frames": 1,
+        "frames_inspected": 1,
+        "how": "EXIF-transposed native 4032x3024 still sliced into 2 overlapping 1:1 brightened native tiles (1.4x WSW wall under 'DE KAT.' & stage posts & west roof pin pedestals; 1.25x drying shed & south gable) plus a 2x 1.65x-brightened close-up of the WSW wall under 'DE KAT.'."
+      },
+      {
+        "clip": "IMG_2066.mov",
+        "total_frames": 151,
+        "frames_inspected": 151,
+        "how": "All 151 frames decoded on CPU (nice -n 10) with exact ffprobe zero-based presentation ordinals, PTS, and Laplacian sharpness, rendered into 6 labeled 5x6 contact sheets (576x324 tiles) and visually inspected end-to-end, plus 3 native 4K (3840x2160) frames (f0010, f0058, f0078) extracted and inspected at 1:1 brightened crop."
+      },
+      {
+        "clip": "IMG_2043.mov",
+        "total_frames": 153,
+        "frames_inspected": 153,
+        "how": "All 153 frames decoded on CPU (nice -n 10) with exact ffprobe ordinals and PTS, rendered into 6 labeled 5x6 contact sheets and visually inspected end-to-end (north view over Zaan river & neighbouring mills from stage corner)."
+      },
+      {
+        "clip": "IMG_2044.mov",
+        "total_frames": 138,
+        "frames_inspected": 138,
+        "how": "All 138 frames decoded on CPU (nice -n 10) with exact ffprobe ordinals and PTS, rendered into 5 labeled 5x6 contact sheets and visually inspected end-to-end (telephoto across Zaan at neighbouring mill De Zoeker; zero De Kat exterior structure in frame)."
+      },
+      {
+        "clip": "IMG_2052.mov (f0000-f0680)",
+        "total_frames": 2042,
+        "frames_inspected": 681,
+        "frame_range": "f0000-f0680 (t = 0.000-30.600 s; complete exterior/stage/NW-quay overhead stretch through indoor stair entry)",
+        "how": "All 681 frames decoded on CPU (nice -n 10) with exact ffprobe ordinals and PTS, rendered into 23 labeled 5x6 contact sheets and visually inspected end-to-end, plus 3 native 4K (3840x2160) frames (f0088, f0092, f0203) extracted and inspected at 1:1 crop (including overhead NW grass quay & millstones)."
+      }
+    ],
+    "summary": "NIL RESULT (0 new additions) — exterior inventory CONVERGED at 39 items. Fresh-eyes Pass F inspected all 4 EXIF-transposed native exterior stills across 12 overlapping 1:1 native tiles + 4 brightened 2x close-ups and every single frame of all 4 assigned video clips (1,123 frames total: 151 IMG_2066 + 153 IMG_2043 + 138 IMG_2044 + 681 IMG_2052 f0000-f0680 across 40 labeled contact sheets + 6 native 4K video crops). Verified BOTH Pass E exterior additions (2/2 CONFIRMED at 1:1/2x native resolution). Systematic zone-by-zone audit of all four shed elevations (East, North, WSW, South), terracotta roofs, chalk drying shed, north grass quay, south timber loading dock, east fenced yard, stage under-structure, and cap/sails found ZERO genuinely uninventoried exterior objects. Logged 2 minor post-Pass-D/E stale-text cleanups (boundary[3] still saying 'on pilings'; ext-prop-south-gable-finial-cross.size still saying 'horizontal crossbar') and 1 WSW fenestration precision refinement (IMG_2068 2x shows 3 WSW windows under stage — only the middle one white-trimmed with pale-green shutter — and no separate WSW green door)."
+  },
+  "items": [],
+  "pass_e_verification": {
+    "checked_source": "spec/inventory/f/exterior-additions.json (2 additions, commit d03a03e, merged into spec/inventory/exterior.json at commit 1a343cf)",
+    "results": [
+      {
+        "id": "f-ext-prop-drying-shed-racks-and-chalk-loaves",
+        "verdict": "CONFIRMED",
+        "evidence": [
+          {
+            "clip": "IMG_2065.jpeg",
+            "frame": 0,
+            "pts": 0,
+            "time_s": 0.0,
+            "where": "2x brightened crop confirms 3-bay x 5-tier wooden slatted drying racks packed edge-to-edge with bright-white chalk loaves, corner timber braces, 3 vertical/angled bay cords/rods, 2 outward-swung side-hinged black doors, and 3 bottom-hinged black drop-down flaps"
+          },
+          {
+            "clip": "IMG_2066",
+            "frame": 58,
+            "pts": 1160,
+            "time_s": 1.933333,
+            "where": "native 4K 1:1 crop confirms 3-bay x 5-tier white chalk loaves and drying racks inside open south face of chalk drying shed"
+          },
+          {
+            "clip": "IMG_2066",
+            "frame": 78,
+            "pts": 1560,
+            "time_s": 2.6,
+            "where": "native 4K 1:1 crop confirms full 3-bay x 5-tier chalk drying racks and loaves"
+          }
+        ],
+        "notes": "100% confirmed at native resolution across IMG_2065.jpeg, IMG_2068.jpeg, and IMG_2066 f0058/f0078."
+      },
+      {
+        "id": "f-ext-prop-drying-shed-north-fourth-millstone",
+        "verdict": "CONFIRMED",
+        "evidence": [
+          {
+            "clip": "IMG_2062.jpeg",
+            "frame": 0,
+            "pts": 0,
+            "time_s": 0.0,
+            "where": "2x 1.75x-brightened native crop clearly confirms the thick weathered dark-grey circular stone millstone drum resting flat on the grass directly beneath the center of the north gable wall of the chalk drying shed between its brick masonry piers, cleanly distinct from the 3 NW quay stones"
+          }
+        ],
+        "notes": "100% confirmed at native resolution in IMG_2062.jpeg; visibly distinct from the broken flush 3/4-circle stone in front of it, the tilted intact stone to its left, and the post-base drum under the NW stage post."
+      }
+    ]
+  },
+  "wrong_or_duplicate_items": [
+    {
+      "merged_id": "ext-window-shed-exterior-windows_and_ext-door-shed-exterior-doors",
+      "verdict": "WSW_DESCRIPTION_REFINEMENT",
+      "reason": "2x brightened crop of IMG_2068.jpeg across the WSW black horizontal-clapboard wall under the 'DE KAT.' tie-beam shows THREE multi-pane windows under the stage (matching wall-ext-shed-west's 'wsw-1/2/3'): left = dark-green-framed 3x3 window (no white trim), middle = white-trimmed 3x4 window with the single plain pale-green right-hinged shutter (c-ext-prop-wsw-window-green-shutter), and right = dark-green-framed window partially behind the north corner of the chalk drying shed. Thus (1) ext-window-shed-exterior-windows saying '2 white-trimmed double multi-pane windows under the stage on WSW' overstates white trim (only the middle window is white-trimmed, and 3 windows are visible), and (2) ext-door-shed-exterior-doors saying 'and WSW green door under the stage' appears to conflate the pale-green right-hinged window shutter (c-ext-prop-wsw-window-green-shutter) — no separate green WSW pedestrian door is visible under the stage in IMG_2068.jpeg.",
+      "evidence": [
+        {
+          "clip": "IMG_2068.jpeg",
+          "frame": 0,
+          "pts": 0,
+          "time_s": 0.0,
+          "where": "2x 1.65x-brightened crop under 'DE KAT.' tie-beam showing all 3 WSW windows (left dark-green, middle white-trimmed with pale-green right shutter, right dark-green behind drying shed corner) and no separate WSW green door"
+        }
+      ]
+    },
+    {
+      "merged_id": "post_pass_d_e_stale_text_cleanup",
+      "verdict": "STALE_TEXT_AFTER_PASS_D_AND_E_MERGE",
+      "reason": "Two residual stale phrases remain in spec/inventory/exterior.json after Pass D/E merges: (1) boundary[3] (wall-ext-shed-west) still says 'open-sided chalk drying shed on pilings' even though ext-wall-drying-shed and prop-ext-south-quay were updated to state the drying shed stands on brick masonry pier footings on a timber-revetted grassy spit (NOT open water pilings); (2) ext-prop-south-gable-finial-cross.size still says 'with ~1.0 m horizontal crossbar (estimated)' even though its description was corrected to '3-blade metal miniature wind-turbine / anemometer rotor paired with a white horizontal tail fin/vane (NOT a wooden horizontal crossbar)'. Also note ext-wall-stage-and-struts' metal roof-mounting pin pedestals appear on the west terracotta roof slope as well as the east roof slope (IMG_2068.jpeg, IMG_2065.jpeg).",
+      "evidence": [
+        {
+          "clip": "IMG_2065.jpeg",
+          "frame": 0,
+          "pts": 0,
+          "time_s": 0.0,
+          "where": "confirms chalk drying shed on brick masonry pier footings on grassy spit, 3-blade rotor + white vane on south gable finial, and metal roof pin pedestals on west roof slope"
+        }
+      ]
+    }
+  ]
+}

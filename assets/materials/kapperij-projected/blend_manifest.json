@@ -1,0 +1,125 @@
+{
+  "about": "WP-24b feathered camera-projection top-layer blends (kapperij-projected), harmonized over WP-21 tileables.",
+  "source_glb": "blender/out/mill.glb",
+  "source_glb_sha256": "04680130bb3d1b4818682c4d7aa01252df7027a5051968d67b4fc5404b585aad",
+  "clip": "IMG_2053.mov",
+  "uv_layer": "UVMap_Footage",
+  "phone_tier_total_kb": 159.3,
+  "blends": {
+    "tub": {
+      "object": "part:tub",
+      "uv_layer": "UVMap_Footage",
+      "albedo_png": "assets/materials/kapperij-projected/tub_albedo_1k.png",
+      "normal_png": "assets/materials/kapperij-projected/tub_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/kapperij-projected/tub_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/kapperij-projected/tub_normal_1k.ktx2",
+      "ktx2_phone": {
+        "albedo": "app/public/textures-phone/kapperij-projected/tub_albedo.ktx2",
+        "normal": "app/public/textures-phone/kapperij-projected/tub_normal.ktx2",
+        "albedo_res": 512,
+        "normal_res": 512
+      },
+      "covered_texels": 72248,
+      "feather_px": 10.0,
+      "projected_median_srgb": "#79604e",
+      "base_tileable_png": "assets/materials/chopping-tub/staves_basecolor_1k.png",
+      "base_harmonize_gain_linear": [
+        1.75,
+        1.75,
+        1.75
+      ]
+    },
+    "kapperij-frame": {
+      "object": "part:kapperij-frame",
+      "uv_layer": "UVMap_Footage",
+      "albedo_png": "assets/materials/kapperij-projected/kapperij-frame_albedo_1k.png",
+      "normal_png": "assets/materials/kapperij-projected/kapperij-frame_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/kapperij-projected/kapperij-frame_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/kapperij-projected/kapperij-frame_normal_1k.ktx2",
+      "ktx2_phone": {
+        "albedo": "app/public/textures-phone/kapperij-projected/kapperij-frame_albedo.ktx2",
+        "normal": "app/public/textures-phone/kapperij-projected/kapperij-frame_normal.ktx2",
+        "albedo_res": 512,
+        "normal_res": 512
+      },
+      "covered_texels": 27592,
+      "feather_px": 12.0,
+      "projected_median_srgb": "#8c7565",
+      "base_tileable_png": "assets/materials/kapperij-timber/beam_basecolor_1k.png",
+      "base_harmonize_gain_linear": [
+        1.75,
+        1.75,
+        1.75
+      ]
+    },
+    "stamperpotten": {
+      "object": "part:stamperpotten",
+      "uv_layer": "UVMap_Footage",
+      "albedo_png": "assets/materials/kapperij-projected/stamperpotten_albedo_1k.png",
+      "normal_png": "assets/materials/kapperij-projected/stamperpotten_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/kapperij-projected/stamperpotten_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/kapperij-projected/stamperpotten_normal_1k.ktx2",
+      "ktx2_phone": {
+        "albedo": "app/public/textures-phone/kapperij-projected/stamperpotten_albedo.ktx2",
+        "normal": "app/public/textures-phone/kapperij-projected/stamperpotten_normal.ktx2",
+        "albedo_res": 512,
+        "normal_res": 512
+      },
+      "covered_texels": 62840,
+      "feather_px": 10.0,
+      "projected_median_srgb": "#4c382e",
+      "base_tileable_png": "assets/materials/kapperij-timber/beam_basecolor_1k.png",
+      "base_harmonize_gain_linear": [
+        0.857,
+        0.904,
+        1.288
+      ]
+    },
+    "runner-s-1": {
+      "object": "part:runner-s-1",
+      "uv_layer": "UVMap_Footage",
+      "albedo_png": "assets/materials/kapperij-projected/runner-s-1_albedo_1k.png",
+      "normal_png": "assets/materials/kapperij-projected/runner-s-1_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/kapperij-projected/runner-s-1_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/kapperij-projected/runner-s-1_normal_1k.ktx2",
+      "ktx2_phone": {
+        "albedo": "app/public/textures-phone/kapperij-projected/runner-s-1_albedo.ktx2",
+        "normal": "app/public/textures-phone/kapperij-projected/runner-s-1_normal.ktx2",
+        "albedo_res": 512,
+        "normal_res": 512
+      },
+      "covered_texels": 53282,
+      "feather_px": 12.0,
+      "projected_median_srgb": "#8d6241",
+      "base_tileable_png": "assets/materials/red-room-pigment/runner-ochre_basecolor_1k.png",
+      "base_harmonize_gain_linear": [
+        0.6,
+        0.6,
+        1.75
+      ]
+    },
+    "bed-s": {
+      "object": "part:bed-s",
+      "uv_layer": "UVMap_Footage",
+      "albedo_png": "assets/materials/kapperij-projected/bed-s_albedo_1k.png",
+      "normal_png": "assets/materials/kapperij-projected/bed-s_normal_1k.png",
+      "albedo_ktx2": "app/public/textures/kapperij-projected/bed-s_albedo_1k.ktx2",
+      "normal_ktx2": "app/public/textures/kapperij-projected/bed-s_normal_1k.ktx2",
+      "ktx2_phone": {
+        "albedo": "app/public/textures-phone/kapperij-projected/bed-s_albedo.ktx2",
+        "normal": "app/public/textures-phone/kapperij-projected/bed-s_normal.ktx2",
+        "albedo_res": 512,
+        "normal_res": 512
+      },
+      "covered_texels": 19217,
+      "feather_px": 14.0,
+      "projected_median_srgb": "#a37b52",
+      "base_tileable_png": "assets/materials/red-room-pigment/bed-ochre_basecolor_1k.png",
+      "base_harmonize_gain_linear": [
+        0.627,
+        0.6,
+        0.6
+      ]
+    }
+  }
+}

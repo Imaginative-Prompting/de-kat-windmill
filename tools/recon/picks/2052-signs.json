@@ -1,0 +1,7 @@
+{
+  "note": "IMG_2052 drive-floor signs, measured in the v4 frame to check the model's board sizes (7 Dec). Corners on the undistorted frames of local/recon/2052-door-drive/B/ws/images: top-left, top-right, bottom-right, bottom-left. The blue board is lighter than the dark wall in the blue channel.",
+  "rects": {
+    "KROMMENIE sign": {"frame": 1369, "corners": [[139, 314], [556, 346], [565, 544], [173, 594]], "bright": true, "channel": "b",
+                       "spans": {"top": [0.0, 1.0], "right": [0.0, 1.0], "bottom": [0.0, 1.0], "left": [0.0, 1.0]}}
+  }
+}

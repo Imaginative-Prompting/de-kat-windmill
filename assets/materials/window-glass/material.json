@@ -1,0 +1,92 @@
+{
+  "index": 52,
+  "wp": "WP-21",
+  "id": "window-glass",
+  "name": "Clear historic architectural window glass (Red Room viewing panes, IMG_2053)",
+  "where_used": "Red Room ground-floor viewing windows (SSE west viewing bays, SSE 5x3 window, ENE 3x2 green-circles window)",
+  "contract_parts": [
+    "red-room"
+  ],
+  "scale_m": [
+    1.0,
+    1.0
+  ],
+  "scale_notes": "Tileable 1.0 x 1.0 m near-clear architectural window glass with subtle historic ripple and faint mill-dust haze",
+  "footage_provenance": {
+    "clip": "IMG_2053.mov",
+    "reference": "IMG_2053.mov (rr_t11.5, gf-2053-rr-corridor, gf-2053-runners-ne)",
+    "method": "Calibrated near-clear BLEND window glass (alpha ~0.14-0.20, roughness 0.06-0.14, faint historic glass ripple) for real environment reflection without hiding the golden-ochre Red Room inside."
+  },
+  "sources": [
+    {
+      "role": "visual glass reflection & transmission reference (Red Room viewing windows)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2053.mov",
+      "license": "Project-owned capture"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.06,
+      0.14
+    ],
+    "metallic": 0.0,
+    "normal_strength": 0.18,
+    "alpha_mode": "BLEND",
+    "double_sided": true
+  },
+  "variants": [
+    {
+      "id": "clear",
+      "label": "Clear architectural viewing-window glass (near-clear BLEND, faint specular reflection)",
+      "blender_name": "mat_window_glass_clear",
+      "alpha_mode": "BLEND",
+      "achieved_median_srgb_hex": "#dce4e8",
+      "target_srgb_hex": "#dce4e8",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/window-glass/clear_basecolor_2k.png",
+          "normal": "assets/materials/window-glass/clear_normal_2k.png",
+          "roughness": "assets/materials/window-glass/clear_roughness_2k.png",
+          "ao": "assets/materials/window-glass/clear_ao_2k.png",
+          "orm": "assets/materials/window-glass/clear_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/window-glass/clear_basecolor_1k.png",
+          "normal": "assets/materials/window-glass/clear_normal_1k.png",
+          "roughness": "assets/materials/window-glass/clear_roughness_1k.png",
+          "ao": "assets/materials/window-glass/clear_ao_1k.png",
+          "orm": "assets/materials/window-glass/clear_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/window-glass/clear_basecolor_2k.ktx2",
+          "normal": "app/public/textures/window-glass/clear_normal_2k.ktx2",
+          "roughness": "app/public/textures/window-glass/clear_roughness_2k.ktx2",
+          "ao": "app/public/textures/window-glass/clear_ao_2k.ktx2",
+          "orm": "app/public/textures/window-glass/clear_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/window-glass/clear_basecolor_1k.ktx2",
+          "normal": "app/public/textures/window-glass/clear_normal_1k.ktx2",
+          "roughness": "app/public/textures/window-glass/clear_roughness_1k.ktx2",
+          "ao": "app/public/textures/window-glass/clear_ao_1k.ktx2",
+          "orm": "app/public/textures/window-glass/clear_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 256,
+          "orm_resolution": 256,
+          "basecolor": "app/public/textures-phone/window-glass/clear_basecolor.ktx2",
+          "normal": "app/public/textures-phone/window-glass/clear_normal.ktx2",
+          "orm": "app/public/textures-phone/window-glass/clear_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/window-glass/clear_basecolor.ktx2",
+          "orm": "app/public/textures-preview/window-glass/clear_orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

@@ -1,0 +1,16 @@
+{
+  "clip": "IMG_2036.mov",
+  "frame": 3,
+  "seconds": 0.1,
+  "image": "../../review/texture/IMG_2036/frame-00003.png",
+  "camera": "../../local/bake/cameras_2036_director.json",
+  "world_quad_m": [
+    [-0.20664253, 0.58404784, 1.68540477],
+    [-0.06096845, 0.82316928, 1.68540477],
+    [-0.06096845, 0.82316928, 1.48540477],
+    [-0.20664253, 0.58404784, 1.48540477]
+  ],
+  "metres_per_pixel": 0.00125,
+  "scale_basis": "Estimated from the review's frame 3 camera and the runner-n-2 outer face in blender/bake/solve_2036_camera.py. The ray through source pixel (1168, 728) locates the centre. The patch spans 0.28 m along the face tangent and 0.20 m vertically.",
+  "surface": "Visible left arm of the red X on the north runner. Source lighting retained."
+}

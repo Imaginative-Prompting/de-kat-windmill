@@ -1,0 +1,154 @@
+{
+  "index": 40,
+  "wp": "WP-21d",
+  "id": "env-dyke-grass-path",
+  "name": "Kalverringdijk wet winter grass & walkway path (IMG_2065 & IMG_2058)",
+  "where_used": "Ground yard & Kalverringdijk dyke bank grass and damp pedestrian walkway (part:ground)",
+  "scale_m": [
+    2.2,
+    2.2
+  ],
+  "sources": [
+    {
+      "provider": "Imaginative Prompting photos, 30 Nov 2026",
+      "asset_id": "IMG_2065.jpeg, IMG_2058.jpeg, IMG_2043.mov",
+      "license": "Project Footage",
+      "url": "local/material-refs/wp21b_ext/IMG_2065.jpeg"
+    },
+    {
+      "provider": "Poly Haven (blade micro-detail)",
+      "asset_id": "withered_grass",
+      "license": "CC0 1.0 Universal",
+      "url": "https://polyhaven.com/a/withered_grass"
+    }
+  ],
+  "footage_provenance": {
+    "dyke_grass": {
+      "files": [
+        "IMG_2065.jpeg",
+        "IMG_2058.jpeg"
+      ],
+      "img2065_hex": "#4a4f37",
+      "img2058_hex": "#373f1f",
+      "calibrated_hex": "#41482c"
+    },
+    "dyke_path": {
+      "files": [
+        "IMG_2043.mov",
+        "IMG_2065.jpeg"
+      ],
+      "calibrated_hex": "#6b6a66"
+    }
+  },
+  "pbr": {
+    "metallic": 0.0,
+    "roughness_range": [
+      0.26,
+      0.96
+    ],
+    "normal_convention": "OpenGL",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "dyke-grass",
+      "label": "Wet late-November olive dyke grass (IMG_2065/2058)",
+      "blender_name": "mat_env_dyke_grass",
+      "achieved_median_srgb_hex": "#41482c",
+      "frame_swatch_hex": "#41482c",
+      "frame_swatch_note": "IMG_2065/2058 wet winter dyke grass",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/env-dyke-grass-path/dyke-grass_basecolor_2k.png",
+          "normal": "assets/materials/env-dyke-grass-path/dyke-grass_normal_2k.png",
+          "roughness": "assets/materials/env-dyke-grass-path/dyke-grass_roughness_2k.png",
+          "ao": "assets/materials/env-dyke-grass-path/dyke-grass_ao_2k.png",
+          "orm": "assets/materials/env-dyke-grass-path/dyke-grass_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/env-dyke-grass-path/dyke-grass_basecolor_1k.png",
+          "normal": "assets/materials/env-dyke-grass-path/dyke-grass_normal_1k.png",
+          "roughness": "assets/materials/env-dyke-grass-path/dyke-grass_roughness_1k.png",
+          "ao": "assets/materials/env-dyke-grass-path/dyke-grass_ao_1k.png",
+          "orm": "assets/materials/env-dyke-grass-path/dyke-grass_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/env-dyke-grass-path/dyke-grass_basecolor_2k.ktx2",
+          "normal": "app/public/textures/env-dyke-grass-path/dyke-grass_normal_2k.ktx2",
+          "roughness": "app/public/textures/env-dyke-grass-path/dyke-grass_roughness_2k.ktx2",
+          "ao": "app/public/textures/env-dyke-grass-path/dyke-grass_ao_2k.ktx2",
+          "orm": "app/public/textures/env-dyke-grass-path/dyke-grass_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/env-dyke-grass-path/dyke-grass_basecolor_1k.ktx2",
+          "normal": "app/public/textures/env-dyke-grass-path/dyke-grass_normal_1k.ktx2",
+          "roughness": "app/public/textures/env-dyke-grass-path/dyke-grass_roughness_1k.ktx2",
+          "ao": "app/public/textures/env-dyke-grass-path/dyke-grass_ao_1k.ktx2",
+          "orm": "app/public/textures/env-dyke-grass-path/dyke-grass_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/env-dyke-grass-path/dyke-grass_basecolor.ktx2",
+          "normal": "app/public/textures-phone/env-dyke-grass-path/dyke-grass_normal.ktx2",
+          "orm": "app/public/textures-phone/env-dyke-grass-path/dyke-grass_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/env-dyke-grass-path/dyke-grass_basecolor.ktx2",
+          "orm": "app/public/textures-preview/env-dyke-grass-path/dyke-grass_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "dyke-path",
+      "label": "Damp grey Kalverringdijk aggregate walkway with rainwater sheen",
+      "blender_name": "mat_env_dyke_path",
+      "achieved_median_srgb_hex": "#6b6966",
+      "frame_swatch_hex": "#6b6a66",
+      "frame_swatch_note": "IMG_2043/2065 damp grey dyke walkway",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/env-dyke-grass-path/dyke-path_basecolor_2k.png",
+          "normal": "assets/materials/env-dyke-grass-path/dyke-path_normal_2k.png",
+          "roughness": "assets/materials/env-dyke-grass-path/dyke-path_roughness_2k.png",
+          "ao": "assets/materials/env-dyke-grass-path/dyke-path_ao_2k.png",
+          "orm": "assets/materials/env-dyke-grass-path/dyke-path_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/env-dyke-grass-path/dyke-path_basecolor_1k.png",
+          "normal": "assets/materials/env-dyke-grass-path/dyke-path_normal_1k.png",
+          "roughness": "assets/materials/env-dyke-grass-path/dyke-path_roughness_1k.png",
+          "ao": "assets/materials/env-dyke-grass-path/dyke-path_ao_1k.png",
+          "orm": "assets/materials/env-dyke-grass-path/dyke-path_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/env-dyke-grass-path/dyke-path_basecolor_2k.ktx2",
+          "normal": "app/public/textures/env-dyke-grass-path/dyke-path_normal_2k.ktx2",
+          "roughness": "app/public/textures/env-dyke-grass-path/dyke-path_roughness_2k.ktx2",
+          "ao": "app/public/textures/env-dyke-grass-path/dyke-path_ao_2k.ktx2",
+          "orm": "app/public/textures/env-dyke-grass-path/dyke-path_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/env-dyke-grass-path/dyke-path_basecolor_1k.ktx2",
+          "normal": "app/public/textures/env-dyke-grass-path/dyke-path_normal_1k.ktx2",
+          "roughness": "app/public/textures/env-dyke-grass-path/dyke-path_roughness_1k.ktx2",
+          "ao": "app/public/textures/env-dyke-grass-path/dyke-path_ao_1k.ktx2",
+          "orm": "app/public/textures/env-dyke-grass-path/dyke-path_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/env-dyke-grass-path/dyke-path_basecolor.ktx2",
+          "normal": "app/public/textures-phone/env-dyke-grass-path/dyke-path_normal.ktx2",
+          "orm": "app/public/textures-phone/env-dyke-grass-path/dyke-path_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/env-dyke-grass-path/dyke-path_basecolor.ktx2",
+          "orm": "app/public/textures-preview/env-dyke-grass-path/dyke-path_orm.ktx2"
+        }
+      }
+    }
+  ]
+}

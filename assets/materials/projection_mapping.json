@@ -1,0 +1,356 @@
+{
+  "about": "Camera-projected PBR catalog mapping for the model build (WP-24 / WP-24b). Assign extras.library = {material, variant} WITHOUT uv_scale_m, and write the procedural UVMap_Footage chart into TEXCOORD_0 so app/src/render/library.ts renders the filmed faces & seamlessly blended backs directly.",
+  "contract_notes": [
+    "Omit uv_scale_m on projected materials: TEXCOORD_0 carries a 0..1 non-overlapping UV chart, so app/src/render/uv-density.ts checks non-degeneracy only (0% degenerate).",
+    "PRIORITY 1 (2036-f57 north runners with the red diagonal marks): On part:runner-n-1 slot `grey-runner-n-face` -> extras.library = {material: 'runner-projected', variant: 'runner-n-1'} (no uv_scale_m), and on part:runner-n-2 slot `grey-runner-n-face-a` -> extras.library = {material: 'runner-projected', variant: 'runner-n-2'} (no uv_scale_m). Write TEXCOORD_0 on those flat-face slots directly from local vertex coordinates matching blender/projection/runner_uv.py: `u = 0.5 + 0.475 * local.y / runner_r`, `v = 0.5 + 0.475 * local.x / runner_r` where `runner_r = dims['runners.n']['diameter'] / 2` (0.90 m). Keep slot 0 (`grey-runner-n-rim`) on runner-granite-red/rim and slot 2 (`grey-iron`) on wrought-iron!",
+    "For drive-projected & kapperij-projected: call `from blender.projection.wp24b_uv import assign; assign(obj, part_short_name)` which generates 0%-degenerate 0..1 UVs for 100% of faces (copy `UVMap_Footage` onto `TEXCOORD_0` for projected stone/wood/floor slots; keep iron band/hoop/cog slots on iron/wood as needed).",
+    "Use the procedural UV chart generators (not vertex-indexed *-uv.npz) so UVs stay valid across any mesh subdivision/bevel updates."
+  ],
+  "runner_face_uv_formula": {
+    "applies_to": [
+      {
+        "part": "part:runner-n-1",
+        "slot": "grey-runner-n-face",
+        "extras_library": {
+          "material": "runner-projected",
+          "variant": "runner-n-1"
+        }
+      },
+      {
+        "part": "part:runner-n-2",
+        "slot": "grey-runner-n-face-a",
+        "extras_library": {
+          "material": "runner-projected",
+          "variant": "runner-n-2"
+        }
+      }
+    ],
+    "runner_r_source": "blender/dimensions.json -> dims['runners.n']['diameter'] / 2 (0.90 m)",
+    "blender_uv_formula": "u = 0.5 + 0.475 * local.y / runner_r; v = 0.5 + 0.475 * local.x / runner_r",
+    "omit_uv_scale_m": true
+  },
+  "areas": {
+    "runner-projected": [
+      {
+        "part": "part:runner-n-1",
+        "extras_library": {
+          "material": "runner-projected",
+          "variant": "runner-n-1"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/runner_uv.py:assign(obj)",
+        "uv_blend": "local/projection/runner-area/runners-uv.blend",
+        "covered_texels": 197893,
+        "clip": "IMG_2036.mov"
+      },
+      {
+        "part": "part:runner-n-2",
+        "extras_library": {
+          "material": "runner-projected",
+          "variant": "runner-n-2"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/runner_uv.py:assign(obj)",
+        "uv_blend": "local/projection/runner-area/runners-uv.blend",
+        "covered_texels": 163898,
+        "clip": "IMG_2036.mov"
+      },
+      {
+        "part": "part:bed-n",
+        "extras_library": {
+          "material": "runner-projected",
+          "variant": "bed-n-stone"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/runner_uv.py:assign(obj)",
+        "uv_blend": "local/projection/runner-area/runners-uv.blend",
+        "covered_texels": 3822,
+        "clip": "IMG_2036.mov"
+      },
+      {
+        "part": "part:bed-n",
+        "extras_library": {
+          "material": "runner-projected",
+          "variant": "bed-n-curb"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/runner_uv.py:assign(obj)",
+        "uv_blend": "local/projection/runner-area/runners-uv.blend",
+        "covered_texels": 0,
+        "clip": "IMG_2036.mov"
+      },
+      {
+        "part": "part:base",
+        "extras_library": {
+          "material": "runner-projected",
+          "variant": "base-post"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/runner_uv.py:assign(obj)",
+        "uv_blend": "local/projection/runner-area/runners-uv.blend",
+        "covered_texels": 32076,
+        "clip": "IMG_2036.mov"
+      },
+      {
+        "part": "part:floor-0",
+        "extras_library": {
+          "material": "runner-projected",
+          "variant": "floor-0"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/runner_uv.py:assign(obj)",
+        "uv_blend": "local/projection/runner-area/runners-uv.blend",
+        "covered_texels": 28005,
+        "clip": "IMG_2036.mov"
+      }
+    ],
+    "drive-projected": [
+      {
+        "part": "part:stone-wheel-n",
+        "extras_library": {
+          "material": "drive-projected",
+          "variant": "stone-wheel-n"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/wp24b_uv.py:assign(obj, part_name)",
+        "uv_blend": "local/projection/drive-floor/drive-uv.blend",
+        "covered_texels": 27468,
+        "clip": "IMG_2037.mov"
+      },
+      {
+        "part": "part:stone-wheel-s",
+        "extras_library": {
+          "material": "drive-projected",
+          "variant": "stone-wheel-s"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/wp24b_uv.py:assign(obj, part_name)",
+        "uv_blend": "local/projection/drive-floor/drive-uv.blend",
+        "covered_texels": 101022,
+        "clip": "IMG_2037.mov"
+      },
+      {
+        "part": "part:lantern",
+        "extras_library": {
+          "material": "drive-projected",
+          "variant": "lantern"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/wp24b_uv.py:assign(obj, part_name)",
+        "uv_blend": "local/projection/drive-floor/drive-uv.blend",
+        "covered_texels": 87154,
+        "clip": "IMG_2037.mov"
+      },
+      {
+        "part": "part:lower-wallower",
+        "extras_library": {
+          "material": "drive-projected",
+          "variant": "lower-wallower"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/wp24b_uv.py:assign(obj, part_name)",
+        "uv_blend": "local/projection/drive-floor/drive-uv.blend",
+        "covered_texels": 25206,
+        "clip": "IMG_2037.mov"
+      },
+      {
+        "part": "part:cam-wheel",
+        "extras_library": {
+          "material": "drive-projected",
+          "variant": "cam-wheel"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/wp24b_uv.py:assign(obj, part_name)",
+        "uv_blend": "local/projection/drive-floor/drive-uv.blend",
+        "covered_texels": 61293,
+        "clip": "IMG_2037.mov"
+      },
+      {
+        "part": "part:upright-shaft",
+        "extras_library": {
+          "material": "drive-projected",
+          "variant": "upright-shaft"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/wp24b_uv.py:assign(obj, part_name)",
+        "uv_blend": "local/projection/drive-floor/drive-uv.blend",
+        "covered_texels": 24429,
+        "clip": "IMG_2037.mov"
+      },
+      {
+        "part": "part:floor-1",
+        "extras_library": {
+          "material": "drive-projected",
+          "variant": "floor-1"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/wp24b_uv.py:assign(obj, part_name)",
+        "uv_blend": "local/projection/drive-floor/drive-uv.blend",
+        "covered_texels": 47845,
+        "clip": "IMG_2037.mov"
+      }
+    ],
+    "kapperij-projected": [
+      {
+        "part": "part:tub",
+        "extras_library": {
+          "material": "kapperij-projected",
+          "variant": "tub"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/wp24b_uv.py:assign(obj, part_name)",
+        "uv_blend": "local/projection/kapperij-redroom/kapperij-uv.blend",
+        "covered_texels": 72248,
+        "clip": "IMG_2053.mov"
+      },
+      {
+        "part": "part:kapperij-frame",
+        "extras_library": {
+          "material": "kapperij-projected",
+          "variant": "kapperij-frame"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/wp24b_uv.py:assign(obj, part_name)",
+        "uv_blend": "local/projection/kapperij-redroom/kapperij-uv.blend",
+        "covered_texels": 27592,
+        "clip": "IMG_2053.mov"
+      },
+      {
+        "part": "part:stamperpotten",
+        "extras_library": {
+          "material": "kapperij-projected",
+          "variant": "stamperpotten"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/wp24b_uv.py:assign(obj, part_name)",
+        "uv_blend": "local/projection/kapperij-redroom/kapperij-uv.blend",
+        "covered_texels": 62840,
+        "clip": "IMG_2053.mov"
+      },
+      {
+        "part": "part:runner-s-1",
+        "extras_library": {
+          "material": "kapperij-projected",
+          "variant": "runner-s-1"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/wp24b_uv.py:assign(obj, part_name)",
+        "uv_blend": "local/projection/kapperij-redroom/kapperij-uv.blend",
+        "covered_texels": 53282,
+        "clip": "IMG_2053.mov"
+      },
+      {
+        "part": "part:bed-s",
+        "extras_library": {
+          "material": "kapperij-projected",
+          "variant": "bed-s"
+        },
+        "omit_uv_scale_m": true,
+        "uv_layer": "UVMap_Footage",
+        "uv_module": "blender/projection/wp24b_uv.py:assign(obj, part_name)",
+        "uv_blend": "local/projection/kapperij-redroom/kapperij-uv.blend",
+        "covered_texels": 19217,
+        "clip": "IMG_2053.mov"
+      }
+    ]
+  },
+  "wp24c_exterior": {
+    "uv_module": "blender/projection/wp24c_uv.py",
+    "source_glb_sha256": "f3b85ed2ff5517d797d8334f0a082834d2f7b36f8645ffd907ff1e89c796cfa8",
+    "targets": [
+      {
+        "part": "part:shed",
+        "target_id": "shed-walls",
+        "source_slots": [
+          2,
+          4
+        ],
+        "extras_library": {
+          "material": "exterior-projected",
+          "variant": "shed-walls"
+        },
+        "blender_name": "mat_proj_ext_shed_walls"
+      },
+      {
+        "part": "part:shed",
+        "target_id": "shed-roof",
+        "source_slots": [
+          1
+        ],
+        "extras_library": {
+          "material": "exterior-projected",
+          "variant": "shed-roof"
+        },
+        "blender_name": "mat_proj_ext_shed_roof"
+      },
+      {
+        "part": "part:thatch",
+        "target_id": "thatch-body",
+        "source_slots": [
+          0,
+          2
+        ],
+        "extras_library": {
+          "material": "exterior-projected",
+          "variant": "thatch-body"
+        },
+        "blender_name": "mat_proj_ext_thatch_body"
+      },
+      {
+        "part": "part:stage",
+        "target_id": "stage-deck",
+        "source_slots": [
+          0
+        ],
+        "extras_library": {
+          "material": "exterior-projected",
+          "variant": "stage-deck"
+        },
+        "blender_name": "mat_proj_ext_stage_deck"
+      },
+      {
+        "part": "part:weeg",
+        "target_id": "stage-skirt",
+        "source_slots": [
+          0
+        ],
+        "extras_library": {
+          "material": "exterior-projected",
+          "variant": "stage-skirt"
+        },
+        "blender_name": "mat_proj_ext_stage_skirt"
+      },
+      {
+        "part": "part:drying-shed",
+        "target_id": "drying-shed",
+        "source_slots": [
+          0,
+          1,
+          2
+        ],
+        "extras_library": {
+          "material": "exterior-projected",
+          "variant": "drying-shed"
+        },
+        "blender_name": "mat_proj_ext_drying_shed"
+      }
+    ]
+  }
+}

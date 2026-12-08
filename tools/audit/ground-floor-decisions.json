@@ -1,0 +1,13 @@
+{
+  "groups": [
+    ["gf-board-runner-plaque", "sign-runner-plaque"],
+    ["gf-board-verfwaren-zuiver", "sign-ground-verfwaren"],
+    ["gf-machine-cap-model", "prop-cap-model"],
+    ["wall-gf-ne-tv-panel", "prop-gf-ne-tv-monitor", "gf-board-ne-tv-and-numbered-wall"],
+    ["gf-board-south-hinged-photo-rack", "display-case-gf-south-flipbook-rack"],
+    ["gf-window-west-kapperij-double", "window-gf-west-kap-1", "window-gf-west-kap-2"],
+    ["gf-prop-bench-redroom-east", "prop-red-room-ene-bench"],
+    ["gf-prop-barrels-redroom-sw-pair", "prop-corridor-barrels"],
+    ["gf-prop-extra-rope-coils", "extra-gf-rope-coil-1", "extra-gf-rope-coil-2"]
+  ]
+}

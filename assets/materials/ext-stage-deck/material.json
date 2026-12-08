@@ -1,0 +1,159 @@
+{
+  "index": 26,
+  "wp": "WP-21b",
+  "id": "ext-stage-deck",
+  "name": "Wet worn stage deck long planks (IMG_2042, mitred per octagon segment via UVs)",
+  "where_used": "Stage deck (stelling) long straight weathered boards running along each octagon segment and mitred at the 8 corner diagonals",
+  "contract_parts": [
+    "stage"
+  ],
+  "scale_m": [
+    2.2,
+    2.2
+  ],
+  "scale_notes": "Tileable 2.2 x 2.2 m 45-deg chevron wet wooden stage planks with rainwater specular roughness (0.18..0.78)",
+  "footage_provenance": {
+    "basecolor": {
+      "clips": [
+        {
+          "clip": "IMG_2042.mov",
+          "time_s": 3.0,
+          "quad_px": [
+            [
+              1037,
+              1512
+            ],
+            [
+              2208,
+              1512
+            ],
+            [
+              2131,
+              2128
+            ],
+            [
+              634,
+              2128
+            ]
+          ],
+          "role": "wet amber/brown stage planks & drainage gaps"
+        },
+        {
+          "clip": "IMG_2051.mov",
+          "time_s": 3.83,
+          "quad_px": [
+            [
+              1824,
+              1642
+            ],
+            [
+              2458,
+              1642
+            ],
+            [
+              2611,
+              2106
+            ],
+            [
+              1766,
+              2106
+            ]
+          ],
+          "role": "chevron mitre layout & weathered grey-brown wet tone"
+        }
+      ],
+      "method": "rectify_pixels + 45-deg periodic chevron assembly + wet rainwater roughness map"
+    },
+    "colour_fix": "Re-sampled albedo from dry-ish warm reddish-brown plank centres in IMG_2042 (#855031, away from sky glare); sky reflection lives strictly in rainwater roughness (0.14..0.76) & specular.",
+    "pattern_fix": "Replaced short parquet chevron pattern with 10 long straight weathered warm reddish-brown planks running along U (~20 cm wide, ~1 cm drainage gaps, joist nail heads), designed to mitre naturally per octagon segment in build_mill.py."
+  },
+  "sources": [
+    {
+      "role": "primary footage (wet chevron stage planks)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2042.mov (3.00 s) & IMG_2051.mov (3.83 s)",
+      "license": "Project-owned capture"
+    },
+    {
+      "role": "fine wood micro-grain",
+      "provider": "Poly Haven",
+      "asset_id": "weathered_brown_planks",
+      "url": "https://polyhaven.com/a/weathered_brown_planks",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.14,
+      0.76
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.15,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "chevron-wet",
+      "label": "Wet worn chevron stage deck planks",
+      "blender_name": "mat_ext_stage_deck_chevron",
+      "achieved_median_srgb_hex": "#815336",
+      "frame_swatch_hex": "#86583a",
+      "frame_swatch_note": "IMG_2042 warm reddish-brown long stage planks",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/ext-stage-deck/basecolor_2k.png",
+          "normal": "assets/materials/ext-stage-deck/normal_2k.png",
+          "roughness": "assets/materials/ext-stage-deck/roughness_2k.png",
+          "ao": "assets/materials/ext-stage-deck/ao_2k.png",
+          "orm": "assets/materials/ext-stage-deck/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/ext-stage-deck/basecolor_1k.png",
+          "normal": "assets/materials/ext-stage-deck/normal_1k.png",
+          "roughness": "assets/materials/ext-stage-deck/roughness_1k.png",
+          "ao": "assets/materials/ext-stage-deck/ao_1k.png",
+          "orm": "assets/materials/ext-stage-deck/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/ext-stage-deck/basecolor_2k.ktx2",
+          "normal": "app/public/textures/ext-stage-deck/normal_2k.ktx2",
+          "roughness": "app/public/textures/ext-stage-deck/roughness_2k.ktx2",
+          "ao": "app/public/textures/ext-stage-deck/ao_2k.ktx2",
+          "orm": "app/public/textures/ext-stage-deck/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/ext-stage-deck/basecolor_1k.ktx2",
+          "normal": "app/public/textures/ext-stage-deck/normal_1k.ktx2",
+          "roughness": "app/public/textures/ext-stage-deck/roughness_1k.ktx2",
+          "ao": "app/public/textures/ext-stage-deck/ao_1k.ktx2",
+          "orm": "app/public/textures/ext-stage-deck/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 1024,
+          "basecolor": "app/public/textures-phone/ext-stage-deck/basecolor.ktx2",
+          "normal": "app/public/textures-phone/ext-stage-deck/normal.ktx2",
+          "orm": "app/public/textures-phone/ext-stage-deck/orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/ext-stage-deck/basecolor.ktx2",
+          "orm": "app/public/textures-preview/ext-stage-deck/orm.ktx2"
+        }
+      },
+      "name": "Long wet warm reddish-brown stage planks along U (IMG_2042)"
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "physical_scale_m": [
+    2.0,
+    2.0
+  ],
+  "uv_convention": {
+    "u_axis": "along board length (tangential per octagon segment, 2.0 m tile)",
+    "v_axis": "across board width (radial outward from weeg to stage rail, 10 boards per 2.0 m = 20 cm board width)",
+    "mitre": "Produced cleanly by per-segment metric face_uvs on the 8 octagon trapezoids in blender/build_mill.py (no baked-in short parquet chevrons)."
+  }
+}

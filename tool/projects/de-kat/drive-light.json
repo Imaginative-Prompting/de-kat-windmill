@@ -1,0 +1,14 @@
+{
+  "area": "drive-floor",
+  "basis": "../../../local/bake/basis_drive-floor",
+  "reference": "../../../local/material-refs/ref_2037_drive.png",
+  "exposure": {"media": "IMG_2037", "frame": 240, "pts": 4804},
+  "observed_sources": {
+    "drive_win_se": "Cool window at right in the IMG_2037 drive reference, as identified in blender/bake/areas.json.",
+    "drive_lantern_rear": "Hooded amber lantern at native image fraction (0.411, 0.478) in the same reference. Also visible on IMG_2052."
+  },
+  "max_window_w": 350,
+  "max_lamp_w": 620,
+  "bake": "../../../app/public/bake/drive-floor",
+  "source_model": "../../../blender/out/mill.glb"
+}

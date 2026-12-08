@@ -1,0 +1,6 @@
+{
+  "adapter": "inspect.mjs",
+  "model": "../../../app/public/models/mill-grey.glb",
+  "sourceModel": "../../../blender/out/mill-grey.glb",
+  "root": "../../.."
+}

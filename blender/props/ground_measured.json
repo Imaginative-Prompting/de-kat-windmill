@@ -1,0 +1,122 @@
+{
+ "source": "blender/measured/ground.json (raw walk-2 readings, tools/ground/export_measured.py; never edit this file)",
+ "converter": {
+  "from": "tools/recon/truemetres.py walk2_place / walk2_az / W2_K",
+  "W2_K": 1.053,
+  "W2_TURN_deg": 4.11,
+  "pm_m": 0.08
+ },
+ "walk2": {
+  "plan": [
+   [
+    1.050291988,
+    -0.075470121,
+    -0.012320492
+   ],
+   [
+    0.075470121,
+    1.050291988,
+    0.039231864
+   ]
+  ],
+  "k": 1.053
+ },
+ "objects": {
+  "lantern-gf-kapperij-red": {
+   "centre": [
+    -2.0108,
+    -1.9186
+   ],
+   "centre_h": 2.418,
+   "size": [
+    0.1747,
+    0.157,
+    0.4035
+   ],
+   "bar": 0.0221,
+   "dome_d": 0.1,
+   "dome_h": 0.0579,
+   "bail_rise": 0.1158,
+   "yaw_az": 66.98,
+   "cable_az": 105.89,
+   "row": "P03",
+   "confidence": "measured",
+   "method": "box fitted to 17 frame corners picked at 4K on 2053 f1192/f1200/f1330 (tools/ground/boxfit.py, picks blender/measured/picks/): median residual 11 px at ~1 m (about 7 mm), spread under 1 cm; dome, bail from f584-608; cable side from f1326-1334",
+   "note": "the walk's far frames f584-608 put it about 11 cm lower and left (camera drift along the walk): the close frames are used. The chain and cable are seen to ~0.4 m above the lantern; their run on up to the floor-1 planks is an estimate",
+   "pm_cm": 1.5
+  },
+  "runner-rear-fence-1": {
+   "polyline": [
+    [
+     -3.0367,
+     -2.9757
+    ],
+    [
+     -2.8367,
+     -2.3807
+    ],
+    [
+     -0.5272,
+     -1.3174
+    ]
+   ],
+   "height": 0.9477,
+   "row": "P04",
+   "confidence": "measured",
+   "method": "the dense points at picket height (z 0.65-1.45, 3,476): main run traced by 15 cm x-bins (median y, spread 2.4-5.2 cm), straight from (-2.82,-2.09) to (-0.58,-1.25) (az 69); west wing by y-bins from the corner (-2.84,-2.10) to (-3.07,-2.65); top z p98 1.40",
+   "pm_cm": 5,
+   "note": "the end of the run (-0.58, -1.25) on the south bed; the build stops the end post short of the bed's wall (no clash)"
+  },
+  "cask-gf-se-red-lidded": {
+   "centre": [
+    4.0311,
+    -4.0894
+   ],
+   "radius": 0.1822,
+   "height": 0.4644,
+   "stick_deg": 71.71,
+   "row": "P17",
+   "confidence": "measured",
+   "method": "floor-standing cylinders fitted on the 2053 f972 (56.7 s, camera ~1 m away): top-rim left/right/far/near extremes and the base contact traced at 4K, base on the measured floor (z 0.506), least squares (residuals 33-60 px at 4K, ~2 cm at 1 m); checked on f978 (not fitted): rims overlay his. Sheet review/ground-r13/fit/barrels-f972.json; the lid stick by its two ends on the lid plane (f972)",
+   "pm_cm": 2
+  },
+  "tub-gf-se-yellow-pigment": {
+   "centre": [
+    4.274,
+    -3.826
+   ],
+   "radius": 0.1569,
+   "height": 0.4749,
+   "row": "P18",
+   "confidence": "measured",
+   "method": "floor-standing cylinders fitted on the 2053 f972 (56.7 s, camera ~1 m away): top-rim left/right/far/near extremes and the base contact traced at 4K, base on the measured floor (z 0.506), least squares (residuals 33-60 px at 4K, ~2 cm at 1 m); checked on f978 (not fitted): rims overlay his. Sheet review/ground-r13/fit/barrels-f972.json; the lid stick by its two ends on the lid plane (f972)",
+   "pm_cm": 2
+  },
+  "barrel-gf-east-exit-post": {
+   "centre": [
+    4.5524,
+    -0.281
+   ],
+   "height": 0.4707,
+   "radius": 0.2001,
+   "row": "gf-prop-trash-barrel-east-column",
+   "confidence": "measured",
+   "method": "circle fitted to the 2053 dense points 0.10-0.45 m above the floor (1,297 and 1,649 points, 93-100 % within 1.5 cm); rim height from the points' top band, checked on f766 (0.48 m above the floor). Black bin liner folded over the rim (f766)",
+   "pm_cm": 3
+  },
+  "sign-gf-east-exit-arrow": {
+   "centre": [
+    4.4831,
+    0.1442
+   ],
+   "centre_h": 1.2966,
+   "length": 0.3812,
+   "height": 0.1527,
+   "face_az": 267.89,
+   "row": "gf-sign-east-exit-arrow",
+   "confidence": "measured",
+   "method": "the f766 corners intersected with the post's west face as the points place it (offset fitted on 13,000 points). The model's post stands ~38 cm west of that face (the ground octagon is too small, recon): the build puts the sign flat on the BUILT post along face_az, same height and same left-right",
+   "pm_cm": 3
+  }
+ }
+}

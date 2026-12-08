@@ -1,0 +1,414 @@
+{
+  "index": 48,
+  "wp": "WP-24",
+  "id": "runner-projected",
+  "name": "South open chalk-runners area camera-projected PBR (IMG_2036, red-marked faces)",
+  "where_used": "part:runner-s-1, part:runner-s-2 (hero red-marked south chalk runner stones), part:bed-s, part:base posts, part:floor-0",
+  "contract_parts": [
+    "runner-s-1",
+    "runner-s-2",
+    "bed-s",
+    "base",
+    "floor-0"
+  ],
+  "scale_m": [
+    1.0,
+    1.0
+  ],
+  "scale_notes": "0..1 non-overlapping camera-projection UV chart (UVMap_Footage); omit uv_scale_m in GLB extras.library so app/src/render/uv-density.ts checks non-degeneracy only",
+  "footage_provenance": {
+    "clip": "IMG_2036.mov",
+    "source_glb_sha256": "04680130bb3d1b4818682c4d7aa01252df7027a5051968d67b4fc5404b585aad",
+    "uv_layer": "UVMap_Footage",
+    "uv_module": "blender/projection/runner_uv.py:assign(obj)",
+    "blend_manifest": "assets/materials/runner-projected/blend_manifest.json",
+    "red_x_restoration": {
+      "observed": "IMG_2036 f57/f273 broad worn brick-coral stripes (~50 px wide, soft chalk-scuffed edges) preserved directly inside runner-n-{1,2}-coverage.png; chalk stone SH-probe de-lit.",
+      "extended_arms_status": "INFERRED",
+      "extended_arms_note": "INFERRED: full-disc inferred arms dropped in Release 4; only a short (<=105 px) chalk-faded continuation at the measured broad stroke width (half_w=24.5 px) tapers behind the yoke occlusion."
+    },
+    "release7_2036_chroma_fix": {
+      "method": "Removed greenish #f1f3dc pre-R6 probe bias & cyan window-glare patch on runner-n-2/n-1 (+3.6 a*, +2.4 b*, +1.0 L*), restored chalk-dusted red-oxide stripe chroma (#d46052) for ~6% red share, and declared granite/default @ 0.35 detail partner.",
+      "reference": "review/engine/proof-r6-final/2036-f57 (his Lab [70.4, 4.0, 18.2], red_share 6.45%)"
+    },
+    "release7_swap_south_2036": {
+      "method": "Re-projected IMG_2036 frame-00003 (Layout B SOUTH open chalk pair, part:runner-s-2 at runner_s2_bearing_deg=150.59 deg, f=16.583 mm, rms 31.2 px / hub 26.4 px) directly onto d1b3d19 part:runner-s-2 circular face UV0, masking carriage beam/hub/strut/shadow, restoring warm chalk-stone (#efe7d8) + chalk-scuffed red-oxide cross (#d45a4d) + granite/default @ 0.35 detail.",
+      "source_glb_sha256": "81fe13256c6ea8d1dfcb38777bf2a2bba5e398aa0f9fae7d312b9ef44ca9024b",
+      "reference": "IMG_2036.mov (frame-00003) + local/bake/cameras_2036_director.json"
+    },
+    "release12_runner_stone_refit": {
+      "method": "Refit edge-runner stone faces and rims against IMG_2036 (f57, f144, runnerA/B) and IMG_2053 (runner_deadon, redroom): hewn chalk-caked south rolling rim, velvety cream-chalk south faces with weathered brick-red crosses on BOTH runner-s-1 and runner-s-2 (~3% red share), hub crevice AO + chipped bevel relief; pale dressed cream-buff Red Room faces with brick-red cross & golden-ochre rim/bevel crust.",
+      "variants": {
+        "runner-projected/runner-s-1": {
+          "hex": "#dbd3c1",
+          "linY": 0.634,
+          "R_B": 1.38
+        },
+        "runner-projected/runner-s-2": {
+          "hex": "#dbd3c0",
+          "linY": 0.6362,
+          "R_B": 1.39
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "role": "primary multi-frame 4K camera projection (IMG_2036.mov)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2036.mov",
+      "license": "Project-owned capture"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.74,
+      0.96
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.0,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "runner-s-1",
+      "label": "South open chalk runner stone 1 with IMG_2036 chalk grain (0..1 UVMap_Footage)",
+      "blender_name": "mat_proj_runner_s_1",
+      "target_object": "part:runner-s-1",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 197893,
+      "footage_clip": "IMG_2036.mov",
+      "achieved_median_srgb_hex": "#dbd3c1",
+      "target_srgb_hex": "#dbd3c1",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-projected/runner-s-1_basecolor_2k.png",
+          "normal": "assets/materials/runner-projected/runner-s-1_normal_2k.png",
+          "roughness": "assets/materials/runner-projected/runner-s-1_roughness_2k.png",
+          "ao": "assets/materials/runner-projected/runner-s-1_ao_2k.png",
+          "orm": "assets/materials/runner-projected/runner-s-1_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-projected/runner-s-1_basecolor_1k.png",
+          "normal": "assets/materials/runner-projected/runner-s-1_normal_1k.png",
+          "roughness": "assets/materials/runner-projected/runner-s-1_roughness_1k.png",
+          "ao": "assets/materials/runner-projected/runner-s-1_ao_1k.png",
+          "orm": "assets/materials/runner-projected/runner-s-1_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-projected/runner-s-1_basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-projected/runner-s-1_normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-projected/runner-s-1_roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-projected/runner-s-1_ao_2k.ktx2",
+          "orm": "app/public/textures/runner-projected/runner-s-1_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-projected/runner-s-1_basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-projected/runner-s-1_normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-projected/runner-s-1_roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-projected/runner-s-1_ao_1k.ktx2",
+          "orm": "app/public/textures/runner-projected/runner-s-1_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/runner-projected/runner-s-1_basecolor.ktx2",
+          "normal": "app/public/textures-phone/runner-projected/runner-s-1_normal.ktx2",
+          "orm": "app/public/textures-phone/runner-projected/runner-s-1_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-projected/runner-s-1_basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-projected/runner-s-1_orm.ktx2"
+        }
+      },
+      "delight_mode": "delight",
+      "detail": {
+        "material": "granite",
+        "variant": "default",
+        "strength": 0.14
+      }
+    },
+    {
+      "id": "runner-s-2",
+      "label": "South open chalk runner stone 2 with IMG_2036 red-oxide cross & chalk grain (0..1 UVMap_Footage)",
+      "blender_name": "mat_proj_runner_s_2",
+      "target_object": "part:runner-s-2",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 163898,
+      "footage_clip": "IMG_2036.mov",
+      "achieved_median_srgb_hex": "#dbd3c0",
+      "target_srgb_hex": "#dbd3c0",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-projected/runner-s-2_basecolor_2k.png",
+          "normal": "assets/materials/runner-projected/runner-s-2_normal_2k.png",
+          "roughness": "assets/materials/runner-projected/runner-s-2_roughness_2k.png",
+          "ao": "assets/materials/runner-projected/runner-s-2_ao_2k.png",
+          "orm": "assets/materials/runner-projected/runner-s-2_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-projected/runner-s-2_basecolor_1k.png",
+          "normal": "assets/materials/runner-projected/runner-s-2_normal_1k.png",
+          "roughness": "assets/materials/runner-projected/runner-s-2_roughness_1k.png",
+          "ao": "assets/materials/runner-projected/runner-s-2_ao_1k.png",
+          "orm": "assets/materials/runner-projected/runner-s-2_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-projected/runner-s-2_basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-projected/runner-s-2_normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-projected/runner-s-2_roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-projected/runner-s-2_ao_2k.ktx2",
+          "orm": "app/public/textures/runner-projected/runner-s-2_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-projected/runner-s-2_basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-projected/runner-s-2_normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-projected/runner-s-2_roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-projected/runner-s-2_ao_1k.ktx2",
+          "orm": "app/public/textures/runner-projected/runner-s-2_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/runner-projected/runner-s-2_basecolor.ktx2",
+          "normal": "app/public/textures-phone/runner-projected/runner-s-2_normal.ktx2",
+          "orm": "app/public/textures-phone/runner-projected/runner-s-2_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-projected/runner-s-2_basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-projected/runner-s-2_orm.ktx2"
+        }
+      },
+      "delight_mode": "delight",
+      "detail": {
+        "material": "granite",
+        "variant": "default",
+        "strength": 0.14
+      }
+    },
+    {
+      "id": "bed-n-stone",
+      "label": "North bed stone with filmed IMG_2036 chalk bed surface (0..1 UVMap_Footage)",
+      "blender_name": "mat_proj_bed_n_stone",
+      "target_object": "part:bed-n",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 3822,
+      "footage_clip": "IMG_2036.mov",
+      "achieved_median_srgb_hex": "#6c5f4a",
+      "target_srgb_hex": "#6c5f4a",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-projected/bed-n-stone_basecolor_2k.png",
+          "normal": "assets/materials/runner-projected/bed-n-stone_normal_2k.png",
+          "roughness": "assets/materials/runner-projected/bed-n-stone_roughness_2k.png",
+          "ao": "assets/materials/runner-projected/bed-n-stone_ao_2k.png",
+          "orm": "assets/materials/runner-projected/bed-n-stone_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-projected/bed-n-stone_basecolor_1k.png",
+          "normal": "assets/materials/runner-projected/bed-n-stone_normal_1k.png",
+          "roughness": "assets/materials/runner-projected/bed-n-stone_roughness_1k.png",
+          "ao": "assets/materials/runner-projected/bed-n-stone_ao_1k.png",
+          "orm": "assets/materials/runner-projected/bed-n-stone_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-projected/bed-n-stone_basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-projected/bed-n-stone_normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-projected/bed-n-stone_roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-projected/bed-n-stone_ao_2k.ktx2",
+          "orm": "app/public/textures/runner-projected/bed-n-stone_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-projected/bed-n-stone_basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-projected/bed-n-stone_normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-projected/bed-n-stone_roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-projected/bed-n-stone_ao_1k.ktx2",
+          "orm": "app/public/textures/runner-projected/bed-n-stone_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/runner-projected/bed-n-stone_basecolor.ktx2",
+          "normal": "app/public/textures-phone/runner-projected/bed-n-stone_normal.ktx2",
+          "orm": "app/public/textures-phone/runner-projected/bed-n-stone_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-projected/bed-n-stone_basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-projected/bed-n-stone_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "bed-n-curb",
+      "label": "North bed oak curb with filmed IMG_2036 chalk dust (0..1 UVMap_Footage)",
+      "blender_name": "mat_proj_bed_n_curb",
+      "target_object": "part:bed-n",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 0,
+      "footage_clip": "IMG_2036.mov",
+      "achieved_median_srgb_hex": "#81634a",
+      "target_srgb_hex": "#81634a",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-projected/bed-n-curb_basecolor_2k.png",
+          "normal": "assets/materials/runner-projected/bed-n-curb_normal_2k.png",
+          "roughness": "assets/materials/runner-projected/bed-n-curb_roughness_2k.png",
+          "ao": "assets/materials/runner-projected/bed-n-curb_ao_2k.png",
+          "orm": "assets/materials/runner-projected/bed-n-curb_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-projected/bed-n-curb_basecolor_1k.png",
+          "normal": "assets/materials/runner-projected/bed-n-curb_normal_1k.png",
+          "roughness": "assets/materials/runner-projected/bed-n-curb_roughness_1k.png",
+          "ao": "assets/materials/runner-projected/bed-n-curb_ao_1k.png",
+          "orm": "assets/materials/runner-projected/bed-n-curb_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-projected/bed-n-curb_basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-projected/bed-n-curb_normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-projected/bed-n-curb_roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-projected/bed-n-curb_ao_2k.ktx2",
+          "orm": "app/public/textures/runner-projected/bed-n-curb_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-projected/bed-n-curb_basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-projected/bed-n-curb_normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-projected/bed-n-curb_roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-projected/bed-n-curb_ao_1k.ktx2",
+          "orm": "app/public/textures/runner-projected/bed-n-curb_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/runner-projected/bed-n-curb_basecolor.ktx2",
+          "normal": "app/public/textures-phone/runner-projected/bed-n-curb_normal.ktx2",
+          "orm": "app/public/textures-phone/runner-projected/bed-n-curb_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-projected/bed-n-curb_basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-projected/bed-n-curb_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "base-post",
+      "label": "Ground-floor main post with filmed IMG_2036 grain & chalk (0..1 UVMap_Footage)",
+      "blender_name": "mat_proj_base_post",
+      "target_object": "part:base",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 32076,
+      "footage_clip": "IMG_2036.mov",
+      "achieved_median_srgb_hex": "#685542",
+      "target_srgb_hex": "#685542",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-projected/base-post_basecolor_2k.png",
+          "normal": "assets/materials/runner-projected/base-post_normal_2k.png",
+          "roughness": "assets/materials/runner-projected/base-post_roughness_2k.png",
+          "ao": "assets/materials/runner-projected/base-post_ao_2k.png",
+          "orm": "assets/materials/runner-projected/base-post_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-projected/base-post_basecolor_1k.png",
+          "normal": "assets/materials/runner-projected/base-post_normal_1k.png",
+          "roughness": "assets/materials/runner-projected/base-post_roughness_1k.png",
+          "ao": "assets/materials/runner-projected/base-post_ao_1k.png",
+          "orm": "assets/materials/runner-projected/base-post_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-projected/base-post_basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-projected/base-post_normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-projected/base-post_roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-projected/base-post_ao_2k.ktx2",
+          "orm": "app/public/textures/runner-projected/base-post_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-projected/base-post_basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-projected/base-post_normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-projected/base-post_roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-projected/base-post_ao_1k.ktx2",
+          "orm": "app/public/textures/runner-projected/base-post_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/runner-projected/base-post_basecolor.ktx2",
+          "normal": "app/public/textures-phone/runner-projected/base-post_normal.ktx2",
+          "orm": "app/public/textures-phone/runner-projected/base-post_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-projected/base-post_basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-projected/base-post_orm.ktx2"
+        }
+      }
+    },
+    {
+      "id": "floor-0",
+      "label": "Ground-floor boards around north bed with filmed IMG_2036 chalk wear (0..1 UVMap_Footage)",
+      "blender_name": "mat_proj_floor_0",
+      "target_object": "part:floor-0",
+      "uv_layer": "UVMap_Footage",
+      "uv_chart": "0..1 non-overlapping camera-projection atlas (omit uv_scale_m in extras.library)",
+      "covered_texels": 28005,
+      "footage_clip": "IMG_2036.mov",
+      "achieved_median_srgb_hex": "#c1b39d",
+      "target_srgb_hex": "#c1b39d",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/runner-projected/floor-0_basecolor_2k.png",
+          "normal": "assets/materials/runner-projected/floor-0_normal_2k.png",
+          "roughness": "assets/materials/runner-projected/floor-0_roughness_2k.png",
+          "ao": "assets/materials/runner-projected/floor-0_ao_2k.png",
+          "orm": "assets/materials/runner-projected/floor-0_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/runner-projected/floor-0_basecolor_1k.png",
+          "normal": "assets/materials/runner-projected/floor-0_normal_1k.png",
+          "roughness": "assets/materials/runner-projected/floor-0_roughness_1k.png",
+          "ao": "assets/materials/runner-projected/floor-0_ao_1k.png",
+          "orm": "assets/materials/runner-projected/floor-0_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/runner-projected/floor-0_basecolor_2k.ktx2",
+          "normal": "app/public/textures/runner-projected/floor-0_normal_2k.ktx2",
+          "roughness": "app/public/textures/runner-projected/floor-0_roughness_2k.ktx2",
+          "ao": "app/public/textures/runner-projected/floor-0_ao_2k.ktx2",
+          "orm": "app/public/textures/runner-projected/floor-0_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/runner-projected/floor-0_basecolor_1k.ktx2",
+          "normal": "app/public/textures/runner-projected/floor-0_normal_1k.ktx2",
+          "roughness": "app/public/textures/runner-projected/floor-0_roughness_1k.ktx2",
+          "ao": "app/public/textures/runner-projected/floor-0_ao_1k.ktx2",
+          "orm": "app/public/textures/runner-projected/floor-0_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/runner-projected/floor-0_basecolor.ktx2",
+          "normal": "app/public/textures-phone/runner-projected/floor-0_normal.ktx2",
+          "orm": "app/public/textures-phone/runner-projected/floor-0_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/runner-projected/floor-0_basecolor.ktx2",
+          "orm": "app/public/textures-preview/runner-projected/floor-0_orm.ktx2"
+        }
+      }
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend"
+}

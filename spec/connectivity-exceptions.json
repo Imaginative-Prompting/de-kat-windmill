@@ -1,0 +1,6 @@
+{
+  "about": "Listed connectivity gate exceptions. Every entry MUST name a part/obj node and give a concrete physical or architectural reason why it does not contact the grounded mill structure.",
+  "exceptions": {
+    "part:skyline-backdrop": "Far-horizon panoramic sky/landscape backdrop cylinder (r~228 m); non-physical surround."
+  }
+}

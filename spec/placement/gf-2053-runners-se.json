@@ -1,0 +1,396 @@
+{
+  "camera": "gf-2053-runners-se",
+  "controls": [
+    {
+      "on": "part:base",
+      "his": [
+        530,
+        1785
+      ],
+      "model_xyz": [
+        2.8954,
+        -2.8993,
+        0.5605
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-s",
+      "his": [
+        965,
+        1265
+      ],
+      "model_xyz": [
+        2.0771003150220775,
+        -1.706501832353185,
+        1.508002889223518
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-s",
+      "his": [
+        3200,
+        1185
+      ],
+      "model_xyz": [
+        0.302900510060995,
+        -0.36840157374919746,
+        1.508002889223518
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:bed-s",
+      "his": [
+        1960,
+        1485
+      ],
+      "model_xyz": [
+        1.53610047984533,
+        -0.5757017534980708,
+        1.508002889223518
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:stair-0-1-up",
+      "on": "floor-0",
+      "contacts": [
+        [
+          290,
+          1955
+        ],
+        [
+          375,
+          1915
+        ],
+        [
+          445,
+          1880
+        ]
+      ]
+    },
+    {
+      "id": "obj:sign-gf-south-exit-light",
+      "on": "part:shed",
+      "contacts": [
+        [
+          800,
+          645
+        ],
+        [
+          865,
+          645
+        ],
+        [
+          865,
+          695
+        ],
+        [
+          800,
+          695
+        ]
+      ]
+    },
+    {
+      "id": "obj:board-gf-south-gallery",
+      "on": "part:shed",
+      "contacts": [
+        [
+          555,
+          845
+        ],
+        [
+          650,
+          845
+        ],
+        [
+          660,
+          965
+        ],
+        [
+          565,
+          965
+        ]
+      ]
+    },
+    {
+      "id": "obj:prop-gf-barrels-redroom-sw-pair",
+      "on": "floor-0",
+      "contacts": [
+        [
+          3340,
+          1925
+        ],
+        [
+          3510,
+          1965
+        ],
+        [
+          3680,
+          1915
+        ],
+        [
+          3285,
+          1695
+        ]
+      ]
+    },
+    {
+      "id": "obj:door-gf-south-prive",
+      "features": [
+        {
+          "his": [
+            680,
+            725
+          ],
+          "model_xyz": [
+            2.7621823384543673,
+            -4.736046130332891,
+            2.22400074505806
+          ],
+          "note": "top-left door corner"
+        },
+        {
+          "his": [
+            840,
+            722
+          ],
+          "model_xyz": [
+            2.107582217271849,
+            -5.03574586564781,
+            2.22400074505806
+          ],
+          "note": "top-right door corner"
+        },
+        {
+          "his": [
+            810,
+            825
+          ],
+          "model_xyz": [
+            2.448882285808511,
+            -4.8662460036512,
+            1.9577007450580597
+          ],
+          "note": "PRIVE plaque center"
+        },
+        {
+          "his": [
+            690,
+            1385
+          ],
+          "model_xyz": [
+            2.7621823384543673,
+            -4.736046130332891,
+            0.5040007450580597
+          ],
+          "note": "bottom-left door corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:wall-gf-south-partition",
+      "on": "floor-0",
+      "contacts": [
+        [
+          555,
+          1418
+        ],
+        [
+          625,
+          1402
+        ],
+        [
+          692,
+          1385
+        ],
+        [
+          755,
+          1372
+        ]
+      ]
+    },
+    {
+      "id": "obj:window-shed-wsw-2",
+      "features": [
+        {
+          "his": [
+            3224,
+            560
+          ],
+          "model_xyz": [
+            -4.3941,
+            -2.5701,
+            2.2425
+          ],
+          "note": "sash top-left corner"
+        },
+        {
+          "his": [
+            3218,
+            678
+          ],
+          "model_xyz": [
+            -4.3976,
+            -2.5673,
+            1.7625
+          ],
+          "note": "sash left-middle glazing bar"
+        },
+        {
+          "his": [
+            3214,
+            796
+          ],
+          "model_xyz": [
+            -4.3904,
+            -2.5685,
+            1.2825
+          ],
+          "note": "sash bottom-left corner"
+        },
+        {
+          "his": [
+            3510,
+            774
+          ],
+          "model_xyz": [
+            -4.7255,
+            -1.8015,
+            1.3315
+          ],
+          "note": "sash bottom-right corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:window-shed-wsw-1",
+      "features": [
+        {
+          "his": [
+            3624,
+            514
+          ],
+          "model_xyz": [
+            -4.8398,
+            -1.4717,
+            2.2725
+          ],
+          "note": "sash top-left corner"
+        },
+        {
+          "his": [
+            3612,
+            660
+          ],
+          "model_xyz": [
+            -4.8445,
+            -1.4694,
+            1.7875
+          ],
+          "note": "sash left-middle glazing bar"
+        },
+        {
+          "his": [
+            3598,
+            808
+          ],
+          "model_xyz": [
+            -4.8398,
+            -1.4717,
+            1.3025
+          ],
+          "note": "sash bottom-left corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "runner-barrier",
+      "read_on": "6fc20559b682c280",
+      "features": [
+        {
+          "his": [
+            95,
+            1450
+          ],
+          "model_xyz": [
+            2.6944,
+            -1.826,
+            1.4305
+          ],
+          "note": "foreground rope stanchion top-left cap corner"
+        },
+        {
+          "his": [
+            155,
+            1445
+          ],
+          "model_xyz": [
+            2.6464,
+            -1.826,
+            1.4322
+          ],
+          "note": "foreground rope stanchion top-right cap corner"
+        },
+        {
+          "his": [
+            190,
+            2050
+          ],
+          "model_xyz": [
+            2.6923,
+            -1.826,
+            0.7152
+          ],
+          "note": "foreground rope stanchion lower post edge"
+        }
+      ]
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:prop-gf-south-floor-props",
+      "reason": "floor-0 corner props occluded behind SE part:base corner post and standing visitors in gf-2053-runners-se"
+    },
+    {
+      "id": "obj:cap-model-1",
+      "reason": "floor-0 base occluded behind wooden barrels at lower right in gf-2053-runners-se (measured in gf-2053-kap-machine)"
+    },
+    {
+      "id": "obj:kapperij-rope-1",
+      "reason": "distant background rope at upper-right corner in gf-2053-runners-se (measured in 2053 and gf-2053-kap-machine)"
+    },
+    {
+      "id": "runner-plaque",
+      "reason": "plaque on right side of SE base post is viewed nearly edge-on behind post corner in gf-2053-runners-se"
+    },
+    {
+      "id": "obj:runner-rear-fence-1",
+      "reason": "occluded behind south chalk bed and runner frame in gf-2053-runners-se (measured in gf-2053-kap-fence)"
+    },
+    {
+      "id": "obj:runner-rear-fence-2",
+      "reason": "occluded behind foreground wooden cart and bucket at bottom center in gf-2053-runners-se"
+    },
+    {
+      "id": "red-room",
+      "reason": "far-right corner wall base occluded behind foreground wooden barrels in gf-2053-runners-se (measured in gf-2053-rr-corridor)",
+      "modelShows": "both model and HIS show the upper Red Room corner wall at far right, while its floor-0 base is occluded behind foreground wooden barrels (measured in gf-2053-rr-corridor)"
+    },
+    {
+      "id": "obj:prop-gf-south-accent-props",
+      "reason": "multi-zone composite south-wall accents mostly outside frame and behind SE part:base corner post in gf-2053-runners-se"
+    },
+    {
+      "id": "obj:prop-gf-sw-and-kap-details",
+      "reason": "multi-zone composite (9x10 m); background snippets occluded behind bed-s, barrels, and SE base post in gf-2053-runners-se"
+    }
+  ]
+}

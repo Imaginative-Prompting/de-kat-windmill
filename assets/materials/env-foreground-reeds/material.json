@@ -1,0 +1,93 @@
+{
+  "index": 38,
+  "wp": "WP-21d",
+  "id": "env-foreground-reeds",
+  "name": "Zaan foreground winter reeds (IMG_2065)",
+  "where_used": "Foreground & riverbank Phragmites reed clusters lining the Zaan bank (IMG_2065 & IMG_2058)",
+  "scale_m": [
+    1.4,
+    1.6
+  ],
+  "sources": [
+    {
+      "provider": "Imaginative Prompting photos, 30 Nov 2026",
+      "asset_id": "IMG_2065.jpeg & IMG_2058.jpeg",
+      "license": "Project Footage",
+      "url": "local/material-refs/wp21b_ext/IMG_2065.jpeg"
+    }
+  ],
+  "footage_provenance": {
+    "foreground_reeds_img2065": {
+      "file": "IMG_2065.jpeg",
+      "dark_culms_hex": "#332710",
+      "mid_tawny_hex": "#554931",
+      "plumes_hex": "#90826c",
+      "overall_median_hex": "#53462f"
+    },
+    "reeds_depth_calibration": "Calibrated clump-base self-shadowing AO (0.14..0.98) + dense shadowed interior stems (deep=#0f0f0f, dark=#3e2c21, mid=#695631, plume=#a99775) to match IMG_2058/2065 p10 darks."
+  },
+  "pbr": {
+    "metallic": 0.0,
+    "roughness_range": [
+      0.72,
+      0.94
+    ],
+    "normal_convention": "OpenGL",
+    "alpha_mode": "MASK",
+    "alpha_cutoff": 0.45,
+    "double_sided": true
+  },
+  "variants": [
+    {
+      "id": "default",
+      "label": "IMG_2065 tawny winter reed stems, blades & feathery plumes (RGBA MASK)",
+      "blender_name": "mat_env_foreground_reeds",
+      "alpha_mode": "MASK",
+      "achieved_median_srgb_hex": "#493c24",
+      "frame_swatch_hex": "#554931",
+      "frame_swatch_note": "IMG_2065 foreground bank winter reeds",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/env-foreground-reeds/basecolor_2k.png",
+          "normal": "assets/materials/env-foreground-reeds/normal_2k.png",
+          "roughness": "assets/materials/env-foreground-reeds/roughness_2k.png",
+          "ao": "assets/materials/env-foreground-reeds/ao_2k.png",
+          "orm": "assets/materials/env-foreground-reeds/orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/env-foreground-reeds/basecolor_1k.png",
+          "normal": "assets/materials/env-foreground-reeds/normal_1k.png",
+          "roughness": "assets/materials/env-foreground-reeds/roughness_1k.png",
+          "ao": "assets/materials/env-foreground-reeds/ao_1k.png",
+          "orm": "assets/materials/env-foreground-reeds/orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/env-foreground-reeds/basecolor_2k.ktx2",
+          "normal": "app/public/textures/env-foreground-reeds/normal_2k.ktx2",
+          "roughness": "app/public/textures/env-foreground-reeds/roughness_2k.ktx2",
+          "ao": "app/public/textures/env-foreground-reeds/ao_2k.ktx2",
+          "orm": "app/public/textures/env-foreground-reeds/orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/env-foreground-reeds/basecolor_1k.ktx2",
+          "normal": "app/public/textures/env-foreground-reeds/normal_1k.ktx2",
+          "roughness": "app/public/textures/env-foreground-reeds/roughness_1k.ktx2",
+          "ao": "app/public/textures/env-foreground-reeds/ao_1k.ktx2",
+          "orm": "app/public/textures/env-foreground-reeds/orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/env-foreground-reeds/basecolor.ktx2",
+          "normal": "app/public/textures-phone/env-foreground-reeds/normal.ktx2",
+          "orm": "app/public/textures-phone/env-foreground-reeds/orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/env-foreground-reeds/basecolor.ktx2",
+          "orm": "app/public/textures-preview/env-foreground-reeds/orm.ktx2"
+        }
+      }
+    }
+  ]
+}

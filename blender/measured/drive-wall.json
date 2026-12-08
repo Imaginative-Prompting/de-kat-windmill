@@ -1,0 +1,78 @@
+{
+  "about": "Drive-floor (floor 1) wall timber and wall items measured on IMG_2052 with the v4-true cameras, 7 Dec 2026 (the fix work). Points are RAW v4 coordinates, converted by mill/v4.py at build time. room_d (metres into the room from the boards' inside face), widths, heights above floor-1 and sizes are model metres. Flats and corners are numbered as in mill/shell.py. Flats 1, 3, 4 and 6 are not surveyed yet. Flat 7's brace and infill depths are set from the frames (faces 9-10 cm into the room). Recon's dense cloud reads that wall's timber shallower (upper brace at the boards, lower braces 3-4.5 cm into the room, infill 6.5 cm), as it also does a 9 cm deep jar case there (2 cm behind the boards), so it is not used for these depths.",
+  "timber": {
+    "0": {
+      "braces": {
+        "a": [[2.199, 3.5003, 6.2228], [0.3295, 4.0538, 7.5464]],
+        "b": [[2.1866, 3.4614, 7.486], [0.3426, 4.0947, 6.2189]],
+        "width": 0.135,
+        "room_d": [0.0, 0.05]
+      },
+      "infill": {"bottom_z": 6.5591, "room_d": [0.0, 0.05]},
+      "studs": [{"at": [1.7925, 3.6371, 6.0279], "width": 0.12, "under": "brace-a", "room_d": [0.0, 0.05]}]
+    },
+    "5": {
+      "braces": {
+        "a": [[0.9842, -3.9356, 6.1702], [2.6941, -2.9981, 7.7296]],
+        "b": [[0.9608, -3.8901, 7.7491], [2.7177, -3.0439, 6.1409]],
+        "width": 0.135,
+        "room_d": [0.05, 0.12]
+      },
+      "rail": {"z": [6.5639, 6.7101], "room_d": [0.0, 0.05]},
+      "studs": [{"at": [2.2047, -3.3889, 6.0279], "width": 0.13, "under": "rail", "room_d": [0.0, 0.05]}]
+    },
+    "7": {
+      "braces": {
+        "a": [[3.9852, 0.9262, 6.4275], [3.0528, 2.6386, 7.8115]],
+        "b": [[3.9457, 0.9058, 7.7969], [3.0934, 2.6595, 6.4031]],
+        "width": 0.13,
+        "room_d": [0.05, 0.09]
+      },
+      "rail": {"z": [6.5883, 6.7296], "room_d": [0.0, 0.05]},
+      "infill": {"bottom_z": 6.5883, "top_z": 6.7442, "room_d": [0.05, 0.1]},
+      "studs": [
+        {"at": [3.3591, 2.3085, 6.0279], "width": 0.105, "under": "rail", "room_d": [0.0, 0.05]},
+        {"at": [3.8544, 1.3467, 6.0279], "width": 0.105, "under": "rail", "room_d": [0.0, 0.05]},
+        {"at": [3.5361, 1.8405, 7.7823], "width": 0.09, "from": "rail", "room_d": [0.0, 0.05]}
+      ]
+    }
+  },
+  "items": {
+    "sign-drive-krommenie": {
+      "flat": 0,
+      "quad": [[1.8636, 3.6121, 7.1244], [2.5731, 3.4094, 7.1487], [2.616, 3.4806, 6.6595], [1.9016, 3.6823, 6.6507]],
+      "room_d": [0.001, 0.016]
+    },
+    "sign-drive-panorama": {
+      "flat": 7,
+      "quad": [[3.308, 2.2613, 7.37], [3.7232, 1.2086, 7.3476], [3.771, 1.2145, 6.755], [3.3548, 2.2769, 6.7365]],
+      "room_d": [0.091, 0.116]
+    },
+    "sign-drive-exit-light": {"flat": 5, "centre": [1.807, -3.4493, 7.0737], "size": [0.36, 0.18], "room_d": [0.121, 0.147]},
+    "sign-drive-exit-light-n": {"flat": 0, "centre": [1.3006, 3.7488, 6.7335], "size": [0.36, 0.18], "room_d": [0.051, 0.076]},
+    "sign-drive-exit-board": {"top_edge": [[0.3821, 3.4143, 6.5269], [1.2057, 3.8041, 6.5211]], "height": 1.288, "thickness": 0.022},
+    "drive-extinguisher-photo-1": {
+      "corner": 0,
+      "quad": [[2.5244, 3.2018, 6.986], [2.8353, 2.9114, 6.9821], [2.8217, 2.9162, 6.6565], [2.5185, 3.1979, 6.6565]],
+      "proud": 0.018
+    },
+    "drive-extinguisher-2": {"corner": 0, "centre": [2.683, 2.983, 6.268]},
+    "drive-extinguisher-1": {"corner": 6, "centre": [2.934, -2.592, 6.565]},
+    "drive-hose-reel-1": {"flat": 5, "centre": [2.5691, -3.1599, 5.6575]}
+  },
+  "moved_with_wall": {
+    "about": "Not measured yet: moved straight out with the board face from where they stood on the old vertical wall. [flat, height of the item's top above floor-1]",
+    "flat": {
+      "drive-cabinet-1": [7, 2.24],
+      "drive-dustpan-1": [7, 1.56],
+      "drive-broom-1": [7, 1.66],
+      "drive-wall-rope-1": [6, 1.03],
+      "drive-se-wall-notice-1": [6, 1.35],
+      "sign-drive-notice": [6, 1.65],
+      "drive-camshaft-shelf-1": [3, 1.28],
+      "drive-nw-hanging-shelf-1": [1, 1.33],
+      "switch-box": [7, 1.19],
+      "coiled-ropes": [3, 1.15]
+    }
+  }
+}

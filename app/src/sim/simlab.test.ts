@@ -1,0 +1,40 @@
+import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { mkdtemp, readFile, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+
+import { scenarioNames } from "../../tools/simlab.ts";
+
+const cli = fileURLToPath(new URL("../../tools/simlab.ts", import.meta.url));
+test("lab CLI lists experiments and emits a repeatable CSV trace and labelled SVG", async t => {
+  const root = await mkdtemp(join(tmpdir(), "de-kat-lab-"));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const names = execFileSync(process.execPath, [cli, "--list"], { encoding: "utf8" }).trim().split("\n");
+  assert.deepEqual(names, scenarioNames);
+  assert.equal(new Set(names).size, names.length);
+  for (const v of [5, 7, 9]) for (const mode of ["loose","both"]) assert.ok(names.includes(`steady-${v}-${mode}`));
+  assert.ok(names.includes("working-rpm"));
+  const args = [cli, "brake-6rpm", "--out", root];
+  const summary = execFileSync(process.execPath, args, { encoding: "utf8" });
+  assert.match(summary, /first zero at/);
+  const file = join(root, "brake-6rpm", "trace.csv");
+  const data = await readFile(file, "utf8");
+  const [header, ...lines] = data.trim().split("\n");
+  const keys = header.split(",");
+  const rows = lines.map(line => line.split(",").map(Number));
+  assert.ok(rows.every(row => row.length === keys.length && row.every(Number.isFinite)));
+  assert.equal(rows[0][keys.indexOf("rpm")], 6);
+  const stop = rows.find(row => row[keys.indexOf("rpm")] === 0)!;
+  assert.ok(stop[keys.indexOf("time_s")] > 2 && stop[keys.indexOf("time_s")] < 25);
+  assert.ok(stop[keys.indexOf("brake_heat_J")] > 10000);
+  assert.ok(rows.every(row => Math.abs(row[keys.indexOf("energy_residual_J")]) < 1e-5));
+  const svg = await readFile(join(root, "brake-6rpm", "plot.svg"), "utf8");
+  assert.match(svg, /<title[^>]*>Apply the vang at 6 rpm/);
+  assert.match(svg, /<polyline points=/);
+  assert.doesNotMatch(svg, /NaN|Infinity/);
+  execFileSync(process.execPath, args);
+  assert.equal(await readFile(file, "utf8"), data);
+});

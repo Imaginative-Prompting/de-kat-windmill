@@ -1,0 +1,440 @@
+{
+  "camera": "df-2052-fence-nw",
+  "controls": [
+    {
+      "on": "part:base",
+      "his": [
+        885,
+        1140
+      ],
+      "model_xyz": [
+        2.7635,
+        3.0216,
+        6.3634
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:weeg",
+      "his": [
+        845,
+        740
+      ],
+      "model_xyz": [
+        2.8086,
+        2.9803,
+        7.4709
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:floor-1",
+      "his": [
+        1160,
+        1880
+      ],
+      "model_xyz": [
+        0.3050999999999999,
+        2.28,
+        5.29
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:weeg",
+      "his": [
+        3480,
+        700
+      ],
+      "model_xyz": [
+        0.2198,
+        -4.0897,
+        7.0112
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:floor-1",
+      "his": [
+        1980,
+        1540
+      ],
+      "model_xyz": [
+        0.9842,
+        0.5453999999999999,
+        5.29
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:drive-fence-3",
+      "features": [
+        {
+          "his": [
+            1180,
+            1575
+          ],
+          "model_xyz": [
+            -0.6440005748861801,
+            2.1069991986788255,
+            6.03499809688992
+          ],
+          "note": "NW left return end post top"
+        },
+        {
+          "his": [
+            1560,
+            1825
+          ],
+          "model_xyz": [
+            -1.377000607286712,
+            1.8409992879630148,
+            6.03499809688992
+          ],
+          "note": "NW front-left corner post top"
+        },
+        {
+          "his": [
+            2445,
+            1775
+          ],
+          "model_xyz": [
+            -1.6070006886534731,
+            1.172999315978522,
+            6.03499809688992
+          ],
+          "note": "NW center top rail"
+        },
+        {
+          "his": [
+            3005,
+            1785
+          ],
+          "model_xyz": [
+            -1.8387007315537318,
+            0.8207993442010977,
+            6.00499809688992
+          ],
+          "note": "NW right-mid top rail"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:spindle-wrap-n-1",
+      "on": "part:spindle-n",
+      "contacts": [
+        [
+          1740,
+          1280
+        ],
+        [
+          1760,
+          1460
+        ],
+        [
+          1780,
+          1640
+        ]
+      ]
+    },
+    {
+      "id": "obj:sign-drive-krommenie",
+      "features": [
+        {
+          "his": [
+            598,
+            882
+          ],
+          "model_xyz": [
+            1.545397220256785,
+            3.5243746698981098,
+            7.119999523162842
+          ],
+          "note": "top-left corner"
+        },
+        {
+          "his": [
+            780,
+            875
+          ],
+          "model_xyz": [
+            2.2951972721898737,
+            3.2454748095160406,
+            7.119999523162842
+          ],
+          "note": "top-right corner"
+        },
+        {
+          "his": [
+            772,
+            1052
+          ],
+          "model_xyz": [
+            2.2951972721898737,
+            3.2454748095160406,
+            6.539999523162842
+          ],
+          "note": "bottom-right corner"
+        },
+        {
+          "his": [
+            590,
+            1085
+          ],
+          "model_xyz": [
+            1.545397220256785,
+            3.5243746698981098,
+            6.539999523162842
+          ],
+          "note": "bottom-left corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:sign-drive-exit-light-n",
+      "on": "part:base",
+      "contacts": [
+        [
+          368,
+          1120
+        ],
+        [
+          424,
+          1112
+        ],
+        [
+          480,
+          1104
+        ]
+      ]
+    },
+    {
+      "id": "obj:guardrail-stair-0-1-down",
+      "features": [
+        {
+          "his": [
+            230,
+            2135
+          ],
+          "model_xyz": [
+            0.2596987958854786,
+            3.452899131117312,
+            5.293999046325683
+          ],
+          "note": "near-left stairwell post floor-1 base"
+        },
+        {
+          "his": [
+            850,
+            1880
+          ],
+          "model_xyz": [
+            0.700999584116756,
+            2.7806996485926274,
+            5.293999046325683
+          ],
+          "note": "near-middle stairwell post floor-1 base"
+        },
+        {
+          "his": [
+            1215,
+            1720
+          ],
+          "model_xyz": [
+            1.0006003264988972,
+            2.147599999908418,
+            5.293999046325683
+          ],
+          "note": "near-right stairwell post floor-1 base"
+        },
+        {
+          "his": [
+            1210,
+            1405
+          ],
+          "model_xyz": [
+            1.0006003264988972,
+            2.147599999908418,
+            6.149999046325684
+          ],
+          "note": "near-right stairwell post top"
+        },
+        {
+          "his": [
+            755,
+            1530
+          ],
+          "model_xyz": [
+            0.6301995612508187,
+            2.8001995655714955,
+            6.149999046325684
+          ],
+          "note": "near-middle stairwell post top"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:drive-extinguisher-photo-1",
+      "on": "part:base",
+      "contacts": [
+        [
+          915,
+          930
+        ],
+        [
+          1005,
+          925
+        ],
+        [
+          1010,
+          1030
+        ],
+        [
+          920,
+          1035
+        ]
+      ]
+    },
+    {
+      "id": "obj:sign-drive-exit-board",
+      "features": [
+        {
+          "his": [
+            415,
+            1215
+          ],
+          "model_xyz": [
+            1.2737497211175324,
+            3.522234835560024,
+            6.590000152587891
+          ],
+          "note": "edge-on EXIT board far-top corner"
+        },
+        {
+          "his": [
+            495,
+            1275
+          ],
+          "model_xyz": [
+            0.5589496282004112,
+            3.209335047823319,
+            6.590000152587891
+          ],
+          "note": "edge-on EXIT board near-top corner"
+        },
+        {
+          "his": [
+            530,
+            1520
+          ],
+          "model_xyz": [
+            0.5589496282004112,
+            3.209335047823319,
+            6.050000152587891
+          ],
+          "note": "edge-on EXIT board near-mid edge"
+        },
+        {
+          "his": [
+            565,
+            1785
+          ],
+          "model_xyz": [
+            0.5589496282004112,
+            3.209335047823319,
+            5.5100001525878906
+          ],
+          "note": "edge-on EXIT board near-bottom corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:drive-north-trash-barrel-1",
+      "reason": "floor-1 base occluded behind foreground stairwell guardrail obj:guardrail-stair-0-1-down in df-2052-fence-nw"
+    },
+    {
+      "id": "obj:display-gf-south-3bay-art",
+      "reason": "ground-floor display below floor-1 pit opening, occluded behind foreground drive-fence-3 and floor-1 planking in df-2052-fence-nw"
+    },
+    {
+      "id": "obj:prop-gf-north-ne-cabinets-and-signs",
+      "reason": "ground-floor cabinets/signs below floor-1 stair-0-1-down opening, occluded behind stairwell rail and floor-1 planking in df-2052-fence-nw"
+    },
+    {
+      "id": "obj:stair-1-2-flat-4",
+      "reason": "clipped at extreme far-right frame edge (x>3740) with floor-1 base outside frame in df-2052-fence-nw"
+    },
+    {
+      "id": "obj:sign-ground-verfwaren",
+      "reason": "occluded below foreground picket fence in df-2052-fence-nw"
+    },
+    {
+      "id": "obj:stair-1-2-east",
+      "reason": "occluded behind spindle-n and lantern in df-2052-fence-nw"
+    },
+    {
+      "id": "red-room",
+      "reason": "below floor-1 deck in df-2052-fence-nw"
+    },
+    {
+      "id": "runner-plaque",
+      "reason": "below floor-1 deck in df-2052-fence-nw"
+    },
+    {
+      "id": "obj:drive-barrel-1",
+      "reason": "distant stacked barrels partially occluded behind stair rail in df-2052-fence-nw (measured in df-2052-barrels)"
+    },
+    {
+      "id": "obj:drive-barrel-2",
+      "reason": "distant stacked barrels partially occluded behind stair rail in df-2052-fence-nw (measured in df-2052-barrels)"
+    },
+    {
+      "id": "obj:drive-barrel-7",
+      "reason": "distant top-tier barrel in df-2052-fence-nw (measured in df-2052-barrels)"
+    },
+    {
+      "id": "obj:drive-cabinet-1",
+      "reason": "distant wall cabinet partially clipped behind timber beam in df-2052-fence-nw (measured in df-2052-barrels)"
+    },
+    {
+      "id": "obj:drive-extinguisher-2",
+      "reason": "distant NE post extinguisher in df-2052-fence-nw (measured in df-2052-barrels)"
+    },
+    {
+      "id": "obj:sign-drive-panorama",
+      "reason": "distant panorama board partially occluded behind spindle-n beam in df-2052-fence-nw (measured in df-2052-barrels)"
+    },
+    {
+      "id": "obj:drive-fence-1",
+      "reason": "distant SE fence behind cam wheel in df-2052-fence-nw (measured in df-2052-wrap-s)"
+    },
+    {
+      "id": "obj:drive-fence-2",
+      "reason": "distant E fence across pit in df-2052-fence-nw (measured in df-2052-fence-ne)"
+    },
+    {
+      "id": "stair-0-1-down",
+      "reason": "lower stair-0-1-down on floor-0, blocked in shadow below foreground stairwell rail in df-2052-fence-nw"
+    },
+    {
+      "id": "obj:lantern-drive-2",
+      "reason": "real lantern-drive-2 hangs ~30 cm higher near the ceiling and lies clipped off the extreme top-right frame corner (x>3840, y<0) in df-2052-fence-nw"
+    },
+    {
+      "id": "obj:drive-south-green-barrel-1",
+      "reason": "completely occluded behind foreground structural upright post at far-right frame edge (x=3480..3840) in df-2052-fence-nw"
+    },
+    {
+      "id": "obj:prop-gf-ne-tv-garland-and-boards",
+      "reason": "ground-floor wall boards below floor-1 stair-0-1-down opening, occluded behind stairwell enclosure and shadow in df-2052-fence-nw"
+    }
+  ]
+}

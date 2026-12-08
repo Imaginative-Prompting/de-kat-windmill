@@ -1,0 +1,503 @@
+{
+  "index": 51,
+  "batch": 11,
+  "wp": "WP-24c",
+  "id": "exterior-projected",
+  "name": "Exterior camera-projected PBR (IMG_2065, IMG_2058, IMG_2051, IMG_2042)",
+  "where_used": "Mill exterior opening & stage views: shed tarred walls/doors, red pantile roofs, mossy/netted thatched body, wet stage deck, mint stage skirt, and drying shed with chalk racks",
+  "contract_parts": [
+    "shed",
+    "thatch",
+    "stage",
+    "weeg",
+    "drying-shed"
+  ],
+  "scale_m": [
+    1.0,
+    1.0
+  ],
+  "scale_notes": "Non-overlapping [0,1] UVMap_Footage projection atlases (blender/projection/wp24c_uv.py); omit uv_scale_m on extras.library.",
+  "sources": [
+    {
+      "role": "Water-side full exterior camera projection",
+      "provider": "Imaginative Prompting footage (De Kat, Zaanse Schans)",
+      "asset_id": "IMG_2065.jpeg",
+      "url": "local://data/capture-2026-11-30/IMG_2065.jpeg",
+      "license": "Project footage (Imaginative Prompting, 2026-11-30)"
+    },
+    {
+      "role": "North-east exterior camera projection",
+      "provider": "Imaginative Prompting footage (De Kat, Zaanse Schans)",
+      "asset_id": "IMG_2058.jpeg",
+      "url": "local://data/capture-2026-11-30/IMG_2058.jpeg",
+      "license": "Project footage (Imaginative Prompting, 2026-11-30)"
+    },
+    {
+      "role": "Stage deck, mint skirt & lower netted thatch close-up projections",
+      "provider": "Imaginative Prompting footage (De Kat, Zaanse Schans)",
+      "asset_id": "IMG_2051.mov (f195) & IMG_2042.mov (f93)",
+      "url": "local://data/capture-2026-11-30/IMG_2051.mov",
+      "license": "Project footage (Imaginative Prompting, 2026-11-30)"
+    }
+  ],
+  "footage_provenance": {
+    "source_glb": "blender/out/mill-grey.glb",
+    "source_glb_sha256": "f3b85ed2ff5517d797d8334f0a082834d2f7b36f8645ffd907ff1e89c796cfa8",
+    "cameras": {
+      "2065": {
+        "file_rel": "data/capture-2026-11-30/IMG_2065.jpeg",
+        "rms_px": 31.572712281568645
+      },
+      "2058": {
+        "file_rel": "data/capture-2026-11-30/IMG_2058.jpeg",
+        "rms_px": 24.680625358924193
+      },
+      "i2051_f0195": {
+        "file_rel": "local/projection/exterior/frames/i2051_w2_f0195.png",
+        "rms_px": 30.65
+      },
+      "i2042_f0093": {
+        "file_rel": "local/projection/exterior/frames/i2042_w2_f0093.png",
+        "rms_px": 58.3
+      }
+    },
+    "uv_module": "blender/projection/wp24c_uv.py",
+    "projection_script": "blender/projection/project_wp24c.py",
+    "fusion_script": "tools/projection/fuse_exterior.py",
+    "delight_stage_exterior": {
+      "method": "UV0-to-UV1 lightmap inverse rendering against app/public/bake/stage-exterior/lightmap_2k.ktx2 + mill-stage-exterior.glb (NeutralToneMapping, exposure=0.92, threejs_lightMapIntensity=7.068583, calibration_rgb=[1.05,1.02,0.96], orm.r AO).",
+      "status": "OBSERVED_DELIT"
+    },
+    "release6_drop2_reprojection": {
+      "method": "Re-projected stage-deck (per-bay tangential wet-pine fill via TEXCOORD_2 + de-lit 2042 & refit 2051 rms 22.7 px), stage-skirt (1.20 m beveled Zaans mint clapboards z=7.27..8.30 m via wp24c_uv z_hi=8.32), and thatch-body (4K-locked 8.30 m eave + lower netted belt + upper mossy cone, ghost-window & beam/wheel excluded) onto Release 6 hotfix (eda45dc) geometry.",
+      "source_glb": "blender/out/mill-grey.glb (eda45dc)"
+    },
+    "release7_2058_building_delight": {
+      "method": "De-lit 2058-visible shed-walls (East/North top half), shed-roof (East slope top half), and thatch-body (NE upper cone facing az +65.5 deg) against final stage-exterior bake (38a6ef6), leaving 2065 West/South charts and 2051 SW lower thatch untouched.",
+      "reference": "review/engine/proof-r6-final/2058 (app p50 41.6 vs the 30.1)"
+    },
+    "release7_stage_skirt_reprojection": {
+      "method": "Re-projected exterior-projected/stage-skirt onto 40882ee (visitor door moved Flat 1 -> Flat 2, closed door added on Flat 4) from solved i2051_f0195 + i2042_f0093 cameras, masking dark frames, red brackets, and green netting.",
+      "source_glb": "blender/out/mill-grey.glb (40882ee)"
+    },
+    "release7_drop2_reprojection": {
+      "method": "Combined post-Drop-2 (52b57af) re-projection of stage-skirt (Flat-2/4 doors, Flat-7 brackets, SE gate) and thatch-body (upper thatch windows F3/F7 + Flat-4 notch, ghost-window masked) preserving R7 2058 NE upper cone de-light and R7 2051 SW lower netted belt lift.",
+      "source_glb": "blender/out/mill-grey.glb (52b57af)"
+    },
+    "release7_793ea4e_stage_skirt": {
+      "method": "Re-masked exterior-projected/stage-skirt on 793ea4e (ed6a1d08): skipped Flat-0 seam-wrapping wide triangles (u-span>0.25), masked both old & new Flat-7 weeg bracket footprints (obj:weeg-bracket-flat-7-1/2), and rejected cast-shadow/foreground-post pixels so painted pale Zaans mint clapboards are completely ghost-free.",
+      "source_glb": "blender/out/mill-grey.glb (793ea4e, ed6a1d08)"
+    },
+    "release8_cd8199d_reprojection": {
+      "method": "Release 8 (cd8199d / d9c17167) ghost-window & seam re-mask of exterior-projected/{stage-skirt, thatch-body}: skipped seam-wrapping wide triangles (u-span>0.25), dynamically masked ALL current GLB stage/thatch windows & doors (window-thatch-flat-0/2/3/4/7, window-flat-0/3, door-flat-2/4, weeg-bracket-flat-7-1/2) plus pre-cd8199d moved window footprints (window-thatch-flat-0/3, window-flat-0 s=0.64->0.59), preserving calibrated R7 2058 NE upper cone de-light and R7 2051 SW lower netted belt lift.",
+      "source_glb": "blender/out/mill-grey.glb (cd8199d, d9c17167)"
+    },
+    "release8_fa06903_shed_reprojection": {
+      "method": "Re-projected exterior-projected/{shed-walls, shed-roof, drying-shed} onto fa06903 (+0.88 m ENE site-origin shift + corrected north/east shed openings) from octagon-only exterior cameras (24c17b1: 2058 @ 48mm, 2065 @ 48mm, ext-2068 @ 125.22mm); dynamically masked all shed doors/windows/signs and rejected sail/sky/green-fascia streaks while preserving R7 2058 top-half de-light calibration.",
+      "cameras": "blender/bake/cameras_exterior_octagon_only.json (24c17b1)"
+    },
+    "release10_pantile_roof_fit": {
+      "method": "Calibrated shed-roof (W & E slopes) and drying-shed top pantile band to the dark brown terracotta via app/tools/surface-pair.py on 2065, ext-2068, and 2058 under stage-exterior light; raised matte clay roughness to suppress grazing sky-sheen washout.",
+      "w_gain_lin": [
+        0.45,
+        0.54,
+        0.65
+      ],
+      "e_gain_lin": [
+        0.185,
+        0.21,
+        0.235
+      ],
+      "dry_gain_lin": [
+        0.34,
+        0.48,
+        0.58
+      ],
+      "roughness_range": [
+        0.92,
+        0.96
+      ]
+    }
+  },
+  "pbr": {
+    "target_srgb_hex": "#3f3831",
+    "target_note": "Per-texel BVH visibility-projected exterior photos (sky, people, reeds, water, sails, tail, and wet-glare masked) feathered cleanly over harmonized overcast D65 tileable PBR maps.",
+    "roughness_range": [
+      0.35,
+      0.98
+    ],
+    "metallic": 0.0,
+    "normal_strength": 1.0,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "shed-walls",
+      "label": "Photo-projected exterior black tarred shed walls & west door (IMG_2065 + IMG_2058)",
+      "blender_name": "mat_proj_ext_shed_walls",
+      "target_srgb_hex": "#1a1a1f",
+      "achieved_median_srgb_hex": "#141418",
+      "projected_part": "part:shed",
+      "projected_slots": [
+        2,
+        4
+      ],
+      "covered_texels": 199548,
+      "addressable_texels": 464163,
+      "coverage_pct": 42.99,
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/exterior-projected/shed-walls_basecolor_2k.png",
+          "normal": "assets/materials/exterior-projected/shed-walls_normal_2k.png",
+          "roughness": "assets/materials/exterior-projected/shed-walls_roughness_2k.png",
+          "ao": "assets/materials/exterior-projected/shed-walls_ao_2k.png",
+          "orm": "assets/materials/exterior-projected/shed-walls_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/exterior-projected/shed-walls_basecolor_1k.png",
+          "normal": "assets/materials/exterior-projected/shed-walls_normal_1k.png",
+          "roughness": "assets/materials/exterior-projected/shed-walls_roughness_1k.png",
+          "ao": "assets/materials/exterior-projected/shed-walls_ao_1k.png",
+          "orm": "assets/materials/exterior-projected/shed-walls_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/exterior-projected/shed-walls_basecolor_2k.ktx2",
+          "normal": "app/public/textures/exterior-projected/shed-walls_normal_2k.ktx2",
+          "roughness": "app/public/textures/exterior-projected/shed-walls_roughness_2k.ktx2",
+          "ao": "app/public/textures/exterior-projected/shed-walls_ao_2k.ktx2",
+          "orm": "app/public/textures/exterior-projected/shed-walls_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/exterior-projected/shed-walls_basecolor_1k.ktx2",
+          "normal": "app/public/textures/exterior-projected/shed-walls_normal_1k.ktx2",
+          "roughness": "app/public/textures/exterior-projected/shed-walls_roughness_1k.ktx2",
+          "ao": "app/public/textures/exterior-projected/shed-walls_ao_1k.ktx2",
+          "orm": "app/public/textures/exterior-projected/shed-walls_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/exterior-projected/shed-walls_basecolor.ktx2",
+          "normal": "app/public/textures-phone/exterior-projected/shed-walls_normal.ktx2",
+          "orm": "app/public/textures-phone/exterior-projected/shed-walls_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/exterior-projected/shed-walls_basecolor.ktx2",
+          "orm": "app/public/textures-preview/exterior-projected/shed-walls_orm.ktx2"
+        }
+      },
+      "delight_mode": "stage-exterior-lightmap-uv0"
+    },
+    {
+      "id": "shed-roof",
+      "label": "Photo-projected exterior weathered red pantile shed roofs (IMG_2065 + IMG_2058)",
+      "blender_name": "mat_proj_ext_shed_roof",
+      "target_srgb_hex": "#3e2d27",
+      "achieved_median_srgb_hex": "#42372c",
+      "projected_part": "part:shed",
+      "projected_slots": [
+        1
+      ],
+      "covered_texels": 516617,
+      "addressable_texels": 702948,
+      "coverage_pct": 73.49,
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/exterior-projected/shed-roof_basecolor_2k.png",
+          "normal": "assets/materials/exterior-projected/shed-roof_normal_2k.png",
+          "roughness": "assets/materials/exterior-projected/shed-roof_roughness_2k.png",
+          "ao": "assets/materials/exterior-projected/shed-roof_ao_2k.png",
+          "orm": "assets/materials/exterior-projected/shed-roof_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/exterior-projected/shed-roof_basecolor_1k.png",
+          "normal": "assets/materials/exterior-projected/shed-roof_normal_1k.png",
+          "roughness": "assets/materials/exterior-projected/shed-roof_roughness_1k.png",
+          "ao": "assets/materials/exterior-projected/shed-roof_ao_1k.png",
+          "orm": "assets/materials/exterior-projected/shed-roof_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/exterior-projected/shed-roof_basecolor_2k.ktx2",
+          "normal": "app/public/textures/exterior-projected/shed-roof_normal_2k.ktx2",
+          "roughness": "app/public/textures/exterior-projected/shed-roof_roughness_2k.ktx2",
+          "ao": "app/public/textures/exterior-projected/shed-roof_ao_2k.ktx2",
+          "orm": "app/public/textures/exterior-projected/shed-roof_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/exterior-projected/shed-roof_basecolor_1k.ktx2",
+          "normal": "app/public/textures/exterior-projected/shed-roof_normal_1k.ktx2",
+          "roughness": "app/public/textures/exterior-projected/shed-roof_roughness_1k.ktx2",
+          "ao": "app/public/textures/exterior-projected/shed-roof_ao_1k.ktx2",
+          "orm": "app/public/textures/exterior-projected/shed-roof_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/exterior-projected/shed-roof_basecolor.ktx2",
+          "normal": "app/public/textures-phone/exterior-projected/shed-roof_normal.ktx2",
+          "orm": "app/public/textures-phone/exterior-projected/shed-roof_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/exterior-projected/shed-roof_basecolor.ktx2",
+          "orm": "app/public/textures-preview/exterior-projected/shed-roof_orm.ktx2"
+        }
+      },
+      "delight_mode": "stage-exterior-lightmap-uv0"
+    },
+    {
+      "id": "thatch-body",
+      "label": "Photo-projected exterior mossy reed thatch & netted skirt (IMG_2065 + IMG_2058 + IMG_2051/2042)",
+      "blender_name": "mat_proj_ext_thatch_body",
+      "target_srgb_hex": "#413d35",
+      "achieved_median_srgb_hex": "#615747",
+      "projected_part": "part:thatch",
+      "projected_slots": [
+        0,
+        2
+      ],
+      "covered_texels": 261854,
+      "addressable_texels": 851620,
+      "coverage_pct": 30.75,
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/exterior-projected/thatch-body_basecolor_2k.png",
+          "normal": "assets/materials/exterior-projected/thatch-body_normal_2k.png",
+          "roughness": "assets/materials/exterior-projected/thatch-body_roughness_2k.png",
+          "ao": "assets/materials/exterior-projected/thatch-body_ao_2k.png",
+          "orm": "assets/materials/exterior-projected/thatch-body_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/exterior-projected/thatch-body_basecolor_1k.png",
+          "normal": "assets/materials/exterior-projected/thatch-body_normal_1k.png",
+          "roughness": "assets/materials/exterior-projected/thatch-body_roughness_1k.png",
+          "ao": "assets/materials/exterior-projected/thatch-body_ao_1k.png",
+          "orm": "assets/materials/exterior-projected/thatch-body_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/exterior-projected/thatch-body_basecolor_2k.ktx2",
+          "normal": "app/public/textures/exterior-projected/thatch-body_normal_2k.ktx2",
+          "roughness": "app/public/textures/exterior-projected/thatch-body_roughness_2k.ktx2",
+          "ao": "app/public/textures/exterior-projected/thatch-body_ao_2k.ktx2",
+          "orm": "app/public/textures/exterior-projected/thatch-body_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/exterior-projected/thatch-body_basecolor_1k.ktx2",
+          "normal": "app/public/textures/exterior-projected/thatch-body_normal_1k.ktx2",
+          "roughness": "app/public/textures/exterior-projected/thatch-body_roughness_1k.ktx2",
+          "ao": "app/public/textures/exterior-projected/thatch-body_ao_1k.ktx2",
+          "orm": "app/public/textures/exterior-projected/thatch-body_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/exterior-projected/thatch-body_basecolor.ktx2",
+          "normal": "app/public/textures-phone/exterior-projected/thatch-body_normal.ktx2",
+          "orm": "app/public/textures-phone/exterior-projected/thatch-body_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/exterior-projected/thatch-body_basecolor.ktx2",
+          "orm": "app/public/textures-preview/exterior-projected/thatch-body_orm.ktx2"
+        }
+      },
+      "delight_mode": "stage-exterior-lightmap-uv0",
+      "detail": {
+        "material": "ext-reed-thatch",
+        "variant": "netted",
+        "strength": 2.2
+      }
+    },
+    {
+      "id": "stage-deck",
+      "label": "Photo-projected wet chevron oak stage deck planks (IMG_2051 + IMG_2042)",
+      "blender_name": "mat_proj_ext_stage_deck",
+      "target_srgb_hex": "#373430",
+      "achieved_median_srgb_hex": "#5b5249",
+      "projected_part": "part:stage",
+      "projected_slots": [
+        0
+      ],
+      "covered_texels": 72588,
+      "addressable_texels": 468636,
+      "coverage_pct": 15.49,
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/exterior-projected/stage-deck_basecolor_2k.png",
+          "normal": "assets/materials/exterior-projected/stage-deck_normal_2k.png",
+          "roughness": "assets/materials/exterior-projected/stage-deck_roughness_2k.png",
+          "ao": "assets/materials/exterior-projected/stage-deck_ao_2k.png",
+          "orm": "assets/materials/exterior-projected/stage-deck_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/exterior-projected/stage-deck_basecolor_1k.png",
+          "normal": "assets/materials/exterior-projected/stage-deck_normal_1k.png",
+          "roughness": "assets/materials/exterior-projected/stage-deck_roughness_1k.png",
+          "ao": "assets/materials/exterior-projected/stage-deck_ao_1k.png",
+          "orm": "assets/materials/exterior-projected/stage-deck_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/exterior-projected/stage-deck_basecolor_2k.ktx2",
+          "normal": "app/public/textures/exterior-projected/stage-deck_normal_2k.ktx2",
+          "roughness": "app/public/textures/exterior-projected/stage-deck_roughness_2k.ktx2",
+          "ao": "app/public/textures/exterior-projected/stage-deck_ao_2k.ktx2",
+          "orm": "app/public/textures/exterior-projected/stage-deck_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/exterior-projected/stage-deck_basecolor_1k.ktx2",
+          "normal": "app/public/textures/exterior-projected/stage-deck_normal_1k.ktx2",
+          "roughness": "app/public/textures/exterior-projected/stage-deck_roughness_1k.ktx2",
+          "ao": "app/public/textures/exterior-projected/stage-deck_ao_1k.ktx2",
+          "orm": "app/public/textures/exterior-projected/stage-deck_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/exterior-projected/stage-deck_basecolor.ktx2",
+          "normal": "app/public/textures-phone/exterior-projected/stage-deck_normal.ktx2",
+          "orm": "app/public/textures-phone/exterior-projected/stage-deck_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/exterior-projected/stage-deck_basecolor.ktx2",
+          "orm": "app/public/textures-preview/exterior-projected/stage-deck_orm.ktx2"
+        }
+      },
+      "delight_mode": "stage-exterior-lightmap-uv0",
+      "detail": {
+        "material": "ext-stage-deck",
+        "variant": "chevron-wet",
+        "strength": 1.0
+      }
+    },
+    {
+      "id": "stage-skirt",
+      "label": "Photo-projected mint-green octagonal stage skirt clapboard & window (IMG_2051)",
+      "blender_name": "mat_proj_ext_stage_skirt",
+      "target_srgb_hex": "#98ca92",
+      "achieved_median_srgb_hex": "#bdecb5",
+      "projected_part": "part:weeg",
+      "projected_slots": [
+        0
+      ],
+      "covered_texels": 89794,
+      "addressable_texels": 794352,
+      "coverage_pct": 11.3,
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/exterior-projected/stage-skirt_basecolor_2k.png",
+          "normal": "assets/materials/exterior-projected/stage-skirt_normal_2k.png",
+          "roughness": "assets/materials/exterior-projected/stage-skirt_roughness_2k.png",
+          "ao": "assets/materials/exterior-projected/stage-skirt_ao_2k.png",
+          "orm": "assets/materials/exterior-projected/stage-skirt_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/exterior-projected/stage-skirt_basecolor_1k.png",
+          "normal": "assets/materials/exterior-projected/stage-skirt_normal_1k.png",
+          "roughness": "assets/materials/exterior-projected/stage-skirt_roughness_1k.png",
+          "ao": "assets/materials/exterior-projected/stage-skirt_ao_1k.png",
+          "orm": "assets/materials/exterior-projected/stage-skirt_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/exterior-projected/stage-skirt_basecolor_2k.ktx2",
+          "normal": "app/public/textures/exterior-projected/stage-skirt_normal_2k.ktx2",
+          "roughness": "app/public/textures/exterior-projected/stage-skirt_roughness_2k.ktx2",
+          "ao": "app/public/textures/exterior-projected/stage-skirt_ao_2k.ktx2",
+          "orm": "app/public/textures/exterior-projected/stage-skirt_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/exterior-projected/stage-skirt_basecolor_1k.ktx2",
+          "normal": "app/public/textures/exterior-projected/stage-skirt_normal_1k.ktx2",
+          "roughness": "app/public/textures/exterior-projected/stage-skirt_roughness_1k.ktx2",
+          "ao": "app/public/textures/exterior-projected/stage-skirt_ao_1k.ktx2",
+          "orm": "app/public/textures/exterior-projected/stage-skirt_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 512,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/exterior-projected/stage-skirt_basecolor.ktx2",
+          "normal": "app/public/textures-phone/exterior-projected/stage-skirt_normal.ktx2",
+          "orm": "app/public/textures-phone/exterior-projected/stage-skirt_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/exterior-projected/stage-skirt_basecolor.ktx2",
+          "orm": "app/public/textures-preview/exterior-projected/stage-skirt_orm.ktx2"
+        }
+      },
+      "delight_mode": "stage-exterior-lightmap-uv0",
+      "detail": {
+        "material": "ext-mill-paint",
+        "variant": "skirt-green",
+        "strength": 1.0
+      }
+    },
+    {
+      "id": "drying-shed",
+      "label": "Photo-projected drying shed walls, red pantile roof & chalk-block racks (IMG_2065)",
+      "blender_name": "mat_proj_ext_drying_shed",
+      "target_srgb_hex": "#7a5545",
+      "achieved_median_srgb_hex": "#5b4238",
+      "projected_part": "part:drying-shed",
+      "projected_slots": [
+        0,
+        1,
+        2
+      ],
+      "covered_texels": 207637,
+      "addressable_texels": 698501,
+      "coverage_pct": 29.73,
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/exterior-projected/drying-shed_basecolor_2k.png",
+          "normal": "assets/materials/exterior-projected/drying-shed_normal_2k.png",
+          "roughness": "assets/materials/exterior-projected/drying-shed_roughness_2k.png",
+          "ao": "assets/materials/exterior-projected/drying-shed_ao_2k.png",
+          "orm": "assets/materials/exterior-projected/drying-shed_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/exterior-projected/drying-shed_basecolor_1k.png",
+          "normal": "assets/materials/exterior-projected/drying-shed_normal_1k.png",
+          "roughness": "assets/materials/exterior-projected/drying-shed_roughness_1k.png",
+          "ao": "assets/materials/exterior-projected/drying-shed_ao_1k.png",
+          "orm": "assets/materials/exterior-projected/drying-shed_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/exterior-projected/drying-shed_basecolor_2k.ktx2",
+          "normal": "app/public/textures/exterior-projected/drying-shed_normal_2k.ktx2",
+          "roughness": "app/public/textures/exterior-projected/drying-shed_roughness_2k.ktx2",
+          "ao": "app/public/textures/exterior-projected/drying-shed_ao_2k.ktx2",
+          "orm": "app/public/textures/exterior-projected/drying-shed_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/exterior-projected/drying-shed_basecolor_1k.ktx2",
+          "normal": "app/public/textures/exterior-projected/drying-shed_normal_1k.ktx2",
+          "roughness": "app/public/textures/exterior-projected/drying-shed_roughness_1k.ktx2",
+          "ao": "app/public/textures/exterior-projected/drying-shed_ao_1k.ktx2",
+          "orm": "app/public/textures/exterior-projected/drying-shed_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/exterior-projected/drying-shed_basecolor.ktx2",
+          "normal": "app/public/textures-phone/exterior-projected/drying-shed_normal.ktx2",
+          "orm": "app/public/textures-phone/exterior-projected/drying-shed_orm.ktx2"
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/exterior-projected/drying-shed_basecolor.ktx2",
+          "orm": "app/public/textures-preview/exterior-projected/drying-shed_orm.ktx2"
+        }
+      },
+      "delight_mode": "stage-exterior-lightmap-uv0"
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "ktx2_encoding": {
+    "tool": "basisu 2.50.0",
+    "desktop_2k": "UASTC LDR 4x4 + Zstandard supercompression, mipmaps",
+    "phone": "ETC1S q=180 (color) / q=160 (512 ORM) / UASTC RDO l=10+Zstd (512 normal), mipmaps"
+  }
+}

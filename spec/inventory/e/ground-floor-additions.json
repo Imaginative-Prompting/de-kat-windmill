@@ -1,0 +1,329 @@
+{
+  "floor": "ground-floor",
+  "pass": "e",
+  "auditor": "audit-e",
+  "date": "2026-12-01",
+  "compared_against": "spec/inventory/ground-floor.json (116 items, commit 25773bc)",
+  "proof_sheets": [
+    "review/audit-e/pass-d-verification-proof.jpg",
+    "review/audit-e/additions-and-errors-proof.jpg"
+  ],
+  "search_method": {
+    "clips_audited": [
+      {
+        "clip": "IMG_2053.mov",
+        "total_frames": 1877,
+        "frames_inspected": 1877,
+        "how": "Every single one of all 1,877 1080p proxy frames in local/track/2053/frames/ rendered into 63 labeled 5x6 contact sheets (576x324 per tile with exact presentation ordinal, PTS-derived time_s, and Laplacian sharpness) and visually inspected in full, plus 76 native 4K (3840x2160) frames extracted by exact presentation ordinal via ffmpeg select=eq(n,k) and examined at 1:1 native-resolution crops across all 5 ground-floor zones (NE/North, East/SE, South/SW, West/Kapperij, Red Room/Ceiling) and every Pass D item."
+      },
+      {
+        "clip": "IMG_2036.mov",
+        "total_frames": 300,
+        "frames_inspected": 300,
+        "how": "All 300 frames decoded at 1080p with exact ffprobe presentation ordinals and PTS, rendered into 10 labeled contact sheets and visually inspected in full, plus 3 native 4K frames (f0120 S=768.8, f0153 S=764.5, f0265 S=764.0) inspected at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2054.mov",
+        "total_frames": 199,
+        "frames_inspected": 199,
+        "how": "All 199 frames decoded at 1080p with exact ffprobe presentation ordinals and PTS, rendered into 7 labeled contact sheets and visually inspected in full, plus 2 native 4K frames (f0003 S=376, f0169 S=536) inspected in full."
+      },
+      {
+        "clip": "IMG_2056.jpeg",
+        "total_frames": 1,
+        "frames_inspected": 1,
+        "how": "Native 5712x4284 still EXIF-transposed upright (4284x5712) and visually inspected in full."
+      }
+    ],
+    "summary": "All 2,376 ground-floor video frames plus IMG_2056.jpeg inspected with fresh eyes; 81 native 4K frames and 60+ 1:1 crops examined. Confirmed ALL 4 Pass D additions, ALL 3 Pass D major corrections, and ALL 5 Pass D minor description refinements at native 4K. Found 2 additions (1 brand-new unrecorded physical fixture in the NE corner + 1 standalone split-out with 4K plan_points for the pair of SW ceiling spotlights), 1 duplicate/non-existent item to remove (prop-gf-east-entree-bin duplicates gf-prop-trash-barrel-east-column), 1 misdescription (gf-prop-redroom-ene-hanging-garland is a square-framed 2x2 four-circle evergreen Christmas wreath with red-and-white patterned ribbon, matching the North and SW wreaths), and 3 stale post-Pass-D merge text defects (gf-lamp-hanging-lanterns.relative_position, boundary entries for gf-wall-east-partition and gf-wall-redroom-enclosure, and 'raw chalk boulder' references on 3 South wall items)."
+  },
+  "items": [
+    {
+      "id": "e-prop-ne-corner-mortised-sail-stock",
+      "kind": "prop",
+      "description": "Tall weathered light-wood vertical mortised windmill timber / sail-stock section (roede) with a vertical row of square mortise slots cut along its face, standing upright in the NE corner immediately between gf-door-souvenir-exit and batten '2' of wall-gf-ne-tv-panel, paired with a narrow slanted wooden rail/strut running diagonally down in front of plank discs '2D'-'2F' toward the north end of gf-prop-bench-ne-tv-wall.",
+      "relative_position": "Standing upright on the floor in the NE corner immediately right (south) of gf-door-souvenir-exit and immediately left (north) of batten '2' on wall-gf-ne-tv-panel, directly north of gf-prop-bench-ne-tv-wall.",
+      "size": "approx 0.20 m wide x 0.12 m deep x 1.7-1.9 m tall (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2053",
+          "frame": 0,
+          "pts": 0,
+          "time_s": 0.0,
+          "where": "center-left foreground standing upright between Souvenirs/Exit door and batten '2', with angled diagonal rail in front of discs 2D-2F"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 3,
+          "pts": 105,
+          "time_s": 0.175,
+          "where": "sharpest close-up of weathered vertical mortised timber showing 5 rectangular mortise slots and round peg hole beside batten '2', plus angled diagonal rail"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 5,
+          "pts": 175,
+          "time_s": 0.291667,
+          "where": "center-left between Souvenirs/Exit door and batten '2'"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 751,
+          "pts": 26285,
+          "time_s": 43.808333,
+          "where": "far middle-left oblique view from south end of NE bench showing the diagonal timber frame/brace projecting out at the north end of wall-gf-ne-tv-panel"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "frame": 3,
+          "pts": 105,
+          "time_s": 0.175,
+          "pixels": [
+            [1345, 700],
+            [1445, 700],
+            [1560, 2150],
+            [1325, 2150],
+            [1650, 1515],
+            [1850, 2150]
+          ],
+          "image_size": [3840, 2160]
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 751,
+          "pts": 26285,
+          "time_s": 43.808333,
+          "pixels": [
+            [390, 620],
+            [520, 960],
+            [275, 1020]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "e-lamp-sw-ceiling-spotlights",
+      "kind": "lamp",
+      "description": "Pair of cylindrical dark/brushed-metal ceiling-mounted directional spotlights screwed directly into the timber ceiling planks above gf-cabinet-sw-red-apothecary and gf-board-south-hinged-photo-rack, fed by the black cable rising from c-prop-sw-red-cabinet-top-box (previously mentioned only briefly inside gf-lamp-hanging-lanterns description without standalone entry, count, or plan_points).",
+      "relative_position": "Mounted under the SW timber ceiling planks directly above gf-cabinet-sw-red-apothecary and east of the SW corner knee brace, aligned roughly east-west above the red cabinet crest and hinged photo rack.",
+      "size": "each fixture approx 0.10 m diameter x 0.16 m long (estimated), spaced ~0.35 m apart",
+      "evidence": [
+        {
+          "clip": "IMG_2053",
+          "frame": 1744,
+          "pts": 61040,
+          "time_s": 101.733333,
+          "where": "upper-center-left directly above 'VERFMOLEN DE KAT ANNO 1782' crest and white speaker/power box, with black cable running up from box to ceiling"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 1748,
+          "pts": 61180,
+          "time_s": 101.966667,
+          "where": "upper-center-left above red apothecary cabinet crest"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2053",
+          "frame": 1744,
+          "pts": 61040,
+          "time_s": 101.733333,
+          "pixels": [
+            [1350, 115],
+            [1345, 200],
+            [1625, 225],
+            [1620, 315]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    }
+  ],
+  "pass_d_verification": {
+    "additions_checked": [
+      {
+        "id": "d-board-wsw-dark-panel-behind-casks",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2053 f1135, f1149, f1153 confirm a large smooth dark charcoal/black rectangular board or shutter mounted flush on gf-wall-west-exterior directly behind the two horizontal casks and post c4."
+      },
+      {
+        "id": "d-cabinet-kap-back-shelf-and-items",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2053 f1292, f1305, f1515 confirm the light-wood horizontal shelf/bench tucked into the recess directly above prop-gf-kap-white-bucket holding a small white dish and dark tools."
+      },
+      {
+        "id": "d-prop-kap-west-ledge-jars",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2053 f1634 (and f1292) confirm all 3 glass jars: one clear glass jar/tumbler on the plank ledge directly above prop-gf-kap-lid, and two small dark cylindrical glass jars on the top window-frame header above the north half of gf-window-west-kapperij-double."
+      },
+      {
+        "id": "d-prop-ne-tv-monitor",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2053 f0003 and f0761 confirm the wood-framed wall-mounted flat-screen TV monitor draped with frosted evergreen garland and baubles above batten '3', properly split out from wall-gf-ne-tv-panel."
+      }
+    ],
+    "major_corrections_checked": [
+      {
+        "id": "c-window-redroom-far-nw-pair",
+        "verdict": "CONFIRMED_REMOVED",
+        "notes": "Native 4K IMG_2053 f0194 and f0203 prove 100% that these are a left-right-flipped glass reflection of the North exterior wall (wide window, 4-pane transom, glowing green EXIT light, teal box, dark shutter, 2x2 wreath window, down stair) superimposed across the solid ochre stone and timber post."
+      },
+      {
+        "id": "gf-window-north-scrollwork",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2053 f0029 and IMG_2036 f0153 clearly show green pine needles of a square-framed 2x2 four-circle evergreen Christmas wreath with red/gold bauble hung in front of a plain 4x4 exterior window (no scrollwork muntins)."
+      },
+      {
+        "id": "gf-fence-runner-rope-barrier",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2036 f0153 (South placard + 4th NE placard white back behind handcart), IMG_2053 f0791 (East placard in front of handcart), and f1149 (West placard) confirm 4 hanging placards."
+      }
+    ],
+    "minor_corrections_checked": [
+      {
+        "id": "gf-door-east-green-diamond",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2053 f0766 confirms white rectangular 'PRIVE' plaque below diamond window, red no-entry sticker, and long horizontal strap hinges."
+      },
+      {
+        "id": "gf-door-east-brown-diamond",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2053 f0695 confirms white 'PRIVE' plaque below diamond window."
+      },
+      {
+        "id": "c-door-south-se-prive",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2053 f0658 confirms closed vertical-plank door under green EXIT light with white 'PRIVÉ' sign and pale diamond wooden plaque right of it."
+      },
+      {
+        "id": "gf-cabinet-ne-teal-box",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2053 f0000 confirms two red painted motifs (red heart above red circle) on front face."
+      },
+      {
+        "id": "gf-machine-cap-model",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2053 f1515 and f1551 confirm flat green octagonal/hexagonal base plate with diagonal green knee brace resting on two parallel light-wood floor skids, plus green cap beard lettered 'DE KAT'."
+      }
+    ]
+  },
+  "wrong_or_duplicate_items": [
+    {
+      "merged_id": "prop-gf-east-entree-bin",
+      "verdict": "WRONG_DUPLICATE_REMOVE",
+      "reason": "Claims a 'Dark open-top waste bin standing on the floor immediately inside the glazed ENTREE door' citing IMG_2053 t=39.75s (f0681). Native 4K IMG_2053 f0681, f0686, f0689, and f0695 prove the wooden plank floor directly in front of gf-door-east-entree-frosted is completely bare with NO waste bin. The dark black-bag-lined wooden barrel visible at bottom-left of f0681-f0695 is gf-prop-trash-barrel-east-column standing at the foot of the East EXIT timber column (clearly seen in f0766). Remove prop-gf-east-entree-bin as a duplicate of gf-prop-trash-barrel-east-column.",
+      "evidence": [
+        {
+          "clip": "IMG_2053",
+          "frame": 681,
+          "pts": 23835,
+          "time_s": 39.725,
+          "where": "exact cited timestamp (t=39.75s): bare wooden floor in front of frosted ENTREE door; black-bag-lined barrel at bottom-left is gf-prop-trash-barrel-east-column"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 686,
+          "pts": 24010,
+          "time_s": 40.016667,
+          "where": "clear view of bare wooden floor directly in front of frosted ENTREE door, with gf-prop-trash-barrel-east-column in foreground"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 695,
+          "pts": 24325,
+          "time_s": 40.541667,
+          "where": "bare floor in front of frosted ENTREE door and green alcove"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 766,
+          "pts": 26810,
+          "time_s": 44.683333,
+          "where": "bottom-right confirms the same single wooden barrel lined with a black plastic bag at the foot of the East EXIT timber column"
+        }
+      ]
+    },
+    {
+      "merged_id": "gf-prop-redroom-ene-hanging-garland",
+      "verdict": "MISDESCRIPTION (also applies to gf-wall-redroom-east and gf-window-redroom-east-4x2)",
+      "reason": "Currently described as 'Dark looped Christmas garland' (and '2-wreath garland' on gf-wall-redroom-east). Native 4K IMG_2053 f0103, f0151, and f0236 prove it is the exact same square-framed 2x2 four-circle evergreen Christmas wreath type as gf-window-north-scrollwork and gf-window-west-sw-garland, hung specifically over the south (left) 2x2 panes of gf-window-redroom-east-4x2, with a long red-and-white patterned ribbon/bow dangling down its vertical center.",
+      "evidence": [
+        {
+          "clip": "IMG_2053",
+          "frame": 103,
+          "pts": 3605,
+          "time_s": 6.008333,
+          "where": "center shows square-framed 2x2 four-circle evergreen wreath covering the left/south 2x2 panes of gf-window-redroom-east-4x2"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 236,
+          "pts": 8260,
+          "time_s": 13.766667,
+          "where": "close-up shows pine-needle wreath and red-and-white patterned hanging ribbon dangling down its center"
+        }
+      ]
+    },
+    {
+      "merged_id": "gf-lamp-hanging-lanterns",
+      "verdict": "STALE_RELATIVE_POSITION_AFTER_PASS_D_MERGE",
+      "reason": "Description was updated after Pass D to keep only the hanging vertical lobby lantern (noting kapperij red lantern is standalone lamp-kapperij-red-lantern and the hanging object above Red Room East window is watering can prop-red-room-ene-hanging-scoop), but relative_position still reads 'Red-framed lantern hangs just east of the kapperij frame; vertical lobby lantern hangs in front of the DOWN stair / Red Room SE corner; dome shade hangs directly above the Red Room East 4x2 window.' Update relative_position to the vertical lobby lantern only and split out the SW ceiling spotlights into e-lamp-sw-ceiling-spotlights.",
+      "evidence": [
+        {
+          "clip": "IMG_2053",
+          "frame": 103,
+          "pts": 3605,
+          "time_s": 6.008333,
+          "where": "upper-left shows vertical lobby lantern hanging in front of DOWN stair / Red Room SE corner, beside galvanized watering can"
+        },
+        {
+          "clip": "IMG_2036",
+          "frame": 120,
+          "pts": 2400,
+          "time_s": 4.0,
+          "where": "upper-right background shows vertical lobby lantern suspended on cord"
+        }
+      ]
+    },
+    {
+      "merged_id": "boundary_and_cross_reference_cleanup",
+      "verdict": "STALE_MERGE_TEXT_AFTER_PASS_D",
+      "reason": "Three residual text references from pre-Pass-D removals remain in spec/inventory/ground-floor.json: (1) boundary[2] (gf-wall-east-partition) still mentions 'and SE EXIT passage: closed doors and bounded passage line only' even though door-gf-se-giftshop-passage was removed in favor of the solid 90-degree SE corner + closed c-door-south-se-prive; (2) boundary[6] (gf-wall-redroom-enclosure, resolved: false) still lists 'and two far W exterior windows seen through viewing windows only' even though c-window-redroom-far-nw-pair was removed as a glass reflection of the North wall; (3) relative_position on gf-board-south-blue-painting, gf-prop-barrels-under-3bay, and gf-cabinet-south-3bay-lit still refers to 'the raw chalk boulder' instead of prop-gf-south-dyewood-log.",
+      "evidence": [
+        {
+          "clip": "IMG_2053",
+          "frame": 973,
+          "pts": 34055,
+          "time_s": 56.758333,
+          "where": "solid 90-degree SE corner (no SE EXIT passage)"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 194,
+          "pts": 6790,
+          "time_s": 11.316667,
+          "where": "Red Room far NW 'windows' are a reflection of the North wall"
+        },
+        {
+          "clip": "IMG_2053",
+          "frame": 1057,
+          "pts": 36995,
+          "time_s": 61.658333,
+          "where": "upright cut dyewood log (prop-gf-south-dyewood-log), not a chalk boulder"
+        }
+      ]
+    }
+  ]
+}

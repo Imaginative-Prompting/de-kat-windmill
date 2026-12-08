@@ -1,0 +1,196 @@
+{
+  "index": 17,
+  "wp": "WP-21",
+  "id": "chalk-bed-curb",
+  "name": "Chalk-buried bed and curb (footage-derived)",
+  "where_used": "Ground floor open runner bed (bed-n) buried in swept champagne chalk + plastered cylindrical curb pedestal",
+  "contract_parts": [
+    "bed-n"
+  ],
+  "scale_m": [
+    1.5,
+    1.5
+  ],
+  "scale_notes": "Tileable 1.5 x 1.5 m chalk-buried swept bed surface and chalk-dusted masonry curb wall",
+  "footage_provenance": {
+    "basecolor_bed": {
+      "clip": "IMG_2036.mov",
+      "frame": 258,
+      "time_s": 8.6,
+      "quad_px": [
+        [
+          1306,
+          1348
+        ],
+        [
+          2054,
+          1361
+        ],
+        [
+          2054,
+          1430
+        ],
+        [
+          1306,
+          1413
+        ]
+      ],
+      "method": "rectify_pixels + illumination evening + seamless cross-feather"
+    },
+    "basecolor_curb": {
+      "clip": "IMG_2036.mov",
+      "frame": 57,
+      "time_s": 1.9,
+      "quad_px": [
+        [
+          1325,
+          1480
+        ],
+        [
+          1966,
+          1480
+        ],
+        [
+          1951,
+          1804
+        ],
+        [
+          1336,
+          1804
+        ]
+      ],
+      "method": "rectify_pixels + illumination evening + seamless cross-feather"
+    },
+    "normal_and_roughness": "Derived from rectified IMG_2036 chalk sweeps & plaster texture + CC0 Plaster002 fine powder grain",
+    "red_room_gap_hero_rework": "Hero-shot rework vs IMG_2053 f000598 & f001554 (dust: in-texture): dark worn Dutch oak bed lip with rubbed grazing sheen (roughness 0.32-0.54 on bare wood) + chalk-filled grain recesses, and powdery neutral crushed chalk bed."
+  },
+  "sources": [
+    {
+      "role": "primary footage (swept chalk bed & curb wall)",
+      "provider": "Imaginative Prompting footage, 30 Nov 2026",
+      "asset_id": "IMG_2036.mov (frames 57 & 258)",
+      "license": "Project-owned capture"
+    },
+    {
+      "role": "fine-grain powdery relief",
+      "provider": "ambientCG",
+      "asset_id": "Plaster002",
+      "url": "https://ambientcg.com/view?id=Plaster002",
+      "license": "CC0 1.0 Universal"
+    }
+  ],
+  "pbr": {
+    "roughness_range": [
+      0.32,
+      0.96
+    ],
+    "metallic": 0.0,
+    "normal_strength": 0.95,
+    "alpha_mode": "OPAQUE",
+    "double_sided": false
+  },
+  "variants": [
+    {
+      "id": "bed",
+      "label": "Chalk-buried runner bed (tileable)",
+      "blender_name": "mat_chalk_bed",
+      "achieved_median_srgb_hex": "#d1ccc2",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/chalk-bed-curb/bed_basecolor_2k.png",
+          "normal": "assets/materials/chalk-bed-curb/bed_normal_2k.png",
+          "roughness": "assets/materials/chalk-bed-curb/bed_roughness_2k.png",
+          "ao": "assets/materials/chalk-bed-curb/bed_ao_2k.png",
+          "orm": "assets/materials/chalk-bed-curb/bed_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/chalk-bed-curb/bed_basecolor_1k.png",
+          "normal": "assets/materials/chalk-bed-curb/bed_normal_1k.png",
+          "roughness": "assets/materials/chalk-bed-curb/bed_roughness_1k.png",
+          "ao": "assets/materials/chalk-bed-curb/bed_ao_1k.png",
+          "orm": "assets/materials/chalk-bed-curb/bed_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/chalk-bed-curb/bed_basecolor_2k.ktx2",
+          "normal": "app/public/textures/chalk-bed-curb/bed_normal_2k.ktx2",
+          "roughness": "app/public/textures/chalk-bed-curb/bed_roughness_2k.ktx2",
+          "ao": "app/public/textures/chalk-bed-curb/bed_ao_2k.ktx2",
+          "orm": "app/public/textures/chalk-bed-curb/bed_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/chalk-bed-curb/bed_basecolor_1k.ktx2",
+          "normal": "app/public/textures/chalk-bed-curb/bed_normal_1k.ktx2",
+          "roughness": "app/public/textures/chalk-bed-curb/bed_roughness_1k.ktx2",
+          "ao": "app/public/textures/chalk-bed-curb/bed_ao_1k.ktx2",
+          "orm": "app/public/textures/chalk-bed-curb/bed_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/chalk-bed-curb/bed_basecolor.ktx2",
+          "normal": "app/public/textures-phone/chalk-bed-curb/bed_normal.ktx2",
+          "orm": "app/public/textures-phone/chalk-bed-curb/bed_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/chalk-bed-curb/bed_basecolor.ktx2",
+          "orm": "app/public/textures-preview/chalk-bed-curb/bed_orm.ktx2"
+        }
+      },
+      "median_hex": "#d1ccc2"
+    },
+    {
+      "id": "curb",
+      "label": "Chalk-dusted curb pedestal wall (tileable)",
+      "blender_name": "mat_chalk_curb",
+      "achieved_median_srgb_hex": "#b2a19b",
+      "files": {
+        "png_2k": {
+          "basecolor": "assets/materials/chalk-bed-curb/curb_basecolor_2k.png",
+          "normal": "assets/materials/chalk-bed-curb/curb_normal_2k.png",
+          "roughness": "assets/materials/chalk-bed-curb/curb_roughness_2k.png",
+          "ao": "assets/materials/chalk-bed-curb/curb_ao_2k.png",
+          "orm": "assets/materials/chalk-bed-curb/curb_orm_2k.png"
+        },
+        "png_1k": {
+          "basecolor": "assets/materials/chalk-bed-curb/curb_basecolor_1k.png",
+          "normal": "assets/materials/chalk-bed-curb/curb_normal_1k.png",
+          "roughness": "assets/materials/chalk-bed-curb/curb_roughness_1k.png",
+          "ao": "assets/materials/chalk-bed-curb/curb_ao_1k.png",
+          "orm": "assets/materials/chalk-bed-curb/curb_orm_1k.png"
+        },
+        "ktx2_2k": {
+          "basecolor": "app/public/textures/chalk-bed-curb/curb_basecolor_2k.ktx2",
+          "normal": "app/public/textures/chalk-bed-curb/curb_normal_2k.ktx2",
+          "roughness": "app/public/textures/chalk-bed-curb/curb_roughness_2k.ktx2",
+          "ao": "app/public/textures/chalk-bed-curb/curb_ao_2k.ktx2",
+          "orm": "app/public/textures/chalk-bed-curb/curb_orm_2k.ktx2"
+        },
+        "ktx2_1k": {
+          "basecolor": "app/public/textures/chalk-bed-curb/curb_basecolor_1k.ktx2",
+          "normal": "app/public/textures/chalk-bed-curb/curb_normal_1k.ktx2",
+          "roughness": "app/public/textures/chalk-bed-curb/curb_roughness_1k.ktx2",
+          "ao": "app/public/textures/chalk-bed-curb/curb_ao_1k.ktx2",
+          "orm": "app/public/textures/chalk-bed-curb/curb_orm_1k.ktx2"
+        },
+        "ktx2_phone": {
+          "resolution": 1024,
+          "normal_resolution": 512,
+          "basecolor": "app/public/textures-phone/chalk-bed-curb/curb_basecolor.ktx2",
+          "normal": "app/public/textures-phone/chalk-bed-curb/curb_normal.ktx2",
+          "orm": "app/public/textures-phone/chalk-bed-curb/curb_orm.ktx2",
+          "orm_resolution": 512
+        },
+        "ktx2_preview": {
+          "resolution": 128,
+          "basecolor": "app/public/textures-preview/chalk-bed-curb/curb_basecolor.ktx2",
+          "orm": "app/public/textures-preview/chalk-bed-curb/curb_orm.ktx2"
+        }
+      },
+      "median_hex": "#b2a19b"
+    }
+  ],
+  "blender_library": "blender/materials/windmill_materials.blend",
+  "dust": "in-texture"
+}

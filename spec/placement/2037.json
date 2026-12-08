@@ -1,0 +1,603 @@
+{
+  "camera": "2037",
+  "controls": [
+    {
+      "on": "part:base",
+      "his": [
+        2940,
+        1210
+      ],
+      "model_xyz": [
+        3.2831,
+        -2.2746,
+        6.7928
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:base",
+      "his": [
+        1700,
+        1200
+      ],
+      "model_xyz": [
+        3.6994,
+        1.2165,
+        6.8675
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:base",
+      "his": [
+        3210,
+        1960
+      ],
+      "model_xyz": [
+        2.9408,
+        -2.8505,
+        5.237
+      ],
+      "note": "Wall-floor sill corner read at the base of the octagon wall where floor-1 planking meets part:base.",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:base",
+      "his": [
+        2200,
+        1280
+      ],
+      "model_xyz": [
+        3.9455,
+        -0.4933,
+        6.605
+      ],
+      "note": "Octagon wall corner read unobstructed through the open stair-1-2 stringer gap in the frame.",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:base",
+      "his": [
+        700,
+        1180
+      ],
+      "model_xyz": [
+        1.8516,
+        3.4404,
+        6.862
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:spindle-wrap-s-1",
+      "features": [
+        {
+          "his": [
+            2255,
+            1375
+          ],
+          "model_xyz": [
+            0.569,
+            -1.4107,
+            6.52
+          ],
+          "note": "yellow wrap top-left rim"
+        },
+        {
+          "his": [
+            2620,
+            1385
+          ],
+          "model_xyz": [
+            0.6866,
+            -1.9736,
+            6.5271
+          ],
+          "note": "yellow wrap top-right rim"
+        },
+        {
+          "his": [
+            2250,
+            1650
+          ],
+          "model_xyz": [
+            0.6452,
+            -1.3968,
+            6.155
+          ],
+          "note": "waist seam left edge"
+        },
+        {
+          "his": [
+            2630,
+            1670
+          ],
+          "model_xyz": [
+            0.7334,
+            -1.972,
+            6.1701
+          ],
+          "note": "waist seam right edge"
+        },
+        {
+          "his": [
+            2460,
+            2030
+          ],
+          "model_xyz": [
+            0.4152,
+            -1.7413,
+            5.8075
+          ],
+          "note": "grey skirt bottom center"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:drive-barrel-10",
+      "on": "floor-1",
+      "contacts": [
+        [
+          2945,
+          1968
+        ],
+        [
+          2985,
+          1975
+        ],
+        [
+          3025,
+          1962
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-extinguisher-1",
+      "features": [
+        {
+          "his": [
+            3140,
+            1235
+          ],
+          "model_xyz": [
+            2.5171000486565456,
+            -2.6626998859473265,
+            6.658100317408321
+          ],
+          "note": "top handle/neck"
+        },
+        {
+          "his": [
+            3095,
+            1265
+          ],
+          "model_xyz": [
+            2.472400079271029,
+            -2.535299875205828,
+            6.505700317408321
+          ],
+          "note": "upper body left edge"
+        },
+        {
+          "his": [
+            3185,
+            1265
+          ],
+          "model_xyz": [
+            2.571800022583771,
+            -2.7711998990918456,
+            6.504400317408321
+          ],
+          "note": "upper body right edge"
+        },
+        {
+          "his": [
+            3105,
+            1535
+          ],
+          "model_xyz": [
+            2.486200071052698,
+            -2.569499878521996,
+            6.245400317408321
+          ],
+          "note": "base left edge"
+        },
+        {
+          "his": [
+            3180,
+            1535
+          ],
+          "model_xyz": [
+            2.4385000360166593,
+            -2.7152998670595836,
+            6.257300317408321
+          ],
+          "note": "base right edge"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:sign-drive-panorama",
+      "front": [
+        [
+          1540,
+          1285
+        ],
+        [
+          1855,
+          1285
+        ]
+      ],
+      "features": [
+        {
+          "his": [
+            1540,
+            1118
+          ],
+          "model_xyz": [
+            3.298118629884581,
+            2.0159325451455787,
+            7.199999523162842
+          ],
+          "note": "top-left corner"
+        },
+        {
+          "his": [
+            1845,
+            1115
+          ],
+          "model_xyz": [
+            3.69781864342901,
+            1.143032551347559,
+            7.199999523162842
+          ],
+          "note": "top-right corner"
+        },
+        {
+          "his": [
+            1845,
+            1280
+          ],
+          "model_xyz": [
+            3.69781864342901,
+            1.143032551347559,
+            6.699999523162842
+          ],
+          "note": "bottom-right corner"
+        },
+        {
+          "his": [
+            1542,
+            1282
+          ],
+          "model_xyz": [
+            3.298118629884581,
+            2.0159325451455787,
+            6.699999523162842
+          ],
+          "note": "bottom-left corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:sign-drive-notice",
+      "on": "part:base",
+      "contacts": [
+        [
+          2890,
+          1150
+        ],
+        [
+          2990,
+          1150
+        ],
+        [
+          2990,
+          1270
+        ],
+        [
+          2890,
+          1270
+        ]
+      ],
+      "front": [
+        [
+          2890,
+          1270
+        ],
+        [
+          2990,
+          1270
+        ]
+      ]
+    },
+    {
+      "id": "obj:sign-drive-exit-light",
+      "on": "part:base",
+      "contacts": [
+        [
+          3810,
+          1080
+        ],
+        [
+          3839,
+          1080
+        ],
+        [
+          3839,
+          1195
+        ],
+        [
+          3810,
+          1195
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-se-wall-notice-1",
+      "on": "part:base",
+      "contacts": [
+        [
+          2605,
+          1245
+        ],
+        [
+          2655,
+          1245
+        ],
+        [
+          2655,
+          1290
+        ],
+        [
+          2605,
+          1290
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-fire-alarm-cee",
+      "on": "part:base",
+      "contacts": [
+        [
+          3445,
+          1485
+        ],
+        [
+          3490,
+          1485
+        ],
+        [
+          3490,
+          1565
+        ],
+        [
+          3445,
+          1565
+        ]
+      ]
+    },
+    {
+      "id": "obj:drive-wall-rope-1",
+      "features": [
+        {
+          "his": [
+            2640,
+            1455
+          ],
+          "model_xyz": [
+            3.1779999410386366,
+            -1.6498001298189244,
+            5.999499853005087
+          ],
+          "note": "left anchor end near post"
+        },
+        {
+          "his": [
+            2860,
+            1545
+          ],
+          "model_xyz": [
+            2.98729994534054,
+            -2.1190001315673754,
+            6.011499853005087
+          ],
+          "note": "rope mid-span"
+        },
+        {
+          "his": [
+            3070,
+            1575
+          ],
+          "model_xyz": [
+            2.7759999501357147,
+            -2.642000133504699,
+            6.312099853005087
+          ],
+          "note": "right wall hook end"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:lantern-drive-1",
+      "features": [
+        {
+          "his": [
+            1455,
+            922
+          ],
+          "model_xyz": [
+            1.6325,
+            0.6475,
+            7.413
+          ],
+          "note": "lantern body top-left corner"
+        },
+        {
+          "his": [
+            1525,
+            925
+          ],
+          "model_xyz": [
+            1.8075,
+            0.4725,
+            7.413
+          ],
+          "note": "lantern body top-right corner"
+        },
+        {
+          "his": [
+            1455,
+            1072
+          ],
+          "model_xyz": [
+            1.6325,
+            0.6475,
+            7.133
+          ],
+          "note": "lantern body bottom-left corner"
+        },
+        {
+          "his": [
+            1525,
+            1072
+          ],
+          "model_xyz": [
+            1.8075,
+            0.4725,
+            7.133
+          ],
+          "note": "lantern body bottom-right corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:drive-fence-2",
+      "features": [
+        {
+          "his": [
+            1665,
+            1555
+          ],
+          "model_xyz": [
+            0.8776000710971784,
+            -0.3697002400509579,
+            6.120799357859293
+          ],
+          "note": "west-run top rail near cam-wheel"
+        },
+        {
+          "his": [
+            1815,
+            1585
+          ],
+          "model_xyz": [
+            0.8111000072840275,
+            -0.6797002263620009,
+            6.114299357859293
+          ],
+          "note": "west-run top rail midpoint"
+        },
+        {
+          "his": [
+            1960,
+            1615
+          ],
+          "model_xyz": [
+            0.7502999479377972,
+            -0.968000213846383,
+            6.123899357859293
+          ],
+          "note": "corner post top-rail junction"
+        },
+        {
+          "his": [
+            1965,
+            1875
+          ],
+          "model_xyz": [
+            0.7613999479377969,
+            -0.9680002161313055,
+            5.721599357859293
+          ],
+          "note": "corner post mid-rail junction"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:sign-drive-krommenie",
+      "reason": "standing visitor on far left blocks wall behind cam wheel"
+    },
+    {
+      "id": "obj:spindle-wrap-n-1",
+      "reason": "clipped at far-left frame edge behind standing visitor in 2037 (measured in df-2052-fence-ne and df-2052-fence-nw)"
+    },
+    {
+      "id": "ladder-2-3",
+      "reason": "upper floor-2 ladder hidden behind ceiling beams in 2037"
+    },
+    {
+      "id": "obj:drive-barrel-8",
+      "reason": "floor foot hidden behind picket fence in 2037 (measured in df-2052-barrels)"
+    },
+    {
+      "id": "obj:drive-barrel-9",
+      "reason": "floor foot hidden behind picket fence in 2037 (measured in df-2052-barrels)"
+    },
+    {
+      "id": "obj:drive-hose-reel-1",
+      "reason": "occluded behind SE stair/rail on far right in 2037 (measured in df-2052-wrap-s & df-2052-cam-w)"
+    },
+    {
+      "id": "obj:drive-fence-1",
+      "reason": "floor foot hidden behind cam wheel and below frame edge in 2037 (measured in df-2052-wrap-s & df-2037-camshaft)",
+      "modelShows": "both model and HIS show the upper picket rail of drive-fence-1 at lower right/center, while its floor-1 feet lie below the bottom frame edge (y>2160)"
+    },
+    {
+      "id": "obj:drive-corner-stair-fence",
+      "reason": "floor-1 feet fall below bottom-right frame edge in 2037 (only top rail visible; measured in df-2052-wrap-s)"
+    },
+    {
+      "id": "obj:sign-drive-exit-light-n",
+      "reason": "standing visitor and foreground cam wheel on far left block wall behind cam wheel (measured in df-2052-fence-nw)"
+    },
+    {
+      "id": "obj:stair-1-2-east",
+      "reason": "floor-1 feet occluded behind foreground picket fence obj:drive-fence-2 and spindle-s in 2037"
+    },
+    {
+      "id": "obj:drive-dustpan-1",
+      "reason": "small wall dustpan occluded behind stair-1-2-east stringer in 2037 (measured head-on in df-2052-barrels)"
+    },
+    {
+      "id": "obj:drive-barrel-6",
+      "reason": "lower-row NE barrel occluded behind foreground drive-fence-2 top rail and pickets in 2037 (measured in df-2052-barrels)"
+    },
+    {
+      "id": "obj:drive-coverage-props-1",
+      "reason": "tiny sliver of distant wall props occluded behind stair-1-2 stringer and foreground fence in 2037"
+    },
+    {
+      "id": "obj:sign-drive-exit-board",
+      "reason": "completely occluded behind foreground cam-wheel upper-left rim in 2037 the frame (model cam-wheel sits slightly lower in view)"
+    },
+    {
+      "id": "obj:guardrail-stair-0-1-down",
+      "reason": "occluded behind foreground cam-wheel rim and spokes in 2037 the frame (measured in df-2052-fence-nw)"
+    },
+    {
+      "id": "obj:lantern-drive-2",
+      "reason": "hangs 0.5-0.7 m from camera just above extreme top-left frame edge (y<0) in 2037 the frame; bottom rim grazes y=0..126 in APP (measured in df-2052-fence-ne)"
+    }
+  ]
+}

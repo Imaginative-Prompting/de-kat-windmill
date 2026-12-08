@@ -1,0 +1,14 @@
+{
+  "solveClips": ["IMG_2053"],
+  "world": "world.json",
+  "inventoryFloors": ["ground-floor", "drive-floor", "stage", "exterior"],
+  "floorplanFloors": ["ground-floor"],
+  "reprojection": [
+    {"clip": "IMG_2053", "anchors": true},
+    {"clip": "IMG_2053", "anchors": false}
+  ],
+  "materials": ["floor-material.json", "runner-mark.json"],
+  "lights": ["drive-light.json"],
+  "tour": "tour.json",
+  "delivery": "delivery.json"
+}

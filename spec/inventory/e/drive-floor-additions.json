@@ -1,0 +1,250 @@
+{
+  "floor": "drive-floor",
+  "pass": "e",
+  "auditor": "audit-e",
+  "date": "2026-12-01",
+  "compared_against": "spec/inventory/drive-floor.json (56 rows, 54 active, 0 open disputes, commit f85f4d2)",
+  "proof_sheets": [
+    "review/audit-e/drive-floor-pass-d-verification-proof.jpg",
+    "review/audit-e/drive-floor-additions-and-errors-proof.jpg"
+  ],
+  "search_method": {
+    "clips_audited": [
+      {
+        "clip": "IMG_2037.mov",
+        "total_frames": 562,
+        "frames_inspected": 562,
+        "how": "All 562 frames decoded at 1080p on CPU (nice -n 10) with exact ffprobe presentation ordinals, PTS, and Laplacian sharpness, rendered into 19 labeled 5x6 contact sheets (576x324 per tile) and visually inspected in full, plus 7 native 4K (3840x2160) frames extracted by exact presentation ordinal via ffmpeg select=eq(n,k) and examined at 1:1 crop."
+      },
+      {
+        "clip": "IMG_2052.mov",
+        "total_frames": 2042,
+        "frames_inspected": 1553,
+        "frame_range": "f0489-f2041 (t = 22.00-91.84 s; full stage-door entry + drive-floor walk)",
+        "how": "All 1,553 frames decoded at 1080p on CPU (nice -n 10) with exact ffprobe presentation ordinals, PTS, and Laplacian sharpness, rendered into 52 labeled 5x6 contact sheets (576x324 per tile) and visually inspected in full, plus 27 native 4K (3840x2160) frames extracted by exact presentation ordinal and examined across 30+ 1:1 crops covering all 6 Pass D additions and every drive-floor wall, corner, stair, floor, and ceiling zone."
+      }
+    ],
+    "summary": "All 2,115 drive-floor video frames (562 IMG_2037 + 1,553 IMG_2052 f0489-f2041) inspected with fresh eyes across 71 labeled contact sheets; 34 native 4K frames and 30+ 1:1 crops examined. Confirmed ALL 6 Pass D additions (d-df-*) at 1:1 native 4K. Found 2 additions with 4K plan_points: (1) e-df-sign-se-wall-notice-and-prohibition-sticker (the white printed notice sheet + red-slashed prohibition sticker on the SE octagon wall left of prop-df-extinguisher-2, orphaned with no standalone row when Pass D narrowed df-board-krommenie-and-notices to the North KROMMENIE sign only), and (2) e-df-prop-sw-ceiling-electrical-outlet-and-cord (surface-mounted electrical socket with plugged-in black plug and power cord on the overhead SW ceiling beam feeding lamp-df-lantern-2, previously mentioned only in a parenthetical inside the SE-wall item d-df-prop-se-fire-alarm-and-electrical with no plan_points). Also flagged description/evidence refinements (df-prop-west-camshaft-shelf framed Dutch sign reading 'WENTELAS / TE SMEREN / ...' + aerosol spray can + clear oil bottle; window-df-west-upper evidence mixing open door-flat-2 with the real NW upper window) and stale post-Pass-D merge text across 10 existing rows/boundary entries."
+  },
+  "items": [
+    {
+      "id": "e-df-sign-se-wall-notice-and-prohibition-sticker",
+      "kind": "sign",
+      "description": "Two wall-mounted signs on the SE/E interior octagon wall between df-stair-east-to-floor2 and the red hanging fire bucket (prop-df-extinguisher-2): (a) a white vertical rectangular printed notice sheet (text block above a two-bar diagram) mounted flat in the dark triangular wall bay directly beneath the diagonal wind-brace and above df-prop-se-corner-barrel, and (b) immediately left of the diagonal brace beside df-stair-east-to-floor2, a small white rectangular/square prohibition sticker bearing a red circle-and-slash pictogram. (Previously bundled inside Pass B's composite df-board-krommenie-and-notices, then left orphaned with no standalone item when Pass D narrowed df-board-krommenie-and-notices to the North KROMMENIE sign only.)",
+      "relative_position": "On wall-df-octagon-se-safety immediately north (left) of the red hanging fire bucket (prop-df-extinguisher-2) and directly above the horizontal wainscot, prop-df-wall-rope, and df-prop-se-corner-barrel; prohibition sticker immediately left of the diagonal brace beside df-stair-east-to-floor2.",
+      "size": "white notice sheet approx 0.21 m wide x 0.30 m tall (A4 portrait); prohibition sticker approx 0.10 m x 0.10 m (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "frame": 289,
+          "pts": 5785,
+          "time_s": 9.641667,
+          "where": "right-center sharp unobstructed view of both the white vertical printed notice sheet under the diagonal brace (left of red fire bucket) and the red circle-and-slash prohibition sticker immediately left of the diagonal brace"
+        },
+        {
+          "clip": "IMG_2037",
+          "frame": 249,
+          "pts": 4984,
+          "time_s": 8.306667,
+          "where": "right-center left of red hanging fire bucket"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1331,
+          "pts": 35937,
+          "time_s": 59.895,
+          "where": "far left visible through the treads of df-stair-east-to-floor2 directly beneath the diagonal wind-brace and left of prop-df-extinguisher-2"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1290,
+          "pts": 34830,
+          "time_s": 58.05,
+          "where": "far left behind treads of df-stair-east-to-floor2 above df-prop-se-corner-barrel"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "frame": 289,
+          "pts": 5785,
+          "time_s": 9.641667,
+          "pixels": [
+            [2710, 1175],
+            [2795, 1175],
+            [2805, 1290],
+            [2720, 1290],
+            [2475, 1280]
+          ],
+          "image_size": [3840, 2160]
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1331,
+          "pts": 35937,
+          "time_s": 59.895,
+          "pixels": [
+            [210, 935],
+            [330, 935],
+            [335, 1075],
+            [215, 1075]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    },
+    {
+      "id": "e-df-prop-sw-ceiling-electrical-outlet-and-cord",
+      "kind": "prop",
+      "description": "White/grey surface-mounted electrical wall/beam socket box with a plugged-in black power plug and hanging black power cord feeding lamp-df-lantern-2 directly below it, mounted on the overhead horizontal timber ceiling beam on the SW side (previously noted only in a parenthetical inside the SE-wall item d-df-prop-se-fire-alarm-and-electrical with no standalone item or plan_points).",
+      "relative_position": "Mounted on the face of the overhead horizontal timber ceiling beam directly above lamp-df-lantern-2 on the South/SW side of the drive floor, adjacent to the upper framing of d-df-stair-se-stage-door-and-landing.",
+      "size": "approx 0.09 m wide x 0.12 m tall surface outlet box (estimated)",
+      "evidence": [
+        {
+          "clip": "IMG_2052",
+          "frame": 807,
+          "pts": 21789,
+          "time_s": 36.315,
+          "where": "top-center directly above lamp-df-lantern-2 on overhead horizontal timber beam, clearly showing white/grey surface outlet box, plugged-in black plug, and curved black power cord dropping to the lantern"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 685,
+          "pts": 18495,
+          "time_s": 30.825,
+          "where": "upper-center-right above lamp-df-lantern-2"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2052",
+          "frame": 807,
+          "pts": 21789,
+          "time_s": 36.315,
+          "pixels": [
+            [2180, 10],
+            [2250, 10],
+            [2255, 100],
+            [2185, 100]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ],
+      "model": {
+        "status": "missing",
+        "node": null
+      }
+    }
+  ],
+  "pass_d_verification": {
+    "additions_checked": [
+      {
+        "id": "d-df-stair-se-stage-door-and-landing",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2052 f0807 and f1866 confirm the complete second steep wooden stage-door staircase, raised landing platform, and 3-rail horizontal timber safety guardrail on the South/SE octagon wall."
+      },
+      {
+        "id": "d-df-prop-south-green-banded-barrel",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2052 f0807 and f1866 confirm the upright wooden barrel with bright green painted upper band and dark iron hoops standing behind the south picket fence immediately left of the foot of d-df-stair-se-stage-door-and-landing."
+      },
+      {
+        "id": "d-df-prop-sw-wall-coiled-ropes",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2052 f0807 confirms the pair of heavy coiled hemp ropes (dark-brown bundle left, lighter grey/tan looped bundle right) hung side-by-side on the SW octagon wall/post right of d-df-stair-se-stage-door-and-landing."
+      },
+      {
+        "id": "d-df-prop-nw-wall-hanging-shelf",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2037 f0093 (and IMG_2052 f1703) confirm the triangular-framed wooden hanging shelf/bracket mounted high on the NW octagon wall directly above the diagonal X-brace intersection holding a small dark cylindrical bottle/jar."
+      },
+      {
+        "id": "d-df-prop-se-fire-alarm-and-electrical",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2037 f0249, f0300 and IMG_2052 f1323, f1876 confirm the 3D red break-glass manual fire alarm call point (brandmelder) with white center square, directly above the grey/white industrial electrical outlet with red-capped CEE plug/socket, plus the grey rectangular junction box and white vertical conduit on the adjacent SE corner post. (Its parenthetical SW ceiling beam box above lamp-df-lantern-2 is split out cleanly as e-df-prop-sw-ceiling-electrical-outlet-and-cord.)"
+      },
+      {
+        "id": "d-df-prop-under-nw-stage-stair-barrel-and-rope",
+        "verdict": "CONFIRMED",
+        "notes": "Native 4K IMG_2052 f1928 confirms both the reddish-brown cylindrical barrel with pale upper rim/band tucked under the treads of df-stair-nw-stage-door (visible through west picket fence slats) and the coiled pale-white/cream hemp rope hanging from the upper-right stair stringer."
+      }
+    ]
+  },
+  "wrong_or_duplicate_items": [
+    {
+      "merged_id": "df-prop-west-camshaft-shelf",
+      "verdict": "DESCRIPTION_REFINEMENT_AND_MISSING_PLAN_POINTS",
+      "reason": "2x native 4K crop of IMG_2037 f0095 (pts=1902, t=3.170s) reveals exact item details and text currently vague ('bottles/cans and a white label card', 0 plan_points): a black-framed white rectangular Dutch maintenance sign reading 'WENTELAS / TE SMEREN / ...' mounted directly behind the shelf, with a tall white-and-blue cylindrical aerosol spray can on the left, a small clear glass oil bottle centered in front of the sign, and a dark grease tin/wooden bearing block on the right.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "frame": 95,
+          "pts": 1902,
+          "time_s": 3.17,
+          "where": "left side behind camshaft fence showing framed 'WENTELAS / TE SMEREN / ...' sign, white-and-blue aerosol can, clear oil bottle, and dark grease pot/block on wooden shelf"
+        }
+      ],
+      "plan_points": [
+        {
+          "clip": "IMG_2037",
+          "frame": 95,
+          "pts": 1902,
+          "time_s": 3.17,
+          "pixels": [
+            [175, 760],
+            [640, 665],
+            [700, 910],
+            [240, 1020]
+          ],
+          "image_size": [3840, 2160]
+        }
+      ]
+    },
+    {
+      "merged_id": "window-df-west-upper",
+      "verdict": "MIXED_EVIDENCE_FRAMES",
+      "reason": "The window itself DOES exist high on the NW/W octagon wall (confirmed in native 4K IMG_2037 f0017 top-left), but Pass A's evidence mixed in IMG_2052 t=71.75s (f1594-f1622) which actually shows the open NW stage doorway (door-flat-2 behind the two visitors standing on guardrail-stage-door-landing), and IMG_2052 t=53.25s which faces East/SE.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "frame": 17,
+          "pts": 340,
+          "time_s": 0.566667,
+          "where": "top-left confirms real multi-pane daylight window high on NW/W octagon wall"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1622,
+          "pts": 43794,
+          "time_s": 72.99,
+          "where": "upper-right bright daylight behind visitors' legs on NW stage-door landing is open door-flat-2, not a separate window"
+        }
+      ]
+    },
+    {
+      "merged_id": "post_pass_d_stale_text_cleanup",
+      "verdict": "STALE_MERGE_TEXT_AFTER_PASS_D",
+      "reason": "Residual pre-Pass-D text remains in spec/inventory/drive-floor.json across two groups: (1) stale composite relative_position strings on all 5 narrowed Pass B items (df-board-krommenie-and-notices, df-prop-ne-clogs-dustpan-brooms, df-prop-fire-extinguishers-and-hose-reel, df-sign-exit-lights-and-arrows, df-lamp-hanging-lanterns) that still list the split-out/removed items (including 'B&W photo', 'broom', 'SE extinguisher', and 'NO sign on SE UP stair well'); (2) stale 'SE fire extinguisher' / 'broom' descriptions on wall-df-octagon-se-safety, boundary[1], df-fence-up-stair-well, df-prop-se-corner-barrel, prop-df-wall-rope, and wall-df-octagon-ne-gallery after Pass D proved prop-df-extinguisher-2 is a hanging red metal fire bucket and prop-df-broom is a metal grease gun + hand brush.",
+      "evidence": [
+        {
+          "clip": "IMG_2037",
+          "frame": 249,
+          "pts": 4984,
+          "time_s": 8.306667,
+          "where": "confirms open-topped hanging red fire bucket (not extinguisher)"
+        },
+        {
+          "clip": "IMG_2052",
+          "frame": 1367,
+          "pts": 36909,
+          "time_s": 61.515,
+          "where": "confirms color photo on board-df-extinguisher-photo and silver metal grease gun + hand brush on prop-df-broom"
+        }
+      ]
+    }
+  ]
+}

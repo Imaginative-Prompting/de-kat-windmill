@@ -1,0 +1,385 @@
+{
+  "camera": "2051-f195",
+  "controls": [
+    {
+      "on": "part:weeg",
+      "his": [
+        1780,
+        1350
+      ],
+      "model_xyz": [
+        -2.9012,
+        -3.1081,
+        7.104
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        1895,
+        1015
+      ],
+      "model_xyz": [
+        -3.0311,
+        -3.2619,
+        8.225
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:stage",
+      "his": [
+        2985,
+        1290
+      ],
+      "model_xyz": [
+        -5.6865,
+        -6.1855,
+        6.988
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:stage",
+      "his": [
+        2102,
+        1094
+      ],
+      "model_xyz": [
+        0.3529,
+        -8.3947,
+        7.1285
+      ],
+      "note": "Outer stage deck corner c5 top surface",
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:thatch",
+      "his": [
+        550,
+        1345
+      ],
+      "model_xyz": [
+        -4.4498,
+        -0.1632,
+        8.2251
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "on": "part:weeg",
+      "his": [
+        565,
+        2005
+      ],
+      "model_xyz": [
+        -4.253,
+        -0.1449,
+        7.267
+      ],
+      "note": "Corner c3 plinth top (clear left of gate in the frame; model projects behind stage-gate due to 2051-f195 left-side pose drift)",
+      "read_on": "6fc20559b682c280"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj:window-flat-3",
+      "features": [
+        {
+          "his": [
+            1268,
+            1185
+          ],
+          "model_xyz": [
+            -3.7362,
+            -1.2914,
+            8.145
+          ],
+          "note": "top-left outer frame corner"
+        },
+        {
+          "his": [
+            1484,
+            1126
+          ],
+          "model_xyz": [
+            -3.4091,
+            -2.0875,
+            8.145
+          ],
+          "note": "top-right outer frame corner"
+        },
+        {
+          "his": [
+            1535,
+            1368
+          ],
+          "model_xyz": [
+            -3.4096,
+            -2.0988,
+            7.475
+          ],
+          "note": "bottom-right outer frame corner"
+        },
+        {
+          "his": [
+            1328,
+            1465
+          ],
+          "model_xyz": [
+            -3.7431,
+            -1.2836,
+            7.475
+          ],
+          "note": "bottom-left outer frame corner"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:stage-gate-bracket",
+      "features": [
+        {
+          "his": [
+            419,
+            1396
+          ],
+          "model_xyz": [
+            -4.2436,
+            -0.2049,
+            8.14
+          ],
+          "note": "top-left corner of red gate bracket plate"
+        },
+        {
+          "his": [
+            676,
+            1341
+          ],
+          "model_xyz": [
+            -4.1733,
+            -0.4257,
+            8.14
+          ],
+          "note": "top-right corner of red gate bracket plate"
+        },
+        {
+          "his": [
+            712,
+            1460
+          ],
+          "model_xyz": [
+            -4.1733,
+            -0.4257,
+            7.9
+          ],
+          "note": "bottom-right corner of red gate bracket plate"
+        },
+        {
+          "his": [
+            463,
+            1544
+          ],
+          "model_xyz": [
+            -4.2436,
+            -0.2049,
+            7.9
+          ],
+          "note": "bottom-left corner of red gate bracket plate"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:railing-stage-c3-c4",
+      "features": [
+        {
+          "his": [
+            3040,
+            1055
+          ],
+          "model_xyz": [
+            -5.6826,
+            -6.1118,
+            7.849
+          ],
+          "note": "corner c4 white handrail outer miter"
+        },
+        {
+          "his": [
+            3225,
+            1190
+          ],
+          "model_xyz": [
+            -6.4495,
+            -4.4695,
+            7.7983
+          ],
+          "note": "first middle post top meeting white handrail"
+        },
+        {
+          "his": [
+            3115,
+            1525
+          ],
+          "model_xyz": [
+            -6.2245,
+            -4.3124,
+            7.1403
+          ],
+          "note": "first middle post inner foot at deck rim"
+        },
+        {
+          "his": [
+            3535,
+            1465
+          ],
+          "model_xyz": [
+            -7.0386,
+            -3.1829,
+            7.7976
+          ],
+          "note": "second middle post top meeting white handrail"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:railing-stage-c4-c5",
+      "features": [
+        {
+          "his": [
+            2105,
+            985
+          ],
+          "model_xyz": [
+            0.3035,
+            -8.3399,
+            7.849
+          ],
+          "note": "corner c5 white handrail outer miter"
+        },
+        {
+          "his": [
+            3040,
+            1055
+          ],
+          "model_xyz": [
+            -5.7119,
+            -6.2031,
+            7.849
+          ],
+          "note": "corner c4 white handrail outer miter"
+        },
+        {
+          "his": [
+            2985,
+            1275
+          ],
+          "model_xyz": [
+            -5.56,
+            -5.957,
+            7.1047
+          ],
+          "note": "corner c4 post foot at deck rim"
+        },
+        {
+          "his": [
+            2235,
+            1115
+          ],
+          "model_xyz": [
+            -1.3521,
+            -7.4507,
+            7.1403
+          ],
+          "note": "first post foot near corner c5 at deck rim"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "obj:railing-stage-c5-c6",
+      "features": [
+        {
+          "his": [
+            2105,
+            985
+          ],
+          "model_xyz": [
+            0.3473,
+            -8.4252,
+            7.849
+          ],
+          "note": "corner c5 white handrail outer miter"
+        },
+        {
+          "his": [
+            2095,
+            1025
+          ],
+          "model_xyz": [
+            0.3176,
+            -8.2321,
+            7.543
+          ],
+          "note": "corner c5 upper green rail inner miter"
+        },
+        {
+          "his": [
+            2100,
+            1090
+          ],
+          "model_xyz": [
+            0.2807,
+            -8.1437,
+            7.1047
+          ],
+          "note": "corner c5 post inner foot at deck rim"
+        },
+        {
+          "his": [
+            1780,
+            1095
+          ],
+          "model_xyz": [
+            1.9075,
+            -7.5023,
+            7.1391
+          ],
+          "note": "middle post foot at deck rim"
+        }
+      ],
+      "read_on": "6fc20559b682c280"
+    },
+    {
+      "id": "stage-gate",
+      "on": "stage",
+      "contacts": [
+        [
+          740,
+          2050
+        ],
+        [
+          760,
+          2075
+        ],
+        [
+          810,
+          2145
+        ]
+      ]
+    }
+  ],
+  "unseen": [
+    {
+      "id": "obj:stage-weeg-red-eye-plate-2",
+      "reason": "Mounted on flat-4 behind corner c4 trim and overhanging thatch eave; occluded in 2051-f195 (only a tiny edge sliver behind corner trim)."
+    },
+    {
+      "id": "obj:stair-1-2-flat-4",
+      "reason": "interior drive-to-floor-2 stair peeking through opened window-flat-3 glass in model; interior behind window glass is dark/reflective in the outdoor frame"
+    }
+  ]
+}
