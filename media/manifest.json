@@ -1,0 +1,3608 @@
+{
+ "schema": "windmill-media-v1",
+ "name": "windmill-media-r13",
+ "about": "The app's media: unpack into app/public (npm run media). Made by tools/media/pack.mjs; rebuilt from source by docs/BUILDING.md.",
+ "packed_from_commit": "67939ff5ef8f6490a38b2eb13442e6d338e5d500",
+ "archive": {
+  "file": "windmill-media-r13.tar.gz",
+  "url": null,
+  "bytes": 225152316,
+  "sha256": "5db4fd807e985905f2b3e7bc6a2d89b718fc7deae282b6b9a03868a8a5f229cb"
+ },
+ "bytes": 250612387,
+ "groups": {
+  "baked light": 46364674,
+  "skies (HDRI)": 2147493,
+  "model": 9713619,
+  "textures: phone tier": 20625340,
+  "textures: 128 px previews": 625051,
+  "textures: 1K tier and surface indexes": 171136210
+ },
+ "files": [
+  {
+   "path": "bake/whole-mill-lamps/lightmap_1k.ktx2",
+   "bytes": 2225757,
+   "sha256": "bf585666ad2fef47893941d59d0aa7e541d2b4fa60ae3053016f731b00a66290"
+  },
+  {
+   "path": "bake/whole-mill-lamps/lightmap_2k.ktx2",
+   "bytes": 6997318,
+   "sha256": "cd179983aa68b5cc246c5ea80b55462f9dbf6184333ae27960cfa47b8a87c851"
+  },
+  {
+   "path": "bake/whole-mill/lightmap_1k.ktx2",
+   "bytes": 2910848,
+   "sha256": "6c2472e413aed4a379a5caafe36b5410f1d15bb790f9ba84a75928bea806d01f"
+  },
+  {
+   "path": "bake/whole-mill/lightmap_2k.ktx2",
+   "bytes": 9749103,
+   "sha256": "18cfa3f7000ab900fd5a250c2cee1e1b3f7fc5687cceeb1e0b7df67c3f0cfa71"
+  },
+  {
+   "path": "bake/whole-mill/mill-whole-mill.glb",
+   "bytes": 24481648,
+   "sha256": "9753c75d0646004c15a97dd418e23ced579a6a11de3966821c43da5ae915bf36"
+  },
+  {
+   "path": "env/hdri/clearer_day_1k.hdr",
+   "bytes": 1435119,
+   "sha256": "fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798"
+  },
+  {
+   "path": "env/hdri/overcast_30nov_1k.hdr",
+   "bytes": 712374,
+   "sha256": "fc423f09548f04122506cdec1edf457f695354885d0ed8a944cd441166e1f1bb"
+  },
+  {
+   "path": "models/mill-grey.glb",
+   "bytes": 9709364,
+   "sha256": "6e249ac4b1ac77acdbf6a57938bfe8efd6d9b1b52429292fbd3262d64eb8b1da"
+  },
+  {
+   "path": "models/mill-grey.visible.json",
+   "bytes": 4255,
+   "sha256": "56aac708b31e5d699c749453474708e4080e383620e165c227f855dfee64a757"
+  },
+  {
+   "path": "textures-phone/cap-brake-blocks/charred-elm_basecolor.ktx2",
+   "bytes": 59940,
+   "sha256": "5334a717b5974a0a377d00781d0ee6ca11d22d37be827616c5547bf4a9773f3f"
+  },
+  {
+   "path": "textures-phone/cap-brake-blocks/charred-elm_normal.ktx2",
+   "bytes": 247201,
+   "sha256": "027a67231c5b1d2cf6371057d6c3678fc0afef85d6c4f94a71944aa7c59fd483"
+  },
+  {
+   "path": "textures-phone/cap-brake-blocks/charred-elm_orm.ktx2",
+   "bytes": 28500,
+   "sha256": "a67e5d4b2d83fa165f9c8d25c380580a23272b1932ae365fb989714195149f71"
+  },
+  {
+   "path": "textures-phone/cap-brake-blocks/lever-oak_basecolor.ktx2",
+   "bytes": 51724,
+   "sha256": "c7b52f564e254d239713d46ebabdb3273b6996fd0e8479270aaf6f990ae8fa76"
+  },
+  {
+   "path": "textures-phone/cap-brake-blocks/lever-oak_normal.ktx2",
+   "bytes": 157664,
+   "sha256": "79cac5aff41c2b9f1d9891d7ff2b3bbdfd7bbc420a70525edad907d14748a502"
+  },
+  {
+   "path": "textures-phone/cap-brake-blocks/lever-oak_orm.ktx2",
+   "bytes": 6604,
+   "sha256": "1a80390c3f3324c817a7172bd91b3ca8d6922280337c1ab2559fcfae1bd8a74e"
+  },
+  {
+   "path": "textures-phone/cap-brake-wheel/rim-polished_basecolor.ktx2",
+   "bytes": 43195,
+   "sha256": "eca60ae23f25161a267381fb91043058dc46adf78a0bf833797cc67524877ca8"
+  },
+  {
+   "path": "textures-phone/cap-brake-wheel/rim-polished_normal.ktx2",
+   "bytes": 129125,
+   "sha256": "af783522654788df73a9bc494a8632c475bc293ecd0c7977616a9fec9bdf31a2"
+  },
+  {
+   "path": "textures-phone/cap-brake-wheel/rim-polished_orm.ktx2",
+   "bytes": 29590,
+   "sha256": "9e9a24b028020782ea1ec15d50a8a3fdef6a3f491dc30edc1daeae9a817fa026"
+  },
+  {
+   "path": "textures-phone/cap-brake-wheel/wallower-oak_basecolor.ktx2",
+   "bytes": 54064,
+   "sha256": "dea72cab08f37bf8aeaee71890e911f69da78b69b45c5f9f7451e6e891ff4633"
+  },
+  {
+   "path": "textures-phone/cap-brake-wheel/wallower-oak_normal.ktx2",
+   "bytes": 158648,
+   "sha256": "8d9d592b1b18cb5dac7cd240de4a048b62834169698f095f7e817eafcdf01bc1"
+  },
+  {
+   "path": "textures-phone/cap-brake-wheel/wallower-oak_orm.ktx2",
+   "bytes": 22163,
+   "sha256": "62c7756283431be22f2a4972672729f2446ba87c99054c0c078118ce61f285df"
+  },
+  {
+   "path": "textures-phone/cap-interior-thatch/basecolor.ktx2",
+   "bytes": 69695,
+   "sha256": "0810f45bd0c299428a6aaa495066e2fac5c72744592fa8d03d7a1de4a2efa644"
+  },
+  {
+   "path": "textures-phone/cap-interior-thatch/normal.ktx2",
+   "bytes": 240939,
+   "sha256": "e002260422b39e50e3a2ff64cc9841c634dc290284237c2cf054b5560931b1dc"
+  },
+  {
+   "path": "textures-phone/cap-interior-thatch/orm.ktx2",
+   "bytes": 42210,
+   "sha256": "27a29b65714b74b7d0c8b9aa57e037c2b014c90badc7cfeda32d4462174e2d72"
+  },
+  {
+   "path": "textures-phone/cap-structural-timber/curb-greased_basecolor.ktx2",
+   "bytes": 52329,
+   "sha256": "0f6eee83c346caf4180c9c43e0a8ef049dc01fb8084770e79f66b5cdfdc73bca"
+  },
+  {
+   "path": "textures-phone/cap-structural-timber/curb-greased_normal.ktx2",
+   "bytes": 153945,
+   "sha256": "10fc7067df63ee283d37f9ce47300639bc9dc737d67fbf07dc60ee0fd780d0fa"
+  },
+  {
+   "path": "textures-phone/cap-structural-timber/curb-greased_orm.ktx2",
+   "bytes": 30312,
+   "sha256": "f6798b8b26f8cada617707f642648fe48ff41b875511fadf3e2788be645188de"
+  },
+  {
+   "path": "textures-phone/cap-structural-timber/frame-oak_basecolor.ktx2",
+   "bytes": 51009,
+   "sha256": "90a277d6dd62579fc02213b11b95cbe0dd1bd93d3191f4e0310e4a83135bfc6a"
+  },
+  {
+   "path": "textures-phone/cap-structural-timber/frame-oak_normal.ktx2",
+   "bytes": 152186,
+   "sha256": "e95f519cc528466d248b9742834072585105f367af061c8ed75fb836823f85c0"
+  },
+  {
+   "path": "textures-phone/cap-structural-timber/frame-oak_orm.ktx2",
+   "bytes": 32503,
+   "sha256": "eb13b7538a840c5928e94e2400f08ca9e69d74645bc799a00bcf4d3887905695"
+  },
+  {
+   "path": "textures-phone/cap-structural-timber/upper-floor-pine_basecolor.ktx2",
+   "bytes": 54490,
+   "sha256": "56d7c36abbe0117d5b08a8c63644315591ac3009456955e3559a459343b32457"
+  },
+  {
+   "path": "textures-phone/cap-structural-timber/upper-floor-pine_normal.ktx2",
+   "bytes": 179819,
+   "sha256": "bd82777585de538c662fa85b45135b5ce7b80a445704d0ddfd716a2c7dd011ba"
+  },
+  {
+   "path": "textures-phone/cap-structural-timber/upper-floor-pine_orm.ktx2",
+   "bytes": 19359,
+   "sha256": "a354b312e8a8534260b174c67ea278f7e6b2f6318c60bded963d4731c5ce4209"
+  },
+  {
+   "path": "textures-phone/cap-windshaft-iron/basecolor.ktx2",
+   "bytes": 47472,
+   "sha256": "9bbd8e70565bd7526216aeb35c2269bc5161372c6775e46c4cf3be91cf4e4ea1"
+  },
+  {
+   "path": "textures-phone/cap-windshaft-iron/normal.ktx2",
+   "bytes": 168748,
+   "sha256": "43252c802b689cb83e8018bb661d8f67f795982af463218e91255b6464980b23"
+  },
+  {
+   "path": "textures-phone/cap-windshaft-iron/orm.ktx2",
+   "bytes": 44306,
+   "sha256": "027579cf67bcc7bdb4dcfd0567e8e78c571a1b930b4e68a49e6b0fa5947354c5"
+  },
+  {
+   "path": "textures-phone/cast-iron/basecolor.ktx2",
+   "bytes": 52392,
+   "sha256": "2fc8a5e8d934217d1a5f37dd7e3014a32504005700e24ee3263b09e68898c462"
+  },
+  {
+   "path": "textures-phone/cast-iron/normal.ktx2",
+   "bytes": 108950,
+   "sha256": "ecaa5c57ab690d2249c6c81a7bfaa22bd4a49fe58336666785f94822c49d7c7c"
+  },
+  {
+   "path": "textures-phone/cast-iron/orm.ktx2",
+   "bytes": 34025,
+   "sha256": "4174823a640cad585cabc206f5ffb563d05660bd3bf3f3f3ac4e4101339b358f"
+  },
+  {
+   "path": "textures-phone/chalk-bed-curb/bed_basecolor.ktx2",
+   "bytes": 53612,
+   "sha256": "f330bbdaddbe0e6a787f66319857264b08c79b9ff82d377164c29459f6ae7822"
+  },
+  {
+   "path": "textures-phone/chalk-bed-curb/bed_normal.ktx2",
+   "bytes": 35315,
+   "sha256": "2a6dc5bdff3c8d533b058b27dc1498f58183685968e2c9709cacea471ad87db8"
+  },
+  {
+   "path": "textures-phone/chalk-bed-curb/bed_orm.ktx2",
+   "bytes": 43703,
+   "sha256": "7d776b89729def693fef562ac65d8547adb6fc9823b32c001023c9ed64895dcb"
+  },
+  {
+   "path": "textures-phone/chalk-bed-curb/curb_basecolor.ktx2",
+   "bytes": 187555,
+   "sha256": "51c189eb5f7e2c7376f20f7639f9bf73ed0f0cb65e66fe164f2f066d4cacbedd"
+  },
+  {
+   "path": "textures-phone/chalk-bed-curb/curb_normal.ktx2",
+   "bytes": 117970,
+   "sha256": "2d7e8552195c82baf67073bb99870a6c64720d0387cd7e0bc83910768001a498"
+  },
+  {
+   "path": "textures-phone/chalk-bed-curb/curb_orm.ktx2",
+   "bytes": 37953,
+   "sha256": "bf2347fb5236863d047fd1e81669882ecbe1b99c8c0e088b703044762efd5935"
+  },
+  {
+   "path": "textures-phone/chalk-dust-overlay/basecolor.ktx2",
+   "bytes": 143278,
+   "sha256": "8a983ea6d40535ed404e44ed7132cd6f8c8858057759e4deec50bfb677bda1b7"
+  },
+  {
+   "path": "textures-phone/chopping-tub/iron-ratchet_basecolor.ktx2",
+   "bytes": 56418,
+   "sha256": "2852974e8677df184091df2eec46b9c8889bec3d3d20cb447f2d395a41c3e3b8"
+  },
+  {
+   "path": "textures-phone/chopping-tub/iron-ratchet_normal.ktx2",
+   "bytes": 140898,
+   "sha256": "a39cc0c2a1154e5e329253390ea3a2660aa13af2579a7060bef729a52d738b45"
+  },
+  {
+   "path": "textures-phone/chopping-tub/iron-ratchet_orm.ktx2",
+   "bytes": 56017,
+   "sha256": "c44d130b000e13949459601700b2d7d8072116f92b89c0b9752de42131c5ca65"
+  },
+  {
+   "path": "textures-phone/drive-floor-boards/basecolor.ktx2",
+   "bytes": 142322,
+   "sha256": "71f19759bfe57c00b3e12949088a2626fe2b785d75651341c9ad655b456aa369"
+  },
+  {
+   "path": "textures-phone/drive-floor-boards/normal.ktx2",
+   "bytes": 117534,
+   "sha256": "0184b716090a6601abb08ac84004806c7ed4413d528c84f8a4703fff2aac74e2"
+  },
+  {
+   "path": "textures-phone/drive-floor-boards/orm.ktx2",
+   "bytes": 47510,
+   "sha256": "3bfdb9d438db5b179ccee79b962493db5024bd9ea9dc48a50b299989cccc85b6"
+  },
+  {
+   "path": "textures-phone/drive-gear-cogs/basecolor.ktx2",
+   "bytes": 83405,
+   "sha256": "9f1e8af33780183e0a39dd49bae426c0f88f54147991d0cb0b5a58495a31245f"
+  },
+  {
+   "path": "textures-phone/drive-gear-cogs/normal.ktx2",
+   "bytes": 145040,
+   "sha256": "7dee07eeb96ed6a44f954f992480ff68912199434c6b129caf21968e8a2c9066"
+  },
+  {
+   "path": "textures-phone/drive-gear-cogs/orm.ktx2",
+   "bytes": 42543,
+   "sha256": "e545341de13abf42d8beb83eeccb4975246f405733b0d14089eca5e526acd37f"
+  },
+  {
+   "path": "textures-phone/drive-iron-bands/basecolor.ktx2",
+   "bytes": 36662,
+   "sha256": "d6576857fa552bf11222fa2a9fb8987ca6c33bdd25a38fcbda169d5298f03da1"
+  },
+  {
+   "path": "textures-phone/drive-iron-bands/normal.ktx2",
+   "bytes": 144160,
+   "sha256": "dfacf609271211d950ba56963f92800e5b92d548a9ba0f62b3a2924a5255684d"
+  },
+  {
+   "path": "textures-phone/drive-iron-bands/orm.ktx2",
+   "bytes": 36839,
+   "sha256": "ae65d870fbcd95325c3842db37b8fb9769507401f84eea336b11d2fdb4328f7a"
+  },
+  {
+   "path": "textures-phone/drive-oak-gears/pale-dusted_basecolor.ktx2",
+   "bytes": 158622,
+   "sha256": "529d805396c45bbca4e5615448e4d0299d082995293b6c0098ba807d7e0d2d28"
+  },
+  {
+   "path": "textures-phone/drive-oak-gears/pale-dusted_normal.ktx2",
+   "bytes": 148474,
+   "sha256": "ead9acee95f278fc2542adee88f85b56f27543aed6cc1425661c491d71e1b1e2"
+  },
+  {
+   "path": "textures-phone/drive-oak-gears/pale-dusted_orm.ktx2",
+   "bytes": 29374,
+   "sha256": "5b9f09b93756d7a3c11c560e04898f6f22b95176e40142971f7688a1cd5cf985"
+  },
+  {
+   "path": "textures-phone/drive-projected/cam-wheel_basecolor.ktx2",
+   "bytes": 163291,
+   "sha256": "14d13e1cce1095fdb0a3346fd6308eac0b8f83828b68dffc7d0d21683ff1a3c6"
+  },
+  {
+   "path": "textures-phone/drive-projected/cam-wheel_normal.ktx2",
+   "bytes": 144294,
+   "sha256": "47e293d6379112269973cf56c23eca6566c82706f8f70a5db2ec191fd9a3b367"
+  },
+  {
+   "path": "textures-phone/drive-projected/cam-wheel_orm.ktx2",
+   "bytes": 9456,
+   "sha256": "9b94ea0bfbac499ba96d2c34f060de47283bb11b6557e474762aae718991e86b"
+  },
+  {
+   "path": "textures-phone/drive-projected/lantern_basecolor.ktx2",
+   "bytes": 159825,
+   "sha256": "63a5925b6a52d0774153192d4f9ced2d4e1cca6024b3b5b8a6117936e9daef32"
+  },
+  {
+   "path": "textures-phone/drive-projected/lantern_normal.ktx2",
+   "bytes": 130456,
+   "sha256": "f8b432a58d19b27cdb57627708a4df52384ec292461b326f55c24303d559876e"
+  },
+  {
+   "path": "textures-phone/drive-projected/lantern_orm.ktx2",
+   "bytes": 10788,
+   "sha256": "9018ff8baf4433ee3129aec6867dae87daa3494e1c114cd954b4241879eb8770"
+  },
+  {
+   "path": "textures-phone/drive-projected/lower-wallower_basecolor.ktx2",
+   "bytes": 52862,
+   "sha256": "5e6c38e37b744f0d8943a922e8a95c2d30edb2403375ca51469a45bb4a576420"
+  },
+  {
+   "path": "textures-phone/drive-projected/lower-wallower_normal.ktx2",
+   "bytes": 129506,
+   "sha256": "ab78e102ea7e5d5f48b2e6e5d34633dcea1e653099a86ca99b7b886a6c37d99c"
+  },
+  {
+   "path": "textures-phone/drive-projected/lower-wallower_orm.ktx2",
+   "bytes": 3453,
+   "sha256": "59aefa21c53b6abe209a76ff61944b3b37e15f1eb4d7f0c3825069d55404d6ae"
+  },
+  {
+   "path": "textures-phone/drive-projected/stone-wheel-n_basecolor.ktx2",
+   "bytes": 55179,
+   "sha256": "3e03ba8df5f29988e6e2575253148abd7035f4bb2b3dc559f9dca8950f37a284"
+  },
+  {
+   "path": "textures-phone/drive-projected/stone-wheel-n_orm.ktx2",
+   "bytes": 9789,
+   "sha256": "4824d2cb986df49c2da69e33cb605ba49abd1b87391f9f6419beeaa0e6ca8979"
+  },
+  {
+   "path": "textures-phone/drive-projected/stone-wheel-s_basecolor.ktx2",
+   "bytes": 159639,
+   "sha256": "9477682691a5545d021105a16fb8c9b34400a1118c99292daef0415b9b57adb3"
+  },
+  {
+   "path": "textures-phone/drive-projected/stone-wheel-s_orm.ktx2",
+   "bytes": 30351,
+   "sha256": "f6aeb1cd314131940b360e9dfb61a833b35deb487d0c874aac50be6266a7be25"
+  },
+  {
+   "path": "textures-phone/drive-projected/upright-shaft_basecolor.ktx2",
+   "bytes": 53221,
+   "sha256": "a31583678bcce9555f8e85d02ffa61340641bade4ed57c2b31c7bffc76478807"
+  },
+  {
+   "path": "textures-phone/drive-projected/upright-shaft_orm.ktx2",
+   "bytes": 2174,
+   "sha256": "6c9093543b60e3471cf60c900b10845c1b6169d68e085d0f427a08a85c389b01"
+  },
+  {
+   "path": "textures-phone/drive-upright-shaft/basecolor.ktx2",
+   "bytes": 39858,
+   "sha256": "b5c1c7ef8c833a3bdd341c1eef29237405349f608411774fe507346e531e7739"
+  },
+  {
+   "path": "textures-phone/drive-upright-shaft/normal.ktx2",
+   "bytes": 144019,
+   "sha256": "6f53f42e5cb264342d13870f20cc1d60d714d4097b9ac05c8997a9a962726b3d"
+  },
+  {
+   "path": "textures-phone/drive-upright-shaft/orm.ktx2",
+   "bytes": 24136,
+   "sha256": "3cccd184cceaf79ae9ee65db2d323562198adafa8843d34695182028d3c32fbc"
+  },
+  {
+   "path": "textures-phone/env-dyke-grass-path/dyke-grass_basecolor.ktx2",
+   "bytes": 58639,
+   "sha256": "97bc386bea0c182a095f031814efe81fa39b2e55a3bd5b91f456fc8c528e7fe7"
+  },
+  {
+   "path": "textures-phone/env-dyke-grass-path/dyke-grass_normal.ktx2",
+   "bytes": 154932,
+   "sha256": "8b6ca7a1422f07cc7a0c8d949fb269b386242e8dfa6338ec3c2300aee605ad98"
+  },
+  {
+   "path": "textures-phone/env-dyke-grass-path/dyke-grass_orm.ktx2",
+   "bytes": 54317,
+   "sha256": "e63d1986748ad396af863ff39c0dd78153f86acd990f7d4b538e3989124acafa"
+  },
+  {
+   "path": "textures-phone/env-dyke-grass-path/dyke-path_basecolor.ktx2",
+   "bytes": 51250,
+   "sha256": "647a7c9f3fcd086034c66f56c96bcdc7503f71f1446303e1816b3ea748313e3f"
+  },
+  {
+   "path": "textures-phone/env-dyke-grass-path/dyke-path_normal.ktx2",
+   "bytes": 125604,
+   "sha256": "2e437ae8093731197fa54617427e2c09b0d38fff0a22274cb0d35b20e838dfc8"
+  },
+  {
+   "path": "textures-phone/env-dyke-grass-path/dyke-path_orm.ktx2",
+   "bytes": 56895,
+   "sha256": "74231cba7fbb91d50fecef9a32eab1d3f2f66354ea52a4d70e9a609ea3cf82bf"
+  },
+  {
+   "path": "textures-phone/env-foreground-reeds/basecolor.ktx2",
+   "bytes": 360802,
+   "sha256": "8ddbb518371e467b0635fd738087feb3b17163a0ca6f7032e37067925416c5c7"
+  },
+  {
+   "path": "textures-phone/env-foreground-reeds/normal.ktx2",
+   "bytes": 163793,
+   "sha256": "68d7813af2c3b9c080c809226f1758c1fc4e95a3e5d5df6c93559d80a27a1b81"
+  },
+  {
+   "path": "textures-phone/env-foreground-reeds/orm.ktx2",
+   "bytes": 45193,
+   "sha256": "15b0d03cbba0182e44daf0bd5eb6c99e18c4423476c984f688afa30b93a2e5a0"
+  },
+  {
+   "path": "textures-phone/env-quay-timber/basecolor.ktx2",
+   "bytes": 43938,
+   "sha256": "a2ec1647965c31e28b7c834fe6225064d4ab55a980de4025df1e98ac674fa952"
+  },
+  {
+   "path": "textures-phone/env-quay-timber/normal.ktx2",
+   "bytes": 144161,
+   "sha256": "a21db5a77ea26c647206ff14adf7aacdee2dcc7087a814e45a9a4c9a16a4fc5c"
+  },
+  {
+   "path": "textures-phone/env-quay-timber/orm.ktx2",
+   "bytes": 52148,
+   "sha256": "9b9bc70ed1446b6389bb8477fcc2175f6cfe010d3056a8ea127e9984500fcc08"
+  },
+  {
+   "path": "textures-phone/env-skyline-backdrop/basecolor.ktx2",
+   "bytes": 132148,
+   "sha256": "9de197cd3072af0a66d086d208b05aee95022780991f0b0433dff81c7fdaed2e"
+  },
+  {
+   "path": "textures-phone/env-skyline-backdrop/normal.ktx2",
+   "bytes": 708,
+   "sha256": "80798711f841cdabaaf80222d2e2bdf59424ff4ecfffaa4cacfcffbea4274859"
+  },
+  {
+   "path": "textures-phone/env-skyline-backdrop/orm.ktx2",
+   "bytes": 1269,
+   "sha256": "25b934f2b4bf8ecd103f14e0086ebf811cf4d4fddce89f3d8c1fa4d1efef99ba"
+  },
+  {
+   "path": "textures-phone/env-zaan-water/basecolor.ktx2",
+   "bytes": 9013,
+   "sha256": "071342d827538a155bca945c4eb1172858ed069b98a43039a418bd1851b4b771"
+  },
+  {
+   "path": "textures-phone/env-zaan-water/normal.ktx2",
+   "bytes": 179205,
+   "sha256": "9058e2ddc0eeeb0a360825af942d6cd473b47cb0af6da56176a0048eb1b4c257"
+  },
+  {
+   "path": "textures-phone/env-zaan-water/orm.ktx2",
+   "bytes": 6456,
+   "sha256": "09b142005a81481c75d29e191ec177f5233471459c5088eae9cfb0753ac64608"
+  },
+  {
+   "path": "textures-phone/ext-dekat-sign/basecolor.ktx2",
+   "bytes": 36384,
+   "sha256": "54f4023d3bab1fe6af316eff004a3411559f9382a7c6704bd556b68c7ddf0438"
+  },
+  {
+   "path": "textures-phone/ext-dekat-sign/orm.ktx2",
+   "bytes": 904,
+   "sha256": "8600085a1f68d01a1ca9253b1fd56494ffe441bef7b807faa236643005f66b4f"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/cap-blue_basecolor.ktx2",
+   "bytes": 9996,
+   "sha256": "3efca548d9fd65b77d4ed469502929f1a81926354b85fe6f0dd5397b0fce6338"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/cap-blue_normal.ktx2",
+   "bytes": 108160,
+   "sha256": "a846e871e585247f10c8e33b5be4b22e73566ba5a22337178f77aa130d6a41cb"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/cap-blue_orm.ktx2",
+   "bytes": 56774,
+   "sha256": "db1eab4f2da2b5bb193c2b05e060bc4cd4fc36b1c67a388d83b0a8daa63c56c3"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/door-cheek-green_basecolor.ktx2",
+   "bytes": 9680,
+   "sha256": "2b80dc4c3696802baf46b3bfdfbccb7e0c1173cf51f6e343c47298a73dfb7989"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/door-cheek-green_normal.ktx2",
+   "bytes": 115881,
+   "sha256": "9be70e3b1af64a3d5c0756802159e02a80b2a11b6d925a3bba8e3d91f8bb4abf"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/door-cheek-green_orm.ktx2",
+   "bytes": 26532,
+   "sha256": "c0f976eaef3050987f19d20efed7bf186b90cd1ee07636ad9683688837f573a5"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/door-cheek-red_basecolor.ktx2",
+   "bytes": 7146,
+   "sha256": "62dd28eb37998ada5f87ffaa4e488b2fce999055af67b0aaa27830dd3566c8b2"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/rail-white_basecolor.ktx2",
+   "bytes": 56876,
+   "sha256": "a08687111ee10f37a4f9182c67cdb109268d9274f89a27eeb5a8adca415f5a9e"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/rail-white_normal.ktx2",
+   "bytes": 116497,
+   "sha256": "fe5e768b95bdcb8231df0025026cb73c33eef4cc0fffa7adb2ec1f206e9a6dc2"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/rail-white_orm.ktx2",
+   "bytes": 54331,
+   "sha256": "36da6e05e3a3ed3f23660ae9875123d5d22e2f3f853be7a1057fdc66b3679672"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/skirt-green_basecolor.ktx2",
+   "bytes": 56371,
+   "sha256": "70c9b4462077321fdaf0b309b9ec2e3f3b5d0ac2e37da66ca3b85a8199a857b6"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/skirt-green_normal.ktx2",
+   "bytes": 130674,
+   "sha256": "be6656ac04626cfe8395ba529a4cf74aefeeba7251b4e6afe5c8133e15bbe514"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/skirt-green_orm.ktx2",
+   "bytes": 54704,
+   "sha256": "67fc039f0b26830f03411d4c8fb2ec014d8397767acbc364a9eca25c86a25f9e"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/stage-door-blue_basecolor.ktx2",
+   "bytes": 51239,
+   "sha256": "02f7e6564b8099d858525572d1b52818d0c0d2753d1294a59e264a9e919e6fc9"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/wheel-red_basecolor.ktx2",
+   "bytes": 47794,
+   "sha256": "8180586fa51ecf50cdb4835783998b41b164fdf17992c032cc59af103957f177"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/wheel-red_normal.ktx2",
+   "bytes": 140018,
+   "sha256": "79a46e23eb3104654ba85075658740a53e4fc433d80ce5dc9dd021ed46dcd8c5"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/wheel-red_orm.ktx2",
+   "bytes": 52116,
+   "sha256": "e4670679d5e354f4c15a243bd37a1937f708f278053fa7e8a1f27fad909bf50a"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/zaans-green_basecolor.ktx2",
+   "bytes": 50518,
+   "sha256": "fc391419dd58d100159a1a25134360bac4a2ae488c7b2b34d4434c321504f971"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/zaans-green_normal.ktx2",
+   "bytes": 142903,
+   "sha256": "b9620a0cdc2a9af85ad47e58a48436d009d13845ca5734d9a96ce2d9d064010b"
+  },
+  {
+   "path": "textures-phone/ext-mill-paint/zaans-green_orm.ktx2",
+   "bytes": 53988,
+   "sha256": "fc3a91f9e5f30eb333b8e071b459d97de68ff7de3ea1942a190b404cfffbeeb5"
+  },
+  {
+   "path": "textures-phone/ext-reed-thatch/mossy_basecolor.ktx2",
+   "bytes": 213026,
+   "sha256": "2a2996837a88e5a1960e5b5b9638d6538d60424e946f4d793f0aea4c049b0dcb"
+  },
+  {
+   "path": "textures-phone/ext-reed-thatch/mossy_normal.ktx2",
+   "bytes": 175773,
+   "sha256": "de3895e7ebafee5066fd1f4882c96a38508ce602b1845e5b5145b8ea9bb9391d"
+  },
+  {
+   "path": "textures-phone/ext-reed-thatch/mossy_orm.ktx2",
+   "bytes": 47356,
+   "sha256": "6489bfdd31c99dfddb8984bf518f0b369ebf4bd1b16b308d2ab929d95fc87e2c"
+  },
+  {
+   "path": "textures-phone/ext-reed-thatch/netted_basecolor.ktx2",
+   "bytes": 249103,
+   "sha256": "02ad3c135a44eb26917e4f0b8e2ef7d614270331a7b866fadafbaa4f7181a2bb"
+  },
+  {
+   "path": "textures-phone/ext-reed-thatch/netted_normal.ktx2",
+   "bytes": 188158,
+   "sha256": "5c10bda470ca9bbfe4eef7cf0dbf28bc13442078450d896d8e6ad45be24ad665"
+  },
+  {
+   "path": "textures-phone/ext-reed-thatch/netted_orm.ktx2",
+   "bytes": 47961,
+   "sha256": "c8abf9b6249bef5002c737d66f6eacc45f5aadc661eb1fd4b6fc5c481996d2a2"
+  },
+  {
+   "path": "textures-phone/ext-sailcloth-brown/basecolor.ktx2",
+   "bytes": 38064,
+   "sha256": "1a4ba8785e02b58217fc09c49416a3fe1b0c4dc63e1e73f2148bb339e156d0d5"
+  },
+  {
+   "path": "textures-phone/ext-sailcloth-brown/normal.ktx2",
+   "bytes": 48407,
+   "sha256": "7640e1300e328c130230ce0d6043bef8e15bb477a7d268d4b040ae520a776513"
+  },
+  {
+   "path": "textures-phone/ext-sailcloth-brown/orm.ktx2",
+   "bytes": 32350,
+   "sha256": "4040dba82d39765eaa1c10e9b4d3c646aa0c6b389db9cc5ec50e69bdbe0c0d2b"
+  },
+  {
+   "path": "textures-phone/ext-shed-cladding/tarred-boarding_basecolor.ktx2",
+   "bytes": 117435,
+   "sha256": "2206f1f1c65a3317de18d84e91f982446c422a3c7ac889538bd46c702ad5f74c"
+  },
+  {
+   "path": "textures-phone/ext-shed-cladding/tarred-boarding_normal.ktx2",
+   "bytes": 119865,
+   "sha256": "c0607cab7d33e186c58121892e25a0875743b5763b7797a7689fed003ec43a2e"
+  },
+  {
+   "path": "textures-phone/ext-shed-cladding/tarred-boarding_orm.ktx2",
+   "bytes": 41285,
+   "sha256": "37aec1c379137f3f9d14a70fa6b991f08527012008061b2f09bb87c78261b2e5"
+  },
+  {
+   "path": "textures-phone/exterior-projected/drying-shed_basecolor.ktx2",
+   "bytes": 190168,
+   "sha256": "ca7a95cd3adb617ad46a2e65e0281f3029c256c88aff7371bd622a754210b221"
+  },
+  {
+   "path": "textures-phone/exterior-projected/drying-shed_normal.ktx2",
+   "bytes": 120356,
+   "sha256": "0bbfd77f5d961e10d306b6271bd2f9dfff6edaec1ca89992772b38d470d31988"
+  },
+  {
+   "path": "textures-phone/exterior-projected/drying-shed_orm.ktx2",
+   "bytes": 48339,
+   "sha256": "4bb688b9d612d4f54d34dd9984a82f289ef5f53c924736a4128f933f5881e7b8"
+  },
+  {
+   "path": "textures-phone/exterior-projected/shed-roof_basecolor.ktx2",
+   "bytes": 138941,
+   "sha256": "9ec54b5187f36d53771689bfa6b969c1fcace1be5a505d11d331d55f973dcf82"
+  },
+  {
+   "path": "textures-phone/exterior-projected/shed-roof_normal.ktx2",
+   "bytes": 5057,
+   "sha256": "78da1a7a096889b211ed6222c9858f1fe43a33958ff9f20c4f370392638a09be"
+  },
+  {
+   "path": "textures-phone/exterior-projected/shed-roof_orm.ktx2",
+   "bytes": 22689,
+   "sha256": "888f75a4df8bc33e22582dd757bfbb7f52ae31117ce3d28a1063f620b99da810"
+  },
+  {
+   "path": "textures-phone/exterior-projected/shed-walls_basecolor.ktx2",
+   "bytes": 83639,
+   "sha256": "0a592c763c0227fc87f4d69db06eb3658327de54098a1f87e34a2cc47832846d"
+  },
+  {
+   "path": "textures-phone/exterior-projected/shed-walls_normal.ktx2",
+   "bytes": 3131,
+   "sha256": "8d7bb75d5513678c56d30dee5234fca45c35782d0cfc1d583dc3ea7a7ca3c1f7"
+  },
+  {
+   "path": "textures-phone/exterior-projected/shed-walls_orm.ktx2",
+   "bytes": 22975,
+   "sha256": "1a3722b69d713a713e410012320e51aa5d58b0dd7030658183c52d6b5025c8f8"
+  },
+  {
+   "path": "textures-phone/exterior-projected/thatch-body_basecolor.ktx2",
+   "bytes": 207254,
+   "sha256": "0302cc9104f8d77922b0f4b5194f9df6b3adb2e7d2dfa6472752a319838e3013"
+  },
+  {
+   "path": "textures-phone/exterior-projected/thatch-body_normal.ktx2",
+   "bytes": 62532,
+   "sha256": "d0d72e0f947d828f89fa9dfbfd96c80c9e8aa672f8c6b7f93375dd7d213ce222"
+  },
+  {
+   "path": "textures-phone/exterior-projected/thatch-body_orm.ktx2",
+   "bytes": 2088,
+   "sha256": "745786e86cfe4b7525feb208d6a0c36647b9ca670a6aef6ea63ebe58daa93caf"
+  },
+  {
+   "path": "textures-phone/granite/basecolor.ktx2",
+   "bytes": 69458,
+   "sha256": "833f4464429e9f94ed8a875c88a926abc67ca75608daef18ced872dcdc1044aa"
+  },
+  {
+   "path": "textures-phone/granite/normal.ktx2",
+   "bytes": 131171,
+   "sha256": "feae2120d7905c682a482d7022c1a46b25e9c6ce1fa56a0939de8a3b66b5773c"
+  },
+  {
+   "path": "textures-phone/granite/orm.ktx2",
+   "bytes": 49832,
+   "sha256": "cab07000e031662f71e9048c368804f91f8e62d5b26500a4f77adb9b08925a20"
+  },
+  {
+   "path": "textures-phone/ground-projected/gf-partitions_basecolor.ktx2",
+   "bytes": 194248,
+   "sha256": "1c3b1b2b0e9201a91a93620a7fbc0b99e24af4bfdcaa6d7c2ea7179e23bf1a24"
+  },
+  {
+   "path": "textures-phone/ground-projected/gf-partitions_normal.ktx2",
+   "bytes": 100776,
+   "sha256": "33f0df87b6ca9c187cbe6e7ae3104d15736ba531d05d409e6d130cf290ccb42b"
+  },
+  {
+   "path": "textures-phone/ground-projected/gf-partitions_orm.ktx2",
+   "bytes": 2991,
+   "sha256": "e7da8f2ef65872ab661f18bfc76d8bab8ee7e1225d7284e0685b14d709d938a7"
+  },
+  {
+   "path": "textures-phone/hardstone-bluestone/basecolor.ktx2",
+   "bytes": 66005,
+   "sha256": "c6036accd0238112e9fbd07e1d920b42e4909825c4e6163386ba28152c21b1cc"
+  },
+  {
+   "path": "textures-phone/hardstone-bluestone/normal.ktx2",
+   "bytes": 106008,
+   "sha256": "e940745960b58113655d2e9cb7122c2160ae3feb13edb43ad7af92a3a99c68c8"
+  },
+  {
+   "path": "textures-phone/hardstone-bluestone/orm.ktx2",
+   "bytes": 46223,
+   "sha256": "08a6ff140b9d85f72aa2f0ce78e4570ab730127df9309a45957632293fda82dc"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/bed-n_basecolor.ktx2",
+   "bytes": 64143,
+   "sha256": "507fff9ba7a3d8e704aa20758b114a1e6fdd96b0a535a27c27a704fbdd353cae"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/bed-n_normal.ktx2",
+   "bytes": 31320,
+   "sha256": "5cbf8807a08cba7d44f555d69946380e194f5a85654b8c16ca57ade7fa80ee9d"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/bed-n_orm.ktx2",
+   "bytes": 966,
+   "sha256": "95cf0d4dea945fe03c0bec31f3844e0a92e4dc7983cb65ad3c0ddfe039e145cf"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/kapperij-frame_basecolor.ktx2",
+   "bytes": 57847,
+   "sha256": "d56105e91e37135f25a00581a2d12f397d135a674866a9f2f2f5debd2cd5171f"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/kapperij-frame_normal.ktx2",
+   "bytes": 124066,
+   "sha256": "590185cda833d22dab47002d4d9fb6f566043658d4b4373f070825e8390f1eeb"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/kapperij-frame_orm.ktx2",
+   "bytes": 49286,
+   "sha256": "43ca64defaeb8633f50e733f1baba6fb940599a136e0c64b293a0c6e9120ff29"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/runner-n-1_basecolor.ktx2",
+   "bytes": 51958,
+   "sha256": "8ab026e62737f70bd57616b8fa22dca2c89debe22081452fa799f577cb34373e"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/runner-n-1_normal.ktx2",
+   "bytes": 113358,
+   "sha256": "c5ff9a5cb6c3724561abb8ce9b852aad896917ddcdb450ecfbf9c52bb40d69a9"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/runner-n-1_orm.ktx2",
+   "bytes": 47062,
+   "sha256": "88eb8727ffbb11c0843f8bd04df93eedb5a6bd8402223b8705a8ca273b332b34"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/runner-n-2_basecolor.ktx2",
+   "bytes": 53247,
+   "sha256": "1201d99980c91ae13b29ddde383f4879ec2e3b8ec69e8251f01ba9128ad10592"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/runner-n-2_normal.ktx2",
+   "bytes": 115054,
+   "sha256": "d0aa759c41c4b79418fe0c9e86026b4098facce2e49da238d69876d144bad9c8"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/runner-n-2_orm.ktx2",
+   "bytes": 47523,
+   "sha256": "6866983e96e9e4bf3a18c02e5b6e85cfcb1fefb6a99f0183143293e9e148a113"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/stamperpotten_basecolor.ktx2",
+   "bytes": 61047,
+   "sha256": "0cc5f445e1ac9a576f194302688cad0548f0c1e6647c17ac764398ad93214477"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/stamperpotten_normal.ktx2",
+   "bytes": 124098,
+   "sha256": "298ed5f7ea62f34a663f66a80c7c3dd3f6065a1f95e17b9bfd8df4ac49121d1b"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/stamperpotten_orm.ktx2",
+   "bytes": 49683,
+   "sha256": "22d37750ec9ab7fb44c20e22be92d3de69eb09f146fd3adf93331cd534cb7489"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/tub_basecolor.ktx2",
+   "bytes": 195246,
+   "sha256": "2f33841918dd9761e77bbd5f75eb64d878c5a116b4cdf0e81a0634a9f18bd2f5"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/tub_normal.ktx2",
+   "bytes": 124506,
+   "sha256": "c8f90c40c515c7205fe42c24d21619a8abd174b36e7910f5034f0ae524690a07"
+  },
+  {
+   "path": "textures-phone/kapperij-projected/tub_orm.ktx2",
+   "bytes": 47274,
+   "sha256": "b90c0e6afefb1a8ba42c1562bb3a342e410965eb8946b0cc45f7cd5affea66a1"
+  },
+  {
+   "path": "textures-phone/kapperij-timber/beam_basecolor.ktx2",
+   "bytes": 60020,
+   "sha256": "008a30738c33115aebddaae8bcb202236a5745f97dda7c18a4d9197b5deb94ec"
+  },
+  {
+   "path": "textures-phone/kapperij-timber/beam_normal.ktx2",
+   "bytes": 159249,
+   "sha256": "ca97ef585c7a536f657e1138f7883465cd4907835e6503ad24a11afb605a99d5"
+  },
+  {
+   "path": "textures-phone/kapperij-timber/beam_orm.ktx2",
+   "bytes": 53008,
+   "sha256": "494eb3322bcc0b93af6adb212382e67687914b5f78f80ecd5bdc8b3e912f1419"
+  },
+  {
+   "path": "textures-phone/kapperij-timber/wall-boards_basecolor.ktx2",
+   "bytes": 65385,
+   "sha256": "487391442004b8a39e96f710c451bc143c1beb9905036e69aaeb6042c3ba4d76"
+  },
+  {
+   "path": "textures-phone/kapperij-timber/wall-boards_normal.ktx2",
+   "bytes": 132747,
+   "sha256": "e4a5dd609dd6d4a64c85cf3d16592077983852baaa01cbf81cbf00b1506a9b23"
+  },
+  {
+   "path": "textures-phone/kapperij-timber/wall-boards_orm.ktx2",
+   "bytes": 48069,
+   "sha256": "bfaa06ddb3cca53669839870ae187d27b0d43837a0d54598d9c1e1dd0d504643"
+  },
+  {
+   "path": "textures-phone/mill-paint-greens/dark-green_basecolor.ktx2",
+   "bytes": 14769,
+   "sha256": "8cc24d05c38c3caf4f905e9999fc3bfbdfc6da472af760f6aea051f994c531f4"
+  },
+  {
+   "path": "textures-phone/mill-paint-greens/dark-green_normal.ktx2",
+   "bytes": 28959,
+   "sha256": "9e51c2317842256fd246ef6487babe045e98774b83ae0a880ef98a96ded93002"
+  },
+  {
+   "path": "textures-phone/mill-paint-greens/dark-green_orm.ktx2",
+   "bytes": 41251,
+   "sha256": "3f451e9bde2dbeda407cc3839cc6583afe631cfbfa6dca8feb1c4b280e1847fa"
+  },
+  {
+   "path": "textures-phone/mill-paint-greens/light-green_basecolor.ktx2",
+   "bytes": 58017,
+   "sha256": "3d763e39320cdb7abac8b3d827eebf4a588a128f74c1b874226c042ac08e54e1"
+  },
+  {
+   "path": "textures-phone/mill-paint-greens/light-green_normal.ktx2",
+   "bytes": 97233,
+   "sha256": "dbb430f14db02061a2e29917c53fe20bc50bbaeef81478a358722a37a69c4627"
+  },
+  {
+   "path": "textures-phone/mill-paint-greens/light-green_orm.ktx2",
+   "bytes": 55001,
+   "sha256": "764caa3786ff1a45fb28ef2e70c0bd618c9e0f4e3beb51e6fc912c0658061b58"
+  },
+  {
+   "path": "textures-phone/mill-paint-greens/red-accent_basecolor.ktx2",
+   "bytes": 48592,
+   "sha256": "382a3ebc8d3b10b181677ff4eb6703f88ae157e3f912e84f9101be62b9b37b28"
+  },
+  {
+   "path": "textures-phone/mill-paint-greens/red-accent_normal.ktx2",
+   "bytes": 96720,
+   "sha256": "a1a61f523ff4ae938a146ccc848fb54d92083af5c9f33289c09c1588feb7f385"
+  },
+  {
+   "path": "textures-phone/mill-paint-greens/white-trim_basecolor.ktx2",
+   "bytes": 60058,
+   "sha256": "a8c3c3002bc920a865b8d172dac05e98b3869bf792286f2c83dd94d0921be547"
+  },
+  {
+   "path": "textures-phone/mill-paint-greens/white-trim_normal.ktx2",
+   "bytes": 96623,
+   "sha256": "fad8adf00c4bcf8a0ccb512ca9ac873832143dc4a2eb90f1d10f0a8e47206852"
+  },
+  {
+   "path": "textures-phone/mill-props/apron-grey_basecolor.ktx2",
+   "bytes": 33497,
+   "sha256": "b970ed3dc566a65fdd53cd1fb9eb929ea5d0610c20021b249fc9c5bd10352a77"
+  },
+  {
+   "path": "textures-phone/mill-props/apron-grey_normal.ktx2",
+   "bytes": 85302,
+   "sha256": "231358e81f1f557f7311fa9060a31f6e1b78093e93b8c0885411c05bb01d40a2"
+  },
+  {
+   "path": "textures-phone/mill-props/apron-grey_orm.ktx2",
+   "bytes": 38537,
+   "sha256": "0c33f76db8cc3bb12613573e327df3b4a73d2e91992cf4dfd71384841c0ba85b"
+  },
+  {
+   "path": "textures-phone/mill-props/apron-yellow_basecolor.ktx2",
+   "bytes": 31905,
+   "sha256": "4eed9265204def0d281e8ee761e9ef64f8df16d66f47c5882f5a07b8ba42c6b7"
+  },
+  {
+   "path": "textures-phone/mill-props/apron-yellow_normal.ktx2",
+   "bytes": 73287,
+   "sha256": "91ed2c5c60f8bd40e6bc0f6bf083ecc06b324d4638ad4a0e2ec6f6385761ffea"
+  },
+  {
+   "path": "textures-phone/mill-props/apron-yellow_orm.ktx2",
+   "bytes": 21992,
+   "sha256": "3c123136f1357352395a8990709a3e6f2bb5ed12cca34fa9ad8873a73d707598"
+  },
+  {
+   "path": "textures-phone/mill-props/holiday-garland_basecolor.ktx2",
+   "bytes": 17350,
+   "sha256": "d8602b5531ad9f894acbbf97e94d46f98943780cba8e8e8c9ad17cb6c297dc15"
+  },
+  {
+   "path": "textures-phone/mill-props/holiday-garland_normal.ktx2",
+   "bytes": 40739,
+   "sha256": "451df4e66cd731c65d467631ca9c8701b209ac8617d50fcfe8f166f9dbf1c14f"
+  },
+  {
+   "path": "textures-phone/mill-props/holiday-garland_orm.ktx2",
+   "bytes": 11647,
+   "sha256": "52ac82fc1492bd11a58138588e89d59b22a3bbb09699804e26f7a7702632056d"
+  },
+  {
+   "path": "textures-phone/mill-props/hood-grey_basecolor.ktx2",
+   "bytes": 17399,
+   "sha256": "0921d33edfe5c6cf99ffbad52fc618ac43373b612553685fe465ccd6e3376334"
+  },
+  {
+   "path": "textures-phone/mill-props/hood-grey_normal.ktx2",
+   "bytes": 97751,
+   "sha256": "403e6e26b33e2cc7d2e3d143dbcefb155af368e23ef38cdd39de736fe3b997ef"
+  },
+  {
+   "path": "textures-phone/mill-props/hood-grey_orm.ktx2",
+   "bytes": 56147,
+   "sha256": "85357024b8a2297feb56113d1ea6b3682740e72ede1b4d461061e59548c8efd6"
+  },
+  {
+   "path": "textures-phone/mill-props/hood-yellow_basecolor.ktx2",
+   "bytes": 25821,
+   "sha256": "e290545f617d33a4749f586522bc10f8d9947d32f688d1e3a1c20409e885272c"
+  },
+  {
+   "path": "textures-phone/mill-props/hood-yellow_normal.ktx2",
+   "bytes": 96865,
+   "sha256": "64c581bc1d30c1b4ff4ac475be2c83f4fdfa56628f056d7a2cb4b0d00b4475ca"
+  },
+  {
+   "path": "textures-phone/mill-props/hood-yellow_orm.ktx2",
+   "bytes": 56352,
+   "sha256": "b06301e187ff53fc9647cbcab6157ba868c0a45257680e9e0fe9771cd7488d32"
+  },
+  {
+   "path": "textures-phone/mill-props/red-enamel_basecolor.ktx2",
+   "bytes": 12589,
+   "sha256": "aeed9ffd766629df1ed7c7a7a064cdd5167447fb5e07ba043691ea35be34be6a"
+  },
+  {
+   "path": "textures-phone/mill-props/red-enamel_orm.ktx2",
+   "bytes": 31022,
+   "sha256": "9b3e64eb423d1af63e1ec558bb79c2eee2ecb9273e11eed76680202d7eaa9a10"
+  },
+  {
+   "path": "textures-phone/mill-signage/drive-krommenie-board_orm.ktx2",
+   "bytes": 792,
+   "sha256": "55c44ac51e5cd674f5226069d02fbe180a6ab82ce186afb47f63552beb87f409"
+  },
+  {
+   "path": "textures-phone/mill-signage/drive-wall-notice_basecolor.ktx2",
+   "bytes": 16112,
+   "sha256": "27bf68603c3ead3f1345993cbd95c2cfe897d0de673a5e3a0d38c6d46a3b6c45"
+  },
+  {
+   "path": "textures-phone/mill-signage/drive-wall-notice_orm.ktx2",
+   "bytes": 791,
+   "sha256": "aea61ca8518bbbb3daa4f7527ad584abe585655382efeb370380a6c0520f209e"
+  },
+  {
+   "path": "textures-phone/mill-signage/gf-displays-atlas_basecolor.ktx2",
+   "bytes": 198391,
+   "sha256": "38f19d4e4fdb5e8dce41b08c282bdb976509c300dd565cd2711a8e5cf0f2d5f8"
+  },
+  {
+   "path": "textures-phone/mill-signage/gf-displays-atlas_normal.ktx2",
+   "bytes": 131961,
+   "sha256": "2229222dcc6749ffebc335c6ac7003272147b2523b177db52cfa84b492ecaafd"
+  },
+  {
+   "path": "textures-phone/mill-signage/gf-displays-atlas_orm.ktx2",
+   "bytes": 997,
+   "sha256": "4d756a36a3ec9d04c719bfc49ba462df8bcb52ea2f4321962b442174b3d3d6a2"
+  },
+  {
+   "path": "textures-phone/mill-signage/signs-atlas_basecolor.ktx2",
+   "bytes": 123925,
+   "sha256": "0049c68f11d189f438683d57df6e81d68dbfcf38ee23cd1fb63e46e2ff7d3357"
+  },
+  {
+   "path": "textures-phone/mill-signage/signs-atlas_normal.ktx2",
+   "bytes": 5157,
+   "sha256": "aeccd41f0ac54372d193697f98d6dcc1057bace3d1c13e48dcca64294f704e4a"
+  },
+  {
+   "path": "textures-phone/mill-signage/signs-atlas_orm.ktx2",
+   "bytes": 4659,
+   "sha256": "7d88a79ace778c97b14690c8eff71956a15c25ad543ccf1a0e454082d8be4d8a"
+  },
+  {
+   "path": "textures-phone/mill-signage/stage-door-danger_basecolor.ktx2",
+   "bytes": 25104,
+   "sha256": "93e6fae1540cf3dbd811f99ea52f80dad83abda4bcae8fc23df68ff69525389e"
+  },
+  {
+   "path": "textures-phone/red-pantiles/basecolor.ktx2",
+   "bytes": 67283,
+   "sha256": "76052cdff20356363a844cfe6c79793eff4fc7cf0022f887dd90efeb6646c755"
+  },
+  {
+   "path": "textures-phone/red-pantiles/normal.ktx2",
+   "bytes": 222990,
+   "sha256": "2a1ba57fae233429bb7fcc0136c98c68377fff413e9b913287a20648a4efcdda"
+  },
+  {
+   "path": "textures-phone/red-pantiles/orm.ktx2",
+   "bytes": 965,
+   "sha256": "b1df2d53f0f153f6180ec17a6ef6e34d78d6094014db53b79fb424a53ee406a9"
+  },
+  {
+   "path": "textures-phone/red-room-pigment/bed-ochre_basecolor.ktx2",
+   "bytes": 219358,
+   "sha256": "f4c95b376780af8ac5f82292c365d6beebd917a57e5379c90328474e504ca7f5"
+  },
+  {
+   "path": "textures-phone/red-room-pigment/stain-overlay_basecolor.ktx2",
+   "bytes": 166682,
+   "sha256": "ff09909249f96d6ba465a534b04f37f8f272c797585cb09ddf331f55dde3227e"
+  },
+  {
+   "path": "textures-phone/red-room-pigment/stain-overlay_normal.ktx2",
+   "bytes": 109796,
+   "sha256": "5a3cf05030b2950054338ef68867aa445157caa151b86b23c7593850920345e7"
+  },
+  {
+   "path": "textures-phone/red-room-pigment/stain-overlay_orm.ktx2",
+   "bytes": 27279,
+   "sha256": "190ae22f6a741db820ded7d60b09c5b7128e703ec7e0612f72c193c03afb3aa3"
+  },
+  {
+   "path": "textures-phone/rope/default_basecolor.ktx2",
+   "bytes": 128179,
+   "sha256": "49d6ff554612147e3507812c1e6aa075473f0e4041901cae98acef9fad4a7292"
+  },
+  {
+   "path": "textures-phone/rope/default_normal.ktx2",
+   "bytes": 284713,
+   "sha256": "7aa1185266cbc5d074f5e54a249fbe93e3058b3ca16e019630649edfba4d5231"
+  },
+  {
+   "path": "textures-phone/rope/default_orm.ktx2",
+   "bytes": 104967,
+   "sha256": "2d4638e4ca2afc4618a19fb9445a8bd47c36cf281b4f9fec5212c87c9609b243"
+  },
+  {
+   "path": "textures-phone/rope/indoor_basecolor.ktx2",
+   "bytes": 142251,
+   "sha256": "c4ca67487359339836b2a1db6365aa044475c1fa210ea9eef125c49ac5cd4840"
+  },
+  {
+   "path": "textures-phone/rope/indoor_normal.ktx2",
+   "bytes": 135678,
+   "sha256": "0c92f4429576272a8e542017f12efcf61b119ab069d124b91ebd6a0ed54e74b4"
+  },
+  {
+   "path": "textures-phone/rope/indoor_orm.ktx2",
+   "bytes": 104981,
+   "sha256": "d48db74f8f716039004c0f18a69e560a77352bb16241cb5cb6ebfd6eb2f61a9d"
+  },
+  {
+   "path": "textures-phone/runner-floor-boards/basecolor.ktx2",
+   "bytes": 171305,
+   "sha256": "162ab4351890b57069dd1e2899f68fd23c68fd0921d9e8411c781c386496b4c0"
+  },
+  {
+   "path": "textures-phone/runner-floor-boards/normal.ktx2",
+   "bytes": 114427,
+   "sha256": "d98bfd0669a2ebd719d8bf68a7035047eea4fab8db393fe99fca466a1e73a10c"
+  },
+  {
+   "path": "textures-phone/runner-floor-boards/orm.ktx2",
+   "bytes": 13152,
+   "sha256": "713227c374b6538d4027b40cc2666b216f51051aaf94dc8b1ca7d4a08a659115"
+  },
+  {
+   "path": "textures-phone/runner-granite-red/rim_basecolor.ktx2",
+   "bytes": 186905,
+   "sha256": "8c919a25472971fed83c0f3cc70e96920707536a3c706b09862d133ba57e98b0"
+  },
+  {
+   "path": "textures-phone/runner-granite-red/rim_normal.ktx2",
+   "bytes": 122789,
+   "sha256": "c3495c7d356dfbc233c0bd4f6bfe3743c741610965c596ff95a454140c819d1d"
+  },
+  {
+   "path": "textures-phone/runner-granite-red/rim_orm.ktx2",
+   "bytes": 52046,
+   "sha256": "118f66814825e7b212c9a310152323219e63c9b1628c12040d08c497304b8c1c"
+  },
+  {
+   "path": "textures-phone/runner-lamp/brass_basecolor.ktx2",
+   "bytes": 60654,
+   "sha256": "bbf0697f49bf27a4fab74c5029d55d5abf2da9a942ef43923ce10673932b1a45"
+  },
+  {
+   "path": "textures-phone/runner-lamp/brass_normal.ktx2",
+   "bytes": 134108,
+   "sha256": "07d825e0b8a9f677ac42d0d1a4db4a39dbeedb38d890d5dc44e5c5ec02a5f934"
+  },
+  {
+   "path": "textures-phone/runner-lamp/brass_orm.ktx2",
+   "bytes": 53157,
+   "sha256": "976e605cf992a611d25523a84ee81ed4dfcaf01c940ce3d8cbf47b78302910d1"
+  },
+  {
+   "path": "textures-phone/runner-lamp/glass_basecolor.ktx2",
+   "bytes": 14685,
+   "sha256": "a1610e387655165b0e64171c8fedf1c30178d138a499927f7d9606abeeff7387"
+  },
+  {
+   "path": "textures-phone/runner-lamp/glass_normal.ktx2",
+   "bytes": 103016,
+   "sha256": "979130050d1f143bc6247261afe0d4b974a5e2bec1bb096c6bff7d782b6a5dcd"
+  },
+  {
+   "path": "textures-phone/runner-lamp/glass_orm.ktx2",
+   "bytes": 6420,
+   "sha256": "aec8b0c1372329fb16ef89643aeb0185099056e5902762620ee4634f2ac931c4"
+  },
+  {
+   "path": "textures-phone/runner-post-timber/basecolor.ktx2",
+   "bytes": 192025,
+   "sha256": "fb5582953691488d6e3a2453320145819e102699a6679ef1842321bbb3267565"
+  },
+  {
+   "path": "textures-phone/runner-post-timber/normal.ktx2",
+   "bytes": 172797,
+   "sha256": "1c095dc83bd7df49fefedcd35d6ba082dd23b6fd31363f6518477d02c609a8ab"
+  },
+  {
+   "path": "textures-phone/runner-post-timber/orm.ktx2",
+   "bytes": 43206,
+   "sha256": "85dbb7205349dee427f039b1f201ef2da3a91ad2959e1374c5ed496e91d33319"
+  },
+  {
+   "path": "textures-phone/runner-projected/runner-s-1_basecolor.ktx2",
+   "bytes": 164609,
+   "sha256": "8fbcf3553b2c2e9dd40048d9e32f8df5d1ecfa7b6eedd2ecf73561860f924cf0"
+  },
+  {
+   "path": "textures-phone/runner-projected/runner-s-1_normal.ktx2",
+   "bytes": 104870,
+   "sha256": "afd61f6a79d8721f13662020c1b1324039062afcfa6d09deb2982621a16f586e"
+  },
+  {
+   "path": "textures-phone/runner-projected/runner-s-1_orm.ktx2",
+   "bytes": 45399,
+   "sha256": "82709b5ea42bf58d951a73fc3c483e61e2f18b2e8b5f659532bfcdbf88969188"
+  },
+  {
+   "path": "textures-phone/runner-projected/runner-s-2_basecolor.ktx2",
+   "bytes": 164973,
+   "sha256": "75c2f70dd9d45dbdd3573642fc1f008ebc08cf5056cce3e07c46cd57b9bf2e1d"
+  },
+  {
+   "path": "textures-phone/runner-projected/runner-s-2_normal.ktx2",
+   "bytes": 104246,
+   "sha256": "ea67980ed39fa04cce5f152d57ebea01c4bf2436f7796d4aebb4d16884135e2f"
+  },
+  {
+   "path": "textures-phone/runner-projected/runner-s-2_orm.ktx2",
+   "bytes": 44890,
+   "sha256": "9c280f010ac33f23d5d9665c613986288f5569c60997b01e78ab5f133774befa"
+  },
+  {
+   "path": "textures-phone/sail-lattice-wood/basecolor.ktx2",
+   "bytes": 21148,
+   "sha256": "d6ee15f7b0418193c49aaa1ff0a718300f4c24a2c2ca5599d28208c1f42b96a2"
+  },
+  {
+   "path": "textures-phone/sail-lattice-wood/orm.ktx2",
+   "bytes": 2628,
+   "sha256": "67f77c88c52a5615c9e4e4933f6df741261d4b287063559ee02c1443d905bb10"
+  },
+  {
+   "path": "textures-phone/weathered-oak/chalk-dusted_basecolor.ktx2",
+   "bytes": 59306,
+   "sha256": "d5804b917c9eb0d3fc6fcfce952d56a7e2d1c85b1bdfd886a845bea4a80a81e3"
+  },
+  {
+   "path": "textures-phone/weathered-oak/chalk-dusted_normal.ktx2",
+   "bytes": 156610,
+   "sha256": "755e2580fdafe3d86126851f9e0d35b3ce60b813904614efb9c0366c6c9db792"
+  },
+  {
+   "path": "textures-phone/weathered-oak/chalk-dusted_orm.ktx2",
+   "bytes": 41038,
+   "sha256": "3bbc00e485e3f326dc55c74fa069300a3762cadff4bf702e4edb2e5d10382dfe"
+  },
+  {
+   "path": "textures-phone/weathered-oak/chalk-whitened_basecolor.ktx2",
+   "bytes": 59801,
+   "sha256": "544d97a26a708d75382bd21acb63d460646b0f6baf8d3523616680e57641f8f0"
+  },
+  {
+   "path": "textures-phone/weathered-oak/chalk-whitened_normal.ktx2",
+   "bytes": 125905,
+   "sha256": "e2733065741035ea4f6178c88a0a8b76fcf45120c8a8ea4620a4bd8155a37087"
+  },
+  {
+   "path": "textures-phone/weathered-oak/chalk-whitened_orm.ktx2",
+   "bytes": 45127,
+   "sha256": "ed8094f6235b8d1b073a72d19a87ee89d9c9e9a734147236dac57dea82ad3800"
+  },
+  {
+   "path": "textures-phone/weathered-oak/default_normal.ktx2",
+   "bytes": 156530,
+   "sha256": "1c87215148a7b0e46a31204b0f917ac954b7a7d246918eb10559b9fe6263855f"
+  },
+  {
+   "path": "textures-phone/window-glass/clear_basecolor.ktx2",
+   "bytes": 59275,
+   "sha256": "3703508d179e2ed69e5478ec4493f32f18141c5b1dd733f8e1cb74e26e030e5f"
+  },
+  {
+   "path": "textures-phone/window-glass/clear_normal.ktx2",
+   "bytes": 18844,
+   "sha256": "1b648b4ef6200798754862c2d5a6cdac50fff76c0cb51cfd18c4b9669cfa088f"
+  },
+  {
+   "path": "textures-phone/window-glass/clear_orm.ktx2",
+   "bytes": 11464,
+   "sha256": "08336c5c8ce789f31782bab9a26097f8c0136fc1171d514356ce8a3dbf87d3fd"
+  },
+  {
+   "path": "textures-phone/worn-pine-floor/basecolor.ktx2",
+   "bytes": 64280,
+   "sha256": "fd49eda6c608f41efa60c810da4c05563d188b63aec86c20a53b4300b5f1db31"
+  },
+  {
+   "path": "textures-phone/worn-pine-floor/normal.ktx2",
+   "bytes": 135301,
+   "sha256": "f59d68b83806c7c14b9e693f54b120dbc982436e37c1659df7e954dcbc3812ef"
+  },
+  {
+   "path": "textures-phone/worn-pine-floor/orm.ktx2",
+   "bytes": 43030,
+   "sha256": "32d48f691977e004057a4a9402ff60a8d12a86ba21e62937550d8f9c40c654a9"
+  },
+  {
+   "path": "textures-phone/wrought-iron/basecolor.ktx2",
+   "bytes": 60043,
+   "sha256": "45200fb075376a6f2c722cdd72b461a3767c28e388d0c4079acd862caf21f093"
+  },
+  {
+   "path": "textures-phone/wrought-iron/normal.ktx2",
+   "bytes": 133102,
+   "sha256": "b100c1fb2c0c98713527001967c20dbff398cf484468eb53a4593e0063731dd8"
+  },
+  {
+   "path": "textures-phone/wrought-iron/orm.ktx2",
+   "bytes": 54402,
+   "sha256": "a4aa96faaa4fd6fe5fd10b42a2d5d16ed07516d5c58e8effd326c5605387a2a7"
+  },
+  {
+   "path": "textures-preview/cap-brake-blocks/charred-elm_basecolor.ktx2",
+   "bytes": 4652,
+   "sha256": "d6521421491a56891b4211b8a95d48c446033accb94ad6b063d33c4989841a7b"
+  },
+  {
+   "path": "textures-preview/cap-brake-blocks/charred-elm_orm.ktx2",
+   "bytes": 2671,
+   "sha256": "a9470ad878796b44bb077541692404c29ba114df119ec8732092cc573c9f1b8a"
+  },
+  {
+   "path": "textures-preview/cap-brake-blocks/lever-oak_basecolor.ktx2",
+   "bytes": 4206,
+   "sha256": "d2ffcbdd03f29ddea39f9215f1c4ef2168eee88a7dd6292cf33b2cd62603b493"
+  },
+  {
+   "path": "textures-preview/cap-brake-blocks/lever-oak_orm.ktx2",
+   "bytes": 859,
+   "sha256": "5070228666b3cba40f5e23784c9e172f9f6b1da4a7c5a3842d85149cf4d0e568"
+  },
+  {
+   "path": "textures-preview/cap-brake-wheel/rim-polished_basecolor.ktx2",
+   "bytes": 3753,
+   "sha256": "6aa06fe6ae5910c36b5d2a9a045aac2e5493487ab63c1492a27940d6239a9de2"
+  },
+  {
+   "path": "textures-preview/cap-brake-wheel/rim-polished_orm.ktx2",
+   "bytes": 3322,
+   "sha256": "def1b05037d02bd166d2f7c511a6b44ccae7f22d23fa1307594a4b12f3afb65f"
+  },
+  {
+   "path": "textures-preview/cap-brake-wheel/wallower-oak_basecolor.ktx2",
+   "bytes": 4218,
+   "sha256": "faf13498bf395be559c636a0018b5bcbb136b3b8ea297a4efd99302c19c54cef"
+  },
+  {
+   "path": "textures-preview/cap-brake-wheel/wallower-oak_orm.ktx2",
+   "bytes": 2322,
+   "sha256": "b031f38ca442965a4cba54a92be9d77abf597b7c4d845f3e242644fc3b891799"
+  },
+  {
+   "path": "textures-preview/cap-interior-thatch/basecolor.ktx2",
+   "bytes": 5002,
+   "sha256": "33736c886614c1201888eab29921d76884612f641ce3056378875fb01fdb6cc2"
+  },
+  {
+   "path": "textures-preview/cap-interior-thatch/orm.ktx2",
+   "bytes": 2274,
+   "sha256": "4cb3732455a2e9e05b61c6bbd1bd4231034f30836a4fa4246b8989c21d3166e4"
+  },
+  {
+   "path": "textures-preview/cap-structural-timber/curb-greased_basecolor.ktx2",
+   "bytes": 4179,
+   "sha256": "23ea2ddfcb77114eeca3977c4992d076b83ffd0eb67d070c493612de80fef4c1"
+  },
+  {
+   "path": "textures-preview/cap-structural-timber/curb-greased_orm.ktx2",
+   "bytes": 3312,
+   "sha256": "2f4383635907e92720fc226c62fbbbe1676a094f4beafa851f960925ef80f604"
+  },
+  {
+   "path": "textures-preview/cap-structural-timber/frame-oak_basecolor.ktx2",
+   "bytes": 4215,
+   "sha256": "1d088501772939624f93141be11cfb6f694a8f9b07b35d15b71287fd40aca61c"
+  },
+  {
+   "path": "textures-preview/cap-structural-timber/frame-oak_orm.ktx2",
+   "bytes": 2506,
+   "sha256": "7e9d984aed45c10d9962e442787c1a449132603ad9ede8cfcc0f3426867be16b"
+  },
+  {
+   "path": "textures-preview/cap-structural-timber/upper-floor-pine_basecolor.ktx2",
+   "bytes": 4118,
+   "sha256": "6e866cb6b7684aced2b4ed1d96c4f419e2327e841e6f58246275e27199e2373b"
+  },
+  {
+   "path": "textures-preview/cap-structural-timber/upper-floor-pine_orm.ktx2",
+   "bytes": 1704,
+   "sha256": "1f10fd2ce50d461195e7286d344b9a688fcc79d75fd159c4d811dbcf8378602a"
+  },
+  {
+   "path": "textures-preview/cap-windshaft-iron/basecolor.ktx2",
+   "bytes": 3909,
+   "sha256": "f54b4ae1d62df40553b6c146ca8c41c82996e2ae4a0dd501cd532fb0290abe4f"
+  },
+  {
+   "path": "textures-preview/cap-windshaft-iron/orm.ktx2",
+   "bytes": 4274,
+   "sha256": "1a2ef6f251bc309551b3a972dfaaa6f67d5e69978e6bd44f8eb9d17514d13301"
+  },
+  {
+   "path": "textures-preview/cast-iron/basecolor.ktx2",
+   "bytes": 2680,
+   "sha256": "effd3e21bf2bb933dc19464ae14d3e82c9a5f29e5cf5a4cd0b9ca2c37a0eb8cd"
+  },
+  {
+   "path": "textures-preview/cast-iron/orm.ktx2",
+   "bytes": 2556,
+   "sha256": "8c05b21c460a99d269908e05b24b7942471df3da4266fb62af041f27b8e26de4"
+  },
+  {
+   "path": "textures-preview/chalk-bed-curb/bed_basecolor.ktx2",
+   "bytes": 4216,
+   "sha256": "a62340a5a04408f5241cd92c6cc6f4593ac30ea2d3f47836241bb40146feb5c8"
+  },
+  {
+   "path": "textures-preview/chalk-bed-curb/bed_orm.ktx2",
+   "bytes": 3423,
+   "sha256": "5aea9d9efcf0a923d19100b4d7d0e1aa77e6dd65fadc0de956f4ad77a8cfe15e"
+  },
+  {
+   "path": "textures-preview/chalk-bed-curb/curb_basecolor.ktx2",
+   "bytes": 4267,
+   "sha256": "6cc6c8d349d1c66d102d1ab123f1587bfb7d3c9de3c9a0edfe8ff6c66cd2717a"
+  },
+  {
+   "path": "textures-preview/chalk-bed-curb/curb_orm.ktx2",
+   "bytes": 3444,
+   "sha256": "6ae13bac0aa511fdfef76c95becdb5ea7f2002730adac8e701da9d513965c7fe"
+  },
+  {
+   "path": "textures-preview/chalk-dust-overlay/basecolor.ktx2",
+   "bytes": 5550,
+   "sha256": "f77c22b02d99c93b1c7438b066c53ecd272de50429ad93d70c376d251726fbf6"
+  },
+  {
+   "path": "textures-preview/chopping-tub/iron-ratchet_basecolor.ktx2",
+   "bytes": 4373,
+   "sha256": "d6f5074e845950c0776c558df8f560675c3d09f17b285f5bed315a3a0efd6391"
+  },
+  {
+   "path": "textures-preview/chopping-tub/iron-ratchet_orm.ktx2",
+   "bytes": 3826,
+   "sha256": "56b190bd2da18cf437bd7d3d16b9f0ace398f8db3e5d6c479e64d527ee53a2fc"
+  },
+  {
+   "path": "textures-preview/drive-floor-boards/basecolor.ktx2",
+   "bytes": 3830,
+   "sha256": "91d54ec901ca04fffc413a5fd29cd816193bf030312d6f3ef9edc646f8e17848"
+  },
+  {
+   "path": "textures-preview/drive-floor-boards/orm.ktx2",
+   "bytes": 3227,
+   "sha256": "73daee3fd634a2364b8037a6ea9afa88725e39ceae607e703a620f0420591541"
+  },
+  {
+   "path": "textures-preview/drive-gear-cogs/basecolor.ktx2",
+   "bytes": 3280,
+   "sha256": "02c761d084ca633877d88c780c42e53c1edf3a347e2ae4c2991fc2c8d37d38ba"
+  },
+  {
+   "path": "textures-preview/drive-gear-cogs/orm.ktx2",
+   "bytes": 3731,
+   "sha256": "6e5cd116a6305ce13f4f8ded459b68c4c66c65a14b6f8ca6d9fbb73c611360f6"
+  },
+  {
+   "path": "textures-preview/drive-iron-bands/basecolor.ktx2",
+   "bytes": 4110,
+   "sha256": "7fab2398801f5436a2200a9707e06d122fc206d37e34e85b78ccea4a0480c87d"
+  },
+  {
+   "path": "textures-preview/drive-iron-bands/orm.ktx2",
+   "bytes": 3431,
+   "sha256": "c89bd3f5e73ce1a403f8907f8f5e45e8df3fc08c9681dded14247adfa19ee6ca"
+  },
+  {
+   "path": "textures-preview/drive-oak-gears/pale-dusted_basecolor.ktx2",
+   "bytes": 3910,
+   "sha256": "4dcf9a8333e5708afcab448fc07b06f50c97316dc52651158239596885f7e5cf"
+  },
+  {
+   "path": "textures-preview/drive-oak-gears/pale-dusted_orm.ktx2",
+   "bytes": 2811,
+   "sha256": "d06d6e46a79dfe4254e5ee5f7b08a8b397a93e2b6a7345d582610f370bd01328"
+  },
+  {
+   "path": "textures-preview/drive-projected/cam-wheel_basecolor.ktx2",
+   "bytes": 4139,
+   "sha256": "d986722de44159ef9520baff976932daeb14694a546d5f4dba73e2821c4b3e06"
+  },
+  {
+   "path": "textures-preview/drive-projected/cam-wheel_orm.ktx2",
+   "bytes": 2408,
+   "sha256": "0aa400fbcbe65cac9a92114363a749dccde3c8338898687230ae168c23ea145e"
+  },
+  {
+   "path": "textures-preview/drive-projected/lantern_basecolor.ktx2",
+   "bytes": 4743,
+   "sha256": "e209f012d250a48a96ac58a02d919727dd1203fa1c8845e1ddb5e3caf03c2d66"
+  },
+  {
+   "path": "textures-preview/drive-projected/lantern_orm.ktx2",
+   "bytes": 2800,
+   "sha256": "75e51840a2cb8c14fe5c53260bf8dc8e445ba8e20e36d795e29bf2e6598813db"
+  },
+  {
+   "path": "textures-preview/drive-projected/lower-wallower_basecolor.ktx2",
+   "bytes": 4005,
+   "sha256": "3d2b7ca1f0dfbde4f3e1bdec360d372b064f4cda9564c84de6e410b001b2a5e8"
+  },
+  {
+   "path": "textures-preview/drive-projected/lower-wallower_orm.ktx2",
+   "bytes": 1973,
+   "sha256": "1b85c24a6fe311cacd6bc1e1669ac7dccad20e2ccc0655c6a72ac874f229743d"
+  },
+  {
+   "path": "textures-preview/drive-projected/stone-wheel-n_basecolor.ktx2",
+   "bytes": 4904,
+   "sha256": "bd4e12de4896b00ada24fb0e13e20cd09eaa20510569d4397fd14f6ecb117b42"
+  },
+  {
+   "path": "textures-preview/drive-projected/stone-wheel-n_orm.ktx2",
+   "bytes": 3244,
+   "sha256": "d5d58ad0eb0518f6be125dbfce6eaa101965da2350c5563b194528818c21723d"
+  },
+  {
+   "path": "textures-preview/drive-projected/stone-wheel-s_basecolor.ktx2",
+   "bytes": 4885,
+   "sha256": "775478db65acf9021c6fb8d56c6a61d6263ce44c9c996b15901a45aaa9b3cfa8"
+  },
+  {
+   "path": "textures-preview/drive-projected/stone-wheel-s_orm.ktx2",
+   "bytes": 3253,
+   "sha256": "83adaf2430a713b7bdf1a94444662cfe41178946a857c10a1d11da3947814b1e"
+  },
+  {
+   "path": "textures-preview/drive-projected/upright-shaft_basecolor.ktx2",
+   "bytes": 4602,
+   "sha256": "2ce09441332475c5356306cfd6536671a7e3eea370637b0d4735077486672339"
+  },
+  {
+   "path": "textures-preview/drive-projected/upright-shaft_orm.ktx2",
+   "bytes": 1366,
+   "sha256": "8e661325ff1cbf694a4616827e1437b045658ca7967dfdecbf74d5aff7636f91"
+  },
+  {
+   "path": "textures-preview/drive-upright-shaft/basecolor.ktx2",
+   "bytes": 3838,
+   "sha256": "518da99426902a637637b248cec581f4cf1e754800c79f3b0a0a5f92a7df44c8"
+  },
+  {
+   "path": "textures-preview/drive-upright-shaft/orm.ktx2",
+   "bytes": 2049,
+   "sha256": "3d765167e63a02ca8f0aebf9f08754ad11814037838935e020dc8ab46ebbe8bd"
+  },
+  {
+   "path": "textures-preview/env-dyke-grass-path/dyke-grass_basecolor.ktx2",
+   "bytes": 4054,
+   "sha256": "da5d891eb0413b70d4263e3e213c356b04a733c46a4e8013313ea41c74ea61dd"
+  },
+  {
+   "path": "textures-preview/env-dyke-grass-path/dyke-grass_orm.ktx2",
+   "bytes": 3302,
+   "sha256": "dcdeea019a4b54390e0811c70b2684093dbc519b3af3637c0d256cd8d446ee8c"
+  },
+  {
+   "path": "textures-preview/env-dyke-grass-path/dyke-path_basecolor.ktx2",
+   "bytes": 3612,
+   "sha256": "77cd68679c1640d6bd6fa17accdba8b42aa9418326bfa68a7fcd23f3e5423668"
+  },
+  {
+   "path": "textures-preview/env-dyke-grass-path/dyke-path_orm.ktx2",
+   "bytes": 3831,
+   "sha256": "c8cc75e5e7ae74a5d0fcba7293c272a7e9c207f7739d50c67b77d42ea22d7981"
+  },
+  {
+   "path": "textures-preview/env-foreground-reeds/basecolor.ktx2",
+   "bytes": 9740,
+   "sha256": "31b83343717f921d683eaf93d633953aef32ddac7f3d1f474e70dde876ec96a0"
+  },
+  {
+   "path": "textures-preview/env-foreground-reeds/orm.ktx2",
+   "bytes": 3593,
+   "sha256": "7a4142c37241104f47ee2440e44f3224f62e576f239bbdf89bde9da3fc55d28e"
+  },
+  {
+   "path": "textures-preview/env-quay-timber/basecolor.ktx2",
+   "bytes": 3199,
+   "sha256": "85f224f9f37ae1880ac8c170fb618d3535fe2fcdf869da49abc7648a3fe69500"
+  },
+  {
+   "path": "textures-preview/env-quay-timber/orm.ktx2",
+   "bytes": 3941,
+   "sha256": "b7f51c4178cb8fd1d31f8b8a11293e7aacfa9314abb9ed1c11d8321489f02e6d"
+  },
+  {
+   "path": "textures-preview/env-skyline-backdrop/basecolor.ktx2",
+   "bytes": 3863,
+   "sha256": "beca3d01b6bda6b84d04ef40dc5e9a297f39aac702e267ef7c029ec5a2ba3a69"
+  },
+  {
+   "path": "textures-preview/env-skyline-backdrop/orm.ktx2",
+   "bytes": 677,
+   "sha256": "4b824e5f62377d91a2a2f8f59f43ce2e3a664f75b49e81d2328753141096e5ef"
+  },
+  {
+   "path": "textures-preview/env-zaan-water/basecolor.ktx2",
+   "bytes": 2013,
+   "sha256": "25070310de117f61ba6ddc0a0d6197b57d04dde2e8559facb70ce1ac7aceecdb"
+  },
+  {
+   "path": "textures-preview/env-zaan-water/orm.ktx2",
+   "bytes": 1869,
+   "sha256": "0bb9cd28093805d22f0b675728c1e0ac3bb12b5698b59f08f7ee0420d9222b4b"
+  },
+  {
+   "path": "textures-preview/ext-dekat-sign/basecolor.ktx2",
+   "bytes": 3763,
+   "sha256": "b32e16ead658fb8dd34e5dc5d6646ecb446b5d03e8335ce37a0e33c57e510b85"
+  },
+  {
+   "path": "textures-preview/ext-dekat-sign/orm.ktx2",
+   "bytes": 765,
+   "sha256": "642230782eb530c95db4a147c21b4460b5a4dd964bbcfc0631655473bd446960"
+  },
+  {
+   "path": "textures-preview/ext-mill-paint/cap-blue_basecolor.ktx2",
+   "bytes": 1086,
+   "sha256": "0c70d2aade7430f0cd3040d84fc2fe8b3392d5b7091095973c721cdef255b763"
+  },
+  {
+   "path": "textures-preview/ext-mill-paint/cap-blue_orm.ktx2",
+   "bytes": 4185,
+   "sha256": "56dcb4b2830e0236bbf45dd5a5c708095b53c3373f711e7e8b1df1bec5507fc2"
+  },
+  {
+   "path": "textures-preview/ext-mill-paint/door-cheek-green_basecolor.ktx2",
+   "bytes": 1513,
+   "sha256": "08b275547d73a673071179b07e27fac8186efff2769448f38de8f6e99ad13a74"
+  },
+  {
+   "path": "textures-preview/ext-mill-paint/door-cheek-green_orm.ktx2",
+   "bytes": 3049,
+   "sha256": "517fbd97031562bccb51881b134f91f5101fd4ac1c8d15fdfc8109b2dcfe6cab"
+  },
+  {
+   "path": "textures-preview/ext-mill-paint/door-cheek-red_basecolor.ktx2",
+   "bytes": 1280,
+   "sha256": "c60c870a10e78a79c542f1f3c14bf8432e45231498105b9ef117e779b1cd00a2"
+  },
+  {
+   "path": "textures-preview/ext-mill-paint/rail-white_basecolor.ktx2",
+   "bytes": 4718,
+   "sha256": "79776aac13831391470f3b2e62323ecc35c219a6a4a446f12f31377f73023f0b"
+  },
+  {
+   "path": "textures-preview/ext-mill-paint/rail-white_orm.ktx2",
+   "bytes": 4051,
+   "sha256": "3c49afd8649a46e4705cdb8d383c4e458697454bda104b30f3549f4b3f33bb3b"
+  },
+  {
+   "path": "textures-preview/ext-mill-paint/skirt-green_basecolor.ktx2",
+   "bytes": 4144,
+   "sha256": "6912382ab99131a45aa43949d40902d5a9a35eb39d28b1936d5473b1e5c841a0"
+  },
+  {
+   "path": "textures-preview/ext-mill-paint/skirt-green_orm.ktx2",
+   "bytes": 4011,
+   "sha256": "6a5785f5eba6e0706a142e38583e985007ecf3aa883995c3722042b0e679549e"
+  },
+  {
+   "path": "textures-preview/ext-mill-paint/stage-door-blue_basecolor.ktx2",
+   "bytes": 3898,
+   "sha256": "1a11c236d8f093ac1bedc0622496c9826f71b45153be3d05cf5eebf19ac35fd4"
+  },
+  {
+   "path": "textures-preview/ext-mill-paint/wheel-red_basecolor.ktx2",
+   "bytes": 3681,
+   "sha256": "97b5aad40075047ad674f6dd43fd139c7b54c9f1e992d124e297a5f598a36e76"
+  },
+  {
+   "path": "textures-preview/ext-mill-paint/wheel-red_orm.ktx2",
+   "bytes": 3654,
+   "sha256": "c9ad3ebd6e0cf3aeeeefc141011477ac01e61f2a43af0d8d0b979b99ecd3dd0e"
+  },
+  {
+   "path": "textures-preview/ext-mill-paint/zaans-green_basecolor.ktx2",
+   "bytes": 3706,
+   "sha256": "78ac815ccece7767173df87318b6e9b85c252ff14b3a3ca2379549ab301c6590"
+  },
+  {
+   "path": "textures-preview/ext-mill-paint/zaans-green_orm.ktx2",
+   "bytes": 3992,
+   "sha256": "c660331b2c08ac5dbb63da034563ed9f7c183e1378f80bbba2435d552f2df95e"
+  },
+  {
+   "path": "textures-preview/ext-reed-thatch/mossy_basecolor.ktx2",
+   "bytes": 4731,
+   "sha256": "f7449bc91da858a41af2cdc0afa2485ccd18468e96afe6c91ef8ec03c94bf378"
+  },
+  {
+   "path": "textures-preview/ext-reed-thatch/mossy_orm.ktx2",
+   "bytes": 3496,
+   "sha256": "652497260ffe92b3760f5597820d39ec32a60f341f4632ea31146cfaac58cd15"
+  },
+  {
+   "path": "textures-preview/ext-reed-thatch/netted_basecolor.ktx2",
+   "bytes": 5072,
+   "sha256": "6452b0364ca9dce21890000504c7bc6b390ba930c5e5ea893088677d832e599d"
+  },
+  {
+   "path": "textures-preview/ext-reed-thatch/netted_orm.ktx2",
+   "bytes": 3639,
+   "sha256": "9b41655469165b506aa34afcadc44abf3a3d55e221850b199a157d3da398659a"
+  },
+  {
+   "path": "textures-preview/ext-sailcloth-brown/basecolor.ktx2",
+   "bytes": 3808,
+   "sha256": "15673e3ab4219fa5b25c54cfd3c634b10351bb8832cf550c44798e3f042772ae"
+  },
+  {
+   "path": "textures-preview/ext-sailcloth-brown/orm.ktx2",
+   "bytes": 3334,
+   "sha256": "e0e25093589b5f532a58fad6aa99008bcb45d144c1e68be8d3b13e23b9233229"
+  },
+  {
+   "path": "textures-preview/ext-shed-cladding/tarred-boarding_basecolor.ktx2",
+   "bytes": 3297,
+   "sha256": "e77ab350fdeb43ff050aa6ab85518192cfb2ce32529acc714c772c3910743642"
+  },
+  {
+   "path": "textures-preview/ext-shed-cladding/tarred-boarding_orm.ktx2",
+   "bytes": 3421,
+   "sha256": "a8444a9347e24c0808733dd6d2b789deb658402fd845327ea7a8796ba2545381"
+  },
+  {
+   "path": "textures-preview/exterior-projected/drying-shed_basecolor.ktx2",
+   "bytes": 5208,
+   "sha256": "7c831eae8e08180bfc1ca18cf64cb1fde5f3b780c64d0c14bd143d71eee77d11"
+  },
+  {
+   "path": "textures-preview/exterior-projected/drying-shed_orm.ktx2",
+   "bytes": 3507,
+   "sha256": "09a998129d3579879d8aeac30aa052a30d38fcf951072aa9eb3d637578b28512"
+  },
+  {
+   "path": "textures-preview/exterior-projected/shed-roof_basecolor.ktx2",
+   "bytes": 2463,
+   "sha256": "dc1e2633c724c7dd56dee5d51317c3ea7d236194438ac805b33d74d1ed87b1dd"
+  },
+  {
+   "path": "textures-preview/exterior-projected/shed-roof_orm.ktx2",
+   "bytes": 1272,
+   "sha256": "4e6fbf8c276c77ad979fe4fb2a761521abfc749535685855eb854bf9cd4b3157"
+  },
+  {
+   "path": "textures-preview/exterior-projected/shed-walls_basecolor.ktx2",
+   "bytes": 1551,
+   "sha256": "746b1aae0ecfa63c4a50eb98bd29881c055caf292e9d436ed85cb9f63eb7ca88"
+  },
+  {
+   "path": "textures-preview/exterior-projected/shed-walls_orm.ktx2",
+   "bytes": 1276,
+   "sha256": "ec58b3aa919cbf91a17ba84c21fa234547a1c07eb0f995efb118160777f7d0ea"
+  },
+  {
+   "path": "textures-preview/exterior-projected/thatch-body_basecolor.ktx2",
+   "bytes": 4680,
+   "sha256": "2e12b267b026e3d7241b249b4e62ce87cfd20485624881f7f53d78c43b56f96d"
+  },
+  {
+   "path": "textures-preview/exterior-projected/thatch-body_orm.ktx2",
+   "bytes": 705,
+   "sha256": "357a25530aa48828cfa754cbb136bed7516db40a529b3b0979d35b200442069f"
+  },
+  {
+   "path": "textures-preview/granite/basecolor.ktx2",
+   "bytes": 4879,
+   "sha256": "d1e17a31773732907b2feeba1ee2effa9f8bb3bc1385f2879a3f711572eba42d"
+  },
+  {
+   "path": "textures-preview/granite/orm.ktx2",
+   "bytes": 3178,
+   "sha256": "df6f19e413fed32d9a99135561fc5288cda8ff08341ae989be994cc1a6d7400e"
+  },
+  {
+   "path": "textures-preview/ground-projected/gf-partitions_basecolor.ktx2",
+   "bytes": 4792,
+   "sha256": "f930538fbe526d86f73f121e3991a7ccfbb7bd5fe62eb07a80900377e246e50b"
+  },
+  {
+   "path": "textures-preview/ground-projected/gf-partitions_orm.ktx2",
+   "bytes": 732,
+   "sha256": "40f0354a91373f46baa9767317758ef0dfac8585b8b8001a6afa8e83051731ab"
+  },
+  {
+   "path": "textures-preview/hardstone-bluestone/basecolor.ktx2",
+   "bytes": 4638,
+   "sha256": "a007889bbd6b6a7cc947000adc138bcd8d655d366ae004defe7700dece5ed162"
+  },
+  {
+   "path": "textures-preview/hardstone-bluestone/orm.ktx2",
+   "bytes": 3332,
+   "sha256": "5c37397aa571cd82774c0ed7220eb7867aeb762d3fb937ecc9f4655b1d273fff"
+  },
+  {
+   "path": "textures-preview/kapperij-projected/bed-n_basecolor.ktx2",
+   "bytes": 4543,
+   "sha256": "ac7f48cb797398f73b4827452b41d8135d902e3a728d7eb37562d6d797017129"
+  },
+  {
+   "path": "textures-preview/kapperij-projected/bed-n_orm.ktx2",
+   "bytes": 678,
+   "sha256": "eb646e457f350d8f98ce788d756beb0092913f2be0e1df8ec78f6a1a23b9f2e3"
+  },
+  {
+   "path": "textures-preview/kapperij-projected/kapperij-frame_basecolor.ktx2",
+   "bytes": 4370,
+   "sha256": "cf6758fdc3fcdff5215865e285f96b266ea648f33d71d4abde407b40974a5532"
+  },
+  {
+   "path": "textures-preview/kapperij-projected/kapperij-frame_orm.ktx2",
+   "bytes": 3817,
+   "sha256": "2e38900ad30802b9d539f18c7c99662423f9d749bee1e9b6ffdf624df38df8db"
+  },
+  {
+   "path": "textures-preview/kapperij-projected/runner-n-1_basecolor.ktx2",
+   "bytes": 4792,
+   "sha256": "1b48b29a9c35ab94a5cf43499d5abfdfacd19b6d49752718b22aa96267b90a54"
+  },
+  {
+   "path": "textures-preview/kapperij-projected/runner-n-1_orm.ktx2",
+   "bytes": 3237,
+   "sha256": "6dcbb87f7654100fe8d3598efef1891e525285be0843ae4e8bb4e57c45d4ead9"
+  },
+  {
+   "path": "textures-preview/kapperij-projected/runner-n-2_basecolor.ktx2",
+   "bytes": 4845,
+   "sha256": "74c52341dc09d844034c4e402acb3ce1b50a843422fe990cb2346372b3266284"
+  },
+  {
+   "path": "textures-preview/kapperij-projected/runner-n-2_orm.ktx2",
+   "bytes": 3335,
+   "sha256": "97232ebc9724f251efb7376b811893e7f6d6476422e4778c5cbc5ef45900b4e2"
+  },
+  {
+   "path": "textures-preview/kapperij-projected/stamperpotten_basecolor.ktx2",
+   "bytes": 4664,
+   "sha256": "62a355ccfe90ddf384419d5edf4c52fc6aa05aa94c55c1b81db2c9d6567b17f2"
+  },
+  {
+   "path": "textures-preview/kapperij-projected/stamperpotten_orm.ktx2",
+   "bytes": 4110,
+   "sha256": "3c6d3532e1fa69c9ea45b3dca61587c3be40beb3b7240b83694ec39ae50390fe"
+  },
+  {
+   "path": "textures-preview/kapperij-projected/tub_basecolor.ktx2",
+   "bytes": 4447,
+   "sha256": "33872d96c22f76034cf32fddc6743cf0c35b9699361f739002559e4c08da73c1"
+  },
+  {
+   "path": "textures-preview/kapperij-projected/tub_orm.ktx2",
+   "bytes": 3881,
+   "sha256": "e46308add74ef7753e6adeeb4a5114c5d87e9984849684379749ea8753d7df63"
+  },
+  {
+   "path": "textures-preview/kapperij-timber/beam_basecolor.ktx2",
+   "bytes": 4266,
+   "sha256": "1465960e8d7c3a9dc4e40b7c205ba3cffa8895f2a4c767efd3d885f19a8b1543"
+  },
+  {
+   "path": "textures-preview/kapperij-timber/beam_orm.ktx2",
+   "bytes": 3496,
+   "sha256": "8a75651392810660c1c2380156f53526b8ffd207f2b7d2f66729e0ec898717ab"
+  },
+  {
+   "path": "textures-preview/kapperij-timber/wall-boards_basecolor.ktx2",
+   "bytes": 5111,
+   "sha256": "7d1a17634b35783e6888b49854a90a35e3fe5b7899f5fbccfe0d7e0f8117cdb2"
+  },
+  {
+   "path": "textures-preview/kapperij-timber/wall-boards_orm.ktx2",
+   "bytes": 3335,
+   "sha256": "cef7ce7f5bf570b915d28110369d220e89d46740d24385da49a171afb1cc1ffb"
+  },
+  {
+   "path": "textures-preview/mill-paint-greens/dark-green_basecolor.ktx2",
+   "bytes": 2340,
+   "sha256": "2595f87cdc46604b2de669bf1906d529a114160b71a13b4fadf173c6ae0b1eb4"
+  },
+  {
+   "path": "textures-preview/mill-paint-greens/dark-green_orm.ktx2",
+   "bytes": 3524,
+   "sha256": "a47e56eada8b87f155b9537d0feff376bc01591448e21ddc27fc8a6455e4e93f"
+  },
+  {
+   "path": "textures-preview/mill-paint-greens/light-green_basecolor.ktx2",
+   "bytes": 4285,
+   "sha256": "80fb673a848871f808c10010ce0190ec6bab1e3b0dab2d80e809a46bcb1768cf"
+  },
+  {
+   "path": "textures-preview/mill-paint-greens/light-green_orm.ktx2",
+   "bytes": 3644,
+   "sha256": "d38c503edb478e77c6eb8acf3c37ef9c40f006731afd43032b62e55a8dac8e32"
+  },
+  {
+   "path": "textures-preview/mill-paint-greens/red-accent_basecolor.ktx2",
+   "bytes": 3518,
+   "sha256": "d0da96471c9728c2f4dcba39d55d30e67368f3c19ce4f2e7876bdf3a1b559e28"
+  },
+  {
+   "path": "textures-preview/mill-paint-greens/white-trim_basecolor.ktx2",
+   "bytes": 4409,
+   "sha256": "fb9c2a1a601cd919e3d9830d02b6752d42af3c070599a0bb44ac66c2be620219"
+  },
+  {
+   "path": "textures-preview/mill-props/apron-grey_basecolor.ktx2",
+   "bytes": 2974,
+   "sha256": "553da1c227e5add5198c8a4e7c7bcbe0646e8f28c0ea81b8db395c2249364ba9"
+  },
+  {
+   "path": "textures-preview/mill-props/apron-grey_orm.ktx2",
+   "bytes": 4348,
+   "sha256": "56521d9d70990fa8bd02e88a8d9033aed13a6718336b4d31bb72e225a972e4be"
+  },
+  {
+   "path": "textures-preview/mill-props/apron-yellow_basecolor.ktx2",
+   "bytes": 2307,
+   "sha256": "73dc9a938bcb8e2f41e776964f8c911e553d0b1a42f0a401c1d81d7ee5e82434"
+  },
+  {
+   "path": "textures-preview/mill-props/apron-yellow_orm.ktx2",
+   "bytes": 2858,
+   "sha256": "0360282c8fb5cfa3189b698ed2cf780fc7241224e423d718fc4dd3f531d920d4"
+  },
+  {
+   "path": "textures-preview/mill-props/holiday-garland_basecolor.ktx2",
+   "bytes": 4442,
+   "sha256": "7c500a61143e9e7b6b74e7d659c490328403f1927dc855352be02730148096cc"
+  },
+  {
+   "path": "textures-preview/mill-props/holiday-garland_orm.ktx2",
+   "bytes": 3444,
+   "sha256": "927be4d0a72f522727d0dd973d63225179388b05bd95054f586414debe27038e"
+  },
+  {
+   "path": "textures-preview/mill-props/hood-grey_basecolor.ktx2",
+   "bytes": 2499,
+   "sha256": "88275d2d9b4757b62203252e78ac4b965fd2767c6be90f83ecdc30b2af647d5e"
+  },
+  {
+   "path": "textures-preview/mill-props/hood-grey_orm.ktx2",
+   "bytes": 4424,
+   "sha256": "306cfa794bf757538f1076af072b7a2ee7bc16e0c218cdb89c7b639e397ba84c"
+  },
+  {
+   "path": "textures-preview/mill-props/hood-yellow_basecolor.ktx2",
+   "bytes": 3622,
+   "sha256": "f69fdf96e593c064def68a76e9e0a364bf7cf5a6e9dd46a6a280892f1e0f9a98"
+  },
+  {
+   "path": "textures-preview/mill-props/hood-yellow_orm.ktx2",
+   "bytes": 4538,
+   "sha256": "f5dce522f1259490b592afed97b969b06bb494df1153ab658dd4577e1b364d4d"
+  },
+  {
+   "path": "textures-preview/mill-props/red-enamel_basecolor.ktx2",
+   "bytes": 2312,
+   "sha256": "045ef089192253c817499bb089d35ffec14ddb4fed76dfeeccffa4051d7ad7cc"
+  },
+  {
+   "path": "textures-preview/mill-props/red-enamel_orm.ktx2",
+   "bytes": 3990,
+   "sha256": "7a559bc77ca6c8224bac274fbe422beef495569a43c0de2a1ae5d408f9d7c5e0"
+  },
+  {
+   "path": "textures-preview/mill-signage/drive-krommenie-board_orm.ktx2",
+   "bytes": 679,
+   "sha256": "2ed618088ef653d00fb03a07ceae7295ce130eade2c7ef7fd4efcf00cadbc3a7"
+  },
+  {
+   "path": "textures-preview/mill-signage/drive-wall-notice_basecolor.ktx2",
+   "bytes": 2936,
+   "sha256": "88647dd95a51b2dc8ead288ec99520e5e7281dc0381ff5a7394533d5c742db5e"
+  },
+  {
+   "path": "textures-preview/mill-signage/drive-wall-notice_orm.ktx2",
+   "bytes": 678,
+   "sha256": "046426018b2b34768a6e622c1d6706bc3dd58e364929bf928fa28af1addbe789"
+  },
+  {
+   "path": "textures-preview/mill-signage/gf-displays-atlas_basecolor.ktx2",
+   "bytes": 6481,
+   "sha256": "97c36a56e72fcb9cdc54abe1079c358e0f1cadf2f648bff960f4f5bc91650a9d"
+  },
+  {
+   "path": "textures-preview/mill-signage/gf-displays-atlas_orm.ktx2",
+   "bytes": 705,
+   "sha256": "4a11cb2a4d081bfc8bc963f6eb576a117e920c11ab5bd623c1c9fcb214723f69"
+  },
+  {
+   "path": "textures-preview/mill-signage/signs-atlas_basecolor.ktx2",
+   "bytes": 5301,
+   "sha256": "59c3de72b7108c9c24baa6616217d2561213f1242f9aee55d3f51fe9598df248"
+  },
+  {
+   "path": "textures-preview/mill-signage/signs-atlas_orm.ktx2",
+   "bytes": 1807,
+   "sha256": "c52bc7108fc80ce528e1ab5b928660738b9f09b2ac184b26bf3f1d79a2377d5b"
+  },
+  {
+   "path": "textures-preview/mill-signage/stage-door-danger_basecolor.ktx2",
+   "bytes": 5154,
+   "sha256": "4bba24e50d7a213d7ee9966b9971e2db0b881ebf9f0096737cf5a1dbb0e3185f"
+  },
+  {
+   "path": "textures-preview/red-pantiles/basecolor.ktx2",
+   "bytes": 4875,
+   "sha256": "38486b3ee97b68e352a52c3372450cfaee9f5bee9d4d85e77b297c796ef8eb56"
+  },
+  {
+   "path": "textures-preview/red-pantiles/orm.ktx2",
+   "bytes": 677,
+   "sha256": "f54c802ce9795bd207b1075d40d130744e83cd10a46da4e1ef6ca0c0bc1ea56f"
+  },
+  {
+   "path": "textures-preview/red-room-pigment/stain-overlay_basecolor.ktx2",
+   "bytes": 4601,
+   "sha256": "12ed2022b752a15ec837b34e0d27281cf739210ffee2ff293f48761fa4b2729e"
+  },
+  {
+   "path": "textures-preview/red-room-pigment/stain-overlay_orm.ktx2",
+   "bytes": 2750,
+   "sha256": "e630421008c8dcb5018c836912c8baba689538ed4342f332851aa314f77c994b"
+  },
+  {
+   "path": "textures-preview/rope/default_basecolor.ktx2",
+   "bytes": 3899,
+   "sha256": "b161c89890f3394ea81642cf05d0074e2f8a6ada5df2c46f3270287b78cf5958"
+  },
+  {
+   "path": "textures-preview/rope/default_orm.ktx2",
+   "bytes": 8979,
+   "sha256": "0766da7355d2597f7c9064358290ed870acbee4be07aefa6375d30baad949116"
+  },
+  {
+   "path": "textures-preview/rope/indoor_basecolor.ktx2",
+   "bytes": 4087,
+   "sha256": "56239e4e1f69cf43fb2cc884a953c4b5cc8d17502068970b33b3bb297f00150a"
+  },
+  {
+   "path": "textures-preview/rope/indoor_orm.ktx2",
+   "bytes": 8765,
+   "sha256": "e7514a46b8cc152c2b5ed82770b185bc1e42b23be13fd5250ad244f8b3bc4d66"
+  },
+  {
+   "path": "textures-preview/runner-floor-boards/basecolor.ktx2",
+   "bytes": 4191,
+   "sha256": "96cf992941887946ad1f3dcfbea953fa833ef981a7deb616bb3c3af325d9cdfd"
+  },
+  {
+   "path": "textures-preview/runner-floor-boards/orm.ktx2",
+   "bytes": 1992,
+   "sha256": "2d0bef2be0611a27a0604fee8189334c360912fb061b82ea77a4cfa4a92d3e67"
+  },
+  {
+   "path": "textures-preview/runner-granite-red/rim_basecolor.ktx2",
+   "bytes": 4561,
+   "sha256": "96341b989a2dfc4e273b7d392745c47ea2d44b4944231fc9578db813a2e3af4a"
+  },
+  {
+   "path": "textures-preview/runner-granite-red/rim_orm.ktx2",
+   "bytes": 3834,
+   "sha256": "ab75e43b07dfd9678c82a7f3cad00daae8b2369c1be2a65bf4128b1d93aa41b9"
+  },
+  {
+   "path": "textures-preview/runner-lamp/brass_basecolor.ktx2",
+   "bytes": 4647,
+   "sha256": "90f148ebe5016535697ecb6fbaace3d7f2dcec9feb8b9aec214c1bbf79958379"
+  },
+  {
+   "path": "textures-preview/runner-lamp/brass_orm.ktx2",
+   "bytes": 3689,
+   "sha256": "2d300ce74e540ba646abfdc21d41ad627d291006e24dc8b19b7a23c110be9972"
+  },
+  {
+   "path": "textures-preview/runner-lamp/glass_basecolor.ktx2",
+   "bytes": 3128,
+   "sha256": "ce203523a48e92df0c9a909b08b07f24f6f0e8613f879afd53a23fcc0fff8976"
+  },
+  {
+   "path": "textures-preview/runner-lamp/glass_orm.ktx2",
+   "bytes": 1419,
+   "sha256": "17bb711faf592290c26d87656b0512b0d07f7b05512728e2f0a03db7ae1861c8"
+  },
+  {
+   "path": "textures-preview/runner-post-timber/basecolor.ktx2",
+   "bytes": 4858,
+   "sha256": "73801d4bff3e439a0db9a6613519fc63fea21048a22818ebdc7dfd2217f542a5"
+  },
+  {
+   "path": "textures-preview/runner-post-timber/orm.ktx2",
+   "bytes": 3689,
+   "sha256": "2fa76418517d11d0d6febe2275f591496a8aebc6e9b033c3b3e16774d93e0c49"
+  },
+  {
+   "path": "textures-preview/runner-projected/runner-s-1_basecolor.ktx2",
+   "bytes": 4429,
+   "sha256": "4b4aafd0fa677fecd64bb3bea59f4f8031b355f30aade92e3cd284995d5f0f72"
+  },
+  {
+   "path": "textures-preview/runner-projected/runner-s-1_orm.ktx2",
+   "bytes": 3604,
+   "sha256": "15d098e1738285b2e2592fa13bce2627c2df1d6cda3e387f1173bf3b6c24537d"
+  },
+  {
+   "path": "textures-preview/runner-projected/runner-s-2_basecolor.ktx2",
+   "bytes": 4396,
+   "sha256": "975c7955bbcd47708164302f3146f80332b2b3f91251cd5c66990210655044e4"
+  },
+  {
+   "path": "textures-preview/runner-projected/runner-s-2_orm.ktx2",
+   "bytes": 3535,
+   "sha256": "bcd91d8cf1c98e7e862a78051d650de6d5b66a78239442005028387ca3d0d46f"
+  },
+  {
+   "path": "textures-preview/sail-lattice-wood/basecolor.ktx2",
+   "bytes": 2974,
+   "sha256": "c0c4f3bfcc59044fa804c4304be1ceeb275b241057eab1124a9442d0bfb9e2c8"
+  },
+  {
+   "path": "textures-preview/weathered-oak/chalk-dusted_basecolor.ktx2",
+   "bytes": 4114,
+   "sha256": "db7a8d0e51f8faa0db9c0ace270505e9967898013fbc4128ca3108d7527f7a30"
+  },
+  {
+   "path": "textures-preview/weathered-oak/chalk-dusted_orm.ktx2",
+   "bytes": 3208,
+   "sha256": "d2fd372a328c730934d0249a93c1bab12363df0750539259aa7e1282527ebc78"
+  },
+  {
+   "path": "textures-preview/weathered-oak/chalk-whitened_basecolor.ktx2",
+   "bytes": 4249,
+   "sha256": "f35a2acefc021bf6be52c4420877954a1f07c87fe5dc04b735bb7a8f81df9200"
+  },
+  {
+   "path": "textures-preview/weathered-oak/chalk-whitened_orm.ktx2",
+   "bytes": 3674,
+   "sha256": "6db04edd0b005bc190745b94b3d5cb392ab76975a6ffa5ee22f59403d7e374e7"
+  },
+  {
+   "path": "textures-preview/window-glass/clear_basecolor.ktx2",
+   "bytes": 5720,
+   "sha256": "4133a3e3da0d21fbb4018840a8b50c0d056ca0729d25f9c44d02d9df235d2473"
+  },
+  {
+   "path": "textures-preview/window-glass/clear_orm.ktx2",
+   "bytes": 2956,
+   "sha256": "da14e4e1656c69c6bce3c27e7873c82e93e29629ef352c9e139a14f08ce51d79"
+  },
+  {
+   "path": "textures-preview/worn-pine-floor/basecolor.ktx2",
+   "bytes": 4743,
+   "sha256": "08f27538c7d001df9a3b998fe692a0747f7567a0e65c36376a73273d95b639aa"
+  },
+  {
+   "path": "textures-preview/worn-pine-floor/orm.ktx2",
+   "bytes": 3355,
+   "sha256": "9fc04281b260364194d00a0e19dce205369d457c79ca72b68de3136d74fbcb88"
+  },
+  {
+   "path": "textures-preview/wrought-iron/basecolor.ktx2",
+   "bytes": 4599,
+   "sha256": "199d6ca676aff1c828633b595e09a289b85a9ab69b4755da616de11b44c7acc1"
+  },
+  {
+   "path": "textures-preview/wrought-iron/orm.ktx2",
+   "bytes": 4137,
+   "sha256": "800584908e4cb2639ce8b1c267aa35621883b80ff21b80980cfe702d23a89de2"
+  },
+  {
+   "path": "textures/boarding/1k-basecolor.ktx2",
+   "bytes": 41041,
+   "sha256": "a38e9f83cb76a0e6132ccb5e1ba816dbf7ef3e098d4560c5b7d38c57195711e2"
+  },
+  {
+   "path": "textures/boarding/1k-orm.ktx2",
+   "bytes": 89418,
+   "sha256": "b14c25d0a89e927f2c504e4e29647eb5dbc75c5393e33e48d7f7bb4ba359676c"
+  },
+  {
+   "path": "textures/boarding/index.json",
+   "bytes": 2121,
+   "sha256": "1fa9996f4a3571e076479a2839c8b035b829af2eee937eb73e908158a61857ca"
+  },
+  {
+   "path": "textures/boarding/phone-basecolor.ktx2",
+   "bytes": 16857,
+   "sha256": "4b880fd6be1d7d7c420adc3928846d0a06611b7cf79c0e80be466f9f18e8ceae"
+  },
+  {
+   "path": "textures/boarding/phone-orm.ktx2",
+   "bytes": 32018,
+   "sha256": "6c9f6039aead329fdc732ca59a97408925ab19fa36848917fb68867ca05d7292"
+  },
+  {
+   "path": "textures/boarding/preview-basecolor.ktx2",
+   "bytes": 3074,
+   "sha256": "2481f60be127312608f55bda426e3798ae564d0e939e904f2dad1daf4bb660a8"
+  },
+  {
+   "path": "textures/boarding/preview-orm.ktx2",
+   "bytes": 4647,
+   "sha256": "e6e7b3957ec749640dcd50e5b278a805e2fc77f3b64db15ed3192c9c36d568bf"
+  },
+  {
+   "path": "textures/cap-brake-blocks/charred-elm_basecolor_1k.ktx2",
+   "bytes": 674026,
+   "sha256": "abf28c9fb5f9453671a89bccc669980813fd0cc62b8ef81b1f1de3d45c6cd8ad"
+  },
+  {
+   "path": "textures/cap-brake-blocks/charred-elm_normal_1k.ktx2",
+   "bytes": 1308392,
+   "sha256": "58bc2661dd58684843550372751cb8abd895e3fd115af3090938975160c14467"
+  },
+  {
+   "path": "textures/cap-brake-blocks/charred-elm_orm_1k.ktx2",
+   "bytes": 413939,
+   "sha256": "0801f7a0289a3709ee116a3bfee9fa4cf687bfda4ee12c9e362dcd54718d4e03"
+  },
+  {
+   "path": "textures/cap-brake-blocks/lever-oak_basecolor_1k.ktx2",
+   "bytes": 1026850,
+   "sha256": "b5e2966aaa7573255fa49921c24c7518402855ae97339dfe33647f5aa61692d0"
+  },
+  {
+   "path": "textures/cap-brake-blocks/lever-oak_normal_1k.ktx2",
+   "bytes": 1234340,
+   "sha256": "66d3be1ff392b92fa030fed97d49d2840a7a6b166eddbe57c730895e95a8948e"
+  },
+  {
+   "path": "textures/cap-brake-blocks/lever-oak_orm_1k.ktx2",
+   "bytes": 745839,
+   "sha256": "50db395c341ab283566d99743777de4abff254a3fd155ce46ca102098b9d7f62"
+  },
+  {
+   "path": "textures/cap-brake-wheel/rim-polished_basecolor_1k.ktx2",
+   "bytes": 477124,
+   "sha256": "abf73c38e8f5254c5be45dd917f426ff27e723c68e4b8cfe3bf15f92ff0641c5"
+  },
+  {
+   "path": "textures/cap-brake-wheel/rim-polished_normal_1k.ktx2",
+   "bytes": 1117065,
+   "sha256": "1081ee6cce0db96866107962d4e9715defc9ef2c6ff549e766cc6e7021755fed"
+  },
+  {
+   "path": "textures/cap-brake-wheel/rim-polished_orm_1k.ktx2",
+   "bytes": 453868,
+   "sha256": "963fc159d20af9782550b68030c4dd44eef0cdd376749b4cdb249470d8b8dbbf"
+  },
+  {
+   "path": "textures/cap-brake-wheel/wallower-oak_basecolor_1k.ktx2",
+   "bytes": 563602,
+   "sha256": "11fde40db2f2d6394f85aadbdd87c6a73d103934a6f8f5ed0b0ab9c335393d06"
+  },
+  {
+   "path": "textures/cap-brake-wheel/wallower-oak_normal_1k.ktx2",
+   "bytes": 1234115,
+   "sha256": "eedccfe8332b3a6bdb9a839f8b4c00f46df975ac3ec2bad7879fc2c60a0631ea"
+  },
+  {
+   "path": "textures/cap-brake-wheel/wallower-oak_orm_1k.ktx2",
+   "bytes": 289227,
+   "sha256": "134a3aa24fcb36f65daabdc897c39c0b02c3c5fbbbb4f37640b4c24e0feebfa1"
+  },
+  {
+   "path": "textures/cap-interior-thatch/basecolor_1k.ktx2",
+   "bytes": 1095530,
+   "sha256": "52160f0814dbec0ea31b7cc2bbdbc4e1812b0c52efdf26e6b40c0de03af30ff4"
+  },
+  {
+   "path": "textures/cap-interior-thatch/normal_1k.ktx2",
+   "bytes": 1207938,
+   "sha256": "976ef868699d50eeea0492e573b3fc2620f8f072c9c8414e9978c415fe5a5634"
+  },
+  {
+   "path": "textures/cap-interior-thatch/orm_1k.ktx2",
+   "bytes": 468753,
+   "sha256": "3c41b0e893811d0a948b80a041ddab440554d70f96858fc9c956e2dbd964435b"
+  },
+  {
+   "path": "textures/cap-structural-timber/curb-greased_basecolor_1k.ktx2",
+   "bytes": 526580,
+   "sha256": "d2f1cbc631f12c8f6a1b90f043181ee4c78ddc338fd282c54b6363b1a25f77e6"
+  },
+  {
+   "path": "textures/cap-structural-timber/curb-greased_normal_1k.ktx2",
+   "bytes": 1214631,
+   "sha256": "481add6248f339e2a76985fdc993ce41aa12a8c4a3c5e8ac296536da7243b87d"
+  },
+  {
+   "path": "textures/cap-structural-timber/curb-greased_orm_1k.ktx2",
+   "bytes": 495435,
+   "sha256": "6da9ce3e491ee0f073fe19839bc2e60315b55b5d4924a5b73cde4e9f061b4bc8"
+  },
+  {
+   "path": "textures/cap-structural-timber/frame-oak_basecolor_1k.ktx2",
+   "bytes": 1001190,
+   "sha256": "e91bd52bceabf906a9af8bafe4a7fe942ccde72db193e5f17e1b0b6f9388c5c1"
+  },
+  {
+   "path": "textures/cap-structural-timber/frame-oak_normal_1k.ktx2",
+   "bytes": 1213691,
+   "sha256": "326351c48febc2761fc67446646da2dedf389317a449da6a0117518fc1e9b65d"
+  },
+  {
+   "path": "textures/cap-structural-timber/frame-oak_orm_1k.ktx2",
+   "bytes": 720382,
+   "sha256": "c2f526f2b54618582c93bfdc121ceeaa9bbcb80565b836595e1e11dbd59128b1"
+  },
+  {
+   "path": "textures/cap-structural-timber/upper-floor-pine_basecolor_1k.ktx2",
+   "bytes": 610677,
+   "sha256": "32f45623bc702142eabffd5e36e0fea54c57cf1cc354bcbaaa4615a265d7b978"
+  },
+  {
+   "path": "textures/cap-structural-timber/upper-floor-pine_normal_1k.ktx2",
+   "bytes": 1265148,
+   "sha256": "e17906b910c78966a54e50d1a057ec83378f8f408c10ecc2c8d47001d0b0cf4c"
+  },
+  {
+   "path": "textures/cap-structural-timber/upper-floor-pine_orm_1k.ktx2",
+   "bytes": 313858,
+   "sha256": "1b6ecb51ec68beac5a3b8c128812546a168c7812898ce7fb8eda03ebb134caee"
+  },
+  {
+   "path": "textures/cap-windshaft-iron/basecolor_1k.ktx2",
+   "bytes": 538739,
+   "sha256": "b41f7938b9769b236cd1519385f9994d3b46c0f12b2684492d2d7f4815ad0aa6"
+  },
+  {
+   "path": "textures/cap-windshaft-iron/normal_1k.ktx2",
+   "bytes": 1323988,
+   "sha256": "7ce7bb0bdb6eb2988842dcee1b038b9c4e0978ed8e4b79b85822db98e9bd6ad8"
+  },
+  {
+   "path": "textures/cap-windshaft-iron/orm_1k.ktx2",
+   "bytes": 582569,
+   "sha256": "90a4d39fa09adca42a13930f2aa399eaea487c33e5dc0e06c107216ec8fd150f"
+  },
+  {
+   "path": "textures/cast-iron/basecolor_1k.ktx2",
+   "bytes": 167344,
+   "sha256": "46b340335e73c61cfa604b09a35fbcdfe99041568299c0941669bcb8433a5551"
+  },
+  {
+   "path": "textures/cast-iron/normal_1k.ktx2",
+   "bytes": 1225985,
+   "sha256": "2c5e4ccadfdb693d61543e64efe5f2acca3fef62c5a624e829cc93b2bc0434f3"
+  },
+  {
+   "path": "textures/cast-iron/orm_1k.ktx2",
+   "bytes": 1103076,
+   "sha256": "5f37e077d6f57f0d8b33418f3c99148a12d990e86f8405f44c959186765821a4"
+  },
+  {
+   "path": "textures/chalk-bed-curb/bed_basecolor_1k.ktx2",
+   "bytes": 468995,
+   "sha256": "3c92026408185119e157a13fc9c15ba95ddfac7c4f4cbe066e10d2fcc3430b61"
+  },
+  {
+   "path": "textures/chalk-bed-curb/bed_normal_1k.ktx2",
+   "bytes": 1087981,
+   "sha256": "1238c8350937f8a26c7160c34f3351ccde54dd2af78b05a1bd39c0b91b78035c"
+  },
+  {
+   "path": "textures/chalk-bed-curb/bed_orm_1k.ktx2",
+   "bytes": 528423,
+   "sha256": "487842d58a7afee7552daff214b3285fcf66d642ef69a4d69bea26e42ab95920"
+  },
+  {
+   "path": "textures/chalk-bed-curb/curb_basecolor_1k.ktx2",
+   "bytes": 922125,
+   "sha256": "ea7265a743f42ee271797e83f57ad498feae5e3f3e1ba67b4ed65b8aafba897b"
+  },
+  {
+   "path": "textures/chalk-bed-curb/curb_normal_1k.ktx2",
+   "bytes": 1080536,
+   "sha256": "39c36687613fe738109088ae655108673477efbde59c01ab44db58166eec5d8a"
+  },
+  {
+   "path": "textures/chalk-bed-curb/curb_orm_1k.ktx2",
+   "bytes": 416617,
+   "sha256": "6e4ff12ed7d592d4c9773d3c577afba7b2ed06495bc3cbde400bc6f7f4fab8a9"
+  },
+  {
+   "path": "textures/chalk-dust-overlay/basecolor_1k.ktx2",
+   "bytes": 85031,
+   "sha256": "d83776c5f660e7a2d91eaa58b0dd9c03a0cf00c26ddf6f512cf58d17fa8ddeb9"
+  },
+  {
+   "path": "textures/chopping-tub/iron-ratchet_basecolor_1k.ktx2",
+   "bytes": 175103,
+   "sha256": "2bfe35bd3e940d6c1f6f6fcd62116f47ddcec5223633a243f36d31713f3000e7"
+  },
+  {
+   "path": "textures/chopping-tub/iron-ratchet_normal_1k.ktx2",
+   "bytes": 1261534,
+   "sha256": "13801654b7fade7915f7bf7a6ad255bb0c28179fa8a368f9e17f55f96bfcdd4e"
+  },
+  {
+   "path": "textures/chopping-tub/iron-ratchet_orm_1k.ktx2",
+   "bytes": 1160818,
+   "sha256": "723f0cd1bdb0f7291488398a1b0df8a3d9364a13bf611fc010c1789479155334"
+  },
+  {
+   "path": "textures/drive-floor-boards/normal_1k.ktx2",
+   "bytes": 1109843,
+   "sha256": "fcfb8ad2594a07fcbc816384f27eb4ecd04cec5686413d592297da015561be73"
+  },
+  {
+   "path": "textures/drive-floor-boards/orm_1k.ktx2",
+   "bytes": 628513,
+   "sha256": "a20e537082882703ac69885d9ed398232eee60b39580db11a8855a9e3900ad30"
+  },
+  {
+   "path": "textures/drive-gear-cogs/normal_1k.ktx2",
+   "bytes": 1185648,
+   "sha256": "888f97d7d26cd47f736c27a455e5c7f24323e10a1bb715d36ffbc4fb84db60f1"
+  },
+  {
+   "path": "textures/drive-gear-cogs/orm_1k.ktx2",
+   "bytes": 789597,
+   "sha256": "d6428baef4a7bd1f1a7df4a858117e927171c94b6f0bbdb061b948f2046b6a95"
+  },
+  {
+   "path": "textures/drive-iron-bands/basecolor_1k.ktx2",
+   "bytes": 484998,
+   "sha256": "59dd6953e62a4131aaea7bea29f74d789dc3c6712aa7eea537927509a607a9df"
+  },
+  {
+   "path": "textures/drive-iron-bands/normal_1k.ktx2",
+   "bytes": 1171531,
+   "sha256": "e7f746ee8000130ded1ee7b4f83587a836e1dc60418676bd72567f84ec2384d7"
+  },
+  {
+   "path": "textures/drive-iron-bands/orm_1k.ktx2",
+   "bytes": 629717,
+   "sha256": "c44dacbe40a26fa2f436c719ebc6f6413baebb9f6a8899f41ba7dcb092834b8b"
+  },
+  {
+   "path": "textures/drive-oak-gears/pale-dusted_basecolor_1k.ktx2",
+   "bytes": 615729,
+   "sha256": "06a0acadc57993203f5c501b923e80bc33994dbbd1170754db6c5a50d71ff9b0"
+  },
+  {
+   "path": "textures/drive-oak-gears/pale-dusted_normal_1k.ktx2",
+   "bytes": 1116560,
+   "sha256": "f2035804601993dddadacf56c7efbffc7c0f891c96b8448e552b966b247c4925"
+  },
+  {
+   "path": "textures/drive-oak-gears/pale-dusted_orm_1k.ktx2",
+   "bytes": 345405,
+   "sha256": "7aa6839cd3ab7c8b0ac89c0ee155df1d2981146a6425626b2adda0d252d524ed"
+  },
+  {
+   "path": "textures/drive-projected/cam-wheel_basecolor_1k.ktx2",
+   "bytes": 692207,
+   "sha256": "bd327d22d1bd024890b4581d327f65085da97b7e16c7484dc7e12d392db9cebc"
+  },
+  {
+   "path": "textures/drive-projected/cam-wheel_normal_1k.ktx2",
+   "bytes": 1190538,
+   "sha256": "f28d8599114e018c5d6c0b4ac7eb96ace5fa442d90380601c6b1581fcf9ff789"
+  },
+  {
+   "path": "textures/drive-projected/cam-wheel_orm_1k.ktx2",
+   "bytes": 158509,
+   "sha256": "25669a53bce3215e10602fa29201d6260ad86ffff3ebdea0e174fafe12c6350a"
+  },
+  {
+   "path": "textures/drive-projected/lantern_basecolor_1k.ktx2",
+   "bytes": 659805,
+   "sha256": "d5fc817f3ff4df541e9515ee552d5b2e8406e2a8cfa4aac53156d3ddfb1425ea"
+  },
+  {
+   "path": "textures/drive-projected/lantern_normal_1k.ktx2",
+   "bytes": 1169575,
+   "sha256": "c125e007c82478c5cc710ac7b2d28167a022177022751811106057186d0ba6be"
+  },
+  {
+   "path": "textures/drive-projected/lantern_orm_1k.ktx2",
+   "bytes": 148655,
+   "sha256": "dc20d6fc69d90b1b06fb7118240859a32f21f6323c3d4bd13db07ffb50c7e8e0"
+  },
+  {
+   "path": "textures/drive-projected/lower-wallower_basecolor_1k.ktx2",
+   "bytes": 651667,
+   "sha256": "497bb866c079279b7206531d0a5f5170453cf98ddaa2fcd5ca518f3a89e53a78"
+  },
+  {
+   "path": "textures/drive-projected/lower-wallower_normal_1k.ktx2",
+   "bytes": 1095383,
+   "sha256": "56d02ab3e255de1eb6ad0a7ba82af540620eb432d5b4c93811163bdb4ebb6db7"
+  },
+  {
+   "path": "textures/drive-projected/lower-wallower_orm_1k.ktx2",
+   "bytes": 67350,
+   "sha256": "1d88e5eb45d960dd3fce3128d9ec8284bd32f24b2f3ed260615b6c94037ba3ab"
+  },
+  {
+   "path": "textures/drive-projected/stone-wheel-n_basecolor_1k.ktx2",
+   "bytes": 633188,
+   "sha256": "4428190953c8caa05f59a9fd26d683189bfd875373a84734c65bf4158895587f"
+  },
+  {
+   "path": "textures/drive-projected/stone-wheel-n_orm_1k.ktx2",
+   "bytes": 331509,
+   "sha256": "f08721962166aa7aa9ea9fffa8392e4f9594d03e92ada6a733fb450634107fac"
+  },
+  {
+   "path": "textures/drive-projected/stone-wheel-s_basecolor_1k.ktx2",
+   "bytes": 624967,
+   "sha256": "6ff81f5a3341b13c499e3ff7fbad1a9b90bbdd107f6d76d97ba090b1a04842e9"
+  },
+  {
+   "path": "textures/drive-projected/stone-wheel-s_orm_1k.ktx2",
+   "bytes": 331685,
+   "sha256": "bfb78fbac66d246f7e1c8ba17fff2d840e662f5f68991f48666224b47c5ebe3a"
+  },
+  {
+   "path": "textures/drive-projected/upright-shaft_basecolor_1k.ktx2",
+   "bytes": 660533,
+   "sha256": "52546181650120b029ebcba90c1e3d28f1b7aae2d228a28b45944d60b5a04a91"
+  },
+  {
+   "path": "textures/drive-projected/upright-shaft_orm_1k.ktx2",
+   "bytes": 133067,
+   "sha256": "ee1797b3eed7ecf48cb6997f752d9fa07544f65e35f3573dde9a44b701a4bb54"
+  },
+  {
+   "path": "textures/drive-upright-shaft/basecolor_1k.ktx2",
+   "bytes": 564101,
+   "sha256": "3f2da51f14368fc6f8fd447d09182f26c13009711c94d6b9277f61047efd1f33"
+  },
+  {
+   "path": "textures/drive-upright-shaft/normal_1k.ktx2",
+   "bytes": 1160879,
+   "sha256": "df99d74b4dcb874cf58da4ecd1a1948dc8cdb4a2be1435b1fe66eb119749a41b"
+  },
+  {
+   "path": "textures/drive-upright-shaft/orm_1k.ktx2",
+   "bytes": 315598,
+   "sha256": "b9b719df2ca6bc82f9089c32aa4ede4949199bf82de648fa88bdb18a4e31a6f8"
+  },
+  {
+   "path": "textures/env-dyke-grass-path/dyke-grass_basecolor_1k.ktx2",
+   "bytes": 186174,
+   "sha256": "b1c67ee701d82f49e9f319f811c2776375c0a556c426e68d5bb8c1e5e0059756"
+  },
+  {
+   "path": "textures/env-dyke-grass-path/dyke-grass_normal_1k.ktx2",
+   "bytes": 1325284,
+   "sha256": "7909a7466461358e12fef73b6afb210243e73de42f2155659cf86909c497d8a2"
+  },
+  {
+   "path": "textures/env-dyke-grass-path/dyke-grass_orm_1k.ktx2",
+   "bytes": 1149168,
+   "sha256": "d7b5c48a3259cfc12c8093dbadd3c7011b410b1ceb6c35633c65138e046f5bb9"
+  },
+  {
+   "path": "textures/env-dyke-grass-path/dyke-path_basecolor_1k.ktx2",
+   "bytes": 169435,
+   "sha256": "c1ce4f5e63c5f18692f9370cc32d02ddb255e34344750a5c73f6963cb393ef60"
+  },
+  {
+   "path": "textures/env-dyke-grass-path/dyke-path_normal_1k.ktx2",
+   "bytes": 1285039,
+   "sha256": "899d8cf1d859df1e9ac0a31f26b3a974cb4a8368989c94946dfb29aa9e0a1924"
+  },
+  {
+   "path": "textures/env-dyke-grass-path/dyke-path_orm_1k.ktx2",
+   "bytes": 1213310,
+   "sha256": "44ad023338bd92fb8e16d21df7dad60cda63cd95d73f545b2427fdc493e204f2"
+  },
+  {
+   "path": "textures/env-foreground-reeds/basecolor_1k.ktx2",
+   "bytes": 357776,
+   "sha256": "86ae94dd4b2fb5f6924fd0ac25505a22c3f26edf13a8913f0cfe7cfd56522f23"
+  },
+  {
+   "path": "textures/env-foreground-reeds/normal_1k.ktx2",
+   "bytes": 1108841,
+   "sha256": "dcf17f25a92af566d7e50e431d6489c25bc417269d16a2acc437d03bad1b96c7"
+  },
+  {
+   "path": "textures/env-foreground-reeds/orm_1k.ktx2",
+   "bytes": 629459,
+   "sha256": "1e6384b930c906ae71c9b1c266314f0fd099335aee255769baecb42f1cba31aa"
+  },
+  {
+   "path": "textures/env-quay-timber/basecolor_1k.ktx2",
+   "bytes": 141202,
+   "sha256": "6e36baef1c380d8c8e4db4ee6b7aec20252f8367d2dda7906d472d2cefaf5a9d"
+  },
+  {
+   "path": "textures/env-quay-timber/normal_1k.ktx2",
+   "bytes": 1213207,
+   "sha256": "c6ad2ba647c4b73cbf7c3ed1b413f53f1a5dcf22578637efbb4bf3200bb0e20c"
+  },
+  {
+   "path": "textures/env-quay-timber/orm_1k.ktx2",
+   "bytes": 1093991,
+   "sha256": "3d809ff1ed5e48a1b1f96f5f0c71750c055d0a82418097b5fd070a33c739945f"
+  },
+  {
+   "path": "textures/env-skyline-backdrop/basecolor_1k.ktx2",
+   "bytes": 63885,
+   "sha256": "87f0577e87a2f069430fc40e36af7ccf9b6a498376d10baa06e05e51373966d5"
+  },
+  {
+   "path": "textures/env-skyline-backdrop/normal_1k.ktx2",
+   "bytes": 817,
+   "sha256": "ae8e144b8627c414e00b0b1d10fda81bcfb9facb4d8be0bec969e2eec473db96"
+  },
+  {
+   "path": "textures/env-skyline-backdrop/orm_1k.ktx2",
+   "bytes": 809,
+   "sha256": "4b086ee8082dfdfb1645fcee9ee4bbe9cd59382723c643f7d5e81b5acaf81398"
+  },
+  {
+   "path": "textures/env-zaan-water/basecolor_1k.ktx2",
+   "bytes": 22456,
+   "sha256": "7ee07eb1fd12e48fe15d11d047e6a2bdccd00a96a62c246a2e2a96d293451119"
+  },
+  {
+   "path": "textures/env-zaan-water/normal_1k.ktx2",
+   "bytes": 1204121,
+   "sha256": "852c49d5a92a2141d9e32052dd5f77bcdc75798951981ba2ac07d12540def5f9"
+  },
+  {
+   "path": "textures/env-zaan-water/orm_1k.ktx2",
+   "bytes": 154518,
+   "sha256": "3e767366ae338507675adf6d4949b38e4780ca20c88f3f4bf1f3dc1edf2dba2d"
+  },
+  {
+   "path": "textures/ext-dekat-sign/basecolor_1k.ktx2",
+   "bytes": 817404,
+   "sha256": "f8fa68f948bcca09ee66f3153fda475c2f615a4594e9293b46fe4e2d8d907d68"
+  },
+  {
+   "path": "textures/ext-dekat-sign/normal_1k.ktx2",
+   "bytes": 6653,
+   "sha256": "0afa9a607a7daefd50d0bf231504c0df779005f87512fef2769cf067d61593e4"
+  },
+  {
+   "path": "textures/ext-dekat-sign/orm_1k.ktx2",
+   "bytes": 1476,
+   "sha256": "20cd70fcc6d387c5c2a6c03297d8d708c4837684020d782845b5f3d11c7c4a83"
+  },
+  {
+   "path": "textures/ext-mill-paint/cap-blue_basecolor_1k.ktx2",
+   "bytes": 35209,
+   "sha256": "1c82f2eeb64d04eb9ca5f8c485608fee17ec5549e051ae98cc86348b990b90d8"
+  },
+  {
+   "path": "textures/ext-mill-paint/cap-blue_normal_1k.ktx2",
+   "bytes": 1097083,
+   "sha256": "d78f85d16f417b42ba7abcdc03390d98c8f0d3b01e57cd9d3173da53b7d5d11f"
+  },
+  {
+   "path": "textures/ext-mill-paint/cap-blue_orm_1k.ktx2",
+   "bytes": 191833,
+   "sha256": "17f442cc873e25d1b0b8a899e429f13b858a78e48f8044f9c6d5a9fac6c48abf"
+  },
+  {
+   "path": "textures/ext-mill-paint/door-cheek-green_basecolor_1k.ktx2",
+   "bytes": 233645,
+   "sha256": "1b3bb17315a8b88362042ecf62064e5fea1446a96e52fcd32f4b5e87ff6d8fee"
+  },
+  {
+   "path": "textures/ext-mill-paint/door-cheek-green_normal_1k.ktx2",
+   "bytes": 1067165,
+   "sha256": "4225bf13ae03bddbe7ed3333f39dbcd339ef7144e058a74fcab81c1235d70459"
+  },
+  {
+   "path": "textures/ext-mill-paint/door-cheek-green_orm_1k.ktx2",
+   "bytes": 383785,
+   "sha256": "2daedf06ff9f04dd6ab2f86901b476f4f257179a4cc1af3de78f20e1de761539"
+  },
+  {
+   "path": "textures/ext-mill-paint/door-cheek-red_basecolor_1k.ktx2",
+   "bytes": 196746,
+   "sha256": "0a0dffd96864243305faa3f1aef42945debda69c0e9993ddf41f4355b0fe7624"
+  },
+  {
+   "path": "textures/ext-mill-paint/rail-white_basecolor_1k.ktx2",
+   "bytes": 735694,
+   "sha256": "86133a5385cccb015b31be415b4c8de8abcdfe5d81e711bf675befb7d1d7a1ba"
+  },
+  {
+   "path": "textures/ext-mill-paint/rail-white_orm_1k.ktx2",
+   "bytes": 824668,
+   "sha256": "e3d16d88a25c23d3886865c8faf2ec77d77c3afde6663e1d4868ee70c2c5124e"
+  },
+  {
+   "path": "textures/ext-mill-paint/skirt-green_basecolor_1k.ktx2",
+   "bytes": 712639,
+   "sha256": "77c7fd6b2ea6ac9c75ccd95eefef3d4ec42bb2ed9e8278ec49bb5cec163f3560"
+  },
+  {
+   "path": "textures/ext-mill-paint/skirt-green_normal_1k.ktx2",
+   "bytes": 1111741,
+   "sha256": "f4fe5846f083f8b8ff347a41ace8af3ff5bca9b1cb57e9dbe45a818d2b14d093"
+  },
+  {
+   "path": "textures/ext-mill-paint/skirt-green_orm_1k.ktx2",
+   "bytes": 831948,
+   "sha256": "b0fb417856e2f75dbb18fe68d3c902408b57fd05f1a43713fd87c12cea2d9343"
+  },
+  {
+   "path": "textures/ext-mill-paint/stage-door-blue_basecolor_1k.ktx2",
+   "bytes": 632440,
+   "sha256": "b9aa20770899bd44632426230f3a2bcf465dae82404524bad3c431be9c43b1d6"
+  },
+  {
+   "path": "textures/ext-mill-paint/wheel-red_basecolor_1k.ktx2",
+   "bytes": 538384,
+   "sha256": "a986a3e396e6e10ede2587a4e52524c47fb65afa840051a021539ac872eeaab0"
+  },
+  {
+   "path": "textures/ext-mill-paint/wheel-red_normal_1k.ktx2",
+   "bytes": 1231493,
+   "sha256": "329b3d36153fc73389f397164d9777563550cb6974a268b9f2b715ac22258f8f"
+  },
+  {
+   "path": "textures/ext-mill-paint/wheel-red_orm_1k.ktx2",
+   "bytes": 997829,
+   "sha256": "c76c029ab853a4ec0ee6ece6bfea2be823a9afe91acf93cd32fa36e8dfcb6316"
+  },
+  {
+   "path": "textures/ext-mill-paint/zaans-green_basecolor_1k.ktx2",
+   "bytes": 585395,
+   "sha256": "57b7377152f8e17aecc2cc6234ab1ff416075953495418b94c02b816360624b1"
+  },
+  {
+   "path": "textures/ext-mill-paint/zaans-green_normal_1k.ktx2",
+   "bytes": 1161084,
+   "sha256": "82344bba7186a9bc90c77a47e4b92378cbac9024f128f4069c2fc35210c8fd30"
+  },
+  {
+   "path": "textures/ext-mill-paint/zaans-green_orm_1k.ktx2",
+   "bytes": 800745,
+   "sha256": "630318f7ce2981b7afe0de786172a60ae38a66bb6244c51115d3a3be4d390574"
+  },
+  {
+   "path": "textures/ext-reed-thatch/mossy_normal_1k.ktx2",
+   "bytes": 1347507,
+   "sha256": "fc0e66d2063c6454af7b945d763fcaacc56c7a5a7d3edff81ada67c4b2f6997e"
+  },
+  {
+   "path": "textures/ext-reed-thatch/mossy_orm_1k.ktx2",
+   "bytes": 921970,
+   "sha256": "085b91eb63847ee49b90a2f6027067f0412ecaf8b30cbfb02afbf4449848e94c"
+  },
+  {
+   "path": "textures/ext-reed-thatch/netted_basecolor_1k.ktx2",
+   "bytes": 1197360,
+   "sha256": "784f6cbbb74d8c06ab1e03a74e29743de23f7d29544d7d2920968c05929d7692"
+  },
+  {
+   "path": "textures/ext-reed-thatch/netted_normal_1k.ktx2",
+   "bytes": 1307590,
+   "sha256": "4f1acfe69b2ff8aa7e79cb8d7663eb2b5b9bbf6aaa8b9d1ad63d0cb6b85afc95"
+  },
+  {
+   "path": "textures/ext-reed-thatch/netted_orm_1k.ktx2",
+   "bytes": 552593,
+   "sha256": "a5c5e4d36145234c962b811b88b56113470aee8a3ab079670442918d48cd5a7f"
+  },
+  {
+   "path": "textures/ext-sailcloth-brown/basecolor_1k.ktx2",
+   "bytes": 400535,
+   "sha256": "1efd067cc8cc8502420de206064aa9bdb15dc35368f8dc4bf0fab2074c1d44dd"
+  },
+  {
+   "path": "textures/ext-sailcloth-brown/normal_1k.ktx2",
+   "bytes": 209592,
+   "sha256": "0ec2027ac06a753fd5d6c7687408fb5004fc3a4469fadd427e5062c5f5afff0b"
+  },
+  {
+   "path": "textures/ext-sailcloth-brown/orm_1k.ktx2",
+   "bytes": 279399,
+   "sha256": "e01e700d9171f4b71cb2f1f97d12cf8b95a9b080f5cb1e3d2f0b0675ca996866"
+  },
+  {
+   "path": "textures/ext-shed-cladding/tarred-boarding_normal_1k.ktx2",
+   "bytes": 1154059,
+   "sha256": "3e108f6ad0965336377b961c28df0937e720bb61245cdeb5b6aa4ca069d5ed8c"
+  },
+  {
+   "path": "textures/ext-shed-cladding/tarred-boarding_orm_1k.ktx2",
+   "bytes": 1022135,
+   "sha256": "921d0e481f0d830899ef20c697b041920e7fd41f9da18aa863c69fdf0ec95641"
+  },
+  {
+   "path": "textures/exterior-projected/drying-shed_basecolor_1k.ktx2",
+   "bytes": 629133,
+   "sha256": "adbc4a98bcb91c144a6a30a4393246696af2c7ca7765fc6e0eb94b023fc1bf6b"
+  },
+  {
+   "path": "textures/exterior-projected/drying-shed_normal_1k.ktx2",
+   "bytes": 868014,
+   "sha256": "8c41e9bddf739178726eb8f10b72bc7c5cbb8a5e2794717514112363a1be1c62"
+  },
+  {
+   "path": "textures/exterior-projected/drying-shed_orm_1k.ktx2",
+   "bytes": 545514,
+   "sha256": "9a858bd4bbc115b59d6d2dd261c0b6014cdfbbe0f704aa3767537968d8050ec8"
+  },
+  {
+   "path": "textures/exterior-projected/shed-roof_basecolor_1k.ktx2",
+   "bytes": 101197,
+   "sha256": "a2c5f290f3fcd9fe0f38f686b98b3c1b4cd8bb158f3b887767d3b6b029438c6b"
+  },
+  {
+   "path": "textures/exterior-projected/shed-roof_normal_1k.ktx2",
+   "bytes": 22410,
+   "sha256": "2848d7850a84f709d02921edfdebf40a644559a3ad1791c1e8cf9b37ea2bf508"
+  },
+  {
+   "path": "textures/exterior-projected/shed-roof_orm_1k.ktx2",
+   "bytes": 21082,
+   "sha256": "4de604a3f5937fc8f11b1e08ca53e7d380fb11e7680d57ade1d94af7d183ac23"
+  },
+  {
+   "path": "textures/exterior-projected/shed-walls_basecolor_1k.ktx2",
+   "bytes": 46625,
+   "sha256": "ca17ce6073b048aa6b1c28677e299c5933f6a68cdbe2ee67a2281f9dcc512351"
+  },
+  {
+   "path": "textures/exterior-projected/shed-walls_normal_1k.ktx2",
+   "bytes": 18875,
+   "sha256": "9676acd719dad00d9a6d0b1ba4c6550c9096db86c55ad322acb90ecbd821f2c5"
+  },
+  {
+   "path": "textures/exterior-projected/shed-walls_orm_1k.ktx2",
+   "bytes": 16891,
+   "sha256": "9ccbdbf7e669cf7c51c35d15cc79916dbfff3a0b940cbd37621a64379ed69eb4"
+  },
+  {
+   "path": "textures/exterior-projected/thatch-body_basecolor_1k.ktx2",
+   "bytes": 1056607,
+   "sha256": "a4aa99ef0e2fe07d9b51b51921c952e05a531d5b94fc957070024f9d2c9f1214"
+  },
+  {
+   "path": "textures/exterior-projected/thatch-body_normal_1k.ktx2",
+   "bytes": 529993,
+   "sha256": "c768cc5ef734b57288b42798bbc80349c2f1e2f3987bae4f4e69c5c7fa1c5bab"
+  },
+  {
+   "path": "textures/exterior-projected/thatch-body_orm_1k.ktx2",
+   "bytes": 20126,
+   "sha256": "752097138fd05742bb3e500deda546f1cad366540b3a0c628f32cefa11b58397"
+  },
+  {
+   "path": "textures/granite/basecolor_1k.ktx2",
+   "bytes": 220612,
+   "sha256": "f078fc50ff7a28ca37aca971cbd187d484739bb3b31681c0d43f130e4504b79d"
+  },
+  {
+   "path": "textures/granite/normal_1k.ktx2",
+   "bytes": 1265086,
+   "sha256": "5c20f77941abba92a93b55c8ab56a5d067f49fb7a913ba83035920aab3487bce"
+  },
+  {
+   "path": "textures/granite/orm_1k.ktx2",
+   "bytes": 737329,
+   "sha256": "5040a0a4c8882f1e1a698da24a8066efeb63705b1a72218188d9a62f1f36ef06"
+  },
+  {
+   "path": "textures/ground-projected/gf-partitions_basecolor_1k.ktx2",
+   "bytes": 805277,
+   "sha256": "dbeb8a2e2bce48895ecfabac23d958cd4feb45df7c5197dfc89b458ea01b9cde"
+  },
+  {
+   "path": "textures/ground-projected/gf-partitions_normal_1k.ktx2",
+   "bytes": 999253,
+   "sha256": "65b499ad2ff7bff77453aed320b8b82f386a78a3f0429e16ad17c21b65b7ec8c"
+  },
+  {
+   "path": "textures/ground-projected/gf-partitions_orm_1k.ktx2",
+   "bytes": 254845,
+   "sha256": "fef33c857ac291fb42f9d192bd360bdf2631305a36ed10b39d70ace739926915"
+  },
+  {
+   "path": "textures/hardstone-bluestone/basecolor_1k.ktx2",
+   "bytes": 207483,
+   "sha256": "2d8cbce9704be3e55776c61a630c995e6ded291209a978898ed5f0438bd0ddb4"
+  },
+  {
+   "path": "textures/hardstone-bluestone/normal_1k.ktx2",
+   "bytes": 1131876,
+   "sha256": "da7ac31338efcb8eacda5962bddece331844756a29910a213dc3e2e0c66409cb"
+  },
+  {
+   "path": "textures/hardstone-bluestone/orm_1k.ktx2",
+   "bytes": 785190,
+   "sha256": "51dfe5f77120b48866113705089ff955cbc770f62997bae5a3e34ad952b683d8"
+  },
+  {
+   "path": "textures/kapperij-projected/bed-n_basecolor_1k.ktx2",
+   "bytes": 629583,
+   "sha256": "44633bbfdc3d75a33fc6548edef0e4aba9e5e37323dfbbde2b4f6141d3097e2a"
+  },
+  {
+   "path": "textures/kapperij-projected/bed-n_normal_1k.ktx2",
+   "bytes": 294173,
+   "sha256": "63f391578719441ab372005d023bc20e6d11009d779a78520d0cc90d92f40d04"
+  },
+  {
+   "path": "textures/kapperij-projected/bed-n_orm_1k.ktx2",
+   "bytes": 842,
+   "sha256": "f8328b413262bc21fca00632fa414b238c401daafdbe927888fac2c6497e36eb"
+  },
+  {
+   "path": "textures/kapperij-projected/kapperij-frame_basecolor_1k.ktx2",
+   "bytes": 692511,
+   "sha256": "470d812ec1a96c9924074f9631ae81a009c1cb683860aabd970719838dbe5f35"
+  },
+  {
+   "path": "textures/kapperij-projected/kapperij-frame_normal_1k.ktx2",
+   "bytes": 1147159,
+   "sha256": "d31678d5f5b2e7d721f844b2ccb87eb7d43ebcd93bf6242cca0ca5351f6a6471"
+  },
+  {
+   "path": "textures/kapperij-projected/kapperij-frame_orm_1k.ktx2",
+   "bytes": 749520,
+   "sha256": "93ac4945c7f087d91b301a61a0675c374349a19eea79fa6e14ad626d8cba5952"
+  },
+  {
+   "path": "textures/kapperij-projected/runner-n-1_basecolor_1k.ktx2",
+   "bytes": 647502,
+   "sha256": "50bc81214fcf92018e558f007a28fc645eb7561370b988fcc93033c6043fb580"
+  },
+  {
+   "path": "textures/kapperij-projected/runner-n-1_normal_1k.ktx2",
+   "bytes": 973995,
+   "sha256": "766650fd8ca12161fb46078bc0dc03e7a1832fa65f6cf63a1dfd2b695c437a5b"
+  },
+  {
+   "path": "textures/kapperij-projected/runner-n-1_orm_1k.ktx2",
+   "bytes": 646877,
+   "sha256": "d13081d78afb52367e16b513b224910472d1ef55f3f20e15cf6e63c660ea6f5a"
+  },
+  {
+   "path": "textures/kapperij-projected/runner-n-2_basecolor_1k.ktx2",
+   "bytes": 663574,
+   "sha256": "114b7f62ac84767397f8a1621b3867b280ae854da6083a9fdfafb6c2702636e5"
+  },
+  {
+   "path": "textures/kapperij-projected/runner-n-2_normal_1k.ktx2",
+   "bytes": 981813,
+   "sha256": "a8521540a47e63a031dd4ac3f649db9c29c789541c98ec82d0ca418c656da599"
+  },
+  {
+   "path": "textures/kapperij-projected/runner-n-2_orm_1k.ktx2",
+   "bytes": 651940,
+   "sha256": "a3c54163a82f69e5833dab7a9fa12d5c5e12dbc9019561b0721643500596a125"
+  },
+  {
+   "path": "textures/kapperij-projected/stamperpotten_basecolor_1k.ktx2",
+   "bytes": 783560,
+   "sha256": "d4c8a66ee129c6d2ab8440816d9b6799f4747fcb4f1d9488b7a44cfd5f69f1a9"
+  },
+  {
+   "path": "textures/kapperij-projected/stamperpotten_normal_1k.ktx2",
+   "bytes": 1147853,
+   "sha256": "9bba44b9edd98fef5fef8b97a16997f05aa21cacff076d01af5d9e2a0cabe6ee"
+  },
+  {
+   "path": "textures/kapperij-projected/stamperpotten_orm_1k.ktx2",
+   "bytes": 802578,
+   "sha256": "9394063bfb07b3bd3c6ba83678a5c667d2c1838288ccc0f194f72c04852177b5"
+  },
+  {
+   "path": "textures/kapperij-projected/tub_basecolor_1k.ktx2",
+   "bytes": 774634,
+   "sha256": "a6bd55d3ea280bf4a99421772d7da1209e4e8cdb7e819abc6c6bf927b34e3e89"
+  },
+  {
+   "path": "textures/kapperij-projected/tub_normal_1k.ktx2",
+   "bytes": 1147806,
+   "sha256": "eff7f26d3f77543fc6dff3071ac284f338cae190f6d2216911e0a7d13ebc2c31"
+  },
+  {
+   "path": "textures/kapperij-projected/tub_orm_1k.ktx2",
+   "bytes": 753754,
+   "sha256": "11855cc311e048c74cfdec679a439cb8e31e559f00baa36f05c235b4a5070e60"
+  },
+  {
+   "path": "textures/kapperij-timber/beam_basecolor_1k.ktx2",
+   "bytes": 196393,
+   "sha256": "c572515ab2c27ec0b91b4ad12aa2384f6c52dc423a8397eb0a6681b2a8c4a472"
+  },
+  {
+   "path": "textures/kapperij-timber/beam_normal_1k.ktx2",
+   "bytes": 1325051,
+   "sha256": "3d04785438951fd234a1a6c5995f278ce0f32ad9a88e2004331290719fc20239"
+  },
+  {
+   "path": "textures/kapperij-timber/beam_orm_1k.ktx2",
+   "bytes": 1100431,
+   "sha256": "068de8d10446e62247bd9273515b39d4e7c5013ee639850c19df865e48d5183b"
+  },
+  {
+   "path": "textures/kapperij-timber/wall-boards_basecolor_1k.ktx2",
+   "bytes": 201660,
+   "sha256": "becc962258a64cd147f90201f07c4b73f1158417287ac47efec8fe27965108ab"
+  },
+  {
+   "path": "textures/kapperij-timber/wall-boards_normal_1k.ktx2",
+   "bytes": 1177066,
+   "sha256": "49fd5ea9c73ae91bc33a39956af8f1a71d19cbc30fe37dffd89b47fa3b2d1c0e"
+  },
+  {
+   "path": "textures/kapperij-timber/wall-boards_orm_1k.ktx2",
+   "bytes": 945017,
+   "sha256": "b27496d3de112912ccf1b4602dbc961273c5101c426581337b30677a7aa39d86"
+  },
+  {
+   "path": "textures/mill-paint-greens/dark-green_basecolor_1k.ktx2",
+   "bytes": 305828,
+   "sha256": "a90f640baf27463c158a5a0da71c8eb7db26a8d389af6ee32312bad7773719bd"
+  },
+  {
+   "path": "textures/mill-paint-greens/dark-green_normal_1k.ktx2",
+   "bytes": 1084774,
+   "sha256": "384cb3205f15e1802a7d950b834a8594c72bf15b8296afeda0bd1e4a8ffa32f2"
+  },
+  {
+   "path": "textures/mill-paint-greens/dark-green_orm_1k.ktx2",
+   "bytes": 544199,
+   "sha256": "19ff4f8ef516661c7e3a187cfc2fb0a0fed20347cc28459022f156b37f4de9e4"
+  },
+  {
+   "path": "textures/mill-paint-greens/light-green_basecolor_1k.ktx2",
+   "bytes": 180380,
+   "sha256": "200671682bde18f946a2119a4ff835882702266c53adc3e9a985bc91695025b9"
+  },
+  {
+   "path": "textures/mill-paint-greens/light-green_normal_1k.ktx2",
+   "bytes": 1105885,
+   "sha256": "59aa2c7136f3649bc8d918949dac69d24b44643cb9de45e92d7ee2b8c910e92c"
+  },
+  {
+   "path": "textures/mill-paint-greens/light-green_orm_1k.ktx2",
+   "bytes": 1208468,
+   "sha256": "e619c75477b51850ac06ea00203443edf65ffe392058b4730579ff24676a4c68"
+  },
+  {
+   "path": "textures/mill-paint-greens/red-accent_basecolor_1k.ktx2",
+   "bytes": 148116,
+   "sha256": "627df2721282923da376b6f5f04f46b7884065edb1a62cb007273dbee58ae06c"
+  },
+  {
+   "path": "textures/mill-paint-greens/red-accent_normal_1k.ktx2",
+   "bytes": 1105417,
+   "sha256": "782ee2c93f5ffb6cefc5025ac5f7f10743e30f38e62951dfddd8e118dc4b43aa"
+  },
+  {
+   "path": "textures/mill-paint-greens/white-trim_basecolor_1k.ktx2",
+   "bytes": 185415,
+   "sha256": "0bbeed2ae8e4e240fedc424e17742720dc95272a3fe7ad6777fa7e3fb2bc9383"
+  },
+  {
+   "path": "textures/mill-paint-greens/white-trim_normal_1k.ktx2",
+   "bytes": 1106504,
+   "sha256": "1b689e2f8cd074e565f3baef36aaf3e5b2d0ad9737be88586610f81fdd20592b"
+  },
+  {
+   "path": "textures/mill-props/apron-grey_basecolor_1k.ktx2",
+   "bytes": 369616,
+   "sha256": "c5337baf0f1f8671e2d7f54ef7876881431306420fc77e1bc6a6cfb48eb29d3d"
+  },
+  {
+   "path": "textures/mill-props/apron-grey_normal_1k.ktx2",
+   "bytes": 542223,
+   "sha256": "0538a2ea938f2b9078a69ec954102b8c523611060cc4e31417a00047ca2a2633"
+  },
+  {
+   "path": "textures/mill-props/apron-grey_orm_1k.ktx2",
+   "bytes": 548526,
+   "sha256": "1b032c9fa37d14bc43d4c68cf442c539a2f2737380966036e1718212a2080b62"
+  },
+  {
+   "path": "textures/mill-props/apron-yellow_basecolor_1k.ktx2",
+   "bytes": 295633,
+   "sha256": "44cb634052a6e93346385bce295e07813d6ca9890781ca80d98b4bf633629c54"
+  },
+  {
+   "path": "textures/mill-props/apron-yellow_normal_1k.ktx2",
+   "bytes": 464134,
+   "sha256": "0f5e324ca077c0d19b709654a4eae5a1ed4b42d76fe9b3210748cc5406826117"
+  },
+  {
+   "path": "textures/mill-props/apron-yellow_orm_1k.ktx2",
+   "bytes": 192770,
+   "sha256": "c32ad8b6fd35e4fadea8f4e6af5920a03dc8227e311d51c9c39524b9465cc5e5"
+  },
+  {
+   "path": "textures/mill-props/holiday-garland_basecolor_1k.ktx2",
+   "bytes": 999285,
+   "sha256": "1eb67f73858d4e04b2fa2111d3dd60a2e6a75292817c88ca4d3d12b10c56f98e"
+  },
+  {
+   "path": "textures/mill-props/holiday-garland_normal_1k.ktx2",
+   "bytes": 1297890,
+   "sha256": "568f9470abfc89d9dff962d302abb06ce25d6f70d81d434e599753f86759ce8a"
+  },
+  {
+   "path": "textures/mill-props/holiday-garland_orm_1k.ktx2",
+   "bytes": 639848,
+   "sha256": "b3bf7a93eb3432945d2944f09d94ffe4c40b45862607710d14e23f7a301dc899"
+  },
+  {
+   "path": "textures/mill-props/hood-grey_basecolor_1k.ktx2",
+   "bytes": 395046,
+   "sha256": "91c7c02afe6dc8a7ca1dd32e56546603a6dab735e18c0dc494d76e8a54ab4e96"
+  },
+  {
+   "path": "textures/mill-props/hood-grey_normal_1k.ktx2",
+   "bytes": 676300,
+   "sha256": "21a3b93c48408bd779dc90b1dd8a5238465f544047d03bd1c53910c6563cbc09"
+  },
+  {
+   "path": "textures/mill-props/hood-grey_orm_1k.ktx2",
+   "bytes": 736263,
+   "sha256": "39a10749804768978c41b6a76eaedf187709128bb3f1d46cd6bba4ee56f944f8"
+  },
+  {
+   "path": "textures/mill-props/hood-yellow_basecolor_1k.ktx2",
+   "bytes": 418935,
+   "sha256": "a59dc10d2b691877f5fc8e6c7d9385b9e02c05074d9464a14b031573d6a8e5ed"
+  },
+  {
+   "path": "textures/mill-props/hood-yellow_normal_1k.ktx2",
+   "bytes": 677216,
+   "sha256": "6f50da2a73179d495b03e7b50d6dea24c804f9de1a4edfa5e0b1764a99dff458"
+  },
+  {
+   "path": "textures/mill-props/hood-yellow_orm_1k.ktx2",
+   "bytes": 735906,
+   "sha256": "778f9828e578116e37f6add7484fc1f31c4d8247e4a0bb9e3cb30dd1471cbee3"
+  },
+  {
+   "path": "textures/mill-props/red-enamel_basecolor_1k.ktx2",
+   "bytes": 322810,
+   "sha256": "d649e277421211618e923598ca790418cbe30e1844dc816ca6670e1e2687766c"
+  },
+  {
+   "path": "textures/mill-props/red-enamel_normal_1k.ktx2",
+   "bytes": 412441,
+   "sha256": "a8e623b6cdf556ea2eb5df3220c003333e205b90ab40e1db0b8fb4d54cbc5c0c"
+  },
+  {
+   "path": "textures/mill-props/red-enamel_orm_1k.ktx2",
+   "bytes": 583270,
+   "sha256": "c7a0d1ebd76f6b34345360f84eccb3732b16d7300c4bdb17147d71d72cc00760"
+  },
+  {
+   "path": "textures/mill-signage/drive-wall-notice_basecolor_1k.ktx2",
+   "bytes": 286874,
+   "sha256": "cb00cfc16afc661b871c642675a23f5fc1776131e34b61392dd73736a6c4f4bc"
+  },
+  {
+   "path": "textures/mill-signage/drive-wall-notice_normal_1k.ktx2",
+   "bytes": 845,
+   "sha256": "8ea8045f129552b4784e9dc77fb72a0f1b490dad75b3d8e317a13f5461e13772"
+  },
+  {
+   "path": "textures/mill-signage/drive-wall-notice_orm_1k.ktx2",
+   "bytes": 842,
+   "sha256": "d3dc049ea511a4139468de86f198f55d430dea37111a67ee7f3e7ab053356232"
+  },
+  {
+   "path": "textures/mill-signage/gf-displays-atlas_basecolor_1k.ktx2",
+   "bytes": 908160,
+   "sha256": "3addcacec2ef736100c53909507c06643b85f0beddde904d061e12eed9f332cf"
+  },
+  {
+   "path": "textures/mill-signage/gf-displays-atlas_normal_1k.ktx2",
+   "bytes": 556296,
+   "sha256": "2d0071624470e4cea007e5262addeb546c5f1fcfaf23608e2b1c550cc9c185a8"
+  },
+  {
+   "path": "textures/mill-signage/gf-displays-atlas_orm_1k.ktx2",
+   "bytes": 898,
+   "sha256": "1a6af82079339f9057247aa054324c4a3e7aa0b14f3d4e093bebf245587cc25e"
+  },
+  {
+   "path": "textures/mill-signage/signs-atlas_basecolor_1k.ktx2",
+   "bytes": 609831,
+   "sha256": "d7fb0c98c10fb6c87e33e5f127753e8e673575d1461c79242ff09c249223840e"
+  },
+  {
+   "path": "textures/mill-signage/signs-atlas_normal_1k.ktx2",
+   "bytes": 10742,
+   "sha256": "458325051426fbaf529d48590b2ef268322c3f703ff6d5c365886eb62d75c92e"
+  },
+  {
+   "path": "textures/mill-signage/signs-atlas_orm_1k.ktx2",
+   "bytes": 9817,
+   "sha256": "184b0a9c597c91a4ff867896ab784159277a48134ef6e4f48418cb085fc54f27"
+  },
+  {
+   "path": "textures/mill-signage/stage-door-danger_basecolor_1k.ktx2",
+   "bytes": 737859,
+   "sha256": "fe3fc42054f6e4179d11d44ff6f23b24e930bcf39f1af3e0926ea2e2cf6d01d0"
+  },
+  {
+   "path": "textures/mill-signage/stage-door-danger_normal_1k.ktx2",
+   "bytes": 53992,
+   "sha256": "320237f9ea72fe695d9597f33b3e6fb558540281ca4f2247ef47b1995fe4ca09"
+  },
+  {
+   "path": "textures/mill-signage/stage-door-danger_orm_1k.ktx2",
+   "bytes": 809,
+   "sha256": "1268a0248d2a3800df59643111e80f81c8ead6e506bfec7457cc91f558deba88"
+  },
+  {
+   "path": "textures/plinth/index.json",
+   "bytes": 2345,
+   "sha256": "d61d9dbbeafc5c65e33f3f9be4bd223f9069ce8f3f6ecfba79f79748290e2dbe"
+  },
+  {
+   "path": "textures/plinth/phone-basecolor.ktx2",
+   "bytes": 2072,
+   "sha256": "a7039cabd8febdaec2a497179fe570746ac0eed60291f6e69f4eb67325f082d8"
+  },
+  {
+   "path": "textures/plinth/phone-normal.ktx2",
+   "bytes": 739,
+   "sha256": "279c3e1cf815306d501ceefa7a20bae37bb8a03a76e4442d8868e9f5eda53311"
+  },
+  {
+   "path": "textures/plinth/phone-orm.ktx2",
+   "bytes": 2354,
+   "sha256": "c3f74c1f9adab1969195512a0957641c41fb0516410a1a0e9e87dc799c62f1e2"
+  },
+  {
+   "path": "textures/plinth/preview-basecolor.ktx2",
+   "bytes": 806,
+   "sha256": "e1d4b096d12285fdeb588366557650a5a49c1c7ba6ca357b422721ed7479c4a4"
+  },
+  {
+   "path": "textures/plinth/preview-orm.ktx2",
+   "bytes": 971,
+   "sha256": "0f31f14c72d3bb23b4198548cb094ed09c2fb2e9a5bf2a6e3d2f7c373349d28c"
+  },
+  {
+   "path": "textures/red-pantiles/basecolor_1k.ktx2",
+   "bytes": 208721,
+   "sha256": "4bd486a344789a333e9d2991b9456340c0099c94e2d889109f05783920a33e11"
+  },
+  {
+   "path": "textures/red-pantiles/normal_1k.ktx2",
+   "bytes": 1324325,
+   "sha256": "78a0d85abfa048fd74069a4121fb7f0d8aa657ffd714abd786841f9609b1595b"
+  },
+  {
+   "path": "textures/red-pantiles/orm_1k.ktx2",
+   "bytes": 809,
+   "sha256": "ed3ba6950d975a7bc7aee097eba323a3c060ba156d0ab0bdd9e92d39dc85d1e5"
+  },
+  {
+   "path": "textures/red-room-pigment/bed-ochre_basecolor_1k.ktx2",
+   "bytes": 329427,
+   "sha256": "6e18301914678873f1eee309c8877e1b873ff6c0085eba513d3a6b1b5bb93899"
+  },
+  {
+   "path": "textures/red-room-pigment/stain-overlay_basecolor_1k.ktx2",
+   "bytes": 585284,
+   "sha256": "d5f8b0fa5f725ccbe502ace7246bdbc7b875f74725dbf555bb15404db953e0f1"
+  },
+  {
+   "path": "textures/red-room-pigment/stain-overlay_normal_1k.ktx2",
+   "bytes": 1001135,
+   "sha256": "71d7f33ab9ead4fe25471f714adf4fd1d72ba5a89319898a700e5438469e1599"
+  },
+  {
+   "path": "textures/red-room-pigment/stain-overlay_orm_1k.ktx2",
+   "bytes": 367709,
+   "sha256": "17335b585a3b90692bb507b8907a834221bf532ed185dc05fdc07bb44866660c"
+  },
+  {
+   "path": "textures/relief/desktop.ktx2",
+   "bytes": 1357471,
+   "sha256": "8354ea3e88835e4498c9276c9283805eed32d901e820400dc1ff14ede354ba09"
+  },
+  {
+   "path": "textures/relief/index.json",
+   "bytes": 7179,
+   "sha256": "cb1ed9fecec2e7be29adfe81b685c61d05d2bd843346a749aca4157f2071da76"
+  },
+  {
+   "path": "textures/relief/phone.ktx2",
+   "bytes": 353259,
+   "sha256": "bbb11998534b3202a3da60c8609fb79dd6b4133e39894de09c28d65a82dd518c"
+  },
+  {
+   "path": "textures/relief/reed.ktx2",
+   "bytes": 233404,
+   "sha256": "a5b46accc447d67ae505c26a13c5574c500fd66ac8b9affea678eb7634978a46"
+  },
+  {
+   "path": "textures/rope/default_basecolor_1k.ktx2",
+   "bytes": 89501,
+   "sha256": "43d4e7d025c97f3e2419c97be23ea2229f1cd9640f754b89f35f54b11be2bb87"
+  },
+  {
+   "path": "textures/rope/default_normal_1k.ktx2",
+   "bytes": 1141840,
+   "sha256": "34ecc91e4892b7bad8e3f99668366d1e357d92571ffa3f0db3c1db066a24a3d1"
+  },
+  {
+   "path": "textures/rope/default_orm_1k.ktx2",
+   "bytes": 412273,
+   "sha256": "1f661d62a394f542502b77e19362b784d9b28b767f91c20dff50f8a7b4e2130a"
+  },
+  {
+   "path": "textures/rope/indoor_basecolor_1k.ktx2",
+   "bytes": 113838,
+   "sha256": "ff358eed3b731a7cdbe2e2c300619d19c29dbf500c930a342835f3dc42372ebf"
+  },
+  {
+   "path": "textures/rope/indoor_normal_1k.ktx2",
+   "bytes": 1144442,
+   "sha256": "0d1399499173ae6ffc65a365f234edc84aa5dd7f7b89e6c8ad98a0339f713916"
+  },
+  {
+   "path": "textures/rope/indoor_orm_1k.ktx2",
+   "bytes": 410905,
+   "sha256": "d898740bb52209e31f79e239ee37b5ebc354956c39ca738832dbfd24b06856f8"
+  },
+  {
+   "path": "textures/runner-floor-boards/basecolor_1k.ktx2",
+   "bytes": 680372,
+   "sha256": "31921b12c424234e8c23cbd69b07eb05dceb79365e1800fc30ca940a9c5a3c7b"
+  },
+  {
+   "path": "textures/runner-floor-boards/normal_1k.ktx2",
+   "bytes": 1077183,
+   "sha256": "dadabf56c04cd585a67019609e3db55f01dfb4fca9974f8034e1eaa9f2e24d15"
+  },
+  {
+   "path": "textures/runner-floor-boards/orm_1k.ktx2",
+   "bytes": 348362,
+   "sha256": "13330b553d5021679bcacca44017be3f4797db080161a2a02a3495b7bb65e2b5"
+  },
+  {
+   "path": "textures/runner-granite-red/rim_basecolor_1k.ktx2",
+   "bytes": 845981,
+   "sha256": "0da14ff40694d5b31bbf333642eb057fb5a541e47c637618248668f6953e5db2"
+  },
+  {
+   "path": "textures/runner-granite-red/rim_normal_1k.ktx2",
+   "bytes": 915000,
+   "sha256": "74ae3d432703e6997196296dc989a38b5cbf57ddb58c5c275692c602d81df5a2"
+  },
+  {
+   "path": "textures/runner-granite-red/rim_orm_1k.ktx2",
+   "bytes": 737343,
+   "sha256": "81bd34d750d9b7bcdd645f5812faec8eaea0c6d5f1fdc7bcfc184e2509c1790e"
+  },
+  {
+   "path": "textures/runner-lamp/brass_basecolor_1k.ktx2",
+   "bytes": 190388,
+   "sha256": "e2bc6fb767c9019de3f3b112cd5a2098c9b6108020eb56730f9be49142c5309e"
+  },
+  {
+   "path": "textures/runner-lamp/brass_normal_1k.ktx2",
+   "bytes": 1240565,
+   "sha256": "b903dc12b86a5ef6456f46f120b66aa9755459c4b26f89c8c17bdd7b50c79053"
+  },
+  {
+   "path": "textures/runner-lamp/brass_orm_1k.ktx2",
+   "bytes": 1109428,
+   "sha256": "4edf5071ce6810bb501bc8ffc45d8de2b4d1bac4e503338ed051eed4aebc8c2f"
+  },
+  {
+   "path": "textures/runner-lamp/glass_basecolor_1k.ktx2",
+   "bytes": 41138,
+   "sha256": "679f34ac6b05c6f664a7232d43b4dd194a65b94b2b247e72834d88eabf9f99e8"
+  },
+  {
+   "path": "textures/runner-lamp/glass_normal_1k.ktx2",
+   "bytes": 992921,
+   "sha256": "44be746c1e21f4f360aa73e6b5719673fc547d367b3bdcbea4ec184dc93258c3"
+  },
+  {
+   "path": "textures/runner-lamp/glass_orm_1k.ktx2",
+   "bytes": 336260,
+   "sha256": "d314e906a4e90b59f165e54423edd811700f74a2c5d196abee2e092ee89dcc14"
+  },
+  {
+   "path": "textures/runner-post-timber/basecolor_1k.ktx2",
+   "bytes": 1025889,
+   "sha256": "cc4bc976833d47f33902c43f5c6534eaef5afa7d7ccf0a2033cf26133f67a9d7"
+  },
+  {
+   "path": "textures/runner-post-timber/normal_1k.ktx2",
+   "bytes": 1339511,
+   "sha256": "7257e8cfb6ba46004030a6cdea76264b5ad3f304c0f78f0e3dd6b2e0292053de"
+  },
+  {
+   "path": "textures/runner-post-timber/orm_1k.ktx2",
+   "bytes": 1056169,
+   "sha256": "3f637c15ce27dbf157573bbbc6eaa6ab1771891156e011696fb502d3f0d8b224"
+  },
+  {
+   "path": "textures/runner-projected/runner-s-1_basecolor_1k.ktx2",
+   "bytes": 581634,
+   "sha256": "76b81767168d45cb9585b5bab28063163b1ad2a5b03c05dc00190d9d663bff87"
+  },
+  {
+   "path": "textures/runner-projected/runner-s-1_normal_1k.ktx2",
+   "bytes": 1031432,
+   "sha256": "2168142908f9552dd7453142e979466c4409a24a36389a89fa0d62199958c2a1"
+  },
+  {
+   "path": "textures/runner-projected/runner-s-1_orm_1k.ktx2",
+   "bytes": 519618,
+   "sha256": "65f5a735b1f0f0dea19cbfcaf297d88afb5b20542802833d0b0dfa900ff025be"
+  },
+  {
+   "path": "textures/runner-projected/runner-s-2_basecolor_1k.ktx2",
+   "bytes": 573474,
+   "sha256": "e39e28c0cae7f8a11e30bed0926a526cf04620fa8ab32fba6271e1f1b07319ac"
+  },
+  {
+   "path": "textures/runner-projected/runner-s-2_normal_1k.ktx2",
+   "bytes": 1028589,
+   "sha256": "c1f165bd22dc0ad0c0cff138a124c237521fa35a8ebd421153e8ad7ad5d1d9c0"
+  },
+  {
+   "path": "textures/runner-projected/runner-s-2_orm_1k.ktx2",
+   "bytes": 513150,
+   "sha256": "69c6cf4874a6eb06cbdc7be112b566b5263f8a93b7ffb8628cec37d3f5ae13c9"
+  },
+  {
+   "path": "textures/sail-lattice-wood/basecolor_1k.ktx2",
+   "bytes": 458775,
+   "sha256": "ce8c5849a78ae6b59965f1473dae3018ac9d4973aed669ad92a7618dd594f209"
+  },
+  {
+   "path": "textures/sail-lattice-wood/orm_1k.ktx2",
+   "bytes": 179373,
+   "sha256": "a48bd9c16d3ddc616e0e11c38312a3ea8f60a0a4bd45007d9b6f8c7aa4c5d820"
+  },
+  {
+   "path": "textures/weathered-oak/chalk-dusted_basecolor_1k.ktx2",
+   "bytes": 195232,
+   "sha256": "79acebbff672ea3ea145150a31996355dc1822f7e03964723a7e597fc6e14a23"
+  },
+  {
+   "path": "textures/weathered-oak/chalk-dusted_normal_1k.ktx2",
+   "bytes": 1294373,
+   "sha256": "4bb5e6ebf316c14b5df0ea0906b3c46f1b136759620eb6fffb5ba71743c97684"
+  },
+  {
+   "path": "textures/weathered-oak/chalk-dusted_orm_1k.ktx2",
+   "bytes": 656109,
+   "sha256": "38a08ab9a31f3b84659cbcbcc0d4c39ac8a14cb60b2ab80e3200149b2a4e86dd"
+  },
+  {
+   "path": "textures/weathered-oak/chalk-whitened_basecolor_1k.ktx2",
+   "bytes": 1056995,
+   "sha256": "b55d2c19c7c78a7f11a91a99bf9a3139eb16e9b993453f6b45404a7a1def8f55"
+  },
+  {
+   "path": "textures/weathered-oak/chalk-whitened_normal_1k.ktx2",
+   "bytes": 1214822,
+   "sha256": "da74f33b8c31aef47242d1493d68a6826a730a1b1131f9e5266fa5b22d4bbdb8"
+  },
+  {
+   "path": "textures/weathered-oak/chalk-whitened_orm_1k.ktx2",
+   "bytes": 633642,
+   "sha256": "62a3536286e3a8f3bbfd32d56e8c941d91c8379e5014d348ab016218c377401b"
+  },
+  {
+   "path": "textures/weathered-oak/default_normal_1k.ktx2",
+   "bytes": 1292965,
+   "sha256": "a975ca764552ed9e3b4b9505ad404a75dbb3c3b0e393e8993581d6a45e3d77a1"
+  },
+  {
+   "path": "textures/wet-stage/grain-phone-basecolor.ktx2",
+   "bytes": 53431,
+   "sha256": "a3fbec33679cfd4aea2a946682cc748455aa3d14febe2adfdc351299a395aa30"
+  },
+  {
+   "path": "textures/wet-stage/grain-phone-normal.ktx2",
+   "bytes": 1100,
+   "sha256": "d4d3ebaaac87e829af49225bb808d7368e27249bc2672ec4270eb0bce3ba3bae"
+  },
+  {
+   "path": "textures/wet-stage/grain-phone-orm.ktx2",
+   "bytes": 25084,
+   "sha256": "277b81d868937726360fc1623e988f957f8c6805c80022eefec30d4eff22de29"
+  },
+  {
+   "path": "textures/wet-stage/grain-preview-basecolor.ktx2",
+   "bytes": 2847,
+   "sha256": "a7821e50cd7336ba92741cc3df120815bbbd6b9e1af82485c2f2ba7609dff199"
+  },
+  {
+   "path": "textures/wet-stage/grain-preview-orm.ktx2",
+   "bytes": 3178,
+   "sha256": "8e9dc9ddf6b87d5f915eb968a15aed374547fdfc5553cea175cc4af3037988d9"
+  },
+  {
+   "path": "textures/wet-stage/index.json",
+   "bytes": 13759,
+   "sha256": "aaac8eb3b6348f790888a423e7d5bdfb254d9599b9184781a57ddc69c2c0709f"
+  },
+  {
+   "path": "textures/window-glass/clear_basecolor_1k.ktx2",
+   "bytes": 204514,
+   "sha256": "be686d80d9f20e4770513c742824d58293c86ee7ccacb0386c9b6c9f7cee0d6d"
+  },
+  {
+   "path": "textures/window-glass/clear_normal_1k.ktx2",
+   "bytes": 103239,
+   "sha256": "5ba573c3b9d51e42d54423a3ff13bf9b6cf84820b755ab91be77972a77b83fac"
+  },
+  {
+   "path": "textures/window-glass/clear_orm_1k.ktx2",
+   "bytes": 324422,
+   "sha256": "adb440b4398a19034f2c8fcb77f74e8dbf585a7ba435158a81c240e9f173fb7b"
+  },
+  {
+   "path": "textures/worn-pine-floor/basecolor_1k.ktx2",
+   "bytes": 201692,
+   "sha256": "ebfda3ff3529705cf812afe5b7cb56d6a3060bb9634e374da50127fab27507bf"
+  },
+  {
+   "path": "textures/worn-pine-floor/normal_1k.ktx2",
+   "bytes": 1221805,
+   "sha256": "ad8c1e231adde3b4f1cf423c11aa3e265dcc316996c8bc76864630324a070d4e"
+  },
+  {
+   "path": "textures/worn-pine-floor/orm_1k.ktx2",
+   "bytes": 567181,
+   "sha256": "a71bdb45aa6061b1c4a139951ad592016de67413891021c92fa6dcaea1f1898f"
+  },
+  {
+   "path": "textures/wrought-iron/basecolor_1k.ktx2",
+   "bytes": 181685,
+   "sha256": "9433882eb6f6a105c70ed7657d0d8e114eb3e3cd63be2a06548847c06bafa86b"
+  },
+  {
+   "path": "textures/wrought-iron/normal_1k.ktx2",
+   "bytes": 1235704,
+   "sha256": "9e593562da23bf000453f95f816f0e0893fd796a87088c96f2cd5cef0f56a572"
+  },
+  {
+   "path": "textures/wrought-iron/orm_1k.ktx2",
+   "bytes": 996006,
+   "sha256": "097d2399e173ecff4032763313a9b3e4dc094407e54812e7f395e88328e39c50"
+  }
+ ]
+}
