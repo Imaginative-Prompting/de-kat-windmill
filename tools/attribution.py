@@ -69,8 +69,9 @@ def build():
           "30 November 2026. The footage itself is not published. Textures made from it are part of the media, under",
           f"CC BY 4.0. {len(footage)} materials use it: " + ", ".join(f"`{m}`" for m in sorted(footage)) + ".", ""]
     cleared = read("assets/materials/cleared.json")["maps"]
-    L += ["Every footage-derived map was checked by eye. People, and pictures by others that the footage caught, were",
-          "removed before publishing (`assets/materials/cleared.json`, `tools/materials/clear_regions.py`):", ""]
+    L += ["Every footage-derived map was checked by eye. People and pictures by others that the footage caught, and two",
+          "captions written for a sign rather than read from it, were removed before publishing",
+          "(`assets/materials/cleared.json`, `tools/materials/clear_regions.py`):", ""]
     for entry in cleared:
         if "regions" in entry:
             whats = list(dict.fromkeys(r["what"] for r in entry["regions"]))

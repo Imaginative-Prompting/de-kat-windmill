@@ -62,17 +62,29 @@ textures and media shipping on two conditions, and both were checked:
   and JSON. All 763 files of the archive were scanned. There is no EXIF or XMP block, no GPS tag and no device
   name, and the only key/value entry in the 754 KTX2 files is the encoder's (`KTXwriter: Basis Universal 2.50`).
   One baked model's material notes named the person who filmed. They now read as the material cards do.
-- **No people.** Every footage-derived map was looked at by eye at full size. Visitors walked through the footage,
-  and the exhibits show other people's pictures. Three maps carried them, and they are cleared before publishing
-  (`assets/materials/cleared.json`, `tools/materials/clear_regions.py`):
+- **No people, no pictures by others.** All 99 footage-derived maps were looked at by eye at full size. Visitors
+  walked through the footage, and the exhibits show other people's pictures. Four maps carried them, and they are
+  cleared before publishing (`assets/materials/cleared.json`, `tools/materials/clear_regions.py`):
   - the ground-floor displays atlas: a screen showing a person, a painting, a tile picture, the mill's cat logo
     sign, photographs, prints, a faint map and a QR card, each made a plain surface in its wall or backing color;
-  - the signs atlas: a framed harbor photograph and its caption panel, made a plain mount in its frame;
+  - the signs atlas: a framed print of the Zaan (a photograph of a bridge and boats over a painted panorama) and two
+    small frames above it, made a plain mount in its frame; and the Krommenie linoleum factory's K logo with its
+    frame, made plain board blue. The word KROMMENIE stays, as the board reads;
+  - the ground-floor partitions: a framed map on the east partition wall, made plain paper in its frame;
   - the skyline backdrop: eight distant passers-by, filled from their surroundings.
+
+  The library copies these atlases are pasted from (the two display halves, the Krommenie board, the panorama print
+  and the east partition) are cleared the same way, so a rebuild can't bring them back.
+
+  The Krommenie board also carried two captions, in Dutch and English, that were written for the texture: the
+  board's small print can't be read in the footage. They are cleared with the logo, so the board doesn't present
+  made-up text as the mill's.
 
   CC BY 4.0 can't cover a picture someone else made, so the clearing removes them rather than blurring them: a
   blurred copy is still a copy. Every tier of those maps (1K, phone, preview) was re-encoded from the cleared
-  source, and the surface relief rebuilt from it. No shipped file is byte-identical to an uncleared one.
+  source, and the surface relief rebuilt from it; running each map's recipe on the cleared sources gives the shipped
+  files byte for byte. Every shipped color map differs from its uncleared one. The signs atlas's normal map is
+  unchanged, because it is flat where the pictures were (decoded: (128, 128, 255) throughout those regions).
 
 Kept, and why: lettering and notices that are part of the building as it stands (the EXIT and safety signs, the
 painted header, the souvenir shop board, the mill's own "DE KAT" name board, generated here), unreadable text
@@ -129,4 +141,5 @@ cards, plain panels, and the objects in the display cases, which are rendered fr
 
 ### Names
 
-De Kat is the mill's name, used here to say what the model is. The mill's cat logo is not in the media (above).
+De Kat is the mill's name, used here to say what the model is. The mill's cat logo is not in the media (above), nor
+is the Krommenie linoleum factory's K logo; that board keeps the word KROMMENIE, as it reads on the wall.

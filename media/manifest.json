@@ -1,22 +1,22 @@
 {
  "schema": "windmill-media-v1",
- "name": "windmill-media-r13.2",
+ "name": "windmill-media-r13.3",
  "about": "The app's media: unpack into app/public (npm run media). Made by tools/media/pack.mjs; rebuilt from source by docs/BUILDING.md.",
- "packed_from_commit": "3e66d38ffec9322e0d97097b7caa86859d3fd56d",
+ "packed_from_commit": "01cbd008d8e5cabec55715042966648741d95b94",
  "archive": {
-  "file": "windmill-media-r13.2.tar.gz",
+  "file": "windmill-media-r13.3.tar.gz",
   "url": null,
-  "bytes": 239952951,
-  "sha256": "25cfa6948413c14902d792985cd3789ab74ff74a9d881e99a9d325fb4bb29e75"
+  "bytes": 239937948,
+  "sha256": "27b87d5b6c69c102881f9faa5246bfae315ab34258a7bcacc2a927f8e04470d7"
  },
- "bytes": 265475200,
+ "bytes": 265460021,
  "groups": {
   "baked light": 46366078,
   "skies (HDRI)": 2147493,
   "model": 9713619,
-  "textures: phone tier": 21671123,
-  "textures: 128 px previews": 647186,
-  "textures: 1K tier and surface indexes": 184929701
+  "textures: phone tier": 21673489,
+  "textures: 128 px previews": 647065,
+  "textures: 1K tier and surface indexes": 184912277
  },
  "files": [
   {
@@ -786,13 +786,13 @@
   },
   {
    "path": "textures-phone/ground-projected/gf-partitions_basecolor.ktx2",
-   "bytes": 194248,
-   "sha256": "1c3b1b2b0e9201a91a93620a7fbc0b99e24af4bfdcaa6d7c2ea7179e23bf1a24"
+   "bytes": 194197,
+   "sha256": "fd3c7e16a1fe0efc8c1128706076112224d1deb4d28a080c270a78df9a9fe305"
   },
   {
    "path": "textures-phone/ground-projected/gf-partitions_normal.ktx2",
-   "bytes": 100776,
-   "sha256": "33f0df87b6ca9c187cbe6e7ae3104d15736ba531d05d409e6d130cf290ccb42b"
+   "bytes": 100499,
+   "sha256": "b4b67e3b4760a10b956ebd50643a67b15a442a58e9f73872c574ec46e5ab40b2"
   },
   {
    "path": "textures-phone/ground-projected/gf-partitions_orm.ktx2",
@@ -1111,8 +1111,8 @@
   },
   {
    "path": "textures-phone/mill-signage/signs-atlas_basecolor.ktx2",
-   "bytes": 122781,
-   "sha256": "481a9a2dd55ef013be77306b8bade72f9ee0cdf3eff44b05fb168901731cef54"
+   "bytes": 125475,
+   "sha256": "7948a4b63ca3361fa2b63f946b78e523b4dc4a76ef3abe96e5fb3ce233bb0c1f"
   },
   {
    "path": "textures-phone/mill-signage/signs-atlas_normal.ktx2",
@@ -1906,8 +1906,8 @@
   },
   {
    "path": "textures-preview/ground-projected/gf-partitions_basecolor.ktx2",
-   "bytes": 4792,
-   "sha256": "f930538fbe526d86f73f121e3991a7ccfbb7bd5fe62eb07a80900377e246e50b"
+   "bytes": 4818,
+   "sha256": "5ad7d04ec9bda66342c7ecf00eaad5521aefa1dd8ed2a0972ff5ebecca99555f"
   },
   {
    "path": "textures-preview/ground-projected/gf-partitions_orm.ktx2",
@@ -2131,8 +2131,8 @@
   },
   {
    "path": "textures-preview/mill-signage/signs-atlas_basecolor.ktx2",
-   "bytes": 5102,
-   "sha256": "a15c3e45be8ea1f63aec86dafc9afcb7672219332f819bbd0f386536d422e04b"
+   "bytes": 4955,
+   "sha256": "b58df2232a5292868e82036637fb4eb60496acf36a67591f9b12105e35e4cd79"
   },
   {
    "path": "textures-preview/mill-signage/signs-atlas_orm.ktx2",
@@ -3101,13 +3101,13 @@
   },
   {
    "path": "textures/ground-projected/gf-partitions_basecolor_1k.ktx2",
-   "bytes": 805277,
-   "sha256": "dbeb8a2e2bce48895ecfabac23d958cd4feb45df7c5197dfc89b458ea01b9cde"
+   "bytes": 805491,
+   "sha256": "69d982b2537a9feb010e9e83514282d067e25ad534a3b09015610635ae9754a8"
   },
   {
    "path": "textures/ground-projected/gf-partitions_normal_1k.ktx2",
-   "bytes": 999253,
-   "sha256": "65b499ad2ff7bff77453aed320b8b82f386a78a3f0429e16ad17c21b65b7ec8c"
+   "bytes": 993378,
+   "sha256": "61441a44b8518933519dce51fc917fb45a1fc7aa6e90d31b002f52578274450d"
   },
   {
    "path": "textures/ground-projected/gf-partitions_orm_1k.ktx2",
@@ -3436,8 +3436,8 @@
   },
   {
    "path": "textures/mill-signage/signs-atlas_basecolor_1k.ktx2",
-   "bytes": 600369,
-   "sha256": "bff4ff064ae57511944cc191f84e922a0f6d4f922b12e53ecae3e62b677f85bd"
+   "bytes": 590116,
+   "sha256": "0b4bd5f97199b1afbd465c26322bf0d3fc76594038fc612dec5758bf1b5c29f9"
   },
   {
    "path": "textures/mill-signage/signs-atlas_normal_1k.ktx2",
@@ -3541,8 +3541,8 @@
   },
   {
    "path": "textures/relief/desktop.ktx2",
-   "bytes": 1355971,
-   "sha256": "3e957e78c66d5cadf6469ad46519bc70254135c964f5684428d7c0b767a01679"
+   "bytes": 1354600,
+   "sha256": "fecd6531d5e4df0d8287000cc9b02b6dfc2c7a8e5bfb74ff1ccf397c48330944"
   },
   {
    "path": "textures/relief/index.json",
@@ -3551,8 +3551,8 @@
   },
   {
    "path": "textures/relief/phone.ktx2",
-   "bytes": 354389,
-   "sha256": "958bd456278b4219b3259d9c0f4dc74da20708a95e075596eed63829386e00f2"
+   "bytes": 354250,
+   "sha256": "6764a810410a0ff528549815b3fcdf3947e90b5e4886b3e3e2bad38ae53fb7ea"
   },
   {
    "path": "textures/relief/reed.ktx2",

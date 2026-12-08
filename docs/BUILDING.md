@@ -91,7 +91,8 @@ python3 tools/materials/build_surface_relief.py
 ```
 
 - **What is cleared.** The footage caught people and other people's pictures: passers-by in the skyline, and a
-  screen showing a person, photographs, a painting, a tile picture, a logo sign and prints on the mill's walls.
+  screen showing a person, photographs, a painting, a tile picture, two logo signs, prints and a map on the mill's
+  walls. Two captions written for a sign, rather than read from it, are cleared too.
   `assets/materials/cleared.json` lists each region and how it is cleared. A region becomes a plain surface in the
   color of the wall or backing around it, or, for a distant passer-by, is filled from its surroundings. No pixel of a
   region is kept.

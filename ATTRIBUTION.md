@@ -12,11 +12,13 @@ The mill was measured from footage and photographs Imaginative Prompting filmed 
 30 November 2026. The footage itself is not published. Textures made from it are part of the media, under
 CC BY 4.0. 35 materials use it: `cap-windshaft-iron`, `chalk-bed-curb`, `chopping-tub`, `drive-floor-boards`, `drive-gear-cogs`, `drive-iron-bands`, `drive-oak-gears`, `drive-projected`, `drive-upright-shaft`, `env-dyke-grass-path`, `env-foreground-reeds`, `env-quay-timber`, `env-skyline-backdrop`, `env-zaan-water`, `ext-dekat-sign`, `ext-mill-paint`, `ext-reed-thatch`, `ext-sailcloth-brown`, `ext-shed-cladding`, `ext-stage-deck`, `exterior-projected`, `ground-projected`, `kapperij-projected`, `kapperij-timber`, `mill-props`, `mill-signage`, `red-room-pigment`, `runner-barrier-rope`, `runner-floor-boards`, `runner-granite-red`, `runner-info-plaque`, `runner-lamp`, `runner-post-timber`, `runner-projected`, `window-glass`.
 
-Every footage-derived map was checked by eye. People, and pictures by others that the footage caught, were
-removed before publishing (`assets/materials/cleared.json`, `tools/materials/clear_regions.py`):
+Every footage-derived map was checked by eye. People and pictures by others that the footage caught, and two
+captions written for a sign rather than read from it, were removed before publishing
+(`assets/materials/cleared.json`, `tools/materials/clear_regions.py`):
 
 - `mill-signage/gf-displays-atlas`: a person: a still of the exhibit's video on a screen; the mill's cat logo, its name in script and two paint jars on a sign; a drawing of a ship on a tile panel; a photograph of a mill on an exhibit page; a drawing of a ship on a card on a board; a second drawing of a ship on a card on the board; the edge of a third card on the board; a painting of a landscape; a print standing in the display case; a blue panel with an unclear picture in the display case; a QR code and its caption on a card in the display case; a photograph on a sign in the display case; a map, faint and blurred, in a frame.
-- `mill-signage/signs-atlas`: a framed photograph of a harbor, its caption panel and two small frames above it.
+- `mill-signage/signs-atlas`: a framed print of the Zaan (a photograph of a bridge and boats over a painted panorama) and two small frames above it; the Krommenie linoleum factory's K logo in its frame, and two captions written for the texture, not read from the board.
+- `ground-projected/gf-partitions`: a framed map on the east partition wall, as the footage projected it.
 - `env-skyline-backdrop/default`: a passer-by on the village path; a passer-by by the gate; a figure in light clothes on the path; a passer-by by the red barn; figures by the house beside the red barn; a figure by the long house; a passer-by (or a shrub) by the house beside the other mill; a passer-by by the house beside the other mill.
 
 ## Textures (CC0 1.0)

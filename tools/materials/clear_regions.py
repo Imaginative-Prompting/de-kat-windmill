@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Clear what the published media may not carry from the footage-derived maps: people, and pictures by others
-(photographs, a painting, a tile picture, a logo sign, a picture on a screen, prints) that the footage caught on the
-mill's walls. Every region is recorded in assets/materials/cleared.json: what it held, and how it is cleared.
+"""Clear what the published media may not carry from the footage-derived maps: people, pictures by others
+(photographs, a painting, a tile picture, two logo signs, a picture on a screen, prints, a map) that the footage caught
+on the mill's walls, and two captions written for a sign rather than read from it. Every region is recorded in
+assets/materials/cleared.json: what it held, and how it is cleared.
 
   plane    The region becomes a plain surface: per color channel, a plane a + b*x + c*y fitted to the region's samples
            (the wall, board or backing around it; outliers dropped), plus fine grain of the samples' own spread. No pixel
@@ -10,7 +11,9 @@ mill's walls. Every region is recorded in assets/materials/cleared.json: what it
            own pixels are discarded.
 
 A map with "from_atlas" takes its regions from an atlas it is pasted into (gf-south-cabinets and gf-east-ne-boards are
-the two halves of gf-displays-atlas): each atlas region that falls in "box" is mapped back into the source's pixels.
+the two halves of gf-displays-atlas, drive-krommenie-board and drive-wall-panorama are cells of signs-atlas, and
+gf-east-partition is the top half of gf-partitions): each atlas region that falls in "box" is mapped back into the
+source's pixels.
 
     python3 tools/materials/clear_regions.py --library <dir> --public app/public [--sheet <png>]
     python3 tools/materials/clear_regions.py --library <dir> --public app/public --reproduce

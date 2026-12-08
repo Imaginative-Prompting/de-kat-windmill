@@ -48,7 +48,7 @@ def reconstruct(files, source, size, projected):
     normal = plane(source / files["normal"], "RGB", size) * 2 - 1
     rough = plane(source / files["roughness"], "L", size)
     ao = plane(source / files["ao"], "L", size)
-    # Screen rows run down. Neon's input normals are OpenGL (+Y up).
+    # Screen rows run down. The library's input normals are OpenGL (+Y up).
     nz = np.maximum(normal[..., 2], 0.25)
     dx, dy = -normal[..., 0] / nz, normal[..., 1] / nz
     # Reflect a projection's edges before integration. Tileable UVs use periodic boundaries.

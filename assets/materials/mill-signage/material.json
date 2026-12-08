@@ -288,6 +288,7 @@
     },
     {
       "id": "drive-krommenie-board",
+      "cleared": "people and pictures by others, a factory's logo, and captions not read from the footage are removed from this map before it is published: assets/materials/cleared.json, tools/materials/clear_regions.py",
       "label": "Drive floor blue KROMMENIE linoleum-factory heritage board (1:1 UV, 0.95 x 0.68 m)",
       "blender_name": "mat_sign_drive_krommenie_board",
       "physical_size_m": [
@@ -341,6 +342,7 @@
     },
     {
       "id": "drive-wall-panorama",
+      "cleared": "people and pictures by others are removed from this map before it is published: assets/materials/cleared.json, tools/materials/clear_regions.py",
       "label": "Drive floor framed historic Zaanse panorama print (1:1 UV, 1.10 x 0.62 m)",
       "blender_name": "mat_sign_drive_wall_panorama",
       "physical_size_m": [
@@ -610,7 +612,7 @@
     },
     {
       "id": "signs-atlas",
-      "cleared": "people and pictures by others are removed from this map before it is published: assets/materials/cleared.json, tools/materials/clear_regions.py",
+      "cleared": "people and pictures by others, a factory's logo, and captions not read from the footage are removed from this map before it is published: assets/materials/cleared.json, tools/materials/clear_regions.py",
       "label": "Unified opaque mill signage atlas (8 signs)",
       "blender_name": "mat_sign_r10_atlas",
       "alpha_mode": "OPAQUE",

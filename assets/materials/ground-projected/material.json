@@ -51,6 +51,7 @@
   "variants": [
     {
       "id": "gf-east-partition",
+      "cleared": "people and pictures by others are removed from this map before it is published: assets/materials/cleared.json, tools/materials/clear_regions.py",
       "label": "Ground-floor East partition wall (numbered planks, projected)",
       "blender_name": "mat_proj_gf_east_partition",
       "target_srgb_hex": "#624a34",
@@ -151,6 +152,7 @@
     },
     {
       "id": "gf-partitions",
+      "cleared": "people and pictures by others are removed from this map before it is published: assets/materials/cleared.json, tools/materials/clear_regions.py",
       "label": "Ground-floor projected East + South partition walls atlas",
       "blender_name": "mat_proj_gf_partitions",
       "alpha_mode": "OPAQUE",

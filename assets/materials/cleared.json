@@ -1,5 +1,5 @@
 {
- "about": "What tools/materials/clear_regions.py clears from footage-derived maps before they are published: people, and pictures by others that the footage caught on the mill's walls (photographs, a painting, a tile picture, a logo sign, a picture on a screen, prints). Coordinates are pixels of the 2048 x 2048 source PNG, x right and y down, [x0, y0, x1, y1] with x1 and y1 excluded. A plane region becomes a plain surface in the color of its samples (the wall, board or backing around it, never the region itself); an inpaint region is filled from its surroundings. Samples never overlap a region, so a second run changes nothing.",
+ "about": "What tools/materials/clear_regions.py clears from footage-derived maps before they are published: people, and pictures by others that the footage caught on the mill's walls (photographs, a painting, a tile picture, two logo signs, a picture on a screen, prints). Coordinates are pixels of the 2048 x 2048 source PNG, x right and y down, [x0, y0, x1, y1] with x1 and y1 excluded. A plane region becomes a plain surface in the color of its samples (the wall, board or backing around it, never the region itself); an inpaint region is filled from its surroundings. Samples never overlap a region, so a second run changes nothing.",
  "maps": [
   {
    "material": "mill-signage",
@@ -66,10 +66,44 @@
    "variant": "signs-atlas",
    "recipe": "r10-atlas",
    "regions": [
-    {"what": "a framed photograph of a harbor, its caption panel and two small frames above it", "fill": "plane",
+    {"what": "a framed print of the Zaan (a photograph of a bridge and boats over a painted panorama) and two small frames above it", "fill": "plane",
      "rects": [[708, 724, 1335, 1282]],
-     "samples": [[708, 720, 1335, 724], [708, 1282, 1300, 1286], [704, 724, 708, 1282], [1335, 724, 1339, 1282]], "note": "the whole print inside its frame, from a ring of its cream mount"}
+     "samples": [[708, 720, 1335, 724], [708, 1282, 1300, 1286], [704, 724, 708, 1282], [1335, 724, 1339, 1282]], "note": "the whole print inside its frame, from a ring of its cream mount"},
+    {"what": "the Krommenie linoleum factory's K logo in its frame, and two captions written for the texture, not read from the board", "fill": "plane",
+     "rects": [[28, 786, 640, 1318]],
+     "samples": [[28, 782, 640, 786], [28, 1318, 640, 1322], [24, 786, 28, 1318], [640, 786, 644, 1318]], "note": "everything under the word KROMMENIE, which stays, from a ring of the board's blue"}
    ]
+  },
+  {
+   "material": "mill-signage",
+   "variant": "drive-krommenie-board",
+   "recipe": "library-only",
+   "from_atlas": {"variant": "signs-atlas", "box": [8, 690, 674, 1357]},
+   "note": "The Krommenie board on its own, which tools/materials/build_r10_atlases.py pastes into signs-atlas (row 1, column 0). Its maps are not shipped; it is cleared like the atlas, so a build from the library is too."
+  },
+  {
+   "material": "mill-signage",
+   "variant": "drive-wall-panorama",
+   "recipe": "library-only",
+   "from_atlas": {"variant": "signs-atlas", "box": [690, 690, 1357, 1357]},
+   "note": "The framed print on its own (signs-atlas row 1, column 1), as above."
+  },
+  {
+   "material": "ground-projected",
+   "variant": "gf-partitions",
+   "recipe": "r10-atlas",
+   "regions": [
+    {"what": "a framed map on the east partition wall, as the footage projected it", "fill": "plane",
+     "rects": [[1328, 414, 1469, 640]],
+     "samples": [[1328, 410, 1469, 414], [1328, 640, 1469, 644], [1324, 414, 1328, 640], [1469, 414, 1473, 640]], "note": "the paper inside its frame, from a ring of the same paper"}
+   ]
+  },
+  {
+   "material": "ground-projected",
+   "variant": "gf-east-partition",
+   "recipe": "library-only",
+   "from_atlas": {"variant": "gf-partitions", "box": [8, 8, 2040, 1016]},
+   "note": "The east partition wall on its own, the top half of gf-partitions (tools/materials/build_r10_atlases.py). Its maps are not shipped; it is cleared like the atlas."
   },
   {
    "material": "env-skyline-backdrop",

@@ -1,7 +1,5 @@
 # WP-29 Phone Budget Gate (`tools/perf/`)
 
-Owned by `the bake` (transferred from parked Codex worker on 30 Nov 2026).
-
 ## Usage
 
 Run the performance gate with nothing else drawing on the machine (its frame times are the measurement):
