@@ -1,102 +1,163 @@
-# De Kat: a working windmill in the browser
+<div align="center">
+
+# De Kat: a working 18th-century Dutch paint mill, in your browser
+
+**A photoreal, mechanically accurate, interactive 3D reconstruction of De Kat at the Zaanse Schans — built from phone video and photos, running smoothly on desktop and mobile browsers.**
+
+[![Code License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
+[![Media License: CC BY 4.0](https://img.shields.io/badge/Models%20%26%20Media-CC%20BY%204.0-lightgrey.svg)](LICENSE-CC-BY-4.0.txt)
+[![City Data: ODbL 1.0](https://img.shields.io/badge/City%20Data-ODbL%201.0-green.svg)](NOTICE)
+[![Node >= 24](https://img.shields.io/badge/Node-%3E%3D%2024-339933.svg)](https://nodejs.org)
 
 ![De Kat from across the Zaan](docs/images/across-the-water.jpg)
 
-<img src="docs/images/phone.jpg" width="240" align="right" alt="De Kat from the Zaan on a phone, with the stop's caption">
+</div>
 
-De Kat is a paint mill at the Zaanse Schans, just outside Amsterdam: the last wind-powered paint mill in the world
-that still works. This is the whole of it, inside and out, built from about five minutes of phone video and five
-photographs, and every part of it works. The wind turns the sails, the sails turn the wooden gears, and the gears
-roll two great stones on their edges over a bed of chalk.
+---
 
-It runs in the browser, on a desktop or a phone.
+A paint mill has stood here since 1646; today's De Kat, an 18th-century mill reassembled here in 1960, is the only working wind-powered paint mill left in the world. This repository holds the complete, working digital twin — inside and out: the wind turns the four 21.8 m sails, the brake wheel drives the upright shaft and wooden gear train, and the gears roll two 3,000 kg edge-runner stones over a bed of chalk while curved wooden sweeps guide the powder back into their path.
+
+<div align="center">
+  <img src="docs/images/hero-exploded.gif" width="720" alt="Exploded view of De Kat opening smoothly while the sails, gears, and stones keep turning">
+  <br>
+  <sub><em>The exploded view slides the hull, cap, floors, and machinery apart while every shaft, cog, stamper, and millstone stays in gear.</em></sub>
+</div>
+
+---
 
 ## What you can do
 
-- **Take the tour.** Thirteen camera paths go from across the river, up onto the stage behind the sails, down
-  beside the stones, between the wooden gear teeth, up the main shaft and around the cap, where nobody can stand.
-  Drag to look around on any of them, or fly freely.
-- **See it whole.** Pull back and the mill turns to glass, with the camera paths glowing inside; tap one to fly to
-  it.
-- **Ask what a part does.** Tap a part for a card that says what it is and what it does, in English or Dutch.
-- **Set the wind.** Use the wind at the mill right now, the wind of the day it was filmed, or your own. A virtual
-  miller stops the sails, turns the cap into the wind and lets them go again.
-- **Be the miller.** Shovel chalk in, sweep it under the stones and sieve it into a bag.
-- **Take it apart.** Slide the mill apart to see how it fits together, still turning.
+<img src="docs/images/phone.jpg" width="230" align="right" alt="De Kat running in a mobile browser over the Zaan">
 
-| | |
-|---|---|
-| ![The two stones on their bed of chalk](docs/images/runners.jpg) | ![The drive floor, where the upright shaft's power divides](docs/images/drive-floor.jpg) |
-| ![The mill taken apart, still turning](docs/images/exploded.jpg) | ![Inside the cap: the wind shaft and its brake wheel](docs/images/inside-the-cap.jpg) |
+- **Ride 13 curated camera tracks** — from across the Zaan and up onto the stage behind the sails, down beside the chalk stones, between the wooden cogs, up the upright shaft, and inside the thatched cap where visitors cannot stand. Drag to look around or switch to free flight anywhere.
+- **Turn the mill to glass** — pull back into the whole-mill overview to see every camera path glowing inside the shell, then tap any track to fly straight into it.
+- **Inspect any part (EN / NL)** — tap gears, beams, stones, or cap machinery for measured dimensions, live RPM, and what each part does, with its Dutch name and Dutch labels.
+- **Control the wind** — run on live Zaandam wind from Open-Meteo, the filmed 30 November morning, or your own settings while a virtual miller brakes the sails, winds the cap into the wind, and restarts.
+- **Be the miller** — shovel chalk onto the stone bed, sweep it under the turning stones, and sieve finished pigment into the bag.
+- **Slide the whole mill apart** — scrub the exploded-view slider from closed to fully open while the entire drive train keeps turning.
 
-## Run it
+<br clear="right" />
 
-You need [Node.js](https://nodejs.org) 24 or newer.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/images/runners.jpg" alt="Edge-runner chalk stones and sweeps"><br>
+      <sub><strong>Chalk edge-runner stones</strong> — granite millstones, wooden sweeps, chalk bed, and miller controls</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/images/drive-floor.jpg" alt="Drive floor wooden gear train"><br>
+      <sub><strong>Drive floor</strong> — wooden cogs, upright shaft, stone wheels, and measured joinery</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/images/exploded.jpg" alt="Exploded view of De Kat"><br>
+      <sub><strong>Exploded view</strong> — hull, stage, floors, cap, and sheds sliding apart while running</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/images/inside-the-cap.jpg" alt="Inside the cap and brake wheel"><br>
+      <sub><strong>Inside the cap</strong> — windshaft, 65-cog brake wheel, and part inspection with Dutch names</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Quick start
+
+Requires **[Node.js](https://nodejs.org) 24 or newer**.
+
+```sh
+git clone https://github.com/Imaginative-Prompting/de-kat-windmill.git
+cd de-kat-windmill/app
+npm ci
+npm run media      # fetches, SHA-256 checks, and unpacks models, baked light, and textures
+npm run dev        # opens on http://127.0.0.1:7470
+```
+
+> **Note:** Git stores the code, measurements, and build scripts; the binary media bundle is verified against [`media/manifest.json`](media/manifest.json) by `npm run media` (or `npm run media -- --from <path-to-tar.gz>` if you already have the archive locally). The first `npm run dev` takes ~2–3 minutes to match and index static lightmaps; subsequent starts take ~2 seconds.
+
+### Common commands
 
 ```sh
 cd app
-npm ci
-npm run media      # downloads the models, the baked light and the textures (240 MB), checks and unpacks them
-npm run dev        # then open http://127.0.0.1:7470
+npm run build      # production static build in app/dist/ (+ opening packets & Brotli sidecars)
+npm run typecheck  # TypeScript check (tsc --noEmit)
+npm test           # viewer, physics, kinematics, and geometry test suite
 ```
 
-Git holds the code, the measurements and the records; the media is a separate archive that `npm run media` fetches
-and checks against `media/manifest.json`. If you already have the archive, `npm run media -- --from <file>`.
+For the Python build and verification tools (Blender rebuild, material pipeline, city generator), see [`docs/BUILDING.md`](docs/BUILDING.md).
 
-`npm run build` makes a static site in `app/dist/`. The tests are `npm test` in `app/`, and
-`local/venv/bin/python -m pytest` at the top for the Python tools ([docs/BUILDING.md](docs/BUILDING.md#tests)).
+---
 
-## Rebuild it
+## By the numbers
 
-Everything in the media can be rebuilt from this repository: the model from its measurements in Blender, the
-textures from the material library, the baked light in Cycles, the city from open data. Some steps need the
-footage the mill was measured from, which is not published. [docs/BUILDING.md](docs/BUILDING.md) goes through
-each step and what it needs.
-
-## How it was made
-
-It was built with AI agents. Claude Code ran the project and wrote the viewer. Codex did the physics and the first
-camera tracking, and Gemini did much of the modeling and the lighting.
-
-- **Where the phone was.** The clips, two long walks through the mill among them, were solved frame by frame for
-  where the phone stood and where it pointed (COLMAP, with SuperPoint and LightGlue matching).
-- **The real size.** Things of known size in the frames, a printed sheet of paper on one wall among them, and the
-  mill's published dimensions set the scale.
-- **The building.** It was measured from those frames and rebuilt in Blender from
-  [`blender/dimensions.json`](blender/dimensions.json), right down to the barrels and the signs. What the phone
-  couldn't see, such as the inside of the cap and the upper floors, comes from published photographs and how such
-  mills are built ([docs/research.md](docs/research.md)). The drive train, from the sails to the stones, is
-  specified in [`spec/drive.json`](spec/drive.json).
-- **The light.** It is baked ahead of time in Cycles, so a phone doesn't have to work it out.
-- **The size.** The model and textures are packed small enough to load over a phone connection (meshopt and
-  KTX2), with a phone tier and tiny previews that draw first.
-
-[docs/decisions.md](docs/decisions.md) records what the measuring settled, with the numbers.
-
-## What's here
-
-| Folder | What it holds |
+| Metric | Value |
 |---|---|
-| `app/` | The viewer: three.js and TypeScript, built with Vite. The simulation, the tour, the miller and the interface |
-| `blender/` | The model, built from its measurements by script, its checks and the light bake |
-| `spec/` | The drive train and the measured inventory and placement of every part |
-| `assets/` | The material cards (every texture's sources and license) and the skies |
-| `tools/` | The materials, the city, the measuring, the media packing and the audits |
-| `tool/` | The capture-and-solve workflow the footage went through |
-| `site/` | A Cloudflare Worker that can serve the built app |
-| `docs/` | How to build it, the decisions, the dimensions and the license audit |
+| **Packed 3D model (`mill-grey.glb`)** | `286,209` triangles (`9.71 MB` meshopt-packed) |
+| **Cycles baked lightmaps (day + night)** | `184 / 184` static units baked (`4096×4096` desktop · `2048×2048` phone) |
+| **Media bundle (`npm run media`)** | `763` verified files (`265.5 MB` unpacked · `21.7 MB` phone texture tier) |
+| **Guided tour & PBR materials** | `13` camera tracks · `92` PBR materials (with `128 px` progressive previews) |
+| **Automated verification** | `468` passing app tests + Blender mesh, clash, and gate-clearance checks |
 
-## Licenses and credits
+---
 
-The code is under the [MIT License](LICENSE). The models and media are under
-[CC BY 4.0](LICENSE-CC-BY-4.0.txt), and the city around the mill under the Open Database License, as it is derived
-from OpenStreetMap ([NOTICE](NOTICE)).
+## What's in this repository
 
-It stands on open work by others: textures and skies from [Poly Haven](https://polyhaven.com) and
-[ambientCG](https://ambientcg.com), the city from [OpenStreetMap](https://www.openstreetmap.org/copyright),
-[3DBAG](https://3dbag.nl) and [AHN](https://www.ahn.nl), the weather from [Open-Meteo](https://open-meteo.com),
-color references from Wikimedia Commons photographers, and [three.js](https://threejs.org).
-[ATTRIBUTION.md](ATTRIBUTION.md) credits every one, and [docs/LICENSES-AUDIT.md](docs/LICENSES-AUDIT.md) lists every
-third-party input and its license.
+| Directory | Contents |
+|---|---|
+| [`app/`](app/) | Browser viewer & real-time simulation (three.js, TypeScript, Vite): drive physics, chalk grinding, tour camera, exploded view, wind/weather, and English/Dutch UI |
+| [`blender/`](blender/) | Parametric Python model scripts (`build_mill.py`, `dimensions.json`), mesh/clash gates, and Cycles lightmap baker |
+| [`spec/`](spec/) | Mechanical drive ratios (`drive.json`), connectivity rules, and measured wood/prop inventories |
+| [`assets/`](assets/) | Material cards with per-texture provenance and licenses, plus environment configurations |
+| [`tools/`](tools/) | Material calibration, OpenStreetMap/3DBAG city builder, GLB meshopt packer, media bundler, and license audits |
+| [`tool/`](tool/) | Frame-by-frame camera tracking and stereo measurement pipeline used on the source walkthroughs |
+| [`site/`](site/) | Cloudflare Worker for serving the built static site with Brotli sidecars and caching headers |
+| [`docs/`](docs/) | Build guide ([`BUILDING.md`](docs/BUILDING.md)), architectural decisions ([`decisions.md`](docs/decisions.md)), research notes, and full license audit |
 
-Made by [Imaginative Prompting](https://www.youtube.com/@ImaginativePrompting).
+---
+
+## How it was built
+
+Built by a team of AI coding sessions (Claude Code, Codex and Antigravity) directed by Imaginative Prompting.
+
+1. **Camera tracking** — Two handheld walkthroughs and exterior clips were solved frame-by-frame for camera pose using COLMAP with SuperPoint + LightGlue feature matching.
+2. **Real-world scale** — Known-size references visible in the footage (including a printed A4 notice already on the drive-floor wall at `29.7 cm`) anchored the reconstruction to true meters alongside published mill dimensions.
+3. **Parametric reconstruction** — Every beam, cog, stone, sweep, and prop was measured from the solved frames and generated procedurally in Blender from [`blender/dimensions.json`](blender/dimensions.json) and [`spec/drive.json`](spec/drive.json). Unfilmed upper-cap interiors follow published photographs and traditional Dutch millwright references ([`docs/research.md`](docs/research.md)).
+4. **Pre-baked lighting & mobile packing** — Interior and exterior global illumination is baked ahead of time in Cycles (day and night lamps-only passes), then packed with meshopt and KTX2 (Basis Universal) into progressive preview, phone, and desktop tiers so the mill opens quickly on a mobile connection.
+5. **Real surroundings** — The Zaan river, neighboring Zaanse Schans mills, and Zaandam skyline are generated from open geospatial data (`tools/city/build_city.py`).
+
+Everything in the media bundle can be rebuilt from source scripts where source data is public; see [`docs/BUILDING.md`](docs/BUILDING.md) for which steps require the unpublished original walkthrough footage.
+
+Building De Kat inspired a more general project, [video-to-scene](https://github.com/Imaginative-Prompting/video-to-scene): give it a video and a prompt, and it makes a model, a scene or an animation.
+
+---
+
+## Credits, attribution, and licenses
+
+This repository uses three licenses depending on the asset type (see [`NOTICE`](NOTICE) for full terms):
+
+- **Code** (`app/`, `blender/`, `tools/`, `tool/`, `site/`, tests): **[MIT License](LICENSE)**
+- **3D models, baked lightmaps, measurements, and original textures**: **[CC BY 4.0](LICENSE-CC-BY-4.0.txt)**
+- **Surrounding city database** (`app/public/city/city.json`, `city.bin`): **[Open Database License (ODbL 1.0)](https://opendatacommons.org/licenses/odbl/1-0/)**
+
+### Third-party data, textures, and libraries
+
+| Resource | Source & Attribution | License |
+|---|---|---|
+| **Map, buildings, water & land use** | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | ODbL 1.0 |
+| **3D building heights (simplified)** | © [3DBAG](https://3dbag.nl) by tudelft3d and 3DGI | CC BY 4.0 |
+| **Ground elevation** | [AHN](https://www.ahn.nl) via PDOK | CC0 1.0 |
+| **PBR surface textures** | [Poly Haven](https://polyhaven.com) & [ambientCG](https://ambientcg.com) | CC0 1.0 |
+| **Live & historical wind / weather** | [Open-Meteo](https://open-meteo.com) | CC BY 4.0 |
+| **Upper-cap color references** | Wikimedia Commons photographers (Rasbak, APK — see [`ATTRIBUTION.md`](ATTRIBUTION.md)) | CC BY-SA 3.0 / 4.0 |
+| **3D engine & BVH raycasting** | [three.js](https://threejs.org), meshoptimizer, three-mesh-bvh | MIT |
+| **GPU texture transcoder** | Basis Universal (Binomial LLC) | Apache 2.0 |
+
+Every individual texture, photograph reference, and library is itemized in **[`ATTRIBUTION.md`](ATTRIBUTION.md)** and **[`docs/LICENSES-AUDIT.md`](docs/LICENSES-AUDIT.md)**.
+
+---
+
+<div align="center">
+  Made by <a href="https://www.youtube.com/@ImaginativePrompting"><strong>Imaginative Prompting</strong></a>
+</div>
